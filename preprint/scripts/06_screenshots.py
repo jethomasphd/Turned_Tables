@@ -5,8 +5,8 @@ Opens commons-table/search.html in headless Chromium and answers every network r
 the page makes from the frozen study data (no model calls, no cost):
 
   * Worker (Anthropic) calls  -> the recorded search strategies, plain-language summaries,
-                                 and brief from data/tables_turned/Q1_melatonin_kids/run_1.json
-                                 (the brief is replayed as a server-sent-event stream)
+                                 draft brief and cross-examined brief from data/eval/tt/<QID>.json
+                                 (both briefs are replayed as server-sent-event streams)
   * NCBI esearch             -> the recorded PMID lists and hit counts for each strategy
   * NCBI efetch / web fonts   -> fetched by Python (urllib) and handed to the page
 
@@ -30,7 +30,8 @@ from playwright.async_api import async_playwright
 
 from tt_common import FIGURES, DATA, REPO, load_production_prompts, read_json
 
-RUN = DATA / "tables_turned" / "Q1_melatonin_kids" / "run_1.json"
+# The replayed session: an evaluation-set run (Tablet v2.1, with the Cross-Examine draft and final brief).
+RUN = DATA / "eval" / "tt" / f"{os.environ.get('TT_FIG2_QID', 'T104')}.json"
 PAGE = (REPO / "commons-table" / "search.html").as_uri()
 CHROMIUM = os.environ.get("TT_CHROMIUM", "/opt/pw-browsers/chromium")
 SHOTS = DATA / "screenshots"
@@ -72,7 +73,9 @@ async def main() -> None:
             body = json.loads(req.post_data or "{}")
             system = body.get("system", "")
             if body.get("stream"):
-                return await route.fulfill(status=200, body=sse_stream(tab["synthesis"]["brief_markdown"]),
+                text = tab["synthesis"]["brief_markdown"] if system == prompts["CROSSEXAM_SYSTEM"] \
+                    else tab["synthesis"].get("draft_markdown") or tab["synthesis"]["brief_markdown"]
+                return await route.fulfill(status=200, body=sse_stream(text),
                                            headers={**cors, "Content-Type": "text/event-stream"})
             text = json.dumps(queries) if system == prompts["SEARCH_SYSTEM"] else json.dumps(summaries)
             return await route.fulfill(status=200, headers={**cors, "Content-Type": "application/json"},
@@ -98,17 +101,14 @@ async def main() -> None:
         await page.goto(PAGE, wait_until="load")
         await page.wait_for_timeout(1500)
         await page.fill("#q", tab["intent"]["question"])
-        await page.fill("#ctx", tab["intent"]["decision_context"])
+        await page.fill("#ctx", tab["intent"]["decision_context"] or "")
         await page.screenshot(path=str(SHOTS / "a_ask.png"))
         await page.click("#fast-search-btn")
         await page.wait_for_selector("#curate-view:not(.hidden)", timeout=180_000)
         await page.wait_for_timeout(1200)
-        # expand the abstract on the second card to show the full-abstract affordance
         cards = await page.query_selector_all(".curate-card")
-        if len(cards) > 1:
-            btn = await cards[1].query_selector(".curate-expand-btn")
-            if btn:
-                await btn.click()
+        await cards[0].scroll_into_view_if_needed()
+        await page.evaluate("document.querySelector('.curate-card').scrollIntoView({block: 'start'}); window.scrollBy(0, -60)")
         await page.wait_for_timeout(500)
         await page.screenshot(path=str(SHOTS / "b_curate.png"), full_page=False)
         await page.evaluate("window.scrollTo(0, 0)")
@@ -116,13 +116,19 @@ async def main() -> None:
         await page.wait_for_selector("#results-view:not(.hidden)", timeout=180_000)
         await page.wait_for_timeout(1500)
         await page.screenshot(path=str(SHOTS / "c_brief.png"), full_page=False)
+        # the receipt-check panel sits under the brief: clip a viewport-sized window ending just below it
+        box = await page.locator("#receipt-check").bounding_box()
+        vw = page.viewport_size
+        top = max(0, box["y"] + box["height"] + 60 - vw["height"])
+        await page.screenshot(path=str(SHOTS / "d_receipts.png"), full_page=True,
+                              clip={"x": 0, "y": top, "width": vw["width"], "height": vw["height"]})
         await browser.close()
     compose()
 
 
 def compose() -> None:
     """Three panels side by side, cropped to the informative region, with a/b/c labels."""
-    shots = [Image.open(SHOTS / f) for f in ("a_ask.png", "b_curate.png", "c_brief.png")]
+    shots = [Image.open(SHOTS / f) for f in ("b_curate.png", "c_brief.png", "d_receipts.png")]
     w, h = shots[0].size
     panel_w = w
     crops = [s.crop((0, 0, w, int(h * 0.985))) for s in shots]
@@ -133,7 +139,7 @@ def compose() -> None:
         font = ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf", 58)
     except OSError:
         font = ImageFont.load_default()
-    labels = ["a  Ask", "b  Curate: the reader's 12 papers", "c  The receipted brief"]
+    labels = ["a  Curate: the reader's 12 papers", "b  The receipted brief", "c  The receipt check"]
     for i, (c, lab) in enumerate(zip(crops, labels)):
         x = i * (panel_w + gap)
         out.paste(c, (x, top))

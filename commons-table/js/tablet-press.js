@@ -42,6 +42,10 @@ const TabletPress = (() => {
       provenance,
       nextSprint,
       briefMarkdown,
+      draftMarkdown,
+      crossExamUserMessage,
+      receiptCheck,
+      draftReceiptCheck,
       synthUserMessage,
       status
     } = opts;
@@ -73,7 +77,7 @@ const TabletPress = (() => {
     }
 
     return {
-      version: '2.0',
+      version: '2.1',
       title: title || 'Untitled Table Flip',
       session: {
         id: sessionId || uuid(),
@@ -99,10 +103,15 @@ const TabletPress = (() => {
         summary_system: typeof Synthesis !== 'undefined' ? Synthesis.SUMMARY_SYSTEM : null,
         synthesis_system: typeof Synthesis !== 'undefined' ? Synthesis.SYNTH_SYSTEM : null,
         synthesis_user_message: synthUserMessage || null,
+        crossexam_system: typeof Synthesis !== 'undefined' ? Synthesis.CROSSEXAM_SYSTEM : null,
+        crossexam_user_message: crossExamUserMessage || null,
         model: typeof Synthesis !== 'undefined' ? Synthesis.MODEL : null
       },
       synthesis: {
-        brief_markdown: briefMarkdown || null
+        brief_markdown: briefMarkdown || null,
+        draft_markdown: draftMarkdown || null,
+        receipt_check: receiptCheck || null,
+        draft_receipt_check: draftReceiptCheck || null
       },
       provenance: provenance || []
     };
@@ -237,7 +246,7 @@ const TabletPress = (() => {
       reader.onload = (e) => {
         try {
           const tablet = JSON.parse(e.target.result);
-          if (tablet.version !== '2.0') {
+          if (tablet.version !== '2.0' && tablet.version !== '2.1') {
             reject(new Error(`Unknown Tablet version: ${tablet.version}`));
             return;
           }
