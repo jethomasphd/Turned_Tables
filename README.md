@@ -324,7 +324,9 @@ commons-table/               Frontend web app
     synthesis.js             Anthropic API integration (search queries, summaries, synthesis, cross-examination)
     receipts.js              Receipt check: every number in every cited claim vs. its abstract (no AI)
     shoreline.js             PubMed ingestion, XML parsing, localStorage caching
-    tablet-press.js          Export bundle generator (Tablet v2.0, Ledger, Brief)
+    tablet-press.js          Export bundle generator (Tablet v2.1, Ledger, Brief)
+worker/                      Cloudflare Worker: holds the API key, CORS, model allow-list, per-IP rate limit
+preprint/                    The paper, its study data, and the code that rebuilds every number
 ```
 
 ---
