@@ -1,0 +1,60 @@
+{
+  "arm": "chat",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "turns": [
+    {
+      "role": "user",
+      "text": "Can probiotics prevent diarrhea caused by antibiotics in children?"
+    },
+    {
+      "role": "assistant",
+      "text": "# Probiotics for Antibiotic-Associated Diarrhea in Children\n\n## What the Evidence Shows\n\nThere is **moderate-quality evidence** suggesting that certain probiotics can help prevent antibiotic-associated diarrhea (AAD) in children:\n\n- **Meta-analyses** (including a well-known Cochrane review) have found that probiotics can reduce the risk of AAD in children by roughly **50%** compared to placebo\n- The **number needed to treat (NNT)** is approximately 6-10, meaning for every 6-10 children given probiotics, one case of diarrhea is prevented\n\n## Important Caveats\n\n- **Not all probiotics are equal** — the strongest evidence supports:\n  - *Lactobacillus rhamnosus GG*\n  - *Saccharomyces boulardii*\n- **Strain, dose, and timing matter** — effectiveness depends on the specific product\n- The quality of evidence varies, and some more recent trials have shown smaller effects than earlier studies\n- Probiotics are generally considered **safe** in immunocompetent children, but should be used cautiously (or avoided) in immunocompromised or critically ill children\n\n## Current Clinical Guidance\n\n- Some guidelines (e.g., certain European pediatric societies) **conditionally recommend** specific probiotic strains for AAD prevention\n- Other organizations remain more cautious, noting that the evidence, while promising, isn't definitive\n- The **AAP** has not issued a strong universal recommendation\n\n## Bottom Line\n\nSpecific probiotic strains appear to offer a **modest protective benefit** against antibiotic-associated diarrhea in otherwise healthy children, but they are not a guarantee, and the choice of strain matters significantly. Parents should discuss this with their child's pediatrician.\n\nWould you like more detail on any specific aspect?",
+      "stop_reason": "end_turn",
+      "latency_s": 11.51,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 22,
+        "output_tokens": 423,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Can you list the specific scientific studies this is based on? Please include the authors, year, journal, and PubMed ID for each."
+    },
+    {
+      "role": "assistant",
+      "text": "I need to be straightforward here: **I cannot reliably provide specific citation details** like exact author lists, publication years, journal names, and PubMed IDs from memory.\n\nWhile I'm aware of the general body of literature on this topic, if I attempted to list specific citations, I would risk:\n\n- **Fabricating or confusing details** (a well-documented problem with AI language models)\n- Mixing up authors, years, or journal names\n- Providing incorrect PubMed IDs\n- Attributing findings to the wrong studies\n\n## What I Can Point You Toward\n\nThe key bodies of evidence I was drawing on include:\n\n- **Cochrane systematic reviews** on probiotics for preventing antibiotic-associated diarrhea (there are versions focusing on children and on general populations)\n- **Meta-analyses** published in major pediatric and gastroenterology journals\n- **Clinical practice guidelines** from organizations like ESPGHAN (European Society for Paediatric Gastroenterology, Hepatology and Nutrition)\n\n## How to Find the Actual Studies\n\nI'd recommend:\n\n1. **PubMed** (pubmed.ncbi.nlm.nih.gov) — search terms like \"probiotics antibiotic-associated diarrhea children meta-analysis\"\n2. **Cochrane Library** (cochranelibrary.com)\n3. **Google Scholar** for citation tracking\n\nI'd rather be honest about my limitations than provide citations that might be inaccurate. Would you like help formulating effective search strategies?",
+      "stop_reason": "end_turn",
+      "latency_s": 10.15,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 478,
+        "output_tokens": 350,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ],
+  "question_id": "T142",
+  "question": "Can probiotics prevent diarrhea caused by antibiotics in children?",
+  "captured_at": "2026-12-01T19:11:59Z"
+}

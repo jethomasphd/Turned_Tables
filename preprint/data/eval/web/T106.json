@@ -1,0 +1,668 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "That's a great question! Let me search for the latest research on the relationship between vitamin B12, sun exposure, and vitiligo treatment.## Vitamin B12 and Sun Exposure for Vitiligo: What Does the Research Say?\n\nThere is some promising but **mixed** evidence on the use of vitamin B12 (combined with folic acid) and sun exposure for treating vitiligo. Here's a summary of the key findings:\n\n### Evidence Supporting the Combination\n\nThe most well-known study on this topic is a 1997 Swedish clinical trial by Juhlin and colleagues at the University of Uppsala. The aim of this 2-year study was to test the hypothesis that folic acid, vitamin B12, and sun exposure could be helpful in treating vitiligo. One hundred patients were treated with oral folic acid and vitamin B12 and informed that sun exposure might enhance repigmentation. [1]\n\nKey results from this study:\n\n- Sixty-seven women and 33 men (ages 9 to 75) were given 1 mg of vitamin B12 and 5 mg of folic acid, two times daily. [2]\n- Clear repigmentation occurred in 52 patients, including 37 who exposed their skin to summer sun and 6 who used UVB lamps in winter. Repigmentation was most evident on sun-exposed areas. Total repigmentation was seen in 6 patients. [1]\n- The spread of vitiligo stopped in 64% of the patients after treatment. Folic acid and vitamin B12 supplementation combined with sun exposure can induce repigmentation better than either the vitamins or sun exposure alone. [1]\n\n### Why B12 May Be Relevant\n\nA systematic review and meta-analysis found that patients with vitiligo have higher serum homocysteine levels and lower vitamin B12 levels than individuals without vitiligo. [3] It has been hypothesized that these two vitamins decrease the levels of homocysteine that have been found to be elevated in vitiligo. [4]\n\nAdditionally, an earlier study found that patients with vitiligo often showed diminished blood levels of folic acid. In a group of fifteen patients, folic acid levels were below normal in the serum of eleven patients, and vitamin B12 serum levels were below normal in five of the fifteen patients. [5]\n\n### Conflicting Evidence\n\nNot all studies agree. The effects of supplementing with Vitamin B12 and folate have been studied in the treatment of vitiligo, producing mixed results. [6]\n\nNotably, the only **randomized controlled trial** on this topic was less encouraging: The study reconfirmed that narrow band UVB phototherapy is an effective treatment for vitiligo but showed that co-treatment with vitamin B12 and folic acid does not improve the outcome of treatment of vitiligo with narrow band UVB phototherapy. [7] However, the lack of a control group in the original Juhlin study precludes a definitive role of vitamin B12 and folic acid in treatment. [4]\n\n### Practical Takeaways\n\n- If you try it, aim for brief, regular sun exposure on affected areas rather than prolonged sessions that could burn depigmented skin, which is especially vulnerable to UV damage. [8]\n- The minimal treatment time suggested was 3–6 months but should be longer if improvement was achieved. [1]\n- Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time. [1]\n- A recent large systematic review suggested that patients with vitiligo should take appropriate vitamin E, B12, copper, and zinc supplements. [9]\n\n### Bottom Line\n\nThere is **preliminary evidence** that vitamin B12 (along with folic acid) combined with moderate sun exposure *may* help promote repigmentation in vitiligo. However, the evidence is not definitive — the strongest study supporting this lacked a control group, and the only randomized controlled trial did not find an added benefit of B12/folic acid over UV therapy alone. It's best to discuss this approach with a dermatologist, who can evaluate your individual case and recommend an evidence-based treatment plan.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/",
+      "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+      "page_age": "10622 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.news-medical.net/health/Vitamin-Supplementation-for-Vitiligo.aspx",
+      "title": "Vitamin Supplementation for Vitiligo",
+      "page_age": "1513 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.peacehealth.org/medical-topics/id/hn-1288002",
+      "title": "Vitiligo (Holistic)",
+      "page_age": null
+    },
+    {
+      "rank": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9515252/",
+      "title": "Diet and Vitiligo: The Story So Far",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://journals.lww.com/pigi/fulltext/2022/09030/nutraceuticals_in_vitiligo__not_just__designer_.1.aspx",
+      "title": "Nutraceuticals in vitiligo: not just “designer” foods : Pigment International",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://www.doctorklaper.com/vitiligo",
+      "title": "Michael Klaper, MD",
+      "page_age": null
+    },
+    {
+      "rank": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12430737/",
+      "title": "Treatment of vitiligo vulgaris with narrow band UVB (311 nm) for one year and the effect of addition of folic acid and vitamin B12 - PubMed",
+      "page_age": "9056 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.b12patch.com/blog/treat-vitiligo-with-vitamin-b12-say-goodbye-to-white-skin-patches/",
+      "title": "Treat Vitiligo with Vitamin B12: Say Goodbye to White Skin Patches",
+      "page_age": "5467 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://scienceinsights.org/how-to-treat-vitiligo-naturally-with-herbs-and-diet/",
+      "title": "How to Treat Vitiligo Naturally With Herbs and Diet - ScienceInsights",
+      "page_age": "254 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://vitiligotreatments.com/usa/white-vitiligo-spots-after-sun-burn/",
+      "title": "White Vitiligo Spots After Sun Burn - Vitiligo Treatment USA",
+      "page_age": "2356 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jvc2.432",
+      "title": "Serum vitamins and trace elements in vitiligo patients: A systematic review and meta‐analysis of observational studies - Iraji - 2024 - JEADV Clinical Practice - Wiley Online Library",
+      "page_age": "947 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0190962218324836",
+      "title": "Serum homocysteine, folate, and vitamin B12 levels in patients with vitiligo and their potential roles as disease activity biomarkers: A systematic review and meta-analysis - ScienceDirect",
+      "page_age": "3017 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/",
+      "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+      "page_age": "10622 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30165163/",
+      "title": "Serum homocysteine, folate, and vitamin B12 levels in patients with vitiligo and their potential roles as disease activity biomarkers: A systematic review and meta-analysis - PubMed",
+      "page_age": "2810 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1011134415001281",
+      "title": "Serum levels of homocysteine, folate and vitamin B12 in patients with vitiligo before and after treatment with narrow band ultraviolet B phototherapy and in a group of controls - ScienceDirect",
+      "page_age": "4246 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8790802/",
+      "title": "Vitamin D Deficiency in Patients With Vitiligo: A Cross-Sectional Study From Basrah, Iraq",
+      "page_age": null
+    },
+    {
+      "rank": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1516378/",
+      "title": "Folic acid and vitamin B12 in vitiligo: a nutritional approach - PubMed",
+      "page_age": "12549 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12430737/",
+      "title": "Treatment of vitiligo vulgaris with narrow band UVB (311 nm) for one year and the effect of addition of folic acid and vitamin B12 - PubMed",
+      "page_age": "9056 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://jptcp.com/index.php/jptcp/article/view/2067",
+      "title": "Measurement Serum Levels of Vitamin B12 in vitiligo Patients",
+      "page_age": "1276 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11609173",
+      "title": "pmc.ncbi.nlm.nih.gov",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/",
+      "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed"
+    },
+    {
+      "n": 2,
+      "url": "https://www.doctorklaper.com/vitiligo",
+      "title": "Michael Klaper, MD"
+    },
+    {
+      "n": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30165163/",
+      "title": "Serum homocysteine, folate, and vitamin B12 levels in patients with vitiligo and their potential roles as disease activity biomarkers: A systematic review and meta-analysis - PubMed"
+    },
+    {
+      "n": 4,
+      "url": "https://journals.lww.com/pigi/fulltext/2022/09030/nutraceuticals_in_vitiligo__not_just__designer_.1.aspx",
+      "title": "Nutraceuticals in vitiligo: not just “designer” foods : Pigment International"
+    },
+    {
+      "n": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1516378/",
+      "title": "Folic acid and vitamin B12 in vitiligo: a nutritional approach - PubMed"
+    },
+    {
+      "n": 6,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jvc2.432",
+      "title": "Serum vitamins and trace elements in vitiligo patients: A systematic review and meta‐analysis of observational studies - Iraji - 2024 - JEADV Clinical Practice - Wiley Online Library"
+    },
+    {
+      "n": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12430737/",
+      "title": "Treatment of vitiligo vulgaris with narrow band UVB (311 nm) for one year and the effect of addition of folic acid and vitamin B12 - PubMed"
+    },
+    {
+      "n": 8,
+      "url": "https://scienceinsights.org/how-to-treat-vitiligo-naturally-with-herbs-and-diet/",
+      "title": "How to Treat Vitiligo Naturally With Herbs and Diet - ScienceInsights"
+    },
+    {
+      "n": 9,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11609173",
+      "title": "pmc.ncbi.nlm.nih.gov"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "The aim of this 2-year study was to test the hypothesis that folic acid, vitamin B12, and sun exposure could be helpful in treating vitiligo. One hundred patients were treated with oral folic acid and vitamin B12 and informed that sun exposure might enhance repigmentation.",
+      "cited_text": "# Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure\n### Affiliation\n\nClinical Trial\n\n## ..."
+    },
+    {
+      "n": 2,
+      "text": "Sixty-seven women and 33 men (ages 9 to 75) were given 1 mg of vitamin B12 and 5 mg of folic acid, two times daily.",
+      "cited_text": "Sixty-seven women and 33 men (ages 9 to 75) were given 1 mg. of vitamin B12 and 5 mg. of folic acid, two times daily. "
+    },
+    {
+      "n": 1,
+      "text": "Clear repigmentation occurred in 52 patients, including 37 who exposed their skin to summer sun and 6 who used UVB lamps in winter. Repigmentation was most evident on sun-exposed areas. Total repigmentation was seen in 6 patients.",
+      "cited_text": "Clear repigmentation occurred in 52 patients, including 37 who exposed their skin to summer sun and 6 who used UVB lamps in winter. Repigmentation was..."
+    },
+    {
+      "n": 1,
+      "text": "The spread of vitiligo stopped in 64% of the patients after treatment. Folic acid and vitamin B12 supplementation combined with sun exposure can induce repigmentation better than either the vitamins or sun exposure alone.",
+      "cited_text": "The spread of vitiligo stopped in 64% of the patients after treatment. Folic acid and vitamin B12 supplementation combined with sun exposure can induc..."
+    },
+    {
+      "n": 3,
+      "text": "A systematic review and meta-analysis found that patients with vitiligo have higher serum homocysteine levels and lower vitamin B12 levels than individuals without vitiligo.",
+      "cited_text": "Patients with vitiligo had significantly higher serum homocysteine levels (standardized mean difference [SMD] 0.550, 95% confidence interval [CI] 0.26..."
+    },
+    {
+      "n": 4,
+      "text": "It has been hypothesized that these two vitamins decrease the levels of homocysteine that have been found to be elevated in vitiligo.",
+      "cited_text": "[^4] It has been hypothesized that these two vitamins decrease the levels of homocysteine that have been found to be elevated in vitiligo.\n\n"
+    },
+    {
+      "n": 5,
+      "text": "patients with vitiligo often showed diminished blood levels of folic acid. In a group of fifteen patients, folic acid levels were below normal in the serum of eleven patients, and vitamin B12 serum levels were below normal in five of the fifteen patients.",
+      "cited_text": "# Folic acid and vitamin B12 in vitiligo: a nutritional approach\n## Abstract\nWhen compared with the normal population, patients with vitiligo often sh..."
+    },
+    {
+      "n": 6,
+      "text": "The effects of supplementing with Vitamin B12 and folate have been studied in the treatment of vitiligo, producing mixed results.",
+      "cited_text": "The effects of supplementing with Vitamin B12 and folate have been studied in the treatment of vitiligo, producing mixed results.\n\n"
+    },
+    {
+      "n": 7,
+      "text": "The study reconfirmed that narrow band UVB phototherapy is an effective treatment for vitiligo but showed that co-treatment with vitamin B12 and folic acid does not improve the outcome of treatment of vitiligo with narrow band UVB phototherapy.",
+      "cited_text": "Our study reconfirms that narrow band UVB phototherapy is an effective treatment for vitiligo and shows that co-treatment with vitamin B12 and folic a..."
+    },
+    {
+      "n": 4,
+      "text": "However, the lack of a control group in the original Juhlin study precludes a definitive role of vitamin B12 and folic acid in treatment.",
+      "cited_text": "[^3]\n\nHowever, lack of a control group precludes role of vitamin B12 and folic acid in treatment. "
+    },
+    {
+      "n": 8,
+      "text": "If you try it, aim for brief, regular sun exposure on affected areas rather than prolonged sessions that could burn depigmented skin, which is especially vulnerable to UV damage.",
+      "cited_text": "If you try it, aim for brief, regular sun exposure on affected areas rather than prolonged sessions that could burn depigmented skin, which is especia..."
+    },
+    {
+      "n": 1,
+      "text": "The minimal treatment time suggested was 3–6 months but should be longer if improvement was achieved.",
+      "cited_text": "The minimal treatment time suggested was 3-6 months but should be longer if improvement was achieved. "
+    },
+    {
+      "n": 1,
+      "text": "Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time.",
+      "cited_text": "Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time."
+    },
+    {
+      "n": 9,
+      "text": "A recent large systematic review suggested that patients with vitiligo should take appropriate vitamin E, B12, copper, and zinc supplements.",
+      "cited_text": "Patients with vitiligo should reduce smoking and alcohol consumption and take appropriate vitamin E, B12, copper, and zinc supplements.\n\n"
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 28.97,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 17654,
+      "output_tokens": 1253,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nThat's a great question! Let me search for the latest research on the relationship between vitamin B12, sun exposure, and vitiligo treatment.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_01B5SSXE2evACWGxYbzrG2XP",
+        "input": {
+          "query": "vitamin B12 sun exposure vitiligo treatment"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01PmQmtwZaRYuvjx14nGuEcY",
+        "input": {
+          "query": "vitamin B12 vitiligo clinical studies"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "10622 days ago",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          },
+          {
+            "page_age": "1513 days ago",
+            "title": "Vitamin Supplementation for Vitiligo",
+            "type": "web_search_result",
+            "url": "https://www.news-medical.net/health/Vitamin-Supplementation-for-Vitiligo.aspx"
+          },
+          {
+            "title": "Vitiligo (Holistic)",
+            "type": "web_search_result",
+            "url": "https://www.peacehealth.org/medical-topics/id/hn-1288002"
+          },
+          {
+            "title": "Diet and Vitiligo: The Story So Far",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9515252/"
+          },
+          {
+            "title": "Nutraceuticals in vitiligo: not just “designer” foods : Pigment International",
+            "type": "web_search_result",
+            "url": "https://journals.lww.com/pigi/fulltext/2022/09030/nutraceuticals_in_vitiligo__not_just__designer_.1.aspx"
+          },
+          {
+            "title": "Michael Klaper, MD",
+            "type": "web_search_result",
+            "url": "https://www.doctorklaper.com/vitiligo"
+          },
+          {
+            "page_age": "9056 days ago",
+            "title": "Treatment of vitiligo vulgaris with narrow band UVB (311 nm) for one year and the effect of addition of folic acid and vitamin B12 - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12430737/"
+          },
+          {
+            "page_age": "5467 days ago",
+            "title": "Treat Vitiligo with Vitamin B12: Say Goodbye to White Skin Patches",
+            "type": "web_search_result",
+            "url": "https://www.b12patch.com/blog/treat-vitiligo-with-vitamin-b12-say-goodbye-to-white-skin-patches/"
+          },
+          {
+            "page_age": "254 days ago",
+            "title": "How to Treat Vitiligo Naturally With Herbs and Diet - ScienceInsights",
+            "type": "web_search_result",
+            "url": "https://scienceinsights.org/how-to-treat-vitiligo-naturally-with-herbs-and-diet/"
+          },
+          {
+            "page_age": "2356 days ago",
+            "title": "White Vitiligo Spots After Sun Burn - Vitiligo Treatment USA",
+            "type": "web_search_result",
+            "url": "https://vitiligotreatments.com/usa/white-vitiligo-spots-after-sun-burn/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01B5SSXE2evACWGxYbzrG2XP",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "947 days ago",
+            "title": "Serum vitamins and trace elements in vitiligo patients: A systematic review and meta‐analysis of observational studies - Iraji - 2024 - JEADV Clinical Practice - Wiley Online Library",
+            "type": "web_search_result",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jvc2.432"
+          },
+          {
+            "page_age": "3017 days ago",
+            "title": "Serum homocysteine, folate, and vitamin B12 levels in patients with vitiligo and their potential roles as disease activity biomarkers: A systematic review and meta-analysis - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0190962218324836"
+          },
+          {
+            "page_age": "10622 days ago",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          },
+          {
+            "page_age": "2810 days ago",
+            "title": "Serum homocysteine, folate, and vitamin B12 levels in patients with vitiligo and their potential roles as disease activity biomarkers: A systematic review and meta-analysis - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30165163/"
+          },
+          {
+            "page_age": "4246 days ago",
+            "title": "Serum levels of homocysteine, folate and vitamin B12 in patients with vitiligo before and after treatment with narrow band ultraviolet B phototherapy and in a group of controls - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1011134415001281"
+          },
+          {
+            "title": "Vitamin D Deficiency in Patients With Vitiligo: A Cross-Sectional Study From Basrah, Iraq",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8790802/"
+          },
+          {
+            "page_age": "12549 days ago",
+            "title": "Folic acid and vitamin B12 in vitiligo: a nutritional approach - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/1516378/"
+          },
+          {
+            "page_age": "9056 days ago",
+            "title": "Treatment of vitiligo vulgaris with narrow band UVB (311 nm) for one year and the effect of addition of folic acid and vitamin B12 - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12430737/"
+          },
+          {
+            "page_age": "1276 days ago",
+            "title": "Measurement Serum Levels of Vitamin B12 in vitiligo Patients",
+            "type": "web_search_result",
+            "url": "https://jptcp.com/index.php/jptcp/article/view/2067"
+          },
+          {
+            "title": "pmc.ncbi.nlm.nih.gov",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11609173"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01PmQmtwZaRYuvjx14nGuEcY",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Vitamin B12 and Sun Exposure for Vitiligo: What Does the Research Say?\n\nThere is some promising but **mixed** evidence on the use of vitamin B12 (combined with folic acid) and sun exposure for treating vitiligo. Here's a summary of the key findings:\n\n### Evidence Supporting the Combination\n\nThe most well-known study on this topic is a 1997 Swedish clinical trial by Juhlin and colleagues at the University of Uppsala. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure\n### Affiliation\n\nClinical Trial\n\n## ...",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          }
+        ],
+        "text": "The aim of this 2-year study was to test the hypothesis that folic acid, vitamin B12, and sun exposure could be helpful in treating vitiligo. One hundred patients were treated with oral folic acid and vitamin B12 and informed that sun exposure might enhance repigmentation.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nKey results from this study:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Sixty-seven women and 33 men (ages 9 to 75) were given 1 mg. of vitamin B12 and 5 mg. of folic acid, two times daily. ",
+            "title": "Michael Klaper, MD",
+            "type": "web_search_result_location",
+            "url": "https://www.doctorklaper.com/vitiligo"
+          }
+        ],
+        "text": "Sixty-seven women and 33 men (ages 9 to 75) were given 1 mg of vitamin B12 and 5 mg of folic acid, two times daily.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Clear repigmentation occurred in 52 patients, including 37 who exposed their skin to summer sun and 6 who used UVB lamps in winter. Repigmentation was...",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          }
+        ],
+        "text": "Clear repigmentation occurred in 52 patients, including 37 who exposed their skin to summer sun and 6 who used UVB lamps in winter. Repigmentation was most evident on sun-exposed areas. Total repigmentation was seen in 6 patients.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The spread of vitiligo stopped in 64% of the patients after treatment. Folic acid and vitamin B12 supplementation combined with sun exposure can induc...",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          }
+        ],
+        "text": "The spread of vitiligo stopped in 64% of the patients after treatment. Folic acid and vitamin B12 supplementation combined with sun exposure can induce repigmentation better than either the vitamins or sun exposure alone.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Why B12 May Be Relevant\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Patients with vitiligo had significantly higher serum homocysteine levels (standardized mean difference [SMD] 0.550, 95% confidence interval [CI] 0.26...",
+            "title": "Serum homocysteine, folate, and vitamin B12 levels in patients with vitiligo and their potential roles as disease activity biomarkers: A systematic review and meta-analysis - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30165163/"
+          }
+        ],
+        "text": "A systematic review and meta-analysis found that patients with vitiligo have higher serum homocysteine levels and lower vitamin B12 levels than individuals without vitiligo.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "[^4] It has been hypothesized that these two vitamins decrease the levels of homocysteine that have been found to be elevated in vitiligo.\n\n",
+            "title": "Nutraceuticals in vitiligo: not just “designer” foods : Pigment International",
+            "type": "web_search_result_location",
+            "url": "https://journals.lww.com/pigi/fulltext/2022/09030/nutraceuticals_in_vitiligo__not_just__designer_.1.aspx"
+          }
+        ],
+        "text": "It has been hypothesized that these two vitamins decrease the levels of homocysteine that have been found to be elevated in vitiligo.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nAdditionally, an earlier study found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Folic acid and vitamin B12 in vitiligo: a nutritional approach\n## Abstract\nWhen compared with the normal population, patients with vitiligo often sh...",
+            "title": "Folic acid and vitamin B12 in vitiligo: a nutritional approach - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/1516378/"
+          }
+        ],
+        "text": "patients with vitiligo often showed diminished blood levels of folic acid. In a group of fifteen patients, folic acid levels were below normal in the serum of eleven patients, and vitamin B12 serum levels were below normal in five of the fifteen patients.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Conflicting Evidence\n\nNot all studies agree. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The effects of supplementing with Vitamin B12 and folate have been studied in the treatment of vitiligo, producing mixed results.\n\n",
+            "title": "Serum vitamins and trace elements in vitiligo patients: A systematic review and meta‐analysis of observational studies - Iraji - 2024 - JEADV Clinical Practice - Wiley Online Library",
+            "type": "web_search_result_location",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jvc2.432"
+          }
+        ],
+        "text": "The effects of supplementing with Vitamin B12 and folate have been studied in the treatment of vitiligo, producing mixed results.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nNotably, the only **randomized controlled trial** on this topic was less encouraging: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Our study reconfirms that narrow band UVB phototherapy is an effective treatment for vitiligo and shows that co-treatment with vitamin B12 and folic a...",
+            "title": "Treatment of vitiligo vulgaris with narrow band UVB (311 nm) for one year and the effect of addition of folic acid and vitamin B12 - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12430737/"
+          }
+        ],
+        "text": "The study reconfirmed that narrow band UVB phototherapy is an effective treatment for vitiligo but showed that co-treatment with vitamin B12 and folic acid does not improve the outcome of treatment of vitiligo with narrow band UVB phototherapy.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "[^3]\n\nHowever, lack of a control group precludes role of vitamin B12 and folic acid in treatment. ",
+            "title": "Nutraceuticals in vitiligo: not just “designer” foods : Pigment International",
+            "type": "web_search_result_location",
+            "url": "https://journals.lww.com/pigi/fulltext/2022/09030/nutraceuticals_in_vitiligo__not_just__designer_.1.aspx"
+          }
+        ],
+        "text": "However, the lack of a control group in the original Juhlin study precludes a definitive role of vitamin B12 and folic acid in treatment.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Practical Takeaways\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "If you try it, aim for brief, regular sun exposure on affected areas rather than prolonged sessions that could burn depigmented skin, which is especia...",
+            "title": "How to Treat Vitiligo Naturally With Herbs and Diet - ScienceInsights",
+            "type": "web_search_result_location",
+            "url": "https://scienceinsights.org/how-to-treat-vitiligo-naturally-with-herbs-and-diet/"
+          }
+        ],
+        "text": "If you try it, aim for brief, regular sun exposure on affected areas rather than prolonged sessions that could burn depigmented skin, which is especially vulnerable to UV damage.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The minimal treatment time suggested was 3-6 months but should be longer if improvement was achieved. ",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          }
+        ],
+        "text": "The minimal treatment time suggested was 3–6 months but should be longer if improvement was achieved.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time.",
+            "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9394983/"
+          }
+        ],
+        "text": "Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Patients with vitiligo should reduce smoking and alcohol consumption and take appropriate vitamin E, B12, copper, and zinc supplements.\n\n",
+            "title": "pmc.ncbi.nlm.nih.gov",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11609173"
+          }
+        ],
+        "text": "A recent large systematic review suggested that patients with vitiligo should take appropriate vitamin E, B12, copper, and zinc supplements.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\nThere is **preliminary evidence** that vitamin B12 (along with folic acid) combined with moderate sun exposure *may* help promote repigmentation in vitiligo. However, the evidence is not definitive — the strongest study supporting this lacked a control group, and the only randomized controlled trial did not find an added benefit of B12/folic acid over UV therapy alone. It's best to discuss this approach with a dermatologist, who can evaluate your individual case and recommend an evidence-based treatment plan.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T106",
+  "question": "Can vitamin b12 and sun exposure together help treat vitiligo?",
+  "captured_at": "2026-12-01T18:57:16Z"
+}

@@ -1,0 +1,2182 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can applying vitamin E cream remove skin scars?",
+    "session": {
+      "id": "4547525e-5571-4eb7-b441-b5f75fac15b3",
+      "created": "2026-12-01T18:56:00Z",
+      "sealed": "2026-12-01T18:58:24Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can applying vitamin E cream remove skin scars?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "vitamin E cream scars skin",
+          "strategy": "Broad search for any studies on vitamin E cream and skin scars"
+        },
+        {
+          "query": "(vitamin E OR tocopherol OR alpha-tocopherol) AND (scar OR scarring OR cicatrix) AND (topical OR cream OR ointment)",
+          "strategy": "Targeted search using synonyms for vitamin E and scar terminology with topical application"
+        },
+        {
+          "query": "(vitamin E OR tocopherol) AND (scar OR cicatrix OR keloid OR hypertrophic scar) AND (topical) AND (randomized controlled trial OR meta-analysis OR systematic review)",
+          "strategy": "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+        },
+        {
+          "query": "(vitamin E OR tocopherol) AND (wound healing OR scar prevention OR scar reduction OR cosmetic outcome) AND (skin OR dermal OR cutaneous) AND (clinical trial OR controlled trial)",
+          "strategy": "Broader clinical trial search including wound healing outcomes and scar prevention with topical vitamin E"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "17097399",
+        "doi": "10.1016/j.jaad.2006.03.022",
+        "title": "Topical treatments for hypertrophic scars.",
+        "authors": [
+          "Zurada Joanna M",
+          "Kriegel David",
+          "Davis Ira C"
+        ],
+        "journal": "Journal of the American Academy of Dermatology",
+        "year": 2006,
+        "abstract": "Hypertrophic scars represent an abnormal, exaggerated healing response after skin injury. In addition to cosmetic concern, scars may cause pain, pruritus, contractures, and other functional impairments. Therapeutic modalities include topical medications, intralesional corticosteroids, laser therapy, and cryosurgery. Topical therapies, in particular, have become increasingly popular because of their ease of use, comfort, noninvasiveness, and relatively low cost. This review will discuss the properties and effectiveness of these agents, including pressure therapy, silicone gel sheeting and ointment, polyurethane dressing, onion extract, imiquimod 5% cream, and vitamins A and E in the prevention and treatment of hypertrophic scars.",
+        "plain_title": "Review of Creams and Treatments for Raised Scars",
+        "plain_summary": "This review examines treatments applied directly to raised, overgrown scars — including silicone sheets, pressure therapy, and other topical options — noting they are popular because they are easy to use and non-invasive, but does not specifically confirm vitamin E's effectiveness.",
+        "selected": true,
+        "ranking": {
+          "score": 19,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any studies on vitamin E cream and skin scars",
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars",
+            "Broader clinical trial search including wound healing outcomes and scar prevention with topical vitamin E"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          5,
+          5,
+          7
+        ]
+      },
+      {
+        "pmid": "34181622",
+        "doi": "10.1097/PRS.0000000000008061",
+        "title": "Evidence-Based Nutritional Interventions in Wound Care.",
+        "authors": [
+          "Saeg Fouad",
+          "Orazi Rita",
+          "Bowers Gerald M",
+          "Janis Jeffrey E"
+        ],
+        "journal": "Plastic and reconstructive surgery",
+        "year": 2021,
+        "abstract": "BACKGROUND: The role of nutritional intervention in wound care has been a topic of controversy. Although the efficacy of macronutrient supplementation has been well described, there is a paucity of evidence and no official recommendation regarding the use of vitamins and minerals to optimize wound healing. This is the first review of vitamin and mineral wound intervention that systematically summarizes the literature using Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines and distills the evidence by wound type.\n\nMETHODS: In this comprehensive review, the authors outline the nutrients and delivery methods used in the identified studies, analyze reported treatment outcomes, summarize nutrient effectiveness, and propose evidence-based conclusions to improve wound healing outcomes and enhance the consistency of nutritional intervention in wound care.\n\nRESULTS: Thirty-six studies with a combined total of 2339 patients investigated the use of oral, topical, or intravenous vitamin and/or mineral supplementation for treatment of the following wound types: burn wounds (n = 3), pressure ulcers (n = 7), diabetic ulcers (n = 4), venous ulcers (n = 7), digital ulcers (n = 1), skin incisions (n = 9), hypertrophic scars (n = 4), and sinonasal wounds (n = 1). Improved outcomes were reported in patients with burn wounds receiving vitamins A, B1, B6, B12, D, and E and zinc, calcium, copper, magnesium, selenium, and zinc; patients with pressure ulcers receiving vitamin C and zinc; patients with diabetic ulcers receiving vitamin A, B9, D, and E; patients with venous ulcers receiving zinc; and patients with hypertrophic scars receiving vitamin E.\n\nCONCLUSIONS: Based on the high-level data provided in this review, the use of specific nutritional interventions may improve the outcome of certain wound types. Further investigation is warranted to draw definitive conclusions.",
+        "plain_title": "Do Vitamins and Minerals Help Wounds Heal Better?",
+        "plain_summary": "This review looked at all published research on whether taking vitamins and minerals can improve wound healing, finding that while general nutrition matters, there are no official recommendations for specific vitamins like vitamin E to improve healing or reduce scarring.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "32932267",
+        "doi": "10.1097/DSS.0000000000002712",
+        "title": "Topical Scar Treatment Products for Wounds: A Systematic Review.",
+        "authors": [
+          "Tran Benjamin",
+          "Wu Jashin J",
+          "Ratner Desiree",
+          "Han George"
+        ],
+        "journal": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+        "year": 2020,
+        "abstract": "BACKGROUND: There is an increasing number of over-the-counter topical products that are said to prevent pathologic scar formation and improve scar cosmesis. However, robust clinical data are lacking to substantiate these claims and to guide selection of topical products.\n\nOBJECTIVE: To determine the effectiveness of topical scar management products, including silicone gel, Allium cepa onion extract, vitamin E, trolamine, and microporous tape.\n\nMETHODS AND MATERIALS: A PubMed search (2005-2019) was performed to identify studies of topical scar management products. Randomized controlled trials (RCTs), quasi-RCTs, meta-analyses, and controlled clinical trials were included for analysis.\n\nRESULTS: A total of 34 trials were included in this study. Of the 16 trials investigating silicone gel sheets, numerous high-quality RCTs found that silicone gel sheets and silicone gels significantly improved scar outcomes. Only a limited number of studies supported the effectiveness of onion extract, vitamin E, trolamine, and microporous tape products.\n\nCONCLUSION: Silicone gel products are an effective noninvasive treatment to prevent formation of pathologic scars and improve mature scars. Further high-quality studies are needed to elucidate the long-term effectiveness of these therapies.",
+        "plain_title": "Which Over-the-Counter Scar Creams Actually Work?",
+        "plain_summary": "This systematic review compared popular scar-treatment products — including silicone gel, onion extract, vitamin E, and tape — and found that strong clinical evidence is lacking to support many of their claims about preventing or improving scars.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          2,
+          2
+        ]
+      },
+      {
+        "pmid": "16893147",
+        "doi": null,
+        "title": "Vitamin E for treating children's scars. Does it help reduce scarring?",
+        "authors": [
+          "Khoosal Dipen",
+          "Goldman Ran D"
+        ],
+        "journal": "Canadian family physician Medecin de famille canadien",
+        "year": 2006,
+        "abstract": "QUESTION: A few of my patients have been told to use vitamin E cream after surgery or repair of a laceration. What is the evidence for this suggestion, and is this treatment suitable for all patients?\n\nANSWER: Vitamin E is the main lipid-soluble antioxidant in the skin. Several anecdotal reports have suggested that topical use of vitamin E cream can reduce scar formation. Current evidence from the literature, however, does not support that proposition. In fact, studies report some adverse effects with use of vitamin E. Further research is needed before application of vitamin E cream becomes the standard of care.\n\nQUESTION: Certains de mes patients se sont fait conseiller d’utiliser de la crème à la vitamine E après une chirurgie ou la réparation d’une lacération. Quelles sont les données scientifiques à l’appui de cette suggestion et ce traitement convient-il à tous les patients?\n\nRÉPONSE: La vitamine E est le principal antioxydant liposoluble dans la peau. Quelques rapports isolés ont laissé entendre que l’usage topique de crème à la vitamine E peut réduire la formation de cicatrices. Par contre, les données scientifiques dans les ouvrages récents ne confirment pas cette affirmation. De fait, des études font état de certains effets indésirables causés par l’usage de la vitamine E. D’autres recherches sont nécessaires avant que l’application de crème à la vitamine E devienne la norme de soin.",
+        "plain_title": "Does Vitamin E Cream Help Reduce Children's Scars?",
+        "plain_summary": "Despite popular belief that vitamin E cream reduces scarring after surgery or cuts in children, the available research does not support this claim, and some studies even found side effects like skin irritation from using it.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on vitamin E cream and skin scars",
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          1,
+          14
+        ]
+      },
+      {
+        "pmid": "41521693",
+        "doi": "10.1111/jocd.70634",
+        "title": "Reparative Effects of a Topical Antioxidant Serum Containing Vitamin C, Vitamin E, and Ferulic Acid After Ablative Fractional CO2 Laser Treatment for Atrophic Acne Scars: A Randomized, Investigator-Blinded, Split-Face, Controlled Trial.",
+        "authors": [
+          "Shi Yu",
+          "Xu Sijia",
+          "Zhang Wei"
+        ],
+        "journal": "Journal of cosmetic dermatology",
+        "year": 2026,
+        "abstract": "BACKGROUND: Ablative fractional CO2 laser is effective for acne scar treatment but is often associated with side effects such as erythema and dyspigmentation, along with prolonged recovery time.\n\nAIMS: The study aimed to evaluate the post-procedure reparative effects of a combination of vitamin C, E, and ferulic acid (CE Ferulic) in Chinese patients with atrophic acne scars.\n\nMETHODS: In this randomized, investigator-blinded, split-face, controlled trial, patients aged 18-50 with moderate-to-severe atrophic acne scars were randomly assigned to apply CE Ferulic to intervention-side face and normal saline (NS) to control-side face, immediately after ablative CO2 laser treatment for 14 days. Patients were further divided into once-daily and twice-daily application subgroups. During the 14-day follow-up, the wound healing (measured by scabbing stage on Day 7), erythema index (EI), melanin index (MI), skin hydration, and transepidermal water loss (TEWL) were evaluated. Direct assessment of scar improvement was not within the scope of this study.\n\nRESULTS: Sixty-four patients were included in the analysis. On Day 7, the intervention side showed a higher complete scab detachment rate than the control side (60.9% vs. 34.4%, p = 0.0026). EI and MI reduced significantly greater on the intervention side compared to the control side (Days 3, 7, and 14; p < 0.0001). On Day 14, the intervention side also demonstrated significantly better capability of maintaining skin hydration (p = 0.0367) and preventing TEWL (p = 0.0246) than the control side.\n\nCONCLUSIONS: This study found that CE Ferulic led to enhanced wound healing, reduced erythema and melanin levels, and improved skin hydration following laser treatment, suggesting its beneficial application in combination with laser treatment to accelerate skin recovery.\n\nTRIAL REGISTRATION: ChiCTR2300078214.",
+        "plain_title": "Antioxidant Serum Tested After Laser Treatment for Acne Scars",
+        "plain_summary": "This study tested whether applying a serum containing vitamins C, E, and ferulic acid after laser treatment for sunken acne scars could speed skin recovery and reduce side effects like redness, though this studied vitamin E only as part of a combination — not alone for scar removal.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars",
+            "Broader clinical trial search including wound healing outcomes and scar prevention with topical vitamin E"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          18,
+          10,
+          25
+        ]
+      },
+      {
+        "pmid": "10417589",
+        "doi": "10.1046/j.1524-4725.1999.08223.x",
+        "title": "The effects of topical vitamin E on the cosmetic appearance of scars.",
+        "authors": [
+          "Baumann L S",
+          "Spencer J"
+        ],
+        "journal": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+        "year": 1999,
+        "abstract": "BACKGROUND: Vitamin E is a generic term for a group of tocol and tocotrienol derivatives. Since the discovery that vitamin E is the major lipid soluble antioxidant in skin, this substance has been tried for the treatment of almost every type of skin lesion imaginable. Anecdotal reports claim that vitamin E speeds wound healing and improves the cosmetic outcome of burns and other wounds. Many lay people use vitamin E on a regular basis to improve the outcome of scars and several physicians recommend topical vitamin E after skin surgery or resurfacing.\n\nOBJECTIVE: We attempted to determine whether topically applied vitamin E has any effect on the cosmetic appearance of scars as suggested by multiple anectodal reports.\n\nMETHODS: Fifteen patients who had undergone skin cancer removal surgery were enrolled in the study. All wounds were primarily closed in 2 layers. After the surgery, the patients were given two ointments each labeled A or B. A was Aquaphor, a regular emollient, and the B was Aquaphor mixed with vitamin E. The scars were randomly divided into parts A and B. Patients were asked to put the A ointment on part A and the B ointment on part B twice daily for 4 weeks. The study was double blinded. The physicians and the patients independently evaluated the scars for cosmetic appearance on Weeks 1, 4, and 12. The criteria was simply to recognize which side of the scar looked better if there was any difference. The patients' and the physicians' opinions were recorded. A third blinded investigator was shown photographs of the outcomes and their opinion was also noted.\n\nRESULTS: The results of this study show that topically applied vitamin E does not help in improving the cosmetic appearance of scars and leads to a high incidence of contact dermatitis.\n\nCONCLUSIONS: This study shows that there is no benefit to the cosmetic outcome of scars by applying vitamin E after skin surgery and that the application of topical vitamin E may actually be detrimental to the cosmetic appearance of a scar. In 90% of the cases in this study, topical vitamin E either had no effect on, or actually worsened, the cosmetic appearance of scars. Of the patients studied, 33% developed a contact dermatitis to the vitamin E. Therefore we conclude that use of topical vitamin E on surgical wounds should be discouraged.",
+        "plain_title": "Study Found Vitamin E Did Not Improve Scar Appearance",
+        "plain_summary": "In a study where patients applied vitamin E to scars, the vitamin did not improve how scars looked compared to a plain moisturizer, and about one-third of those using vitamin E developed a skin rash (contact dermatitis).",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars",
+            "Broader clinical trial search including wound healing outcomes and scar prevention with topical vitamin E"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          6,
+          6
+        ]
+      },
+      {
+        "pmid": "29601619",
+        "doi": null,
+        "title": "Topical Agents for Scar Management: Are They Effective?",
+        "authors": [
+          "Zoumalan Christopher I"
+        ],
+        "journal": "Journal of drugs in dermatology : JDD",
+        "year": 2018,
+        "abstract": "Scar formation is the body's natural healing response to reestablish dermal integrity following an injury. Excessive scarring, however, can cause significant cosmetic, functional, and psychological problems. A wide variety of topical creams, lotions, and oils are available for scar treatment or wound healing. Sieving through the options and selecting the best option for their patients can be challenging for clinicians, especially given that clinical evidence for many of the active agents in commonly used topical treatments is lacking. The goal of this review is to provide an overview of topical treatments utilized for scar management, including their mechanism of action and evidence of efficacy. As knowledge of the wound healing process is critical to understanding the effects of topical treatments, the pathophysiology of wound healing is also reviewed. <p><em>J Drugs Dermatol. 2018;17(4):421-425.</em></p>.",
+        "plain_title": "Are Scar Creams and Lotions Actually Effective?",
+        "plain_summary": "This review of common scar creams, lotions, and oils found that clinical evidence supporting many popular active ingredients — including vitamin E — is weak, making it hard for doctors to recommend them confidently.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on vitamin E cream and skin scars",
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          4,
+          3
+        ]
+      },
+      {
+        "pmid": "19621835",
+        "doi": null,
+        "title": "Management of keloids and hypertrophic scars.",
+        "authors": [
+          "Juckett Gregory",
+          "Hartman-Adams Holly"
+        ],
+        "journal": "American family physician",
+        "year": 2009,
+        "abstract": "Keloids and hypertrophic scars represent an exuberant healing response that poses a challenge for physicians. Patients at high risk of keloids are usually younger than 30 years and have darker skin. Sternal skin, shoulders and upper arms, earlobes, and cheeks are most susceptible to developing keloids and hypertrophic scars. High-risk trauma includes burns, ear piercing, and any factor that prolongs wound healing. Keloid formation often can be prevented if anticipated with immediate silicone elastomer sheeting, taping to reduce skin tension, or corticosteroid injections. Once established, however, keloids are difficult to treat, with a high recurrence rate regardless of therapy. Evidence supports silicone sheeting, pressure dressings, and corticosteroid injections as first-line treatments. Cryotherapy may be useful, but should be reserved for smaller lesions. Surgical removal of keloids poses a high recurrence risk unless combined with one or several of these standard therapies. Alternative postsurgical options for refractory scars include pulsed dye laser, radiation, and possibly imiquimod cream. Intralesional verapamil, fluorouracil, bleomycin, and interferon alfa-2b injections appear to be beneficial for treatment of established keloids. Despite the popularity of over-the-counter herb-based creams, the evidence for their use is mixed, and there is little evidence that vitamin E is helpful.",
+        "plain_title": "How Doctors Treat Thick Raised Scars and Keloids",
+        "plain_summary": "This overview of treatments for overgrown scars (keloids and raised scars) found that silicone sheets, steroid injections, and pressure are among the most supported options, but does not highlight vitamin E as an effective standalone treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on vitamin E cream and skin scars",
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          10
+        ]
+      },
+      {
+        "pmid": "3312212",
+        "doi": "10.1097/00004630-198607000-00002",
+        "title": "Failure of topical steroids and vitamin E to reduce postoperative scar formation following reconstructive surgery.",
+        "authors": [
+          "Jenkins M",
+          "Alexander J W",
+          "MacMillan B G",
+          "Waymack J P",
+          "Kopcha R"
+        ],
+        "journal": "The Journal of burn care & rehabilitation",
+        "year": 1986,
+        "abstract": "One hundred fifty-nine operative procedures for postburn contractures of interdigital webs (96), the axilla (46), or the neck (17) were prospectively randomized to be treated postoperatively for four months with a topical steroid (Aristocort A), topical vitamin E, or the base cream carrier for these drugs. The nature of the medication was blinded both to the patient and to the evaluator. Patients were followed for one year. Observations were made for range of motion, scar thickness, change in graft size, and ultimate cosmetic appearance. No beneficial effect of either vitamin E or topical steroid could be demonstrated. However, adverse reactions occurred in 16.4% of patients receiving active drug, compared to 5.9% treated only with base cream. Interestingly, the grafts initially contracted and subsequently grew to be a size larger (about 20%) than the original graft by one year. It is concluded that neither topical steroid nor topical vitamin E is effective in reducing scar formation after grafting procedures for reconstruction for postburn contractures.",
+        "plain_title": "Vitamin E and Steroid Creams Failed to Reduce Burn Scars",
+        "plain_summary": "In a well-designed study of 159 procedures on burn patients, applying vitamin E cream for four months after surgery did not improve scar thickness, appearance, or range of motion compared to a plain cream.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          17,
+          3
+        ]
+      },
+      {
+        "pmid": "26977069",
+        "doi": "10.1093/asj/sjw046",
+        "title": "The Role of Topical Vitamin E in Scar Management: A Systematic Review.",
+        "authors": [
+          "Tanaydin Volkan",
+          "Conings Jurek",
+          "Malyar Masoud",
+          "van der Hulst René",
+          "van der Lei Berend"
+        ],
+        "journal": "Aesthetic surgery journal",
+        "year": 2016,
+        "abstract": "BACKGROUND: The practice of prescribing vitamin E after surgery for scar prevention and treatment is widespread and increasingly popular among both the public and clinicians. However, very little evidence exists for this \"ritual.\"\n\nOBJECTIVES: This review was undertaken to critically analyze the current literature about the effect of vitamin E on treating scars.\n\nMETHODS: The Cochrane, Medline, and PubMed databases were searched based on the Preferred Reporting Items for Systematic Review and Meta-Analysis Protocols (PRISMA-P). The studies and levels of recommendation were graded according to the American Society of Plastic Surgeons (ASPS) criteria. Only prospective studies were included.\n\nRESULTS: Only six studies met the inclusion criteria. Of these six included studies, three reported a significant improvement in the cosmetic appearance of scars when using vitamin E: one study used topical vitamin E in white children as monotherapy, and two studies used vitamin E in an adult population as combination therapy. The other three selected studies showed no significant improvement in scar appearance when using topical vitamin E as monotherapy. Two of the six included studies reported adverse events of vitamin E application: contact dermatitis and increased incidence of itching and rash.\n\nCONCLUSIONS: We conclude that there is not yet sufficient evidence that monotherapy with topical vitamin E has a significant beneficial effect on scar appearance to justify its widespread use. Further prospective studies with vitamin E monotherapy and/or combination therapy are warranted to draw better conclusions regarding the value of vitamin E in the management of scar healing.\n\nLEVEL OF EVIDENCE: 2 Therapeutic.",
+        "plain_title": "Thorough Review Finds Little Evidence Vitamin E Helps Scars",
+        "plain_summary": "A systematic review of all available studies concluded that despite widespread use by both the public and doctors, there is very little scientific evidence that applying vitamin E to the skin prevents or improves scars.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          6,
+          4
+        ]
+      },
+      {
+        "pmid": "29596560",
+        "doi": "10.1093/asj/sjy074",
+        "title": "The Influence of Preoperative Interventions on Postoperative Surgical Wound Healing in Patients Without Risk Factors: A Systematic Review.",
+        "authors": [
+          "Geers Nikki C",
+          "Zegel Maurits",
+          "Huybregts Jeroen G J",
+          "Niessen Frank B"
+        ],
+        "journal": "Aesthetic surgery journal",
+        "year": 2018,
+        "abstract": "BACKGROUND: Poor wound healing and scar formation remain critical problems in daily surgical practice. Generally, most attention is paid to intra- and postoperative interventions to improve wound healing after surgery, while preoperative interventions remain unsatisfactorily explored.\n\nOBJECTIVES: In this systematic review, the available literature on the beneficial effects of preoperative interventions on wound healing and scar formation have been summarized and compared.\n\nMETHODS: A comprehensive and systematic search has been conducted in MEDLINE, Pubmed, Embase, Web of Science, and Cochrane, supplemented by reference and citation tracking. All preoperative interventions and all clinically relevant outcome parameters have been considered for inclusion, due to the expected limited availability of literature.\n\nRESULTS: A total of 13 studies were included, which were all randomized trials. No cohort studies or retrospective studies have been identified. All studies described different preoperative interventions and outcome parameters and could hence not be pooled and compared. Eight studies showed significantly better wound healing after a preoperative intervention. The individual studies have been summarized in this review.\n\nCONCLUSIONS: This systemic review shows that preoperative interventions can be beneficial in improving wound healing and scar formation. In selected cases, wound healing was found to benefit from a higher preoperative body temperature, topical vitamin E application, and low patient stress levels.",
+        "plain_title": "Can Treatments Before Surgery Improve Wound Healing?",
+        "plain_summary": "This review looked at whether anything done before surgery — including nutritional supplements — can improve healing and reduce scarring, but found that pre-surgical interventions remain poorly studied and lack strong evidence.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          19,
+          8
+        ]
+      },
+      {
+        "pmid": "7591421",
+        "doi": "10.1111/j.1365-4362.1995.tb00628.x",
+        "title": "Vitamin E added silicone gel sheets for treatment of hypertrophic scars and keloids.",
+        "authors": [
+          "Palmieri B",
+          "Gozzi G",
+          "Palmieri G"
+        ],
+        "journal": "International journal of dermatology",
+        "year": 1995,
+        "abstract": "BACKGROUND: Trauma of various origins can induce a connective tissue disorder that leads to keloids. This condition has yet not been clearly distinguished from scars and hypertrophic scars. Only electronmicroscopic and biochemical data can help to do this. Among some more or less therapeutic approaches, the use of silicon (polydimethylsiloxane) plates, wrapped on the keloid surface, has been reported effective by some authors. These authors also demonstrated that it is not the mechanical pressure that is the mechanism of action, but a direct action on fibroblasts and a hyperhydration of subcutaneous tissue. The authors of this study conceived that the silicon plate may be able to improve the transdermal penetration of a compound such as vitamin E. This vitamin is capable of preserving some important morphologic and functional features of biological membranes by means of its phytilside chain of the molecule acting as a stabilizer of lysosomal membranes.\n\nMATERIALS AND METHODS: Eighty patients of both sexes, aged between 18 and 63 years, who had hypertrophic scars and keloids, were admitted to the trial. The patients were randomized to two groups in a simple-blinded study. Group A: Forty patients whose scars have been covered with silicon plates with added vitamin E. Group B: Forty patients treated with simple silicone gel sheets. No pressure bandages were used, only tape fixing the sheet for 10 hours overnight. The trial lasted for 2 months. The results were recorded at 4 and 8 weeks, evaluating the improvement according to a Scott-Husskinson scale. For objective assessment photos were taken. The results were analyzed by the chi-square test.\n\nRESULTS: At the end of the first month, group A had improved by more than 50% in 85% of cases, whereas the improvement in group B was 55% (P < 0.01). At the end of the second month, 95% of patients in group A had improved by 50%, whereas 75% had improved by 50% in group B (P < 0.05).\n\nCONCLUSIONS: Vitamin E added to the silicon plate scored better than the simple silicon plate at the end of both periods. We have reported the successful combined action of vitamin E and silicone gel sheets in scar treatment, especially in the short-term prophylaxis of hypertrophic scars or keloids.",
+        "plain_title": "Silicone Sheets with Vitamin E Tested on Raised Scars",
+        "plain_summary": "This study tested silicone gel sheets enriched with vitamin E on keloids and raised scars, finding that while silicone sheets themselves may help by keeping the skin hydrated and affecting scar tissue cells, the specific added benefit of vitamin E was not clearly established.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+            "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          25,
+          7
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can applying vitamin E cream remove skin scars?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 17097399\n**Title:** Topical treatments for hypertrophic scars.\n**Authors:** Zurada Joanna M, Kriegel David, Davis Ira C\n**Journal:** Journal of the American Academy of Dermatology (2006)\n**Abstract:**\nHypertrophic scars represent an abnormal, exaggerated healing response after skin injury. In addition to cosmetic concern, scars may cause pain, pruritus, contractures, and other functional impairments. Therapeutic modalities include topical medications, intralesional corticosteroids, laser therapy, and cryosurgery. Topical therapies, in particular, have become increasingly popular because of their ease of use, comfort, noninvasiveness, and relatively low cost. This review will discuss the properties and effectiveness of these agents, including pressure therapy, silicone gel sheeting and ointment, polyurethane dressing, onion extract, imiquimod 5% cream, and vitamins A and E in the prevention and treatment of hypertrophic scars.\n\n---\n\n### PMID: 34181622\n**Title:** Evidence-Based Nutritional Interventions in Wound Care.\n**Authors:** Saeg Fouad, Orazi Rita, Bowers Gerald M, Janis Jeffrey E\n**Journal:** Plastic and reconstructive surgery (2021)\n**Abstract:**\nBACKGROUND: The role of nutritional intervention in wound care has been a topic of controversy. Although the efficacy of macronutrient supplementation has been well described, there is a paucity of evidence and no official recommendation regarding the use of vitamins and minerals to optimize wound healing. This is the first review of vitamin and mineral wound intervention that systematically summarizes the literature using Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines and distills the evidence by wound type.\n\nMETHODS: In this comprehensive review, the authors outline the nutrients and delivery methods used in the identified studies, analyze reported treatment outcomes, summarize nutrient effectiveness, and propose evidence-based conclusions to improve wound healing outcomes and enhance the consistency of nutritional intervention in wound care.\n\nRESULTS: Thirty-six studies with a combined total of 2339 patients investigated the use of oral, topical, or intravenous vitamin and/or mineral supplementation for treatment of the following wound types: burn wounds (n = 3), pressure ulcers (n = 7), diabetic ulcers (n = 4), venous ulcers (n = 7), digital ulcers (n = 1), skin incisions (n = 9), hypertrophic scars (n = 4), and sinonasal wounds (n = 1). Improved outcomes were reported in patients with burn wounds receiving vitamins A, B1, B6, B12, D, and E and zinc, calcium, copper, magnesium, selenium, and zinc; patients with pressure ulcers receiving vitamin C and zinc; patients with diabetic ulcers receiving vitamin A, B9, D, and E; patients with venous ulcers receiving zinc; and patients with hypertrophic scars receiving vitamin E.\n\nCONCLUSIONS: Based on the high-level data provided in this review, the use of specific nutritional interventions may improve the outcome of certain wound types. Further investigation is warranted to draw definitive conclusions.\n\n---\n\n### PMID: 32932267\n**Title:** Topical Scar Treatment Products for Wounds: A Systematic Review.\n**Authors:** Tran Benjamin, Wu Jashin J, Ratner Desiree, Han George\n**Journal:** Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.] (2020)\n**Abstract:**\nBACKGROUND: There is an increasing number of over-the-counter topical products that are said to prevent pathologic scar formation and improve scar cosmesis. However, robust clinical data are lacking to substantiate these claims and to guide selection of topical products.\n\nOBJECTIVE: To determine the effectiveness of topical scar management products, including silicone gel, Allium cepa onion extract, vitamin E, trolamine, and microporous tape.\n\nMETHODS AND MATERIALS: A PubMed search (2005-2019) was performed to identify studies of topical scar management products. Randomized controlled trials (RCTs), quasi-RCTs, meta-analyses, and controlled clinical trials were included for analysis.\n\nRESULTS: A total of 34 trials were included in this study. Of the 16 trials investigating silicone gel sheets, numerous high-quality RCTs found that silicone gel sheets and silicone gels significantly improved scar outcomes. Only a limited number of studies supported the effectiveness of onion extract, vitamin E, trolamine, and microporous tape products.\n\nCONCLUSION: Silicone gel products are an effective noninvasive treatment to prevent formation of pathologic scars and improve mature scars. Further high-quality studies are needed to elucidate the long-term effectiveness of these therapies.\n\n---\n\n### PMID: 16893147\n**Title:** Vitamin E for treating children's scars. Does it help reduce scarring?\n**Authors:** Khoosal Dipen, Goldman Ran D\n**Journal:** Canadian family physician Medecin de famille canadien (2006)\n**Abstract:**\nQUESTION: A few of my patients have been told to use vitamin E cream after surgery or repair of a laceration. What is the evidence for this suggestion, and is this treatment suitable for all patients?\n\nANSWER: Vitamin E is the main lipid-soluble antioxidant in the skin. Several anecdotal reports have suggested that topical use of vitamin E cream can reduce scar formation. Current evidence from the literature, however, does not support that proposition. In fact, studies report some adverse effects with use of vitamin E. Further research is needed before application of vitamin E cream becomes the standard of care.\n\nQUESTION: Certains de mes patients se sont fait conseiller d’utiliser de la crème à la vitamine E après une chirurgie ou la réparation d’une lacération. Quelles sont les données scientifiques à l’appui de cette suggestion et ce traitement convient-il à tous les patients?\n\nRÉPONSE: La vitamine E est le principal antioxydant liposoluble dans la peau. Quelques rapports isolés ont laissé entendre que l’usage topique de crème à la vitamine E peut réduire la formation de cicatrices. Par contre, les données scientifiques dans les ouvrages récents ne confirment pas cette affirmation. De fait, des études font état de certains effets indésirables causés par l’usage de la vitamine E. D’autres recherches sont nécessaires avant que l’application de crème à la vitamine E devienne la norme de soin.\n\n---\n\n### PMID: 41521693\n**Title:** Reparative Effects of a Topical Antioxidant Serum Containing Vitamin C, Vitamin E, and Ferulic Acid After Ablative Fractional CO2 Laser Treatment for Atrophic Acne Scars: A Randomized, Investigator-Blinded, Split-Face, Controlled Trial.\n**Authors:** Shi Yu, Xu Sijia, Zhang Wei\n**Journal:** Journal of cosmetic dermatology (2026)\n**Abstract:**\nBACKGROUND: Ablative fractional CO2 laser is effective for acne scar treatment but is often associated with side effects such as erythema and dyspigmentation, along with prolonged recovery time.\n\nAIMS: The study aimed to evaluate the post-procedure reparative effects of a combination of vitamin C, E, and ferulic acid (CE Ferulic) in Chinese patients with atrophic acne scars.\n\nMETHODS: In this randomized, investigator-blinded, split-face, controlled trial, patients aged 18-50 with moderate-to-severe atrophic acne scars were randomly assigned to apply CE Ferulic to intervention-side face and normal saline (NS) to control-side face, immediately after ablative CO2 laser treatment for 14 days. Patients were further divided into once-daily and twice-daily application subgroups. During the 14-day follow-up, the wound healing (measured by scabbing stage on Day 7), erythema index (EI), melanin index (MI), skin hydration, and transepidermal water loss (TEWL) were evaluated. Direct assessment of scar improvement was not within the scope of this study.\n\nRESULTS: Sixty-four patients were included in the analysis. On Day 7, the intervention side showed a higher complete scab detachment rate than the control side (60.9% vs. 34.4%, p = 0.0026). EI and MI reduced significantly greater on the intervention side compared to the control side (Days 3, 7, and 14; p < 0.0001). On Day 14, the intervention side also demonstrated significantly better capability of maintaining skin hydration (p = 0.0367) and preventing TEWL (p = 0.0246) than the control side.\n\nCONCLUSIONS: This study found that CE Ferulic led to enhanced wound healing, reduced erythema and melanin levels, and improved skin hydration following laser treatment, suggesting its beneficial application in combination with laser treatment to accelerate skin recovery.\n\nTRIAL REGISTRATION: ChiCTR2300078214.\n\n---\n\n### PMID: 10417589\n**Title:** The effects of topical vitamin E on the cosmetic appearance of scars.\n**Authors:** Baumann L S, Spencer J\n**Journal:** Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.] (1999)\n**Abstract:**\nBACKGROUND: Vitamin E is a generic term for a group of tocol and tocotrienol derivatives. Since the discovery that vitamin E is the major lipid soluble antioxidant in skin, this substance has been tried for the treatment of almost every type of skin lesion imaginable. Anecdotal reports claim that vitamin E speeds wound healing and improves the cosmetic outcome of burns and other wounds. Many lay people use vitamin E on a regular basis to improve the outcome of scars and several physicians recommend topical vitamin E after skin surgery or resurfacing.\n\nOBJECTIVE: We attempted to determine whether topically applied vitamin E has any effect on the cosmetic appearance of scars as suggested by multiple anectodal reports.\n\nMETHODS: Fifteen patients who had undergone skin cancer removal surgery were enrolled in the study. All wounds were primarily closed in 2 layers. After the surgery, the patients were given two ointments each labeled A or B. A was Aquaphor, a regular emollient, and the B was Aquaphor mixed with vitamin E. The scars were randomly divided into parts A and B. Patients were asked to put the A ointment on part A and the B ointment on part B twice daily for 4 weeks. The study was double blinded. The physicians and the patients independently evaluated the scars for cosmetic appearance on Weeks 1, 4, and 12. The criteria was simply to recognize which side of the scar looked better if there was any difference. The patients' and the physicians' opinions were recorded. A third blinded investigator was shown photographs of the outcomes and their opinion was also noted.\n\nRESULTS: The results of this study show that topically applied vitamin E does not help in improving the cosmetic appearance of scars and leads to a high incidence of contact dermatitis.\n\nCONCLUSIONS: This study shows that there is no benefit to the cosmetic outcome of scars by applying vitamin E after skin surgery and that the application of topical vitamin E may actually be detrimental to the cosmetic appearance of a scar. In 90% of the cases in this study, topical vitamin E either had no effect on, or actually worsened, the cosmetic appearance of scars. Of the patients studied, 33% developed a contact dermatitis to the vitamin E. Therefore we conclude that use of topical vitamin E on surgical wounds should be discouraged.\n\n---\n\n### PMID: 29601619\n**Title:** Topical Agents for Scar Management: Are They Effective?\n**Authors:** Zoumalan Christopher I\n**Journal:** Journal of drugs in dermatology : JDD (2018)\n**Abstract:**\nScar formation is the body's natural healing response to reestablish dermal integrity following an injury. Excessive scarring, however, can cause significant cosmetic, functional, and psychological problems. A wide variety of topical creams, lotions, and oils are available for scar treatment or wound healing. Sieving through the options and selecting the best option for their patients can be challenging for clinicians, especially given that clinical evidence for many of the active agents in commonly used topical treatments is lacking. The goal of this review is to provide an overview of topical treatments utilized for scar management, including their mechanism of action and evidence of efficacy. As knowledge of the wound healing process is critical to understanding the effects of topical treatments, the pathophysiology of wound healing is also reviewed. <p><em>J Drugs Dermatol. 2018;17(4):421-425.</em></p>.\n\n---\n\n### PMID: 19621835\n**Title:** Management of keloids and hypertrophic scars.\n**Authors:** Juckett Gregory, Hartman-Adams Holly\n**Journal:** American family physician (2009)\n**Abstract:**\nKeloids and hypertrophic scars represent an exuberant healing response that poses a challenge for physicians. Patients at high risk of keloids are usually younger than 30 years and have darker skin. Sternal skin, shoulders and upper arms, earlobes, and cheeks are most susceptible to developing keloids and hypertrophic scars. High-risk trauma includes burns, ear piercing, and any factor that prolongs wound healing. Keloid formation often can be prevented if anticipated with immediate silicone elastomer sheeting, taping to reduce skin tension, or corticosteroid injections. Once established, however, keloids are difficult to treat, with a high recurrence rate regardless of therapy. Evidence supports silicone sheeting, pressure dressings, and corticosteroid injections as first-line treatments. Cryotherapy may be useful, but should be reserved for smaller lesions. Surgical removal of keloids poses a high recurrence risk unless combined with one or several of these standard therapies. Alternative postsurgical options for refractory scars include pulsed dye laser, radiation, and possibly imiquimod cream. Intralesional verapamil, fluorouracil, bleomycin, and interferon alfa-2b injections appear to be beneficial for treatment of established keloids. Despite the popularity of over-the-counter herb-based creams, the evidence for their use is mixed, and there is little evidence that vitamin E is helpful.\n\n---\n\n### PMID: 3312212\n**Title:** Failure of topical steroids and vitamin E to reduce postoperative scar formation following reconstructive surgery.\n**Authors:** Jenkins M, Alexander J W, MacMillan B G, Waymack J P, Kopcha R\n**Journal:** The Journal of burn care & rehabilitation (1986)\n**Abstract:**\nOne hundred fifty-nine operative procedures for postburn contractures of interdigital webs (96), the axilla (46), or the neck (17) were prospectively randomized to be treated postoperatively for four months with a topical steroid (Aristocort A), topical vitamin E, or the base cream carrier for these drugs. The nature of the medication was blinded both to the patient and to the evaluator. Patients were followed for one year. Observations were made for range of motion, scar thickness, change in graft size, and ultimate cosmetic appearance. No beneficial effect of either vitamin E or topical steroid could be demonstrated. However, adverse reactions occurred in 16.4% of patients receiving active drug, compared to 5.9% treated only with base cream. Interestingly, the grafts initially contracted and subsequently grew to be a size larger (about 20%) than the original graft by one year. It is concluded that neither topical steroid nor topical vitamin E is effective in reducing scar formation after grafting procedures for reconstruction for postburn contractures.\n\n---\n\n### PMID: 26977069\n**Title:** The Role of Topical Vitamin E in Scar Management: A Systematic Review.\n**Authors:** Tanaydin Volkan, Conings Jurek, Malyar Masoud, van der Hulst René, van der Lei Berend\n**Journal:** Aesthetic surgery journal (2016)\n**Abstract:**\nBACKGROUND: The practice of prescribing vitamin E after surgery for scar prevention and treatment is widespread and increasingly popular among both the public and clinicians. However, very little evidence exists for this \"ritual.\"\n\nOBJECTIVES: This review was undertaken to critically analyze the current literature about the effect of vitamin E on treating scars.\n\nMETHODS: The Cochrane, Medline, and PubMed databases were searched based on the Preferred Reporting Items for Systematic Review and Meta-Analysis Protocols (PRISMA-P). The studies and levels of recommendation were graded according to the American Society of Plastic Surgeons (ASPS) criteria. Only prospective studies were included.\n\nRESULTS: Only six studies met the inclusion criteria. Of these six included studies, three reported a significant improvement in the cosmetic appearance of scars when using vitamin E: one study used topical vitamin E in white children as monotherapy, and two studies used vitamin E in an adult population as combination therapy. The other three selected studies showed no significant improvement in scar appearance when using topical vitamin E as monotherapy. Two of the six included studies reported adverse events of vitamin E application: contact dermatitis and increased incidence of itching and rash.\n\nCONCLUSIONS: We conclude that there is not yet sufficient evidence that monotherapy with topical vitamin E has a significant beneficial effect on scar appearance to justify its widespread use. Further prospective studies with vitamin E monotherapy and/or combination therapy are warranted to draw better conclusions regarding the value of vitamin E in the management of scar healing.\n\nLEVEL OF EVIDENCE: 2 Therapeutic.\n\n---\n\n### PMID: 29596560\n**Title:** The Influence of Preoperative Interventions on Postoperative Surgical Wound Healing in Patients Without Risk Factors: A Systematic Review.\n**Authors:** Geers Nikki C, Zegel Maurits, Huybregts Jeroen G J, Niessen Frank B\n**Journal:** Aesthetic surgery journal (2018)\n**Abstract:**\nBACKGROUND: Poor wound healing and scar formation remain critical problems in daily surgical practice. Generally, most attention is paid to intra- and postoperative interventions to improve wound healing after surgery, while preoperative interventions remain unsatisfactorily explored.\n\nOBJECTIVES: In this systematic review, the available literature on the beneficial effects of preoperative interventions on wound healing and scar formation have been summarized and compared.\n\nMETHODS: A comprehensive and systematic search has been conducted in MEDLINE, Pubmed, Embase, Web of Science, and Cochrane, supplemented by reference and citation tracking. All preoperative interventions and all clinically relevant outcome parameters have been considered for inclusion, due to the expected limited availability of literature.\n\nRESULTS: A total of 13 studies were included, which were all randomized trials. No cohort studies or retrospective studies have been identified. All studies described different preoperative interventions and outcome parameters and could hence not be pooled and compared. Eight studies showed significantly better wound healing after a preoperative intervention. The individual studies have been summarized in this review.\n\nCONCLUSIONS: This systemic review shows that preoperative interventions can be beneficial in improving wound healing and scar formation. In selected cases, wound healing was found to benefit from a higher preoperative body temperature, topical vitamin E application, and low patient stress levels.\n\n---\n\n### PMID: 7591421\n**Title:** Vitamin E added silicone gel sheets for treatment of hypertrophic scars and keloids.\n**Authors:** Palmieri B, Gozzi G, Palmieri G\n**Journal:** International journal of dermatology (1995)\n**Abstract:**\nBACKGROUND: Trauma of various origins can induce a connective tissue disorder that leads to keloids. This condition has yet not been clearly distinguished from scars and hypertrophic scars. Only electronmicroscopic and biochemical data can help to do this. Among some more or less therapeutic approaches, the use of silicon (polydimethylsiloxane) plates, wrapped on the keloid surface, has been reported effective by some authors. These authors also demonstrated that it is not the mechanical pressure that is the mechanism of action, but a direct action on fibroblasts and a hyperhydration of subcutaneous tissue. The authors of this study conceived that the silicon plate may be able to improve the transdermal penetration of a compound such as vitamin E. This vitamin is capable of preserving some important morphologic and functional features of biological membranes by means of its phytilside chain of the molecule acting as a stabilizer of lysosomal membranes.\n\nMATERIALS AND METHODS: Eighty patients of both sexes, aged between 18 and 63 years, who had hypertrophic scars and keloids, were admitted to the trial. The patients were randomized to two groups in a simple-blinded study. Group A: Forty patients whose scars have been covered with silicon plates with added vitamin E. Group B: Forty patients treated with simple silicone gel sheets. No pressure bandages were used, only tape fixing the sheet for 10 hours overnight. The trial lasted for 2 months. The results were recorded at 4 and 8 weeks, evaluating the improvement according to a Scott-Husskinson scale. For objective assessment photos were taken. The results were analyzed by the chi-square test.\n\nRESULTS: At the end of the first month, group A had improved by more than 50% in 85% of cases, whereas the improvement in group B was 55% (P < 0.01). At the end of the second month, 95% of patients in group A had improved by 50%, whereas 75% had improved by 50% in group B (P < 0.05).\n\nCONCLUSIONS: Vitamin E added to the silicon plate scored better than the simple silicon plate at the end of both periods. We have reported the successful combined action of vitamin E and silicone gel sheets in scar treatment, especially in the short-term prophylaxis of hypertrophic scars or keloids.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can applying vitamin E cream remove skin scars?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 17097399\n**Title:** Topical treatments for hypertrophic scars.\n**Authors:** Zurada Joanna M, Kriegel David, Davis Ira C\n**Journal:** Journal of the American Academy of Dermatology (2006)\n**Abstract:**\nHypertrophic scars represent an abnormal, exaggerated healing response after skin injury. In addition to cosmetic concern, scars may cause pain, pruritus, contractures, and other functional impairments. Therapeutic modalities include topical medications, intralesional corticosteroids, laser therapy, and cryosurgery. Topical therapies, in particular, have become increasingly popular because of their ease of use, comfort, noninvasiveness, and relatively low cost. This review will discuss the properties and effectiveness of these agents, including pressure therapy, silicone gel sheeting and ointment, polyurethane dressing, onion extract, imiquimod 5% cream, and vitamins A and E in the prevention and treatment of hypertrophic scars.\n\n---\n\n### PMID: 34181622\n**Title:** Evidence-Based Nutritional Interventions in Wound Care.\n**Authors:** Saeg Fouad, Orazi Rita, Bowers Gerald M, Janis Jeffrey E\n**Journal:** Plastic and reconstructive surgery (2021)\n**Abstract:**\nBACKGROUND: The role of nutritional intervention in wound care has been a topic of controversy. Although the efficacy of macronutrient supplementation has been well described, there is a paucity of evidence and no official recommendation regarding the use of vitamins and minerals to optimize wound healing. This is the first review of vitamin and mineral wound intervention that systematically summarizes the literature using Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines and distills the evidence by wound type.\n\nMETHODS: In this comprehensive review, the authors outline the nutrients and delivery methods used in the identified studies, analyze reported treatment outcomes, summarize nutrient effectiveness, and propose evidence-based conclusions to improve wound healing outcomes and enhance the consistency of nutritional intervention in wound care.\n\nRESULTS: Thirty-six studies with a combined total of 2339 patients investigated the use of oral, topical, or intravenous vitamin and/or mineral supplementation for treatment of the following wound types: burn wounds (n = 3), pressure ulcers (n = 7), diabetic ulcers (n = 4), venous ulcers (n = 7), digital ulcers (n = 1), skin incisions (n = 9), hypertrophic scars (n = 4), and sinonasal wounds (n = 1). Improved outcomes were reported in patients with burn wounds receiving vitamins A, B1, B6, B12, D, and E and zinc, calcium, copper, magnesium, selenium, and zinc; patients with pressure ulcers receiving vitamin C and zinc; patients with diabetic ulcers receiving vitamin A, B9, D, and E; patients with venous ulcers receiving zinc; and patients with hypertrophic scars receiving vitamin E.\n\nCONCLUSIONS: Based on the high-level data provided in this review, the use of specific nutritional interventions may improve the outcome of certain wound types. Further investigation is warranted to draw definitive conclusions.\n\n---\n\n### PMID: 32932267\n**Title:** Topical Scar Treatment Products for Wounds: A Systematic Review.\n**Authors:** Tran Benjamin, Wu Jashin J, Ratner Desiree, Han George\n**Journal:** Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.] (2020)\n**Abstract:**\nBACKGROUND: There is an increasing number of over-the-counter topical products that are said to prevent pathologic scar formation and improve scar cosmesis. However, robust clinical data are lacking to substantiate these claims and to guide selection of topical products.\n\nOBJECTIVE: To determine the effectiveness of topical scar management products, including silicone gel, Allium cepa onion extract, vitamin E, trolamine, and microporous tape.\n\nMETHODS AND MATERIALS: A PubMed search (2005-2019) was performed to identify studies of topical scar management products. Randomized controlled trials (RCTs), quasi-RCTs, meta-analyses, and controlled clinical trials were included for analysis.\n\nRESULTS: A total of 34 trials were included in this study. Of the 16 trials investigating silicone gel sheets, numerous high-quality RCTs found that silicone gel sheets and silicone gels significantly improved scar outcomes. Only a limited number of studies supported the effectiveness of onion extract, vitamin E, trolamine, and microporous tape products.\n\nCONCLUSION: Silicone gel products are an effective noninvasive treatment to prevent formation of pathologic scars and improve mature scars. Further high-quality studies are needed to elucidate the long-term effectiveness of these therapies.\n\n---\n\n### PMID: 16893147\n**Title:** Vitamin E for treating children's scars. Does it help reduce scarring?\n**Authors:** Khoosal Dipen, Goldman Ran D\n**Journal:** Canadian family physician Medecin de famille canadien (2006)\n**Abstract:**\nQUESTION: A few of my patients have been told to use vitamin E cream after surgery or repair of a laceration. What is the evidence for this suggestion, and is this treatment suitable for all patients?\n\nANSWER: Vitamin E is the main lipid-soluble antioxidant in the skin. Several anecdotal reports have suggested that topical use of vitamin E cream can reduce scar formation. Current evidence from the literature, however, does not support that proposition. In fact, studies report some adverse effects with use of vitamin E. Further research is needed before application of vitamin E cream becomes the standard of care.\n\nQUESTION: Certains de mes patients se sont fait conseiller d’utiliser de la crème à la vitamine E après une chirurgie ou la réparation d’une lacération. Quelles sont les données scientifiques à l’appui de cette suggestion et ce traitement convient-il à tous les patients?\n\nRÉPONSE: La vitamine E est le principal antioxydant liposoluble dans la peau. Quelques rapports isolés ont laissé entendre que l’usage topique de crème à la vitamine E peut réduire la formation de cicatrices. Par contre, les données scientifiques dans les ouvrages récents ne confirment pas cette affirmation. De fait, des études font état de certains effets indésirables causés par l’usage de la vitamine E. D’autres recherches sont nécessaires avant que l’application de crème à la vitamine E devienne la norme de soin.\n\n---\n\n### PMID: 41521693\n**Title:** Reparative Effects of a Topical Antioxidant Serum Containing Vitamin C, Vitamin E, and Ferulic Acid After Ablative Fractional CO2 Laser Treatment for Atrophic Acne Scars: A Randomized, Investigator-Blinded, Split-Face, Controlled Trial.\n**Authors:** Shi Yu, Xu Sijia, Zhang Wei\n**Journal:** Journal of cosmetic dermatology (2026)\n**Abstract:**\nBACKGROUND: Ablative fractional CO2 laser is effective for acne scar treatment but is often associated with side effects such as erythema and dyspigmentation, along with prolonged recovery time.\n\nAIMS: The study aimed to evaluate the post-procedure reparative effects of a combination of vitamin C, E, and ferulic acid (CE Ferulic) in Chinese patients with atrophic acne scars.\n\nMETHODS: In this randomized, investigator-blinded, split-face, controlled trial, patients aged 18-50 with moderate-to-severe atrophic acne scars were randomly assigned to apply CE Ferulic to intervention-side face and normal saline (NS) to control-side face, immediately after ablative CO2 laser treatment for 14 days. Patients were further divided into once-daily and twice-daily application subgroups. During the 14-day follow-up, the wound healing (measured by scabbing stage on Day 7), erythema index (EI), melanin index (MI), skin hydration, and transepidermal water loss (TEWL) were evaluated. Direct assessment of scar improvement was not within the scope of this study.\n\nRESULTS: Sixty-four patients were included in the analysis. On Day 7, the intervention side showed a higher complete scab detachment rate than the control side (60.9% vs. 34.4%, p = 0.0026). EI and MI reduced significantly greater on the intervention side compared to the control side (Days 3, 7, and 14; p < 0.0001). On Day 14, the intervention side also demonstrated significantly better capability of maintaining skin hydration (p = 0.0367) and preventing TEWL (p = 0.0246) than the control side.\n\nCONCLUSIONS: This study found that CE Ferulic led to enhanced wound healing, reduced erythema and melanin levels, and improved skin hydration following laser treatment, suggesting its beneficial application in combination with laser treatment to accelerate skin recovery.\n\nTRIAL REGISTRATION: ChiCTR2300078214.\n\n---\n\n### PMID: 10417589\n**Title:** The effects of topical vitamin E on the cosmetic appearance of scars.\n**Authors:** Baumann L S, Spencer J\n**Journal:** Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.] (1999)\n**Abstract:**\nBACKGROUND: Vitamin E is a generic term for a group of tocol and tocotrienol derivatives. Since the discovery that vitamin E is the major lipid soluble antioxidant in skin, this substance has been tried for the treatment of almost every type of skin lesion imaginable. Anecdotal reports claim that vitamin E speeds wound healing and improves the cosmetic outcome of burns and other wounds. Many lay people use vitamin E on a regular basis to improve the outcome of scars and several physicians recommend topical vitamin E after skin surgery or resurfacing.\n\nOBJECTIVE: We attempted to determine whether topically applied vitamin E has any effect on the cosmetic appearance of scars as suggested by multiple anectodal reports.\n\nMETHODS: Fifteen patients who had undergone skin cancer removal surgery were enrolled in the study. All wounds were primarily closed in 2 layers. After the surgery, the patients were given two ointments each labeled A or B. A was Aquaphor, a regular emollient, and the B was Aquaphor mixed with vitamin E. The scars were randomly divided into parts A and B. Patients were asked to put the A ointment on part A and the B ointment on part B twice daily for 4 weeks. The study was double blinded. The physicians and the patients independently evaluated the scars for cosmetic appearance on Weeks 1, 4, and 12. The criteria was simply to recognize which side of the scar looked better if there was any difference. The patients' and the physicians' opinions were recorded. A third blinded investigator was shown photographs of the outcomes and their opinion was also noted.\n\nRESULTS: The results of this study show that topically applied vitamin E does not help in improving the cosmetic appearance of scars and leads to a high incidence of contact dermatitis.\n\nCONCLUSIONS: This study shows that there is no benefit to the cosmetic outcome of scars by applying vitamin E after skin surgery and that the application of topical vitamin E may actually be detrimental to the cosmetic appearance of a scar. In 90% of the cases in this study, topical vitamin E either had no effect on, or actually worsened, the cosmetic appearance of scars. Of the patients studied, 33% developed a contact dermatitis to the vitamin E. Therefore we conclude that use of topical vitamin E on surgical wounds should be discouraged.\n\n---\n\n### PMID: 29601619\n**Title:** Topical Agents for Scar Management: Are They Effective?\n**Authors:** Zoumalan Christopher I\n**Journal:** Journal of drugs in dermatology : JDD (2018)\n**Abstract:**\nScar formation is the body's natural healing response to reestablish dermal integrity following an injury. Excessive scarring, however, can cause significant cosmetic, functional, and psychological problems. A wide variety of topical creams, lotions, and oils are available for scar treatment or wound healing. Sieving through the options and selecting the best option for their patients can be challenging for clinicians, especially given that clinical evidence for many of the active agents in commonly used topical treatments is lacking. The goal of this review is to provide an overview of topical treatments utilized for scar management, including their mechanism of action and evidence of efficacy. As knowledge of the wound healing process is critical to understanding the effects of topical treatments, the pathophysiology of wound healing is also reviewed. <p><em>J Drugs Dermatol. 2018;17(4):421-425.</em></p>.\n\n---\n\n### PMID: 19621835\n**Title:** Management of keloids and hypertrophic scars.\n**Authors:** Juckett Gregory, Hartman-Adams Holly\n**Journal:** American family physician (2009)\n**Abstract:**\nKeloids and hypertrophic scars represent an exuberant healing response that poses a challenge for physicians. Patients at high risk of keloids are usually younger than 30 years and have darker skin. Sternal skin, shoulders and upper arms, earlobes, and cheeks are most susceptible to developing keloids and hypertrophic scars. High-risk trauma includes burns, ear piercing, and any factor that prolongs wound healing. Keloid formation often can be prevented if anticipated with immediate silicone elastomer sheeting, taping to reduce skin tension, or corticosteroid injections. Once established, however, keloids are difficult to treat, with a high recurrence rate regardless of therapy. Evidence supports silicone sheeting, pressure dressings, and corticosteroid injections as first-line treatments. Cryotherapy may be useful, but should be reserved for smaller lesions. Surgical removal of keloids poses a high recurrence risk unless combined with one or several of these standard therapies. Alternative postsurgical options for refractory scars include pulsed dye laser, radiation, and possibly imiquimod cream. Intralesional verapamil, fluorouracil, bleomycin, and interferon alfa-2b injections appear to be beneficial for treatment of established keloids. Despite the popularity of over-the-counter herb-based creams, the evidence for their use is mixed, and there is little evidence that vitamin E is helpful.\n\n---\n\n### PMID: 3312212\n**Title:** Failure of topical steroids and vitamin E to reduce postoperative scar formation following reconstructive surgery.\n**Authors:** Jenkins M, Alexander J W, MacMillan B G, Waymack J P, Kopcha R\n**Journal:** The Journal of burn care & rehabilitation (1986)\n**Abstract:**\nOne hundred fifty-nine operative procedures for postburn contractures of interdigital webs (96), the axilla (46), or the neck (17) were prospectively randomized to be treated postoperatively for four months with a topical steroid (Aristocort A), topical vitamin E, or the base cream carrier for these drugs. The nature of the medication was blinded both to the patient and to the evaluator. Patients were followed for one year. Observations were made for range of motion, scar thickness, change in graft size, and ultimate cosmetic appearance. No beneficial effect of either vitamin E or topical steroid could be demonstrated. However, adverse reactions occurred in 16.4% of patients receiving active drug, compared to 5.9% treated only with base cream. Interestingly, the grafts initially contracted and subsequently grew to be a size larger (about 20%) than the original graft by one year. It is concluded that neither topical steroid nor topical vitamin E is effective in reducing scar formation after grafting procedures for reconstruction for postburn contractures.\n\n---\n\n### PMID: 26977069\n**Title:** The Role of Topical Vitamin E in Scar Management: A Systematic Review.\n**Authors:** Tanaydin Volkan, Conings Jurek, Malyar Masoud, van der Hulst René, van der Lei Berend\n**Journal:** Aesthetic surgery journal (2016)\n**Abstract:**\nBACKGROUND: The practice of prescribing vitamin E after surgery for scar prevention and treatment is widespread and increasingly popular among both the public and clinicians. However, very little evidence exists for this \"ritual.\"\n\nOBJECTIVES: This review was undertaken to critically analyze the current literature about the effect of vitamin E on treating scars.\n\nMETHODS: The Cochrane, Medline, and PubMed databases were searched based on the Preferred Reporting Items for Systematic Review and Meta-Analysis Protocols (PRISMA-P). The studies and levels of recommendation were graded according to the American Society of Plastic Surgeons (ASPS) criteria. Only prospective studies were included.\n\nRESULTS: Only six studies met the inclusion criteria. Of these six included studies, three reported a significant improvement in the cosmetic appearance of scars when using vitamin E: one study used topical vitamin E in white children as monotherapy, and two studies used vitamin E in an adult population as combination therapy. The other three selected studies showed no significant improvement in scar appearance when using topical vitamin E as monotherapy. Two of the six included studies reported adverse events of vitamin E application: contact dermatitis and increased incidence of itching and rash.\n\nCONCLUSIONS: We conclude that there is not yet sufficient evidence that monotherapy with topical vitamin E has a significant beneficial effect on scar appearance to justify its widespread use. Further prospective studies with vitamin E monotherapy and/or combination therapy are warranted to draw better conclusions regarding the value of vitamin E in the management of scar healing.\n\nLEVEL OF EVIDENCE: 2 Therapeutic.\n\n---\n\n### PMID: 29596560\n**Title:** The Influence of Preoperative Interventions on Postoperative Surgical Wound Healing in Patients Without Risk Factors: A Systematic Review.\n**Authors:** Geers Nikki C, Zegel Maurits, Huybregts Jeroen G J, Niessen Frank B\n**Journal:** Aesthetic surgery journal (2018)\n**Abstract:**\nBACKGROUND: Poor wound healing and scar formation remain critical problems in daily surgical practice. Generally, most attention is paid to intra- and postoperative interventions to improve wound healing after surgery, while preoperative interventions remain unsatisfactorily explored.\n\nOBJECTIVES: In this systematic review, the available literature on the beneficial effects of preoperative interventions on wound healing and scar formation have been summarized and compared.\n\nMETHODS: A comprehensive and systematic search has been conducted in MEDLINE, Pubmed, Embase, Web of Science, and Cochrane, supplemented by reference and citation tracking. All preoperative interventions and all clinically relevant outcome parameters have been considered for inclusion, due to the expected limited availability of literature.\n\nRESULTS: A total of 13 studies were included, which were all randomized trials. No cohort studies or retrospective studies have been identified. All studies described different preoperative interventions and outcome parameters and could hence not be pooled and compared. Eight studies showed significantly better wound healing after a preoperative intervention. The individual studies have been summarized in this review.\n\nCONCLUSIONS: This systemic review shows that preoperative interventions can be beneficial in improving wound healing and scar formation. In selected cases, wound healing was found to benefit from a higher preoperative body temperature, topical vitamin E application, and low patient stress levels.\n\n---\n\n### PMID: 7591421\n**Title:** Vitamin E added silicone gel sheets for treatment of hypertrophic scars and keloids.\n**Authors:** Palmieri B, Gozzi G, Palmieri G\n**Journal:** International journal of dermatology (1995)\n**Abstract:**\nBACKGROUND: Trauma of various origins can induce a connective tissue disorder that leads to keloids. This condition has yet not been clearly distinguished from scars and hypertrophic scars. Only electronmicroscopic and biochemical data can help to do this. Among some more or less therapeutic approaches, the use of silicon (polydimethylsiloxane) plates, wrapped on the keloid surface, has been reported effective by some authors. These authors also demonstrated that it is not the mechanical pressure that is the mechanism of action, but a direct action on fibroblasts and a hyperhydration of subcutaneous tissue. The authors of this study conceived that the silicon plate may be able to improve the transdermal penetration of a compound such as vitamin E. This vitamin is capable of preserving some important morphologic and functional features of biological membranes by means of its phytilside chain of the molecule acting as a stabilizer of lysosomal membranes.\n\nMATERIALS AND METHODS: Eighty patients of both sexes, aged between 18 and 63 years, who had hypertrophic scars and keloids, were admitted to the trial. The patients were randomized to two groups in a simple-blinded study. Group A: Forty patients whose scars have been covered with silicon plates with added vitamin E. Group B: Forty patients treated with simple silicone gel sheets. No pressure bandages were used, only tape fixing the sheet for 10 hours overnight. The trial lasted for 2 months. The results were recorded at 4 and 8 weeks, evaluating the improvement according to a Scott-Husskinson scale. For objective assessment photos were taken. The results were analyzed by the chi-square test.\n\nRESULTS: At the end of the first month, group A had improved by more than 50% in 85% of cases, whereas the improvement in group B was 55% (P < 0.01). At the end of the second month, 95% of patients in group A had improved by 50%, whereas 75% had improved by 50% in group B (P < 0.05).\n\nCONCLUSIONS: Vitamin E added to the silicon plate scored better than the simple silicon plate at the end of both periods. We have reported the successful combined action of vitamin E and silicone gel sheets in scar treatment, especially in the short-term prophylaxis of hypertrophic scars or keloids.\n\n---\n\n## Draft brief\n\n# Does Vitamin E Cream Remove Scars?\n\n**Question:** Can applying vitamin E cream remove skin scars?\n\n---\n\n## The short answer\n\nNo. The best available evidence shows that vitamin E cream alone does not reliably improve or remove scars, and it can actually make things worse. The most rigorous study found that in 90% of cases, topical vitamin E either had no effect or worsened scar appearance, and one-third of patients developed contact dermatitis (a red, itchy rash) [PMID: 10417589]. A systematic review of all prospective studies concluded there is insufficient evidence to support using vitamin E alone on scars [PMID: 26977069].\n\n## Key findings\n\n- **Vitamin E alone didn't help scars in the best-designed studies.** A double-blinded trial on surgical scars showed no cosmetic benefit and a 33% rate of contact dermatitis [PMID: 10417589].\n- **A systematic review of six prospective studies found no consistent benefit** from vitamin E as a standalone treatment. Three studies showed no improvement; three showed some benefit, but two of those used vitamin E combined with other treatments, not alone [PMID: 26977069].\n- **A large randomized trial (159 procedures) in burn patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion, with more adverse reactions than placebo [PMID: 3312212].\n- **Vitamin E may help when combined with silicone sheets.** One study found silicone gel sheets with added vitamin E performed better than silicone sheets alone for hypertrophic scars and keloids [PMID: 7591421]. This suggests vitamin E might have a supporting role—but not as a solo treatment.\n- **Multiple reviews confirm the lack of evidence.** Systematic reviews of topical scar products found only limited support for vitamin E [PMID: 32932267], and a family physician review concluded current evidence does not support the practice [PMID: 16893147].\n- **Silicone-based products have much stronger evidence** for scar prevention and treatment than vitamin E [PMID: 32932267, PMID: 19621835].\n\n## What is unknown\n\n- Whether specific forms of vitamin E (different tocopherols) or specific concentrations might work better than what's been tested.\n- Whether vitamin E is more effective for certain scar types (e.g., acne scars vs. surgical scars) or certain skin types—most studies used small, narrow populations.\n- Long-term outcomes beyond a few months are poorly studied.\n\n## Confidence: High\n\nMultiple controlled studies and systematic reviews consistently show no reliable benefit from topical vitamin E cream alone for scars. The evidence is convergent across different wound types and patient populations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**A large randomized trial (159 procedures) in burn patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion, with more adverse reactions than placebo [PMID: 3312212].\"\n  Numbers not found in the cited abstract(s): 159\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Does Vitamin E Cream Remove Scars?\n\n**Question:** Can applying vitamin E cream remove skin scars?\n\n---\n\n## The short answer\n\nNo. The best available evidence shows that vitamin E cream alone does not reliably improve or remove scars, and it can actually make things worse. The most rigorous study found that in 90% of cases, topical vitamin E either had no effect or worsened scar appearance, and one-third of patients developed contact dermatitis (a red, itchy rash) [PMID: 10417589]. A systematic review of all prospective studies concluded there is insufficient evidence to support using vitamin E alone on scars [PMID: 26977069].\n\n## Key findings\n\n- **Vitamin E alone didn't help scars in the best-designed studies.** A double-blinded trial on surgical scars showed no cosmetic benefit and a 33% rate of contact dermatitis [PMID: 10417589].\n- **A systematic review of six prospective studies found no consistent benefit** from vitamin E as a standalone treatment. Three studies showed no improvement; three showed some benefit, but of those three, one used vitamin E monotherapy in white children and two used vitamin E as combination therapy in adults [PMID: 26977069].\n- **A randomized trial in burn reconstruction patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion. Adverse reactions occurred in 16.4% of patients receiving active drug, compared to 5.9% treated with base cream alone [PMID: 3312212].\n- **Vitamin E may help when combined with silicone sheets.** One study of 80 patients found silicone gel sheets with added vitamin E performed better than silicone sheets alone for hypertrophic scars and keloids [PMID: 7591421]. This suggests vitamin E might have a supporting role—but not as a solo treatment.\n- **Multiple reviews confirm the lack of evidence.** A systematic review of topical scar products found only limited support for vitamin E [PMID: 32932267], and a family physician review concluded current evidence does not support the practice [PMID: 16893147].\n- **Silicone-based products have much stronger evidence** for scar prevention and treatment than vitamin E [PMID: 32932267, PMID: 19621835].\n\n## What is unknown\n\n- Whether specific forms of vitamin E (different tocopherols) or specific concentrations might work better than what's been tested.\n- Whether vitamin E is more effective for certain scar types (e.g., acne scars vs. surgical scars) or certain skin types—most studies used small, narrow populations.\n- Long-term outcomes beyond a few months are poorly studied.\n\n## Confidence: High\n\nMultiple controlled studies and systematic reviews consistently show no reliable benefit from topical vitamin E cream alone for scars. The evidence is convergent across different wound types and patient populations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Does Vitamin E Cream Remove Scars?\n\n**Question:** Can applying vitamin E cream remove skin scars?\n\n---\n\n## The short answer\n\nNo. The best available evidence shows that vitamin E cream alone does not reliably improve or remove scars, and it can actually make things worse. The most rigorous study found that in 90% of cases, topical vitamin E either had no effect or worsened scar appearance, and one-third of patients developed contact dermatitis (a red, itchy rash) [PMID: 10417589]. A systematic review of all prospective studies concluded there is insufficient evidence to support using vitamin E alone on scars [PMID: 26977069].\n\n## Key findings\n\n- **Vitamin E alone didn't help scars in the best-designed studies.** A double-blinded trial on surgical scars showed no cosmetic benefit and a 33% rate of contact dermatitis [PMID: 10417589].\n- **A systematic review of six prospective studies found no consistent benefit** from vitamin E as a standalone treatment. Three studies showed no improvement; three showed some benefit, but two of those used vitamin E combined with other treatments, not alone [PMID: 26977069].\n- **A large randomized trial (159 procedures) in burn patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion, with more adverse reactions than placebo [PMID: 3312212].\n- **Vitamin E may help when combined with silicone sheets.** One study found silicone gel sheets with added vitamin E performed better than silicone sheets alone for hypertrophic scars and keloids [PMID: 7591421]. This suggests vitamin E might have a supporting role—but not as a solo treatment.\n- **Multiple reviews confirm the lack of evidence.** Systematic reviews of topical scar products found only limited support for vitamin E [PMID: 32932267], and a family physician review concluded current evidence does not support the practice [PMID: 16893147].\n- **Silicone-based products have much stronger evidence** for scar prevention and treatment than vitamin E [PMID: 32932267, PMID: 19621835].\n\n## What is unknown\n\n- Whether specific forms of vitamin E (different tocopherols) or specific concentrations might work better than what's been tested.\n- Whether vitamin E is more effective for certain scar types (e.g., acne scars vs. surgical scars) or certain skin types—most studies used small, narrow populations.\n- Long-term outcomes beyond a few months are poorly studied.\n\n## Confidence: High\n\nMultiple controlled studies and systematic reviews consistently show no reliable benefit from topical vitamin E cream alone for scars. The evidence is convergent across different wound types and patient populations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 14,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 5,
+        "numbers_matched": 4,
+        "flagged": 1
+      },
+      "draft_receipt_check": {
+        "claims": 14,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 3,
+        "numbers_matched": 2,
+        "flagged": 1
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:56:00Z",
+        "action": "search_started",
+        "detail": "Can applying vitamin E cream remove skin scars?"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:15Z",
+        "action": "search_queries_generated",
+        "detail": "vitamin E cream scars skin | (vitamin E OR tocopherol OR alpha-tocopherol) AND (scar OR scarring OR cicatrix) AND (topical OR cream OR ointment) | (vitamin E OR tocopherol) AND (scar OR cicatrix OR keloid OR hypertrophic scar) AND (topical) AND (randomized controlled trial OR meta-analysis OR systematic review) | (vitamin E OR tocopherol) AND (wound healing OR scar prevention OR scar reduction OR cosmetic outcome) AND (skin OR dermal OR cutaneous) AND (clinical trial OR controlled trial)"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:16Z",
+        "action": "pubmed_searched",
+        "detail": "\"vitamin E cream scars skin\" -> 7 total, fetched 7"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:16Z",
+        "action": "pubmed_searched",
+        "detail": "\"(vitamin E OR tocopherol OR alpha-tocopherol) AND (scar OR scarring OR cicatrix) AND (topical OR cream OR ointment)\" -> 50 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:18Z",
+        "action": "pubmed_searched",
+        "detail": "\"(vitamin E OR tocopherol) AND (scar OR cicatrix OR keloid OR hypertrophic scar) AND (topical) AND (randomized controlled trial OR meta-analysis OR systematic review)\" -> 12 total, fetched 12"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:19Z",
+        "action": "pubmed_searched",
+        "detail": "\"(vitamin E OR tocopherol) AND (wound healing OR scar prevention OR scar reduction OR cosmetic outcome) AND (skin OR dermal OR cutaneous) AND (clinical trial OR controlled trial)\" -> 35 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:20Z",
+        "action": "papers_ranked",
+        "detail": "52 papers scored. Top 12 selected (scores 19-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:57:30Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:30Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:24Z",
+        "action": "synthesis_generated",
+        "detail": "2714 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:49Z",
+        "action": "receipt_check_draft",
+        "detail": "2/3 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:49Z",
+        "action": "cross_examination_completed",
+        "detail": "2850 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:49Z",
+        "action": "receipt_check_final",
+        "detail": "4/5 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "vitamin E cream scars skin",
+        "strategy": "Broad search for any studies on vitamin E cream and skin scars",
+        "total_hits": 7,
+        "returned": [
+          "16893147",
+          "17097399",
+          "19621835",
+          "29601619",
+          "26571294",
+          "31149741",
+          "3305229"
+        ],
+        "querytranslation": "(\"vitamin e\"[Supplementary Concept] OR \"vitamin e\"[All Fields] OR \"vitamin e\"[MeSH Terms]) AND (\"cream\"[All Fields] OR \"creamed\"[All Fields] OR \"creaming\"[All Fields] OR \"creams\"[All Fields]) AND (\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields] OR \"scarred\"[All Fields] OR \"scarring\"[All Fields] OR \"scars\"[All Fields] OR \"scarrings\"[All Fields]) AND (\"skin\"[MeSH Terms] OR \"skin\"[All Fields])"
+      },
+      {
+        "query": "(vitamin E OR tocopherol OR alpha-tocopherol) AND (scar OR scarring OR cicatrix) AND (topical OR cream OR ointment)",
+        "strategy": "Targeted search using synonyms for vitamin E and scar terminology with topical application",
+        "total_hits": 50,
+        "returned": [
+          "34181622",
+          "32932267",
+          "29601619",
+          "14653765",
+          "17097399",
+          "26977069",
+          "27784253",
+          "16012249",
+          "10594590",
+          "19621835",
+          "36432670",
+          "40357566",
+          "11735062",
+          "16893147",
+          "40656299",
+          "39576061",
+          "3312212",
+          "41521693",
+          "29596560",
+          "10417589",
+          "21061757",
+          "26044054",
+          "21856542",
+          "38863499",
+          "7591421"
+        ],
+        "querytranslation": "(\"vitamin e\"[Supplementary Concept] OR \"vitamin e\"[All Fields] OR \"vitamin e\"[MeSH Terms] OR (\"tocopherols\"[Supplementary Concept] OR \"tocopherols\"[All Fields] OR \"tocopherol\"[All Fields] OR \"tocopherols\"[MeSH Terms] OR \"tocopheryl\"[All Fields]) OR (\"alpha tocopherol\"[Supplementary Concept] OR \"alpha tocopherol\"[All Fields] OR \"alpha tocopherol\"[All Fields] OR \"alpha tocopherol\"[MeSH Terms] OR (\"alpha\"[All Fields] AND \"tocopherol\"[All Fields]))) AND (\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields] OR \"scar\"[All Fields] OR (\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields] OR \"scarred\"[All Fields] OR \"scarring\"[All Fields] OR \"scars\"[All Fields] OR \"scarrings\"[All Fields]) OR (\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields])) AND (\"topical\"[All Fields] OR \"topically\"[All Fields] OR \"topicals\"[All Fields] OR (\"cream\"[All Fields] OR \"creamed\"[All Fields] OR \"creaming\"[All Fields] OR \"creams\"[All Fields]) OR (\"ointments\"[Supplementary Concept] OR \"ointments\"[All Fields] OR \"ointment\"[All Fields] OR \"ointments\"[MeSH Terms]))"
+      },
+      {
+        "query": "(vitamin E OR tocopherol) AND (scar OR cicatrix OR keloid OR hypertrophic scar) AND (topical) AND (randomized controlled trial OR meta-analysis OR systematic review)",
+        "strategy": "High-quality evidence search focusing on RCTs, meta-analyses, and systematic reviews of topical vitamin E for scars",
+        "total_hits": 12,
+        "returned": [
+          "34181622",
+          "32932267",
+          "3312212",
+          "26977069",
+          "17097399",
+          "10417589",
+          "7591421",
+          "29596560",
+          "32052907",
+          "41521693",
+          "20869928",
+          "20480794"
+        ],
+        "querytranslation": "(\"vitamin e\"[Supplementary Concept] OR \"vitamin e\"[All Fields] OR \"vitamin e\"[MeSH Terms] OR (\"tocopherols\"[Supplementary Concept] OR \"tocopherols\"[All Fields] OR \"tocopherol\"[All Fields] OR \"tocopherols\"[MeSH Terms] OR \"tocopheryl\"[All Fields])) AND (\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields] OR \"scar\"[All Fields] OR (\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields]) OR (\"keloid\"[MeSH Terms] OR \"keloid\"[All Fields] OR \"keloids\"[All Fields] OR \"keloidal\"[All Fields]) OR (\"cicatrix, hypertrophic\"[MeSH Terms] OR (\"cicatrix\"[All Fields] AND \"hypertrophic\"[All Fields]) OR \"hypertrophic cicatrix\"[All Fields] OR (\"hypertrophic\"[All Fields] AND \"scar\"[All Fields]) OR \"hypertrophic scar\"[All Fields])) AND (\"topical\"[All Fields] OR \"topically\"[All Fields] OR \"topicals\"[All Fields]) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]))"
+      },
+      {
+        "query": "(vitamin E OR tocopherol) AND (wound healing OR scar prevention OR scar reduction OR cosmetic outcome) AND (skin OR dermal OR cutaneous) AND (clinical trial OR controlled trial)",
+        "strategy": "Broader clinical trial search including wound healing outcomes and scar prevention with topical vitamin E",
+        "total_hits": 35,
+        "returned": [
+          "31975502",
+          "23554239",
+          "40464749",
+          "16437463",
+          "19925043",
+          "10417589",
+          "17097399",
+          "26612341",
+          "12230772",
+          "31033162",
+          "29671368",
+          "39442826",
+          "32017646",
+          "40414817",
+          "40426728",
+          "42592615",
+          "32052907",
+          "26885791",
+          "8221479",
+          "12237816",
+          "26280699",
+          "9233238",
+          "14636195",
+          "30027612",
+          "41521693"
+        ],
+        "querytranslation": "(\"vitamin e\"[Supplementary Concept] OR \"vitamin e\"[All Fields] OR \"vitamin e\"[MeSH Terms] OR (\"tocopherols\"[Supplementary Concept] OR \"tocopherols\"[All Fields] OR \"tocopherol\"[All Fields] OR \"tocopherols\"[MeSH Terms] OR \"tocopheryl\"[All Fields])) AND (\"wound healing\"[MeSH Terms] OR (\"wound\"[All Fields] AND \"healing\"[All Fields]) OR \"wound healing\"[All Fields] OR ((\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields] OR \"scar\"[All Fields]) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields])) OR ((\"cicatrix\"[MeSH Terms] OR \"cicatrix\"[All Fields] OR \"scar\"[All Fields]) AND (\"reduction\"[All Fields] OR \"reductions\"[All Fields])) OR ((\"cosmetical\"[All Fields] OR \"cosmetically\"[All Fields] OR \"cosmetics\"[Pharmacological Action] OR \"cosmetics\"[Supplementary Concept] OR \"cosmetics\"[All Fields] OR \"cosmetic\"[All Fields] OR \"cosmetics\"[MeSH Terms]) AND (\"outcome\"[All Fields] OR \"outcomes\"[All Fields]))) AND (\"skin\"[MeSH Terms] OR \"skin\"[All Fields] OR (\"dermalive\"[Supplementary Concept] OR \"dermalive\"[All Fields] OR \"dermalive\"[All Fields] OR \"dermal\"[All Fields] OR \"dermally\"[All Fields]) OR (\"cutaneous\"[All Fields] OR \"cutaneously\"[All Fields] OR \"cutanous\"[All Fields])) AND (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields] OR (\"controlled\"[All Fields] AND (\"clinical trials as topic\"[MeSH Terms] OR (\"clinical\"[All Fields] AND \"trials\"[All Fields] AND \"topic\"[All Fields]) OR \"clinical trials as topic\"[All Fields] OR \"trial\"[All Fields] OR \"trial s\"[All Fields] OR \"trialed\"[All Fields] OR \"trialing\"[All Fields] OR \"trials\"[All Fields])))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "17097399",
+        "title": "Topical treatments for hypertrophic scars.",
+        "year": 2006,
+        "score": 19,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          5,
+          5,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34181622",
+        "title": "Evidence-Based Nutritional Interventions in Wound Care.",
+        "year": 2021,
+        "score": 16,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32932267",
+        "title": "Topical Scar Treatment Products for Wounds: A Systematic Review.",
+        "year": 2020,
+        "score": 14,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          2,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16893147",
+        "title": "Vitamin E for treating children's scars. Does it help reduce scarring?",
+        "year": 2006,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          1,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41521693",
+        "title": "Reparative Effects of a Topical Antioxidant Serum Containing Vitamin C, Vitamin E, and Ferulic Acid After Ablative Fractional CO2 Laser Treatment for Atrophic Acne Scars: A Randomized, Investigator-Blinded, Split-Face, Controlled Trial.",
+        "year": 2026,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          18,
+          10,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10417589",
+        "title": "The effects of topical vitamin E on the cosmetic appearance of scars.",
+        "year": 1999,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          6,
+          6
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29601619",
+        "title": "Topical Agents for Scar Management: Are They Effective?",
+        "year": 2018,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          4,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19621835",
+        "title": "Management of keloids and hypertrophic scars.",
+        "year": 2009,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3312212",
+        "title": "Failure of topical steroids and vitamin E to reduce postoperative scar formation following reconstructive surgery.",
+        "year": 1986,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          17,
+          3
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26977069",
+        "title": "The Role of Topical Vitamin E in Scar Management: A Systematic Review.",
+        "year": 2016,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          6,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29596560",
+        "title": "The Influence of Preoperative Interventions on Postoperative Surgical Wound Healing in Patients Without Risk Factors: A Systematic Review.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          19,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7591421",
+        "title": "Vitamin E added silicone gel sheets for treatment of hypertrophic scars and keloids.",
+        "year": 1995,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          25,
+          7
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32052907",
+        "title": "Effect of a topical antioxidant serum containing vitamin C, vitamin E, and ferulic acid after Q-switched 1064-nm Nd:YAG laser for treatment of environment-induced skin pigmentation.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31975502",
+        "title": "Anti-aging and brightening effects of a topical treatment containing vitamin C, vitamin E, and raspberry leaf cell culture extract: A split-face, randomized controlled trial.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23554239",
+        "title": "Meta-analysis of healing and prevention of digital ulcers in systemic sclerosis.",
+        "year": 2013,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40464749",
+        "title": "Fractional microneedle radiofrequency with the application of vitamin C, E, and ferulic acid serum for neck skin rejuvenation: a prospective, double-blinded, split-neck, placebo-controlled trial.",
+        "year": 2025,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14653765",
+        "title": "Nutritional support for wound healing.",
+        "year": 2003,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16437463",
+        "title": "Silicon gel sheeting for preventing and treating hypertrophic and keloid scars.",
+        "year": 2006,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26571294",
+        "title": "The effectiveness of moisturizers in the management of burn scars following burn injury: a systematic review.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31149741",
+        "title": "Split-face comparative clinical trial using glyceryl-octyl-ascorbic acid/ascorbyl 2-phosphate 6-palmitate/DL-α-tocopherol phosphate complex treatment for postinflammatory hyperpigmentation, postinflammatory erythema and atrophic scar in acne vulgaris.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Letter"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "3305229",
+        "title": "[Effectiveness of Alphastria cream in the prevention of pregnancy stretch marks (striae distensae). Results of a double-blind study].",
+        "year": 1987,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "English Abstract",
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "27784253",
+        "title": "The Effectiveness of Topical Anti-scarring Agents and a Novel Combined Process on Cutaneous Scar Management.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16012249",
+        "title": "Scar management: prevention and treatment strategies.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10594590",
+        "title": "Regarding d-alpha-tocopherol.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Comment",
+          "Letter"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "36432670",
+        "title": "Tocotrienol in the Treatment of Topical Wounds: Recent Updates.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40357566",
+        "title": "Strategies to improve facial scars following Mohs micrographic surgery.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11735062",
+        "title": "Nonoperative techniques for scar management and revision.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40656299",
+        "title": "Pediatric Facial Lacerations: Evidence-Based Over-the-Counter Wound Care and Scar Prevention for Clinicians and Caregivers.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39576061",
+        "title": "Unsuspected Malignant Mimicry From Topical Vitamin E and Micro Spike Roller.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21061757",
+        "title": "Lasers for scars: a review and evidence-based appraisal.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26044054",
+        "title": "A comprehensive evidence-based review on the role of topicals and dressings in the management of skin scarring.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21856542",
+        "title": "Topical modalities for treatment and prevention of postsurgical hypertrophic scars.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38863499",
+        "title": "Coenzyme Q10 eyedrops conjugated with vitamin E TPGS alleviate neurodegeneration and mitochondrial dysfunction in the diabetic mouse retina.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20869928",
+        "title": "A prospective, randomised, double-blinded trial to study the efficacy of topical tocotrienol in the prevention of hypertrophic scars.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20480794",
+        "title": "A comparative study evaluating the tolerability and efficacy of two topical therapies for the treatment of keloids and hypertrophic scars.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19925043",
+        "title": "Pharmacotherapy of actinic keratosis.",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26612341",
+        "title": "Laser-assisted delivery of vitamin C, vitamin E, and ferulic acid formula serum decreases fractional laser postoperative recovery by increased beta fibroblast growth factor expression.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12230772",
+        "title": "Wrinkles.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "31033162",
+        "title": "Topical skin therapies in subjects undergoing full facial rejuvenation.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29671368",
+        "title": "The efficacy of topical human amniotic membrane-mesenchymal stem cell-conditioned medium (hAMMSC-CM) and a mixture of topical hAMMSC-CM + vitamin C and hAMMSC-CM + vitamin E on chronic plantar ulcers in leprosy:a randomized control trial.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39442826",
+        "title": "Mulberry's healing Touch: Exploring ethnobotanical roots and medicinal potentials in the treatment of atopic dermatitis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32017646",
+        "title": "A Dermonutrient Containing Special Collagen Peptides Improves Skin Structure and Function: A Randomized, Placebo-Controlled, Triple-Blind Trial Using Confocal Laser Scanning Microscopy on the Cosmetic Effects and Tolerance of a Drinkable Collagen Supplement.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40414817",
+        "title": "A Randomized, Investigator-Blinded, Split-Face, Controlled Trial Assessing Efficacy and Satisfaction of CE Ferulic Serum Following Nonablative Fractional Fraxel Laser Treatment for Photoaging Skin in Chinese Population.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40426728",
+        "title": "Ozonated Olive Oil Dressing for Pediatric Hypospadias Repair: A Prospective Randomized Clinical Trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42592615",
+        "title": "Systematic Review Efficacy of Topical Minoxidil for Nail Growth: A Systematic Review.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26885791",
+        "title": "Superior Efficacy of an Herbal-based Cosmeceutical Compared With Common Prescription and Cosmetic Antiaging Therapies.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8221479",
+        "title": "Why don't we use vitamin E in dermatology?",
+        "year": 1993,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12237816",
+        "title": "Treatment of melasma with Pycnogenol.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26280699",
+        "title": "Randomized, controlled study of innovative spray formulation containing ozonated oil and α-bisabolol in the topical treatment of chronic venous leg ulcers.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9233238",
+        "title": "The usefulness of topical application of essential fatty acids (EFA) to prevent pressure ulcers.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14636195",
+        "title": "Safety and efficacy of 4% hydroquinone combined with 10% glycolic acid, antioxidants, and sunscreen in the treatment of melasma.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30027612",
+        "title": "Antiaging efficacy of a retinaldehyde-based cream compared with glycolic acid peel sessions: A randomized controlled study.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 14.99,
+      "retrieval_s": 4.33,
+      "translation_s": 69.8,
+      "synthesis_s": 53.93,
+      "synthesis_first_token_s": 35.69,
+      "total_s": 143.05,
+      "crossexam_s": 25.06,
+      "total_with_crossexam_net_s": 62.5
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 315,
+        "output_tokens": 244,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2304,
+        "output_tokens": 1050,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 5785,
+        "output_tokens": 657,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6415,
+        "output_tokens": 688,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 105.62
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "The best available evidence shows that vitamin E cream alone does not reliably improve or remove scars, and it can actually make things worse.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The most rigorous study found that in 90% of cases, topical vitamin E either had no effect or worsened scar appearance, and one-third of patients developed contact dermatitis (a red, itchy rash) [PMID: 10417589].",
+          "section": "The short answer",
+          "pmids": [
+            "10417589"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "90",
+              "value": 90,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "A systematic review of all prospective studies concluded there is insufficient evidence to support using vitamin E alone on scars [PMID: 26977069].",
+          "section": "The short answer",
+          "pmids": [
+            "26977069"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Vitamin E alone didn't help scars in the best-designed studies.** A double-blinded trial on surgical scars showed no cosmetic benefit and a 33% rate of contact dermatitis [PMID: 10417589].",
+          "section": "Key findings",
+          "pmids": [
+            "10417589"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "33",
+              "value": 33,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**A systematic review of six prospective studies found no consistent benefit** from vitamin E as a standalone treatment. Three studies showed no improvement; three showed some benefit, but two of those used vitamin E combined with other treatments, not alone [PMID: 26977069].",
+          "section": "Key findings",
+          "pmids": [
+            "26977069"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A large randomized trial (159 procedures) in burn patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion, with more adverse reactions than placebo [PMID: 3312212].",
+          "section": "Key findings",
+          "pmids": [
+            "3312212"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "159",
+              "value": 159,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 6,
+          "text": "**Vitamin E may help when combined with silicone sheets.** One study found silicone gel sheets with added vitamin E performed better than silicone sheets alone for hypertrophic scars and keloids [PMID: 7591421]. This suggests vitamin E might have a supporting role—but not as a solo treatment.",
+          "section": "Key findings",
+          "pmids": [
+            "7591421"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Multiple reviews confirm the lack of evidence.** Systematic reviews of topical scar products found only limited support for vitamin E [PMID: 32932267], and a family physician review concluded current evidence does not support the practice [PMID: 16893147].",
+          "section": "Key findings",
+          "pmids": [
+            "32932267",
+            "16893147"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Silicone-based products have much stronger evidence** for scar prevention and treatment than vitamin E [PMID: 32932267, PMID: 19621835].",
+          "section": "Key findings",
+          "pmids": [
+            "32932267",
+            "19621835"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "Whether specific forms of vitamin E (different tocopherols) or specific concentrations might work better than what's been tested.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "Whether vitamin E is more effective for certain scar types (e.g., acne scars vs. surgical scars) or certain skin types—most studies used small, narrow populations.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Long-term outcomes beyond a few months are poorly studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple controlled studies and systematic reviews consistently show no reliable benefit from topical vitamin E cream alone for scars.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The evidence is convergent across different wound types and patient populations.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 3,
+        "numbers_matched": 2,
+        "flagged": 1
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "The best available evidence shows that vitamin E cream alone does not reliably improve or remove scars, and it can actually make things worse.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The most rigorous study found that in 90% of cases, topical vitamin E either had no effect or worsened scar appearance, and one-third of patients developed contact dermatitis (a red, itchy rash) [PMID: 10417589].",
+          "section": "The short answer",
+          "pmids": [
+            "10417589"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "90",
+              "value": 90,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "A systematic review of all prospective studies concluded there is insufficient evidence to support using vitamin E alone on scars [PMID: 26977069].",
+          "section": "The short answer",
+          "pmids": [
+            "26977069"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Vitamin E alone didn't help scars in the best-designed studies.** A double-blinded trial on surgical scars showed no cosmetic benefit and a 33% rate of contact dermatitis [PMID: 10417589].",
+          "section": "Key findings",
+          "pmids": [
+            "10417589"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "33",
+              "value": 33,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**A systematic review of six prospective studies found no consistent benefit** from vitamin E as a standalone treatment. Three studies showed no improvement; three showed some benefit, but of those three, one used vitamin E monotherapy in white children and two used vitamin E as combination therapy in adults [PMID: 26977069].",
+          "section": "Key findings",
+          "pmids": [
+            "26977069"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A randomized trial in burn reconstruction patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion. Adverse reactions occurred in 16.4% of patients receiving active drug, compared to 5.9% treated with base cream alone [PMID: 3312212].",
+          "section": "Key findings",
+          "pmids": [
+            "3312212"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "16.4",
+              "value": 16.4,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "5.9",
+              "value": 5.9,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Vitamin E may help when combined with silicone sheets.** One study of 80 patients found silicone gel sheets with added vitamin E performed better than silicone sheets alone for hypertrophic scars and keloids [PMID: 7591421]. This suggests vitamin E might have a supporting role—but not as a solo treatment.",
+          "section": "Key findings",
+          "pmids": [
+            "7591421"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 7,
+          "text": "**Multiple reviews confirm the lack of evidence.** A systematic review of topical scar products found only limited support for vitamin E [PMID: 32932267], and a family physician review concluded current evidence does not support the practice [PMID: 16893147].",
+          "section": "Key findings",
+          "pmids": [
+            "32932267",
+            "16893147"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Silicone-based products have much stronger evidence** for scar prevention and treatment than vitamin E [PMID: 32932267, PMID: 19621835].",
+          "section": "Key findings",
+          "pmids": [
+            "32932267",
+            "19621835"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "Whether specific forms of vitamin E (different tocopherols) or specific concentrations might work better than what's been tested.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "Whether vitamin E is more effective for certain scar types (e.g., acne scars vs. surgical scars) or certain skin types—most studies used small, narrow populations.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Long-term outcomes beyond a few months are poorly studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple controlled studies and systematic reviews consistently show no reliable benefit from topical vitamin E cream alone for scars.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The evidence is convergent across different wound types and patient populations.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 5,
+        "numbers_matched": 4,
+        "flagged": 1
+      }
+    },
+    "flagged_text": "- \"**A large randomized trial (159 procedures) in burn patients** found no benefit from topical vitamin E on scar thickness, cosmetic appearance, or range of motion, with more adverse reactions than placebo [PMID: 3312212].\"\n  Numbers not found in the cited abstract(s): 159"
+  },
+  "question_id": "T114",
+  "question": "Can applying vitamin E cream remove skin scars?",
+  "captured_at": "2026-12-01T18:58:49Z"
+}

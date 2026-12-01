@@ -1,0 +1,2785 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can fungal creams treat athlete's foot?",
+    "session": {
+      "id": "24a2ea53-d865-448f-84b7-a9c5620df179",
+      "created": "2026-12-01T19:08:29Z",
+      "sealed": "2026-12-01T19:10:07Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can fungal creams treat athlete's foot?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "antifungal cream athlete's foot treatment",
+          "strategy": "Broad search for antifungal creams used to treat athlete's foot"
+        },
+        {
+          "query": "(tinea pedis OR athlete's foot) AND (antifungal agents OR antifungal cream OR topical antifungal) AND (treatment OR therapy OR efficacy)",
+          "strategy": "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments"
+        },
+        {
+          "query": "(tinea pedis) AND (clotrimazole OR terbinafine OR miconazole OR ketoconazole OR butenafine OR tolnaftate) AND (topical OR cream OR ointment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+          "strategy": "Specific search for high-quality evidence on common topical antifungal agents used for tinea pedis"
+        },
+        {
+          "query": "(tinea pedis[MeSH] OR athlete's foot) AND (antifungal agents[MeSH] OR antifungal cream) AND (treatment outcome[MeSH] OR efficacy OR cure rate)",
+          "strategy": "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "25403034",
+        "doi": null,
+        "title": "Diagnosis and management of tinea infections.",
+        "authors": [
+          "Ely John W",
+          "Rosenfeld Sandra",
+          "Seabury Stone Mary"
+        ],
+        "journal": "American family physician",
+        "year": 2014,
+        "abstract": "Tinea infections are caused by dermatophytes and are classified by the involved site. The most common infections in prepubertal children are tinea corporis and tinea capitis, whereas adolescents and adults are more likely to develop tinea cruris, tinea pedis, and tinea unguium (onychomycosis). The clinical diagnosis can be unreliable because tinea infections have many mimics, which can manifest identical lesions. For example, tinea corporis can be confused with eczema, tinea capitis can be confused with alopecia areata, and onychomycosis can be confused with dystrophic toenails from repeated low-level trauma. Physicians should confirm suspected onychomycosis and tinea capitis with a potassium hydroxide preparation or culture. Tinea corporis, tinea cruris, and tinea pedis generally respond to inexpensive topical agents such as terbinafine cream or butenafine cream, but oral antifungal agents may be indicated for extensive disease, failed topical treatment, immunocompromised patients, or severe moccasin-type tinea pedis. Oral terbinafine is first-line therapy for tinea capitis and onychomycosis because of its tolerability, high cure rate, and low cost. However, kerion should be treated with griseofulvin unless Trichophyton has been documented as the pathogen. Failure to treat kerion promptly can lead to scarring and permanent hair loss.",
+        "plain_title": "How to Diagnose and Treat Common Skin Fungal Infections",
+        "plain_summary": "This overview explains that fungal skin infections, including athlete's foot, are common but can look like other skin conditions, so proper diagnosis is important before choosing the right treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 24,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "21696646",
+        "doi": null,
+        "title": "Athlete's foot.",
+        "authors": [
+          "Crawford Fay"
+        ],
+        "journal": "BMJ clinical evidence",
+        "year": 2009,
+        "abstract": "INTRODUCTION: Around 15% to 25% of people are likely to have athlete's foot at any one time. The infection can spread to other parts of the body and to other people.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of topical treatments for athlete's foot? We searched: Medline, Embase, The Cochrane Library, and other important databases up to July 2008 (Clinical Evidence reviews are updated periodically; please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 14 systematic reviews, RCTs, or observational studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: improved foot hygiene, including socks and hosiery; topical allylamines (naftifine and terbinafine); topical azoles (bifonazole, clotrimazole, econazole nitrate, miconazole nitrate, sulconazole nitrate, and tioconazole); and topical ciclopirox olamine.",
+        "plain_title": "What Topical Treatments Work Best for Athlete's Foot",
+        "plain_summary": "A large review of studies found that athlete's foot affects 15–25% of people at any given time and sought to determine which creams and other topical treatments applied directly to the skin are most effective.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments",
+            "Specific search for high-quality evidence on common topical antifungal agents used for tinea pedis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          2,
+          1
+        ]
+      },
+      {
+        "pmid": "18834482",
+        "doi": "10.1111/j.1365-2133.2008.08806.x",
+        "title": "Are placebo-controlled trials of creams for athlete's foot still justified?",
+        "authors": [
+          "Crawford F",
+          "Harris R",
+          "Williams H C"
+        ],
+        "journal": "The British journal of dermatology",
+        "year": 2008,
+        "abstract": "BACKGROUND: Placebo-controlled trials are useful in identifying effective treatments where none has existed, but their continued use once efficacy is established arguably contravenes ethical standards for medical research.\n\nOBJECTIVES: To consider whether sufficient evidence exists to recommend the abandonment of vehicle-controlled studies in trials of topical treatments for athlete's foot.\n\nMETHODS: We searched nine electronic databases and bibliographies of review articles as part of an ongoing Cochrane systematic review from 1966 to 2007. Randomized controlled trials (RCTs) using a vehicle control design involving participants with a mycological diagnosis of a dermatophyte infection of the skin of the foot were included.\n\nRESULTS: Allylamines, azoles, ciclopiroxolamine, tolnaftate, butenafine and undecanoates were all more effective than vehicle controls. Evidence of the superiority of azole creams over vehicle controls was fairly consistent from 1975 onwards. Data from patients treated with allylamines have shown their superior effects relative to vehicle controls since 1991 for even short-term outcomes.\n\nCONCLUSIONS: The superiority of allylamines and azoles over vehicle in vehicle-controlled trials has been well established, and data demonstrating this fact have been available since the completion of early RCTs. These preparations are effective and safe, and investigators of RCTs evaluating topical treatments for athlete's foot need to choose potential comparators as control interventions in the light of this knowledge and to consider the ethics of withholding effective treatment from patients who seek treatment for this common foot infection.",
+        "plain_title": "Is There Enough Proof That Antifungal Creams Work",
+        "plain_summary": "Researchers reviewed decades of clinical trials and questioned whether it's still ethical to test athlete's foot creams against inactive fake creams, since there is already strong evidence that antifungal creams are effective treatments.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments",
+            "Specific search for high-quality evidence on common topical antifungal agents used for tinea pedis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          5,
+          25,
+          11
+        ]
+      },
+      {
+        "pmid": "39394930",
+        "doi": "10.1080/14656566.2024.2416924",
+        "title": "Efinaconazole 10% solution: a comprehensive review of its use in the treatment of onychomycosis.",
+        "authors": [
+          "Gupta Aditya K",
+          "Mann Avantika",
+          "Polla Ravi Shruthi",
+          "Wang Tong",
+          "Cooper Elizabeth A"
+        ],
+        "journal": "Expert opinion on pharmacotherapy",
+        "year": 2024,
+        "abstract": "INTRODUCTION: Onychomycosis is an infection of the nail bed and the nail plate. While oral antifungals are first-line for moderate-to-severe onychomycosis, topical efinaconazole 10% solution (JUBLIA®; Clenafin®) is effective and safe for mild-to-moderate severity onychomycosis. It is FDA-approved for patients aged 6 years and above.\n\nAREAS COVERED: This literature review includes pharmacokinetics, microbiology, efficacy, safety, and post-marketing surveillance. It demonstrates consistent safety and efficacy across diverse patient demographics and comorbidities, including pediatric, diabetic and the elderly populations, without systemic side effects or drug interactions.\n\nEXPERT OPINION: Efinaconazole 10% solution is an important addition to the armamentarium of therapies available to treat onychomycosis. Certain subgroups respond particularly well: females versus males, children versus adults, early onset onychomycosis (<1-year disease), those with mild onychomycosis (≤25% nail involvement), absence of tinea pedis, and thin nail plates at baseline (<1 mm thickness). Efinaconazole 10% solution is effective in diabetics and has demonstrated efficacy against dermatophytomas. Efinaconazole may be a consideration when terbinafine resistance is a concern, due to its different target of action.",
+        "plain_title": "Review of a Topical Solution for Toenail Fungus",
+        "plain_summary": "This paper reviews efinaconazole, a liquid antifungal applied to the nail, finding it safe and effective for mild-to-moderate toenail fungal infections — a different condition from athlete's foot that affects the nails rather than the skin.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          3
+        ]
+      },
+      {
+        "pmid": "26612371",
+        "doi": "10.1016/j.pop.2015.08.004",
+        "title": "Superficial Fungal Infections.",
+        "authors": [
+          "Kaushik Neha",
+          "Pujalte George G A",
+          "Reese Stephanie T"
+        ],
+        "journal": "Primary care",
+        "year": 2015,
+        "abstract": "Superficial fungal infections grow in dark and moist areas and invade various parts of the body. These infections are easily treatable in immunocompetent individuals. In immunosuppressed individuals, the presentation can be quite severe, requiring use of more potent antifungal agents. The treatment for these conditions consists of topical antifungal agents, creams, and oral systemic medications. The use of prednisone can alter the appearance of superficial fungal infections, making them difficult to diagnose. It is important for primary care providers to become adept at understanding the epidemiology, transmission, clinical presentation, diagnosis techniques, and treatment options available.",
+        "plain_title": "Overview of Common Skin Fungal Infections and Treatments",
+        "plain_summary": "Skin fungal infections like athlete's foot thrive in dark, moist areas and are usually easily treated with antifungal creams or oral medications, though people with weakened immune systems may need stronger drugs.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          6
+        ]
+      },
+      {
+        "pmid": "11893219",
+        "doi": "10.2165/00128071-200203020-00001",
+        "title": "Six novel antimycotics.",
+        "authors": [
+          "Rubin Adam I",
+          "Bagheri Bita",
+          "Scher Richard K"
+        ],
+        "journal": "American journal of clinical dermatology",
+        "year": 2002,
+        "abstract": "We have reviewed six new antimycotic agents which have potential applications for human cutaneous and mucosal diseases. Information on these six drugs was obtained via an English language search of PubMed through the US National Library of Medicine. The antimycotic agents reviewed include rilopirox, lanoconazole, NND-502, butenafine, eberconazole and voriconazole. Rilopirox is a synthetic pyridone derivative, related to ciclopirox, with a fungicidal action. Rilopirox is a hydrophobic, topical agent with potential application in mucosal candida infections, tinea versicolor and seborrheic dermatitis. Lanoconazole, an imidazole, is a topical agent with potential application in tinea infections and cutaneous candidiasis. The drug has been available for clinical use in Japan since 1994 and once-daily application to affected areas is recommended. In addition to its antifungal effect, animal data suggest that application of lanoconazole 0.5 or 1% cream is associated with accelerated wound healing. NND-502, a stereoselective analog of lanoconazole, is a topical agent with potential application in tinea pedis infection. NND-502 appears to be more effective in inhibiting ergosterol biosynthesis than lanoconazole or bifonazole and clinical trials comparing these agents are awaited. Butenafine is the first member of a new class of antifungals, the benzylamine derivatives, and has been approved for topical use in Japan (since 1992) and the US. Butenafine has a potent fungicidal action and the drug has been shown to be effective in multiple clinical trials in patients with tinea pedis, tinea corporis and tinea cruris. Butenafine has also been reported to exert an anti-inflammatory action after topical application and this may offer potential benefit over other topical antifungal agents. Eberconazole, an imidazole derivative, is a topical antifungal agent that has been shown to be effective in clinical trials in patients with tinea infections. Preliminary data indicate that the eberconazole is effective against some triazole-resistant yeasts such as Candida krusei and Candida glabrata. Voriconazole is an azole antifungal derivative of fluconazole. The drug is available in both oral and parenteral formulations. Oral voriconazole 200mg twice daily has been effective in treating oropharyngeal candidiasis and apergillosis in immunocompromised patients. After 12 weeks' treatment, a similar dosage of the drug elicited a positive response in 69% of nonimmunocompromised patients with invasive aspergillosis.",
+        "plain_title": "Six New Antifungal Drugs Under Development Reviewed",
+        "plain_summary": "Researchers reviewed six newer antifungal drugs, including some applied as creams, that show promise for treating various skin and mucous membrane fungal infections, though most were still in early stages of testing.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          4
+        ]
+      },
+      {
+        "pmid": "25285056",
+        "doi": "10.2147/CE.S49629",
+        "title": "Luliconazole for the treatment of fungal infections: an evidence-based review.",
+        "authors": [
+          "Khanna Deepshikha",
+          "Bharti Subhash"
+        ],
+        "journal": "Core evidence",
+        "year": 2014,
+        "abstract": "Luliconazole is an imidazole antifungal agent with a unique structure, as the imidazole moiety is incorporated into the ketene dithioacetate structure. Luliconazole is the R-enantiomer, and has more potent antifungal activity than lanoconazole, which is a racemic mixture. In this review, we summarize the in vitro data, animal studies, and clinical trial data relating to the use of topical luliconazole. Preclinical studies have demonstrated excellent activity against dermatophytes. Further, in vitro/in vivo studies have also shown favorable activity against Candida albicans, Malassezia spp., and Aspergillus fumigatus. Luliconazole, although belonging to the azole group, has strong fungicidal activity against Trichophyton spp., similar to that of terbinafine. The strong clinical antifungal activity of luliconazole is possibly attributable to a combination of strong in vitro antifungal activity and favorable pharmacokinetic properties in the skin. Clinical trials have demonstrated its superiority over placebo in dermatophytosis, and its antifungal activity to be at par or even better than that of terbinafine. Application of luliconazole 1% cream once daily is effective even in short-term use (one week for tinea corporis/cruris and 2 weeks for tinea pedis). A Phase I/IIa study has shown excellent local tolerability and a lack of systemic side effects with use of topical luliconazole solution for onychomycosis. Further studies to evaluate its efficacy in onychomycosis are underway. Luliconazole 1% cream was approved in Japan in 2005 for the treatment of tinea infections. It has recently been approved by US Food and Drug Administration for the treatment of interdigital tinea pedis, tinea cruris, and tinea corporis. Topical luliconazole has a favorable safety profile, with only mild application site reactions reported occasionally.",
+        "plain_title": "Luliconazole Antifungal Cream Shows Strong Lab and Clinical Results",
+        "plain_summary": "A review of the antifungal cream luliconazole found that it is highly effective at killing the fungi that cause skin infections like athlete's foot, based on both laboratory tests and human trials.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          17,
+          4
+        ]
+      },
+      {
+        "pmid": "37859317",
+        "doi": "10.2174/0115672018270783231002115728",
+        "title": "Nanoformulations Insights: A Novel Paradigm for Antifungal Therapies and Future Perspectives.",
+        "authors": [
+          "Ahuja Ashima",
+          "Bajpai Meenakshi"
+        ],
+        "journal": "Current drug delivery",
+        "year": 2024,
+        "abstract": "Currently, fungal infections are becoming more prevalent worldwide. Subsequently, many antifungal agents are available to cure diseases like pemphigus, athlete's foot, acne, psoriasis, hyperpigmentation, albinism, and skin cancer. Still, they fall short due to pitfalls in physiochemical properties. Conventional medications like lotion, creams, ointments, poultices, and gels are available for antifungal therapy but present many shortcomings. They are associated with drug retention and poor penetration problems, resulting in drug resistance, hypersensitivity, and diminished efficacy. On the contrary, nanoformulations have gained tremendous potential in overcoming the drawbacks of conventional delivery. Furthermore, the potential breakthroughs of nanoformulations are site-specific targeting. It has improved bioavailability, patient-tailored approach, reduced drug retention and hypersensitivity, and improved skin penetration. Nowadays, nanoformulations are gaining popularity for antifungal therapy against superficial skin infections. Nanoformulations-based liposomes, niosomes, nanosponges, solid lipid nanoparticles, and potential applications have been explored for antifungal therapy due to enhanced activity and reduced toxicity. Researchers are now more focused on developing patient-oriented target-based nano delivery to cover the lacunas of conventional treatment with higher immune stimulatory effects. Future direction involves the construction of novel nanotherapeutic devices, nanorobotics, and robust methods. In addition, for the preparations of nanoformulations for clinical studies, animal modeling solves the problems of antifungal therapy. This review describes insights into various superficial fungal skin infections and their potential applications, nanocarrier-based drug delivery, and mechanism of action. In addition, it focuses on regulatory considerations, pharmacokinetic and pharmacodynamic studies, clinical trials, patents, challenges, and future inputs for researchers to improve antifungal therapy.",
+        "plain_title": "Tiny-Particle Technology Could Improve Antifungal Cream Delivery",
+        "plain_summary": "Conventional antifungal creams for conditions like athlete's foot can have trouble penetrating the skin deeply enough, so researchers are developing nano-sized drug formulations that may deliver medication more effectively and reduce drug resistance.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          13
+        ]
+      },
+      {
+        "pmid": "10439936",
+        "doi": "10.2165/00003495-199958010-00018",
+        "title": "Terbinafine. An update of its use in superficial mycoses.",
+        "authors": [
+          "McClellan K J",
+          "Wiseman L R",
+          "Markham A"
+        ],
+        "journal": "Drugs",
+        "year": 1999,
+        "abstract": "UNLABELLED: Terbinafine is an allylamine antifungal agent which has fungicidal activity against a wide variety of dermatophytes, moulds and certain dimorphic fungi, and fungistatic activity against Candida albicans. Oral terbinafine 250 mg/day is effective in the treatment of superficial dermatophyte infections such as onychomycosis, tinea pedis and tinea corporis/cruris, generally achieving mycological cure in > 80% of patients. The drug is also effective in children with tinea capitis when administered orally in the dosage range 62.5 to 250 mg/day for 4 weeks. Comparative data indicate that oral terbinafine is more effective than continuous or intermittent intraconazole in dermatophyte onychomycosis, and is as effective as itraconazole 400 mg/day in tinea pedis. The drug has shown greater efficacy than griseofulvin in dermatophyte onychomycosis, tinea pedis and tinea corporis/cruris, and comparable efficacy in children with tinea capitis. Additionally, oral terbinafine is more effective than ketoconazole 200 mg/day in tinea corporis/cruris. Topical terbinafine 1% formulations are effective when applied once or twice daily for up to 2 weeks, achieving mycological cure in > 80% of patients with tinea pedis, tinea corporis/cruris, cutaneous candidiasis and pityriasis versicolor. Its formulations are at least as effective as miconazole 2% cream and naftifine 1% gel in tinea pedis, and more effective than clotrimazole 1% cream, bifonazole 1% cream and oxiconazole 1% lotion. Mycological cure rates achieved with terbinafine generally improve after treatment cessation, reflecting the drug's fungicidal mechanism of action and its residual effect in tissue. Terbinafine is well tolerated after oral or topical administration and has a relatively low potential for drug interactions. Pharmacoeconomic data support the use of terbinafine in dermatophyte infections of the skin or nails.\n\nCONCLUSIONS: Evidence suggests that oral terbinafine is the treatment of choice for dermatophyte onychomycosis, as it achieves high rates of mycological and clinical cure, is generally well tolerated and has a relatively low potential for drug interactions. It must also be considered a first-line treatment option, along with itraconazole, in cutaneous mycoses which warrant systemic treatment; topical terbinafine is a treatment of choice in less extensive mycoses. The use of terbinafine in non-dermatophyte or mixed infections has not been fully defined.",
+        "plain_title": "Terbinafine Effectively Treats Athlete's Foot and Other Fungal Infections",
+        "plain_summary": "The antifungal drug terbinafine, available as both a pill and a cream, successfully cleared fungal infections including athlete's foot in over 80% of patients in clinical studies.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          11,
+          7
+        ]
+      },
+      {
+        "pmid": "26559086",
+        "doi": "10.1586/14787210.2015.1116939",
+        "title": "Once-daily luliconazole cream 1% for the treatment of interdigital tinea pedis.",
+        "authors": [
+          "Gold Michael H",
+          "Olin Jason T"
+        ],
+        "journal": "Expert review of anti-infective therapy",
+        "year": 2015,
+        "abstract": "Luliconazole is an imidazole antifungal agent with a unique chemical structure. In this article, we summarize the in vitro data, animal studies and clinical trial data relating to the use of topical luliconazole cream 1% in the treatment of tinea pedis. Preclinical studies have demonstrated potent activity against dermatophytes. Luliconazole has strong fungicidal activity against Trichophyton spp., similar to that seen with terbinafine. Evidence from clinical trials in tinea pedis have shown once-daily application of luliconazole cream 1% for 14 days to be effective and well tolerated.",
+        "plain_title": "Luliconazole Cream Applied Daily Treats Athlete's Foot Between Toes",
+        "plain_summary": "Clinical trials showed that applying luliconazole 1% cream once daily for two weeks effectively treated athlete's foot between the toes, with strong fungus-killing ability and good tolerability.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          13,
+          6
+        ]
+      },
+      {
+        "pmid": "26848272",
+        "doi": "10.2147/IDR.S61998",
+        "title": "A critical appraisal of once-daily topical luliconazole for the treatment of superficial fungal infections.",
+        "authors": [
+          "Gupta Aditya K",
+          "Daigle Deanne"
+        ],
+        "journal": "Infection and drug resistance",
+        "year": 2016,
+        "abstract": "Luliconazole is a novel imidazole derivative, which has demonstrated in vitro efficacy against dermatophytes and Candida. The results from Phase III trials show that luliconazole 1% cream applied once daily for 2 weeks successfully resolved the clinical signs and symptoms as well as eradicated the pathologic fungi, which cause tinea pedis. A 1-week treatment with luliconazole 1% cream also produced favorable clinical and mycological results in clinical trials for tinea corporis and tinea cruris. Across trials, adverse events consisted mainly of localized reactions following application. The development of a new antifungal agent is timely due to mounting resistance among existing treatments. Because luliconazole requires a short duration of treatment, it may assist in reducing disease recurrence as a result of patient nonadherence.",
+        "plain_title": "Daily Luliconazole Cream Clears Athlete's Foot in Two Weeks",
+        "plain_summary": "In large clinical trials, applying luliconazole 1% cream once a day for two weeks successfully resolved the signs, symptoms, and underlying fungal infection of athlete's foot, with side effects limited mainly to mild skin irritation at the application site.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          14,
+          17
+        ]
+      },
+      {
+        "pmid": "43069670",
+        "doi": "10.1111/myc.70223",
+        "title": "Efficacy and Safety of Neticonazole Hydrochloride 1% Cream in the Treatment of Tinea Pedis: A Multicentre, Randomized, Double-Blind, Active-Controlled, Non-Inferiority Trial.",
+        "authors": [
+          "Fu Meihua",
+          "Wang Aiping",
+          "Li Shenqiu",
+          "Qian Qihong",
+          "Ji Bihua",
+          "Yang Lijia",
+          "Guo Qing",
+          "Lai Wei",
+          "Lu Yan",
+          "Liu Weida"
+        ],
+        "journal": "Mycoses",
+        "year": 2026,
+        "abstract": "BACKGROUND: Neticonazole is a broad-spectrum, long-acting imidazole antifungal with limited clinical data in Chinese populations. This study evaluated its efficacy and safety in treating Chinese patients with tinea pedis.\n\nMETHODS: This multicentre, randomized, double-blind, active-controlled, non-inferiority trial enrolled clinically and mycologically confirmed tinea pedis patients. Participants were randomly assigned to receive 1% neticonazole or 1% bifonazole cream once daily for 4 weeks. The primary endpoint was clinical efficacy at the end of treatment (non-inferiority margin: 10%), defined as the proportion of patients achieving either cure (100% reduction in total symptom score [TSS]) or marked response (≥ 60% reduction in TSS).\n\nRESULTS: Among 422 patients (neticonazole group, n = 211; bifonazole group, n = 211), the clinical response rate at week 4 was 80.09% (95% confidence interval [CI] 74.71-85.48) in the neticonazole group and 72.04% (95% CI 65.98-78.09) in the bifonazole group (difference 8.05%, 95% CI -0.06-16.16), thereby establishing non-inferiority. Two weeks post-treatment, the fungal clearance rate was significantly higher in the neticonazole group than in the bifonazole group (84.29% vs. 70.98%; p = 0.0018). MIC50 and MIC90 values at baseline were lower for neticonazole (0.030 μg/mL and 0.060 μg/mL) than for bifonazole (0.060 μg/mL and 0.125 μg/mL), suggesting stronger antifungal activity. Treatment-related adverse events were reported in 8.53% and 9.00% of patients in the neticonazole and bifonazole groups, respectively; the most common events were local application site reactions.\n\nCONCLUSION: Neticonazole cream demonstrated non-inferior clinical efficacy and superior post-treatment fungal clearance compared with bifonazole, with a favourable safety profile in Chinese patients with tinea pedis.",
+        "plain_title": "New Antifungal Cream Matches Existing One for Athlete's Foot",
+        "plain_summary": "A large clinical trial in Chinese patients found that neticonazole 1% cream applied once daily for four weeks treated athlete's foot as effectively as an already-approved antifungal cream (bifonazole), with a similar safety profile.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for antifungal creams used to treat athlete's foot",
+            "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Equivalence Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          18
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can fungal creams treat athlete's foot?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 25403034\n**Title:** Diagnosis and management of tinea infections.\n**Authors:** Ely John W, Rosenfeld Sandra, Seabury Stone Mary\n**Journal:** American family physician (2014)\n**Abstract:**\nTinea infections are caused by dermatophytes and are classified by the involved site. The most common infections in prepubertal children are tinea corporis and tinea capitis, whereas adolescents and adults are more likely to develop tinea cruris, tinea pedis, and tinea unguium (onychomycosis). The clinical diagnosis can be unreliable because tinea infections have many mimics, which can manifest identical lesions. For example, tinea corporis can be confused with eczema, tinea capitis can be confused with alopecia areata, and onychomycosis can be confused with dystrophic toenails from repeated low-level trauma. Physicians should confirm suspected onychomycosis and tinea capitis with a potassium hydroxide preparation or culture. Tinea corporis, tinea cruris, and tinea pedis generally respond to inexpensive topical agents such as terbinafine cream or butenafine cream, but oral antifungal agents may be indicated for extensive disease, failed topical treatment, immunocompromised patients, or severe moccasin-type tinea pedis. Oral terbinafine is first-line therapy for tinea capitis and onychomycosis because of its tolerability, high cure rate, and low cost. However, kerion should be treated with griseofulvin unless Trichophyton has been documented as the pathogen. Failure to treat kerion promptly can lead to scarring and permanent hair loss.\n\n---\n\n### PMID: 21696646\n**Title:** Athlete's foot.\n**Authors:** Crawford Fay\n**Journal:** BMJ clinical evidence (2009)\n**Abstract:**\nINTRODUCTION: Around 15% to 25% of people are likely to have athlete's foot at any one time. The infection can spread to other parts of the body and to other people.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of topical treatments for athlete's foot? We searched: Medline, Embase, The Cochrane Library, and other important databases up to July 2008 (Clinical Evidence reviews are updated periodically; please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 14 systematic reviews, RCTs, or observational studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: improved foot hygiene, including socks and hosiery; topical allylamines (naftifine and terbinafine); topical azoles (bifonazole, clotrimazole, econazole nitrate, miconazole nitrate, sulconazole nitrate, and tioconazole); and topical ciclopirox olamine.\n\n---\n\n### PMID: 18834482\n**Title:** Are placebo-controlled trials of creams for athlete's foot still justified?\n**Authors:** Crawford F, Harris R, Williams H C\n**Journal:** The British journal of dermatology (2008)\n**Abstract:**\nBACKGROUND: Placebo-controlled trials are useful in identifying effective treatments where none has existed, but their continued use once efficacy is established arguably contravenes ethical standards for medical research.\n\nOBJECTIVES: To consider whether sufficient evidence exists to recommend the abandonment of vehicle-controlled studies in trials of topical treatments for athlete's foot.\n\nMETHODS: We searched nine electronic databases and bibliographies of review articles as part of an ongoing Cochrane systematic review from 1966 to 2007. Randomized controlled trials (RCTs) using a vehicle control design involving participants with a mycological diagnosis of a dermatophyte infection of the skin of the foot were included.\n\nRESULTS: Allylamines, azoles, ciclopiroxolamine, tolnaftate, butenafine and undecanoates were all more effective than vehicle controls. Evidence of the superiority of azole creams over vehicle controls was fairly consistent from 1975 onwards. Data from patients treated with allylamines have shown their superior effects relative to vehicle controls since 1991 for even short-term outcomes.\n\nCONCLUSIONS: The superiority of allylamines and azoles over vehicle in vehicle-controlled trials has been well established, and data demonstrating this fact have been available since the completion of early RCTs. These preparations are effective and safe, and investigators of RCTs evaluating topical treatments for athlete's foot need to choose potential comparators as control interventions in the light of this knowledge and to consider the ethics of withholding effective treatment from patients who seek treatment for this common foot infection.\n\n---\n\n### PMID: 39394930\n**Title:** Efinaconazole 10% solution: a comprehensive review of its use in the treatment of onychomycosis.\n**Authors:** Gupta Aditya K, Mann Avantika, Polla Ravi Shruthi, Wang Tong, Cooper Elizabeth A\n**Journal:** Expert opinion on pharmacotherapy (2024)\n**Abstract:**\nINTRODUCTION: Onychomycosis is an infection of the nail bed and the nail plate. While oral antifungals are first-line for moderate-to-severe onychomycosis, topical efinaconazole 10% solution (JUBLIA®; Clenafin®) is effective and safe for mild-to-moderate severity onychomycosis. It is FDA-approved for patients aged 6 years and above.\n\nAREAS COVERED: This literature review includes pharmacokinetics, microbiology, efficacy, safety, and post-marketing surveillance. It demonstrates consistent safety and efficacy across diverse patient demographics and comorbidities, including pediatric, diabetic and the elderly populations, without systemic side effects or drug interactions.\n\nEXPERT OPINION: Efinaconazole 10% solution is an important addition to the armamentarium of therapies available to treat onychomycosis. Certain subgroups respond particularly well: females versus males, children versus adults, early onset onychomycosis (<1-year disease), those with mild onychomycosis (≤25% nail involvement), absence of tinea pedis, and thin nail plates at baseline (<1 mm thickness). Efinaconazole 10% solution is effective in diabetics and has demonstrated efficacy against dermatophytomas. Efinaconazole may be a consideration when terbinafine resistance is a concern, due to its different target of action.\n\n---\n\n### PMID: 26612371\n**Title:** Superficial Fungal Infections.\n**Authors:** Kaushik Neha, Pujalte George G A, Reese Stephanie T\n**Journal:** Primary care (2015)\n**Abstract:**\nSuperficial fungal infections grow in dark and moist areas and invade various parts of the body. These infections are easily treatable in immunocompetent individuals. In immunosuppressed individuals, the presentation can be quite severe, requiring use of more potent antifungal agents. The treatment for these conditions consists of topical antifungal agents, creams, and oral systemic medications. The use of prednisone can alter the appearance of superficial fungal infections, making them difficult to diagnose. It is important for primary care providers to become adept at understanding the epidemiology, transmission, clinical presentation, diagnosis techniques, and treatment options available.\n\n---\n\n### PMID: 11893219\n**Title:** Six novel antimycotics.\n**Authors:** Rubin Adam I, Bagheri Bita, Scher Richard K\n**Journal:** American journal of clinical dermatology (2002)\n**Abstract:**\nWe have reviewed six new antimycotic agents which have potential applications for human cutaneous and mucosal diseases. Information on these six drugs was obtained via an English language search of PubMed through the US National Library of Medicine. The antimycotic agents reviewed include rilopirox, lanoconazole, NND-502, butenafine, eberconazole and voriconazole. Rilopirox is a synthetic pyridone derivative, related to ciclopirox, with a fungicidal action. Rilopirox is a hydrophobic, topical agent with potential application in mucosal candida infections, tinea versicolor and seborrheic dermatitis. Lanoconazole, an imidazole, is a topical agent with potential application in tinea infections and cutaneous candidiasis. The drug has been available for clinical use in Japan since 1994 and once-daily application to affected areas is recommended. In addition to its antifungal effect, animal data suggest that application of lanoconazole 0.5 or 1% cream is associated with accelerated wound healing. NND-502, a stereoselective analog of lanoconazole, is a topical agent with potential application in tinea pedis infection. NND-502 appears to be more effective in inhibiting ergosterol biosynthesis than lanoconazole or bifonazole and clinical trials comparing these agents are awaited. Butenafine is the first member of a new class of antifungals, the benzylamine derivatives, and has been approved for topical use in Japan (since 1992) and the US. Butenafine has a potent fungicidal action and the drug has been shown to be effective in multiple clinical trials in patients with tinea pedis, tinea corporis and tinea cruris. Butenafine has also been reported to exert an anti-inflammatory action after topical application and this may offer potential benefit over other topical antifungal agents. Eberconazole, an imidazole derivative, is a topical antifungal agent that has been shown to be effective in clinical trials in patients with tinea infections. Preliminary data indicate that the eberconazole is effective against some triazole-resistant yeasts such as Candida krusei and Candida glabrata. Voriconazole is an azole antifungal derivative of fluconazole. The drug is available in both oral and parenteral formulations. Oral voriconazole 200mg twice daily has been effective in treating oropharyngeal candidiasis and apergillosis in immunocompromised patients. After 12 weeks' treatment, a similar dosage of the drug elicited a positive response in 69% of nonimmunocompromised patients with invasive aspergillosis.\n\n---\n\n### PMID: 25285056\n**Title:** Luliconazole for the treatment of fungal infections: an evidence-based review.\n**Authors:** Khanna Deepshikha, Bharti Subhash\n**Journal:** Core evidence (2014)\n**Abstract:**\nLuliconazole is an imidazole antifungal agent with a unique structure, as the imidazole moiety is incorporated into the ketene dithioacetate structure. Luliconazole is the R-enantiomer, and has more potent antifungal activity than lanoconazole, which is a racemic mixture. In this review, we summarize the in vitro data, animal studies, and clinical trial data relating to the use of topical luliconazole. Preclinical studies have demonstrated excellent activity against dermatophytes. Further, in vitro/in vivo studies have also shown favorable activity against Candida albicans, Malassezia spp., and Aspergillus fumigatus. Luliconazole, although belonging to the azole group, has strong fungicidal activity against Trichophyton spp., similar to that of terbinafine. The strong clinical antifungal activity of luliconazole is possibly attributable to a combination of strong in vitro antifungal activity and favorable pharmacokinetic properties in the skin. Clinical trials have demonstrated its superiority over placebo in dermatophytosis, and its antifungal activity to be at par or even better than that of terbinafine. Application of luliconazole 1% cream once daily is effective even in short-term use (one week for tinea corporis/cruris and 2 weeks for tinea pedis). A Phase I/IIa study has shown excellent local tolerability and a lack of systemic side effects with use of topical luliconazole solution for onychomycosis. Further studies to evaluate its efficacy in onychomycosis are underway. Luliconazole 1% cream was approved in Japan in 2005 for the treatment of tinea infections. It has recently been approved by US Food and Drug Administration for the treatment of interdigital tinea pedis, tinea cruris, and tinea corporis. Topical luliconazole has a favorable safety profile, with only mild application site reactions reported occasionally.\n\n---\n\n### PMID: 37859317\n**Title:** Nanoformulations Insights: A Novel Paradigm for Antifungal Therapies and Future Perspectives.\n**Authors:** Ahuja Ashima, Bajpai Meenakshi\n**Journal:** Current drug delivery (2024)\n**Abstract:**\nCurrently, fungal infections are becoming more prevalent worldwide. Subsequently, many antifungal agents are available to cure diseases like pemphigus, athlete's foot, acne, psoriasis, hyperpigmentation, albinism, and skin cancer. Still, they fall short due to pitfalls in physiochemical properties. Conventional medications like lotion, creams, ointments, poultices, and gels are available for antifungal therapy but present many shortcomings. They are associated with drug retention and poor penetration problems, resulting in drug resistance, hypersensitivity, and diminished efficacy. On the contrary, nanoformulations have gained tremendous potential in overcoming the drawbacks of conventional delivery. Furthermore, the potential breakthroughs of nanoformulations are site-specific targeting. It has improved bioavailability, patient-tailored approach, reduced drug retention and hypersensitivity, and improved skin penetration. Nowadays, nanoformulations are gaining popularity for antifungal therapy against superficial skin infections. Nanoformulations-based liposomes, niosomes, nanosponges, solid lipid nanoparticles, and potential applications have been explored for antifungal therapy due to enhanced activity and reduced toxicity. Researchers are now more focused on developing patient-oriented target-based nano delivery to cover the lacunas of conventional treatment with higher immune stimulatory effects. Future direction involves the construction of novel nanotherapeutic devices, nanorobotics, and robust methods. In addition, for the preparations of nanoformulations for clinical studies, animal modeling solves the problems of antifungal therapy. This review describes insights into various superficial fungal skin infections and their potential applications, nanocarrier-based drug delivery, and mechanism of action. In addition, it focuses on regulatory considerations, pharmacokinetic and pharmacodynamic studies, clinical trials, patents, challenges, and future inputs for researchers to improve antifungal therapy.\n\n---\n\n### PMID: 10439936\n**Title:** Terbinafine. An update of its use in superficial mycoses.\n**Authors:** McClellan K J, Wiseman L R, Markham A\n**Journal:** Drugs (1999)\n**Abstract:**\nUNLABELLED: Terbinafine is an allylamine antifungal agent which has fungicidal activity against a wide variety of dermatophytes, moulds and certain dimorphic fungi, and fungistatic activity against Candida albicans. Oral terbinafine 250 mg/day is effective in the treatment of superficial dermatophyte infections such as onychomycosis, tinea pedis and tinea corporis/cruris, generally achieving mycological cure in > 80% of patients. The drug is also effective in children with tinea capitis when administered orally in the dosage range 62.5 to 250 mg/day for 4 weeks. Comparative data indicate that oral terbinafine is more effective than continuous or intermittent intraconazole in dermatophyte onychomycosis, and is as effective as itraconazole 400 mg/day in tinea pedis. The drug has shown greater efficacy than griseofulvin in dermatophyte onychomycosis, tinea pedis and tinea corporis/cruris, and comparable efficacy in children with tinea capitis. Additionally, oral terbinafine is more effective than ketoconazole 200 mg/day in tinea corporis/cruris. Topical terbinafine 1% formulations are effective when applied once or twice daily for up to 2 weeks, achieving mycological cure in > 80% of patients with tinea pedis, tinea corporis/cruris, cutaneous candidiasis and pityriasis versicolor. Its formulations are at least as effective as miconazole 2% cream and naftifine 1% gel in tinea pedis, and more effective than clotrimazole 1% cream, bifonazole 1% cream and oxiconazole 1% lotion. Mycological cure rates achieved with terbinafine generally improve after treatment cessation, reflecting the drug's fungicidal mechanism of action and its residual effect in tissue. Terbinafine is well tolerated after oral or topical administration and has a relatively low potential for drug interactions. Pharmacoeconomic data support the use of terbinafine in dermatophyte infections of the skin or nails.\n\nCONCLUSIONS: Evidence suggests that oral terbinafine is the treatment of choice for dermatophyte onychomycosis, as it achieves high rates of mycological and clinical cure, is generally well tolerated and has a relatively low potential for drug interactions. It must also be considered a first-line treatment option, along with itraconazole, in cutaneous mycoses which warrant systemic treatment; topical terbinafine is a treatment of choice in less extensive mycoses. The use of terbinafine in non-dermatophyte or mixed infections has not been fully defined.\n\n---\n\n### PMID: 26559086\n**Title:** Once-daily luliconazole cream 1% for the treatment of interdigital tinea pedis.\n**Authors:** Gold Michael H, Olin Jason T\n**Journal:** Expert review of anti-infective therapy (2015)\n**Abstract:**\nLuliconazole is an imidazole antifungal agent with a unique chemical structure. In this article, we summarize the in vitro data, animal studies and clinical trial data relating to the use of topical luliconazole cream 1% in the treatment of tinea pedis. Preclinical studies have demonstrated potent activity against dermatophytes. Luliconazole has strong fungicidal activity against Trichophyton spp., similar to that seen with terbinafine. Evidence from clinical trials in tinea pedis have shown once-daily application of luliconazole cream 1% for 14 days to be effective and well tolerated.\n\n---\n\n### PMID: 26848272\n**Title:** A critical appraisal of once-daily topical luliconazole for the treatment of superficial fungal infections.\n**Authors:** Gupta Aditya K, Daigle Deanne\n**Journal:** Infection and drug resistance (2016)\n**Abstract:**\nLuliconazole is a novel imidazole derivative, which has demonstrated in vitro efficacy against dermatophytes and Candida. The results from Phase III trials show that luliconazole 1% cream applied once daily for 2 weeks successfully resolved the clinical signs and symptoms as well as eradicated the pathologic fungi, which cause tinea pedis. A 1-week treatment with luliconazole 1% cream also produced favorable clinical and mycological results in clinical trials for tinea corporis and tinea cruris. Across trials, adverse events consisted mainly of localized reactions following application. The development of a new antifungal agent is timely due to mounting resistance among existing treatments. Because luliconazole requires a short duration of treatment, it may assist in reducing disease recurrence as a result of patient nonadherence.\n\n---\n\n### PMID: 43069670\n**Title:** Efficacy and Safety of Neticonazole Hydrochloride 1% Cream in the Treatment of Tinea Pedis: A Multicentre, Randomized, Double-Blind, Active-Controlled, Non-Inferiority Trial.\n**Authors:** Fu Meihua, Wang Aiping, Li Shenqiu, Qian Qihong, Ji Bihua et al.\n**Journal:** Mycoses (2026)\n**Abstract:**\nBACKGROUND: Neticonazole is a broad-spectrum, long-acting imidazole antifungal with limited clinical data in Chinese populations. This study evaluated its efficacy and safety in treating Chinese patients with tinea pedis.\n\nMETHODS: This multicentre, randomized, double-blind, active-controlled, non-inferiority trial enrolled clinically and mycologically confirmed tinea pedis patients. Participants were randomly assigned to receive 1% neticonazole or 1% bifonazole cream once daily for 4 weeks. The primary endpoint was clinical efficacy at the end of treatment (non-inferiority margin: 10%), defined as the proportion of patients achieving either cure (100% reduction in total symptom score [TSS]) or marked response (≥ 60% reduction in TSS).\n\nRESULTS: Among 422 patients (neticonazole group, n = 211; bifonazole group, n = 211), the clinical response rate at week 4 was 80.09% (95% confidence interval [CI] 74.71-85.48) in the neticonazole group and 72.04% (95% CI 65.98-78.09) in the bifonazole group (difference 8.05%, 95% CI -0.06-16.16), thereby establishing non-inferiority. Two weeks post-treatment, the fungal clearance rate was significantly higher in the neticonazole group than in the bifonazole group (84.29% vs. 70.98%; p = 0.0018). MIC50 and MIC90 values at baseline were lower for neticonazole (0.030 μg/mL and 0.060 μg/mL) than for bifonazole (0.060 μg/mL and 0.125 μg/mL), suggesting stronger antifungal activity. Treatment-related adverse events were reported in 8.53% and 9.00% of patients in the neticonazole and bifonazole groups, respectively; the most common events were local application site reactions.\n\nCONCLUSION: Neticonazole cream demonstrated non-inferior clinical efficacy and superior post-treatment fungal clearance compared with bifonazole, with a favourable safety profile in Chinese patients with tinea pedis.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can fungal creams treat athlete's foot?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 25403034\n**Title:** Diagnosis and management of tinea infections.\n**Authors:** Ely John W, Rosenfeld Sandra, Seabury Stone Mary\n**Journal:** American family physician (2014)\n**Abstract:**\nTinea infections are caused by dermatophytes and are classified by the involved site. The most common infections in prepubertal children are tinea corporis and tinea capitis, whereas adolescents and adults are more likely to develop tinea cruris, tinea pedis, and tinea unguium (onychomycosis). The clinical diagnosis can be unreliable because tinea infections have many mimics, which can manifest identical lesions. For example, tinea corporis can be confused with eczema, tinea capitis can be confused with alopecia areata, and onychomycosis can be confused with dystrophic toenails from repeated low-level trauma. Physicians should confirm suspected onychomycosis and tinea capitis with a potassium hydroxide preparation or culture. Tinea corporis, tinea cruris, and tinea pedis generally respond to inexpensive topical agents such as terbinafine cream or butenafine cream, but oral antifungal agents may be indicated for extensive disease, failed topical treatment, immunocompromised patients, or severe moccasin-type tinea pedis. Oral terbinafine is first-line therapy for tinea capitis and onychomycosis because of its tolerability, high cure rate, and low cost. However, kerion should be treated with griseofulvin unless Trichophyton has been documented as the pathogen. Failure to treat kerion promptly can lead to scarring and permanent hair loss.\n\n---\n\n### PMID: 21696646\n**Title:** Athlete's foot.\n**Authors:** Crawford Fay\n**Journal:** BMJ clinical evidence (2009)\n**Abstract:**\nINTRODUCTION: Around 15% to 25% of people are likely to have athlete's foot at any one time. The infection can spread to other parts of the body and to other people.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of topical treatments for athlete's foot? We searched: Medline, Embase, The Cochrane Library, and other important databases up to July 2008 (Clinical Evidence reviews are updated periodically; please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 14 systematic reviews, RCTs, or observational studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: improved foot hygiene, including socks and hosiery; topical allylamines (naftifine and terbinafine); topical azoles (bifonazole, clotrimazole, econazole nitrate, miconazole nitrate, sulconazole nitrate, and tioconazole); and topical ciclopirox olamine.\n\n---\n\n### PMID: 18834482\n**Title:** Are placebo-controlled trials of creams for athlete's foot still justified?\n**Authors:** Crawford F, Harris R, Williams H C\n**Journal:** The British journal of dermatology (2008)\n**Abstract:**\nBACKGROUND: Placebo-controlled trials are useful in identifying effective treatments where none has existed, but their continued use once efficacy is established arguably contravenes ethical standards for medical research.\n\nOBJECTIVES: To consider whether sufficient evidence exists to recommend the abandonment of vehicle-controlled studies in trials of topical treatments for athlete's foot.\n\nMETHODS: We searched nine electronic databases and bibliographies of review articles as part of an ongoing Cochrane systematic review from 1966 to 2007. Randomized controlled trials (RCTs) using a vehicle control design involving participants with a mycological diagnosis of a dermatophyte infection of the skin of the foot were included.\n\nRESULTS: Allylamines, azoles, ciclopiroxolamine, tolnaftate, butenafine and undecanoates were all more effective than vehicle controls. Evidence of the superiority of azole creams over vehicle controls was fairly consistent from 1975 onwards. Data from patients treated with allylamines have shown their superior effects relative to vehicle controls since 1991 for even short-term outcomes.\n\nCONCLUSIONS: The superiority of allylamines and azoles over vehicle in vehicle-controlled trials has been well established, and data demonstrating this fact have been available since the completion of early RCTs. These preparations are effective and safe, and investigators of RCTs evaluating topical treatments for athlete's foot need to choose potential comparators as control interventions in the light of this knowledge and to consider the ethics of withholding effective treatment from patients who seek treatment for this common foot infection.\n\n---\n\n### PMID: 39394930\n**Title:** Efinaconazole 10% solution: a comprehensive review of its use in the treatment of onychomycosis.\n**Authors:** Gupta Aditya K, Mann Avantika, Polla Ravi Shruthi, Wang Tong, Cooper Elizabeth A\n**Journal:** Expert opinion on pharmacotherapy (2024)\n**Abstract:**\nINTRODUCTION: Onychomycosis is an infection of the nail bed and the nail plate. While oral antifungals are first-line for moderate-to-severe onychomycosis, topical efinaconazole 10% solution (JUBLIA®; Clenafin®) is effective and safe for mild-to-moderate severity onychomycosis. It is FDA-approved for patients aged 6 years and above.\n\nAREAS COVERED: This literature review includes pharmacokinetics, microbiology, efficacy, safety, and post-marketing surveillance. It demonstrates consistent safety and efficacy across diverse patient demographics and comorbidities, including pediatric, diabetic and the elderly populations, without systemic side effects or drug interactions.\n\nEXPERT OPINION: Efinaconazole 10% solution is an important addition to the armamentarium of therapies available to treat onychomycosis. Certain subgroups respond particularly well: females versus males, children versus adults, early onset onychomycosis (<1-year disease), those with mild onychomycosis (≤25% nail involvement), absence of tinea pedis, and thin nail plates at baseline (<1 mm thickness). Efinaconazole 10% solution is effective in diabetics and has demonstrated efficacy against dermatophytomas. Efinaconazole may be a consideration when terbinafine resistance is a concern, due to its different target of action.\n\n---\n\n### PMID: 26612371\n**Title:** Superficial Fungal Infections.\n**Authors:** Kaushik Neha, Pujalte George G A, Reese Stephanie T\n**Journal:** Primary care (2015)\n**Abstract:**\nSuperficial fungal infections grow in dark and moist areas and invade various parts of the body. These infections are easily treatable in immunocompetent individuals. In immunosuppressed individuals, the presentation can be quite severe, requiring use of more potent antifungal agents. The treatment for these conditions consists of topical antifungal agents, creams, and oral systemic medications. The use of prednisone can alter the appearance of superficial fungal infections, making them difficult to diagnose. It is important for primary care providers to become adept at understanding the epidemiology, transmission, clinical presentation, diagnosis techniques, and treatment options available.\n\n---\n\n### PMID: 11893219\n**Title:** Six novel antimycotics.\n**Authors:** Rubin Adam I, Bagheri Bita, Scher Richard K\n**Journal:** American journal of clinical dermatology (2002)\n**Abstract:**\nWe have reviewed six new antimycotic agents which have potential applications for human cutaneous and mucosal diseases. Information on these six drugs was obtained via an English language search of PubMed through the US National Library of Medicine. The antimycotic agents reviewed include rilopirox, lanoconazole, NND-502, butenafine, eberconazole and voriconazole. Rilopirox is a synthetic pyridone derivative, related to ciclopirox, with a fungicidal action. Rilopirox is a hydrophobic, topical agent with potential application in mucosal candida infections, tinea versicolor and seborrheic dermatitis. Lanoconazole, an imidazole, is a topical agent with potential application in tinea infections and cutaneous candidiasis. The drug has been available for clinical use in Japan since 1994 and once-daily application to affected areas is recommended. In addition to its antifungal effect, animal data suggest that application of lanoconazole 0.5 or 1% cream is associated with accelerated wound healing. NND-502, a stereoselective analog of lanoconazole, is a topical agent with potential application in tinea pedis infection. NND-502 appears to be more effective in inhibiting ergosterol biosynthesis than lanoconazole or bifonazole and clinical trials comparing these agents are awaited. Butenafine is the first member of a new class of antifungals, the benzylamine derivatives, and has been approved for topical use in Japan (since 1992) and the US. Butenafine has a potent fungicidal action and the drug has been shown to be effective in multiple clinical trials in patients with tinea pedis, tinea corporis and tinea cruris. Butenafine has also been reported to exert an anti-inflammatory action after topical application and this may offer potential benefit over other topical antifungal agents. Eberconazole, an imidazole derivative, is a topical antifungal agent that has been shown to be effective in clinical trials in patients with tinea infections. Preliminary data indicate that the eberconazole is effective against some triazole-resistant yeasts such as Candida krusei and Candida glabrata. Voriconazole is an azole antifungal derivative of fluconazole. The drug is available in both oral and parenteral formulations. Oral voriconazole 200mg twice daily has been effective in treating oropharyngeal candidiasis and apergillosis in immunocompromised patients. After 12 weeks' treatment, a similar dosage of the drug elicited a positive response in 69% of nonimmunocompromised patients with invasive aspergillosis.\n\n---\n\n### PMID: 25285056\n**Title:** Luliconazole for the treatment of fungal infections: an evidence-based review.\n**Authors:** Khanna Deepshikha, Bharti Subhash\n**Journal:** Core evidence (2014)\n**Abstract:**\nLuliconazole is an imidazole antifungal agent with a unique structure, as the imidazole moiety is incorporated into the ketene dithioacetate structure. Luliconazole is the R-enantiomer, and has more potent antifungal activity than lanoconazole, which is a racemic mixture. In this review, we summarize the in vitro data, animal studies, and clinical trial data relating to the use of topical luliconazole. Preclinical studies have demonstrated excellent activity against dermatophytes. Further, in vitro/in vivo studies have also shown favorable activity against Candida albicans, Malassezia spp., and Aspergillus fumigatus. Luliconazole, although belonging to the azole group, has strong fungicidal activity against Trichophyton spp., similar to that of terbinafine. The strong clinical antifungal activity of luliconazole is possibly attributable to a combination of strong in vitro antifungal activity and favorable pharmacokinetic properties in the skin. Clinical trials have demonstrated its superiority over placebo in dermatophytosis, and its antifungal activity to be at par or even better than that of terbinafine. Application of luliconazole 1% cream once daily is effective even in short-term use (one week for tinea corporis/cruris and 2 weeks for tinea pedis). A Phase I/IIa study has shown excellent local tolerability and a lack of systemic side effects with use of topical luliconazole solution for onychomycosis. Further studies to evaluate its efficacy in onychomycosis are underway. Luliconazole 1% cream was approved in Japan in 2005 for the treatment of tinea infections. It has recently been approved by US Food and Drug Administration for the treatment of interdigital tinea pedis, tinea cruris, and tinea corporis. Topical luliconazole has a favorable safety profile, with only mild application site reactions reported occasionally.\n\n---\n\n### PMID: 37859317\n**Title:** Nanoformulations Insights: A Novel Paradigm for Antifungal Therapies and Future Perspectives.\n**Authors:** Ahuja Ashima, Bajpai Meenakshi\n**Journal:** Current drug delivery (2024)\n**Abstract:**\nCurrently, fungal infections are becoming more prevalent worldwide. Subsequently, many antifungal agents are available to cure diseases like pemphigus, athlete's foot, acne, psoriasis, hyperpigmentation, albinism, and skin cancer. Still, they fall short due to pitfalls in physiochemical properties. Conventional medications like lotion, creams, ointments, poultices, and gels are available for antifungal therapy but present many shortcomings. They are associated with drug retention and poor penetration problems, resulting in drug resistance, hypersensitivity, and diminished efficacy. On the contrary, nanoformulations have gained tremendous potential in overcoming the drawbacks of conventional delivery. Furthermore, the potential breakthroughs of nanoformulations are site-specific targeting. It has improved bioavailability, patient-tailored approach, reduced drug retention and hypersensitivity, and improved skin penetration. Nowadays, nanoformulations are gaining popularity for antifungal therapy against superficial skin infections. Nanoformulations-based liposomes, niosomes, nanosponges, solid lipid nanoparticles, and potential applications have been explored for antifungal therapy due to enhanced activity and reduced toxicity. Researchers are now more focused on developing patient-oriented target-based nano delivery to cover the lacunas of conventional treatment with higher immune stimulatory effects. Future direction involves the construction of novel nanotherapeutic devices, nanorobotics, and robust methods. In addition, for the preparations of nanoformulations for clinical studies, animal modeling solves the problems of antifungal therapy. This review describes insights into various superficial fungal skin infections and their potential applications, nanocarrier-based drug delivery, and mechanism of action. In addition, it focuses on regulatory considerations, pharmacokinetic and pharmacodynamic studies, clinical trials, patents, challenges, and future inputs for researchers to improve antifungal therapy.\n\n---\n\n### PMID: 10439936\n**Title:** Terbinafine. An update of its use in superficial mycoses.\n**Authors:** McClellan K J, Wiseman L R, Markham A\n**Journal:** Drugs (1999)\n**Abstract:**\nUNLABELLED: Terbinafine is an allylamine antifungal agent which has fungicidal activity against a wide variety of dermatophytes, moulds and certain dimorphic fungi, and fungistatic activity against Candida albicans. Oral terbinafine 250 mg/day is effective in the treatment of superficial dermatophyte infections such as onychomycosis, tinea pedis and tinea corporis/cruris, generally achieving mycological cure in > 80% of patients. The drug is also effective in children with tinea capitis when administered orally in the dosage range 62.5 to 250 mg/day for 4 weeks. Comparative data indicate that oral terbinafine is more effective than continuous or intermittent intraconazole in dermatophyte onychomycosis, and is as effective as itraconazole 400 mg/day in tinea pedis. The drug has shown greater efficacy than griseofulvin in dermatophyte onychomycosis, tinea pedis and tinea corporis/cruris, and comparable efficacy in children with tinea capitis. Additionally, oral terbinafine is more effective than ketoconazole 200 mg/day in tinea corporis/cruris. Topical terbinafine 1% formulations are effective when applied once or twice daily for up to 2 weeks, achieving mycological cure in > 80% of patients with tinea pedis, tinea corporis/cruris, cutaneous candidiasis and pityriasis versicolor. Its formulations are at least as effective as miconazole 2% cream and naftifine 1% gel in tinea pedis, and more effective than clotrimazole 1% cream, bifonazole 1% cream and oxiconazole 1% lotion. Mycological cure rates achieved with terbinafine generally improve after treatment cessation, reflecting the drug's fungicidal mechanism of action and its residual effect in tissue. Terbinafine is well tolerated after oral or topical administration and has a relatively low potential for drug interactions. Pharmacoeconomic data support the use of terbinafine in dermatophyte infections of the skin or nails.\n\nCONCLUSIONS: Evidence suggests that oral terbinafine is the treatment of choice for dermatophyte onychomycosis, as it achieves high rates of mycological and clinical cure, is generally well tolerated and has a relatively low potential for drug interactions. It must also be considered a first-line treatment option, along with itraconazole, in cutaneous mycoses which warrant systemic treatment; topical terbinafine is a treatment of choice in less extensive mycoses. The use of terbinafine in non-dermatophyte or mixed infections has not been fully defined.\n\n---\n\n### PMID: 26559086\n**Title:** Once-daily luliconazole cream 1% for the treatment of interdigital tinea pedis.\n**Authors:** Gold Michael H, Olin Jason T\n**Journal:** Expert review of anti-infective therapy (2015)\n**Abstract:**\nLuliconazole is an imidazole antifungal agent with a unique chemical structure. In this article, we summarize the in vitro data, animal studies and clinical trial data relating to the use of topical luliconazole cream 1% in the treatment of tinea pedis. Preclinical studies have demonstrated potent activity against dermatophytes. Luliconazole has strong fungicidal activity against Trichophyton spp., similar to that seen with terbinafine. Evidence from clinical trials in tinea pedis have shown once-daily application of luliconazole cream 1% for 14 days to be effective and well tolerated.\n\n---\n\n### PMID: 26848272\n**Title:** A critical appraisal of once-daily topical luliconazole for the treatment of superficial fungal infections.\n**Authors:** Gupta Aditya K, Daigle Deanne\n**Journal:** Infection and drug resistance (2016)\n**Abstract:**\nLuliconazole is a novel imidazole derivative, which has demonstrated in vitro efficacy against dermatophytes and Candida. The results from Phase III trials show that luliconazole 1% cream applied once daily for 2 weeks successfully resolved the clinical signs and symptoms as well as eradicated the pathologic fungi, which cause tinea pedis. A 1-week treatment with luliconazole 1% cream also produced favorable clinical and mycological results in clinical trials for tinea corporis and tinea cruris. Across trials, adverse events consisted mainly of localized reactions following application. The development of a new antifungal agent is timely due to mounting resistance among existing treatments. Because luliconazole requires a short duration of treatment, it may assist in reducing disease recurrence as a result of patient nonadherence.\n\n---\n\n### PMID: 43069670\n**Title:** Efficacy and Safety of Neticonazole Hydrochloride 1% Cream in the Treatment of Tinea Pedis: A Multicentre, Randomized, Double-Blind, Active-Controlled, Non-Inferiority Trial.\n**Authors:** Fu Meihua, Wang Aiping, Li Shenqiu, Qian Qihong, Ji Bihua et al.\n**Journal:** Mycoses (2026)\n**Abstract:**\nBACKGROUND: Neticonazole is a broad-spectrum, long-acting imidazole antifungal with limited clinical data in Chinese populations. This study evaluated its efficacy and safety in treating Chinese patients with tinea pedis.\n\nMETHODS: This multicentre, randomized, double-blind, active-controlled, non-inferiority trial enrolled clinically and mycologically confirmed tinea pedis patients. Participants were randomly assigned to receive 1% neticonazole or 1% bifonazole cream once daily for 4 weeks. The primary endpoint was clinical efficacy at the end of treatment (non-inferiority margin: 10%), defined as the proportion of patients achieving either cure (100% reduction in total symptom score [TSS]) or marked response (≥ 60% reduction in TSS).\n\nRESULTS: Among 422 patients (neticonazole group, n = 211; bifonazole group, n = 211), the clinical response rate at week 4 was 80.09% (95% confidence interval [CI] 74.71-85.48) in the neticonazole group and 72.04% (95% CI 65.98-78.09) in the bifonazole group (difference 8.05%, 95% CI -0.06-16.16), thereby establishing non-inferiority. Two weeks post-treatment, the fungal clearance rate was significantly higher in the neticonazole group than in the bifonazole group (84.29% vs. 70.98%; p = 0.0018). MIC50 and MIC90 values at baseline were lower for neticonazole (0.030 μg/mL and 0.060 μg/mL) than for bifonazole (0.060 μg/mL and 0.125 μg/mL), suggesting stronger antifungal activity. Treatment-related adverse events were reported in 8.53% and 9.00% of patients in the neticonazole and bifonazole groups, respectively; the most common events were local application site reactions.\n\nCONCLUSION: Neticonazole cream demonstrated non-inferior clinical efficacy and superior post-treatment fungal clearance compared with bifonazole, with a favourable safety profile in Chinese patients with tinea pedis.\n\n---\n\n## Draft brief\n\n# Fungal Creams for Athlete's Foot\n\n**Question:** Can fungal creams treat athlete's foot?\n\n---\n\n## The short answer\n\nYes. Antifungal creams are effective, well-proven treatments for athlete's foot. Multiple drug classes — allylamines (like terbinafine) and azoles (like clotrimazole, luliconazole, bifonazole) — consistently outperform placebo, clearing the fungus in over 80% of cases when used as directed [PMID: 18834482, PMID: 10439936]. For most people, a topical cream applied once or twice daily for 2–4 weeks is all that's needed [PMID: 25403034].\n\n## Key findings\n\n- **Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopirox, tolnaftate, butenafine, and undecanoates all beat inactive vehicle (placebo cream). This has been established since the mid-1970s for azoles and early 1990s for allylamines [PMID: 18834482].\n- **Terbinafine 1% cream is a top performer.** It achieves mycological (fungus-killing) cure in over 80% of patients with tinea pedis, and outperforms several azole creams including clotrimazole and bifonazole [PMID: 10439936].\n- **Newer azoles also work well.** Luliconazole 1% cream applied once daily for 2 weeks effectively clears athlete's foot and is well tolerated, with side effects limited mostly to mild skin reactions at the application site [PMID: 25285056, PMID: 26559086, PMID: 26848272].\n- **Neticonazole 1% cream** was non-inferior to bifonazole in a 422-patient trial and showed superior fungal clearance two weeks after stopping treatment [PMID: 43069670].\n- **Oral medication is sometimes needed.** Extensive disease, failed topical treatment, immunocompromised patients, or the thick \"moccasin-type\" form of athlete's foot may require oral antifungals rather than creams alone [PMID: 25403034, PMID: 26612371].\n\n## What is unknown\n\n- **Which cream is definitively \"best\"?** Head-to-head comparisons between all available options are incomplete; most trials compare a single cream to placebo or one competitor [PMID: 21696646].\n- **Long-term recurrence rates** are not well characterized — athlete's foot commonly comes back, and the papers don't fully address how to prevent that.\n- **Over-the-counter vs. prescription formulations:** the studies don't clearly guide when a consumer should self-treat versus see a doctor.\n\n## Confidence: **High**\n\nMultiple systematic reviews, large randomized controlled trials, and decades of consistent evidence all point in the same direction: topical antifungal creams work for athlete's foot.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"For most people, a topical cream applied once or twice daily for 2–4 weeks is all that's needed [PMID: 25403034].\"\n  Numbers not found in the cited abstract(s): 2, 4\n- \"**Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopirox, tolnaftate, butenafine, and undecanoates all beat inactive vehicle (placebo cream). This has been established since the mid-1970s for azoles and early 1990s for allylamines [PMID: 18834482].\"\n  Numbers not found in the cited abstract(s): 1970, 1990\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Fungal Creams for Athlete's Foot\n\n**Question:** Can fungal creams treat athlete's foot?\n\n---\n\n## The short answer\n\nYes. Antifungal creams are effective, well-proven treatments for athlete's foot. Multiple drug classes — allylamines (like terbinafine) and azoles (like clotrimazole, luliconazole, bifonazole) — consistently outperform placebo [PMID: 18834482]. Topical terbinafine 1% formulations applied once or twice daily for up to 2 weeks achieve mycological cure in over 80% of patients with tinea pedis [PMID: 10439936]. For most people, inexpensive topical agents such as terbinafine cream or butenafine cream are effective, though oral antifungals may be needed for extensive or severe disease [PMID: 25403034].\n\n## Key findings\n\n- **Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopiroxolamine, tolnaftate, butenafine, and undecanoates were all more effective than vehicle controls. Evidence of azole cream superiority over vehicle has been fairly consistent from 1975 onwards, and allylamines have shown superior effects relative to vehicle since 1991 [PMID: 18834482].\n- **Terbinafine 1% cream is a top performer.** Topical terbinafine 1% formulations applied once or twice daily for up to 2 weeks achieve mycological cure in over 80% of patients with tinea pedis. Its formulations are at least as effective as miconazole 2% cream and naftifine 1% gel in tinea pedis, and more effective than clotrimazole 1% cream, bifonazole 1% cream, and oxiconazole 1% lotion [PMID: 10439936].\n- **Newer azoles also work well.** Luliconazole 1% cream applied once daily for 14 days has been shown to be effective and well tolerated for tinea pedis in clinical trials, with adverse events consisting mainly of localized reactions following application [PMID: 25285056, PMID: 26559086, PMID: 26848272].\n- **Neticonazole 1% cream** was non-inferior to bifonazole in a 422-patient trial of Chinese patients with tinea pedis and showed a significantly higher fungal clearance rate two weeks after stopping treatment (84.29% vs. 70.98%) [PMID: 43069670].\n- **Oral medication is sometimes needed.** Extensive disease, failed topical treatment, immunocompromised patients, or severe moccasin-type tinea pedis may require oral antifungal agents rather than creams alone [PMID: 25403034]. In immunosuppressed individuals, the presentation can be quite severe, requiring use of more potent antifungal agents [PMID: 26612371].\n\n## What is unknown\n\n- **Which cream is definitively \"best\"?** Head-to-head comparisons between all available options are incomplete; the systematic review examined topical allylamines, azoles, and ciclopirox olamine but comprehensive comparisons across all agents are limited [PMID: 21696646].\n- **Long-term recurrence rates** are not well characterized — athlete's foot commonly comes back, and the papers don't fully address how to prevent that.\n- **Over-the-counter vs. prescription formulations:** the studies don't clearly guide when a consumer should self-treat versus see a doctor.\n\n## Confidence: **High**\n\nMultiple systematic reviews, large randomized controlled trials, and decades of consistent evidence all point in the same direction: topical antifungal creams work for athlete's foot.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Fungal Creams for Athlete's Foot\n\n**Question:** Can fungal creams treat athlete's foot?\n\n---\n\n## The short answer\n\nYes. Antifungal creams are effective, well-proven treatments for athlete's foot. Multiple drug classes — allylamines (like terbinafine) and azoles (like clotrimazole, luliconazole, bifonazole) — consistently outperform placebo, clearing the fungus in over 80% of cases when used as directed [PMID: 18834482, PMID: 10439936]. For most people, a topical cream applied once or twice daily for 2–4 weeks is all that's needed [PMID: 25403034].\n\n## Key findings\n\n- **Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopirox, tolnaftate, butenafine, and undecanoates all beat inactive vehicle (placebo cream). This has been established since the mid-1970s for azoles and early 1990s for allylamines [PMID: 18834482].\n- **Terbinafine 1% cream is a top performer.** It achieves mycological (fungus-killing) cure in over 80% of patients with tinea pedis, and outperforms several azole creams including clotrimazole and bifonazole [PMID: 10439936].\n- **Newer azoles also work well.** Luliconazole 1% cream applied once daily for 2 weeks effectively clears athlete's foot and is well tolerated, with side effects limited mostly to mild skin reactions at the application site [PMID: 25285056, PMID: 26559086, PMID: 26848272].\n- **Neticonazole 1% cream** was non-inferior to bifonazole in a 422-patient trial and showed superior fungal clearance two weeks after stopping treatment [PMID: 43069670].\n- **Oral medication is sometimes needed.** Extensive disease, failed topical treatment, immunocompromised patients, or the thick \"moccasin-type\" form of athlete's foot may require oral antifungals rather than creams alone [PMID: 25403034, PMID: 26612371].\n\n## What is unknown\n\n- **Which cream is definitively \"best\"?** Head-to-head comparisons between all available options are incomplete; most trials compare a single cream to placebo or one competitor [PMID: 21696646].\n- **Long-term recurrence rates** are not well characterized — athlete's foot commonly comes back, and the papers don't fully address how to prevent that.\n- **Over-the-counter vs. prescription formulations:** the studies don't clearly guide when a consumer should self-treat versus see a doctor.\n\n## Confidence: **High**\n\nMultiple systematic reviews, large randomized controlled trials, and decades of consistent evidence all point in the same direction: topical antifungal creams work for athlete's foot.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 13,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 11,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 12,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 8,
+        "numbers_matched": 4,
+        "flagged": 2
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:08:29Z",
+        "action": "search_started",
+        "detail": "Can fungal creams treat athlete's foot?"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:54Z",
+        "action": "search_queries_generated",
+        "detail": "antifungal cream athlete's foot treatment | (tinea pedis OR athlete's foot) AND (antifungal agents OR antifungal cream OR topical antifungal) AND (treatment OR therapy OR efficacy) | (tinea pedis) AND (clotrimazole OR terbinafine OR miconazole OR ketoconazole OR butenafine OR tolnaftate) AND (topical OR cream OR ointment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]) | (tinea pedis[MeSH] OR athlete's foot) AND (antifungal agents[MeSH] OR antifungal cream) AND (treatment outcome[MeSH] OR efficacy OR cure rate)"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:54Z",
+        "action": "pubmed_searched",
+        "detail": "\"antifungal cream athlete's foot treatment\" -> 161 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:56Z",
+        "action": "pubmed_searched",
+        "detail": "\"(tinea pedis OR athlete's foot) AND (antifungal agents OR antifungal cream OR topical antifungal) AND (treatment OR therapy OR efficacy)\" -> 796 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:57Z",
+        "action": "pubmed_searched",
+        "detail": "\"(tinea pedis) AND (clotrimazole OR terbinafine OR miconazole OR ketoconazole OR butenafine OR tolnaftate) AND (topical OR cream OR ointment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])\" -> 60 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:58Z",
+        "action": "pubmed_searched",
+        "detail": "\"(tinea pedis[MeSH] OR athlete's foot) AND (antifungal agents[MeSH] OR antifungal cream) AND (treatment outcome[MeSH] OR efficacy OR cure rate)\" -> 262 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:59Z",
+        "action": "papers_ranked",
+        "detail": "80 papers scored. Top 12 selected (scores 24-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:09:25Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:09:25Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:07Z",
+        "action": "synthesis_generated",
+        "detail": "2590 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:28Z",
+        "action": "receipt_check_draft",
+        "detail": "4/8 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:28Z",
+        "action": "cross_examination_completed",
+        "detail": "3327 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:28Z",
+        "action": "receipt_check_final",
+        "detail": "11/11 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "antifungal cream athlete's foot treatment",
+        "strategy": "Broad search for antifungal creams used to treat athlete's foot",
+        "total_hits": 161,
+        "returned": [
+          "25403034",
+          "26612371",
+          "11893219",
+          "9585862",
+          "18834482",
+          "37859317",
+          "2229524",
+          "40936384",
+          "40964723",
+          "18624686",
+          "10439936",
+          "29600810",
+          "26559086",
+          "26848272",
+          "28566665",
+          "43069670",
+          "25285056",
+          "3447990",
+          "42786909",
+          "38131915",
+          "21725874",
+          "34325638",
+          "2029718",
+          "18987841",
+          "26885800"
+        ],
+        "querytranslation": "(\"antifungal agents\"[Pharmacological Action] OR \"antifungal agents\"[Supplementary Concept] OR \"antifungal agents\"[All Fields] OR \"antifungal\"[All Fields] OR \"antifungal agents\"[MeSH Terms] OR (\"antifungal\"[All Fields] AND \"agents\"[All Fields]) OR \"antifungals\"[All Fields] OR \"antifungic\"[All Fields] OR \"antifungical\"[All Fields]) AND (\"cream\"[All Fields] OR \"creamed\"[All Fields] OR \"creaming\"[All Fields] OR \"creams\"[All Fields]) AND (\"tinea pedis\"[MeSH Terms] OR (\"tinea\"[All Fields] AND \"pedis\"[All Fields]) OR \"tinea pedis\"[All Fields] OR (\"athlete s\"[All Fields] AND \"foot\"[All Fields]) OR \"athlete s foot\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields])"
+      },
+      {
+        "query": "(tinea pedis OR athlete's foot) AND (antifungal agents OR antifungal cream OR topical antifungal) AND (treatment OR therapy OR efficacy)",
+        "strategy": "Targeted search using MeSH terminology for tinea pedis and topical antifungal treatments",
+        "total_hits": 796,
+        "returned": [
+          "25403034",
+          "21696646",
+          "39394930",
+          "11893219",
+          "38820891",
+          "26612371",
+          "15865786",
+          "12956197",
+          "27938809",
+          "27825175",
+          "27537822",
+          "27502503",
+          "33483393",
+          "18533375",
+          "8312143",
+          "15652103",
+          "41100069",
+          "43069670",
+          "40696008",
+          "1969022",
+          "26954312",
+          "28300851",
+          "26885800",
+          "8849930",
+          "18834482"
+        ],
+        "querytranslation": "(\"tinea pedis\"[MeSH Terms] OR (\"tinea\"[All Fields] AND \"pedis\"[All Fields]) OR \"tinea pedis\"[All Fields] OR (\"tinea pedis\"[MeSH Terms] OR (\"tinea\"[All Fields] AND \"pedis\"[All Fields]) OR \"tinea pedis\"[All Fields] OR (\"athlete s\"[All Fields] AND \"foot\"[All Fields]) OR \"athlete s foot\"[All Fields])) AND (\"antifungal agents\"[Pharmacological Action] OR \"antifungal agents\"[Supplementary Concept] OR \"antifungal agents\"[All Fields] OR \"antifungal agents\"[MeSH Terms] OR (\"antifungal\"[All Fields] AND \"agents\"[All Fields]) OR ((\"antifungal agents\"[Pharmacological Action] OR \"antifungal agents\"[Supplementary Concept] OR \"antifungal agents\"[All Fields] OR \"antifungal\"[All Fields] OR \"antifungal agents\"[MeSH Terms] OR (\"antifungal\"[All Fields] AND \"agents\"[All Fields]) OR \"antifungals\"[All Fields] OR \"antifungic\"[All Fields] OR \"antifungical\"[All Fields]) AND (\"cream\"[All Fields] OR \"creamed\"[All Fields] OR \"creaming\"[All Fields] OR \"creams\"[All Fields])) OR ((\"topical\"[All Fields] OR \"topically\"[All Fields] OR \"topicals\"[All Fields]) AND (\"antifungal agents\"[Pharmacological Action] OR \"antifungal agents\"[Supplementary Concept] OR \"antifungal agents\"[All Fields] OR \"antifungal\"[All Fields] OR \"antifungal agents\"[MeSH Terms] OR (\"antifungal\"[All Fields] AND \"agents\"[All Fields]) OR \"antifungals\"[All Fields] OR \"antifungic\"[All Fields] OR \"antifungical\"[All Fields]))) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields] OR (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields]) OR (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields]))"
+      },
+      {
+        "query": "(tinea pedis) AND (clotrimazole OR terbinafine OR miconazole OR ketoconazole OR butenafine OR tolnaftate) AND (topical OR cream OR ointment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+        "strategy": "Specific search for high-quality evidence on common topical antifungal agents used for tinea pedis",
+        "total_hits": 60,
+        "returned": [
+          "21696646",
+          "19454046",
+          "12715671",
+          "3430295",
+          "18039018",
+          "8854165",
+          "2189989",
+          "3301923",
+          "2229528",
+          "688767",
+          "18834482",
+          "2689014",
+          "24477462",
+          "24697872",
+          "769697",
+          "17538805",
+          "23740211",
+          "12076488",
+          "29559597",
+          "15241887",
+          "23763082",
+          "9039199",
+          "17062050",
+          "2913958",
+          "12000508"
+        ],
+        "querytranslation": "(\"tinea pedis\"[MeSH Terms] OR (\"tinea\"[All Fields] AND \"pedis\"[All Fields]) OR \"tinea pedis\"[All Fields]) AND (\"clotrimazole\"[Supplementary Concept] OR \"clotrimazole\"[All Fields] OR \"clotrimazol\"[All Fields] OR \"clotrimazole\"[MeSH Terms] OR (\"terbinafin\"[All Fields] OR \"terbinafine\"[Supplementary Concept] OR \"terbinafine\"[All Fields] OR \"terbinafine\"[MeSH Terms]) OR (\"miconazole\"[Supplementary Concept] OR \"miconazole\"[All Fields] OR \"miconazol\"[All Fields] OR \"miconazole\"[MeSH Terms]) OR (\"ketoconazole\"[Supplementary Concept] OR \"ketoconazole\"[All Fields] OR \"ketoconazol\"[All Fields] OR \"ketoconazole\"[MeSH Terms] OR \"ketoconazole s\"[All Fields]) OR (\"butenafine\"[Supplementary Concept] OR \"butenafine\"[All Fields]) OR (\"tolnaftate\"[Supplementary Concept] OR \"tolnaftate\"[All Fields] OR \"tolnaftate\"[MeSH Terms])) AND (\"topical\"[All Fields] OR \"topically\"[All Fields] OR \"topicals\"[All Fields] OR (\"cream\"[All Fields] OR \"creamed\"[All Fields] OR \"creaming\"[All Fields] OR \"creams\"[All Fields]) OR (\"ointments\"[Supplementary Concept] OR \"ointments\"[All Fields] OR \"ointment\"[All Fields] OR \"ointments\"[MeSH Terms])) AND (\"randomized controlled trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type])"
+      },
+      {
+        "query": "(tinea pedis[MeSH] OR athlete's foot) AND (antifungal agents[MeSH] OR antifungal cream) AND (treatment outcome[MeSH] OR efficacy OR cure rate)",
+        "strategy": "MeSH-focused search targeting treatment outcomes and cure rates for topical antifungal therapy in athlete's foot",
+        "total_hits": 262,
+        "returned": [
+          "25403034",
+          "34106031",
+          "39394930",
+          "25285056",
+          "27031556",
+          "26559086",
+          "10439936",
+          "31297182",
+          "38820891",
+          "9154392",
+          "27502503",
+          "26355622",
+          "37859317",
+          "30689469",
+          "9418766",
+          "28300851",
+          "26848272",
+          "12895184",
+          "2029718",
+          "14960127",
+          "27825175",
+          "26461826",
+          "40670739",
+          "30894136",
+          "11499333"
+        ],
+        "querytranslation": "(\"tinea pedis\"[MeSH Terms] OR (\"tinea pedis\"[MeSH Terms] OR (\"tinea\"[All Fields] AND \"pedis\"[All Fields]) OR \"tinea pedis\"[All Fields] OR (\"athlete s\"[All Fields] AND \"foot\"[All Fields]) OR \"athlete s foot\"[All Fields])) AND (\"antifungal agents\"[MeSH Terms] OR ((\"antifungal agents\"[Pharmacological Action] OR \"antifungal agents\"[Supplementary Concept] OR \"antifungal agents\"[All Fields] OR \"antifungal\"[All Fields] OR \"antifungal agents\"[MeSH Terms] OR (\"antifungal\"[All Fields] AND \"agents\"[All Fields]) OR \"antifungals\"[All Fields] OR \"antifungic\"[All Fields] OR \"antifungical\"[All Fields]) AND (\"cream\"[All Fields] OR \"creamed\"[All Fields] OR \"creaming\"[All Fields] OR \"creams\"[All Fields]))) AND (\"treatment outcome\"[MeSH Terms] OR (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields]) OR (\"cure\"[All Fields] AND (\"j rehabil assist technol eng\"[Journal] OR \"rate\"[All Fields])))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "25403034",
+        "title": "Diagnosis and management of tinea infections.",
+        "year": 2014,
+        "score": 24,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21696646",
+        "title": "Athlete's foot.",
+        "year": 2009,
+        "score": 15,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          2,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18834482",
+        "title": "Are placebo-controlled trials of creams for athlete's foot still justified?",
+        "year": 2008,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          5,
+          25,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39394930",
+        "title": "Efinaconazole 10% solution: a comprehensive review of its use in the treatment of onychomycosis.",
+        "year": 2024,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26612371",
+        "title": "Superficial Fungal Infections.",
+        "year": 2015,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11893219",
+        "title": "Six novel antimycotics.",
+        "year": 2002,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25285056",
+        "title": "Luliconazole for the treatment of fungal infections: an evidence-based review.",
+        "year": 2014,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          17,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37859317",
+        "title": "Nanoformulations Insights: A Novel Paradigm for Antifungal Therapies and Future Perspectives.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10439936",
+        "title": "Terbinafine. An update of its use in superficial mycoses.",
+        "year": 1999,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          11,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26559086",
+        "title": "Once-daily luliconazole cream 1% for the treatment of interdigital tinea pedis.",
+        "year": 2015,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          13,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26848272",
+        "title": "A critical appraisal of once-daily topical luliconazole for the treatment of superficial fungal infections.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          14,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "43069670",
+        "title": "Efficacy and Safety of Neticonazole Hydrochloride 1% Cream in the Treatment of Tinea Pedis: A Multicentre, Randomized, Double-Blind, Active-Controlled, Non-Inferiority Trial.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Equivalence Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2029718",
+        "title": "Oxiconazole nitrate: pharmacology, efficacy, and safety of a new imidazole antifungal agent.",
+        "year": 1991,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          23,
+          19
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26885800",
+        "title": "The Role of Naftifine HCl 2% Gel and Cream in Treating Moccasin Tinea Pedis.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          25,
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38820891",
+        "title": "Interdigital-type antifungal socks for prevention and treatment of tinea pedis.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27825175",
+        "title": "Update on Efinaconazole 10% Topical Solution for the Treatment of Onychomycosis.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          10,
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27502503",
+        "title": "New Antifungal Agents and New Formulations Against Dermatophytes.",
+        "year": 2017,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28300851",
+        "title": "Pediatric Onychomycosis: The Emerging Role of Topical Therapy.",
+        "year": 2017,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          22,
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19454046",
+        "title": "Athlete's foot.",
+        "year": 2006,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34106031",
+        "title": "Efinaconazole topical solution (10%) for the treatment of onychomycosis in adult and pediatric patients.",
+        "year": 2022,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12715671",
+        "title": "[Systematic treatment of tinea pedis--evidence for treatment? A result of a Cochrane review].",
+        "year": 2003,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9585862",
+        "title": "An overview of topical antifungal therapy in dermatomycoses. A North American perspective.",
+        "year": 1998,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3430295",
+        "title": "Comparison of ketoconazole and griseofulvin in the treatment of tinea pedis.",
+        "year": 1987,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2229524",
+        "title": "Treatment of chronic tinea pedis (athlete's foot type) with topical terbinafine.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40936384",
+        "title": "Amorolfine hydrochloride cream and 2% crisaborole ointment: a study on their therapeutic benefits for keratotic tinea pedis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40964723",
+        "title": "The Effect of Topical Ketoconazole and Topical Miconazole Nitrate in Modulating the Skin Microbiome and Mycobiome of Patients With Tinea Pedis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18624686",
+        "title": "Butenafine and superficial mycoses: current status.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29600810",
+        "title": "Tinea pedis acquired in mosques?",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28566665",
+        "title": "[Treatment of Tinea Pedis in Elderly Patients Using External Preparations].",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3447990",
+        "title": "[1 percent bifonazole cream in the treatment of athlete's foot. Open clinical study of 40 cases].",
+        "year": 1987,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "42786909",
+        "title": "Consensus recommendations for Trichophyton indotineae: A modified Delphi study.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38131915",
+        "title": "Development and Characterization of Econazole Topical Gel.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21725874",
+        "title": "Synergistic effects of tetrandrine on the antifungal activity of topical ketoconazole cream in the treatment of dermatophytoses: a clinical trial.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34325638",
+        "title": "Curcuma Turmeric Oil Enhanced Anti-Dermatophytic Drug Activity Against Candida albicans and Trichophyton mentagrophytes.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18987841",
+        "title": "[Topical terbinafine. Reduction of duration of therapy for tinea pedis].",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15865786",
+        "title": "Athlete's foot.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "12956197",
+        "title": "Treatments of tinea pedis.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27938809",
+        "title": "Acral manifestations of fungal infections.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27537822",
+        "title": "Tinea and Onychomycosis.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33483393",
+        "title": "Topical management of tinea pedis.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "18533375",
+        "title": "Common tinea infections in children.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8312143",
+        "title": "Tinea pedis.",
+        "year": 1993,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15652103",
+        "title": "Athlete's foot.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "41100069",
+        "title": "Foot Conditions in Adults: Common Foot Infections.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40696008",
+        "title": "Topical Luliconazole Treatment for Hyperkeratotic Tinea Pedis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1969022",
+        "title": "Onychomycosis and terbinafine.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "26954312",
+        "title": "Onychomycosis: Strategies to Minimize Recurrence.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8849930",
+        "title": "Tinea pedis: diagnosis and treatment.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18039018",
+        "title": "Comparable efficacy and safety of various topical formulations of terbinafine in tinea pedis irrespective of the treatment regimen: results of a meta-analysis.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8854165",
+        "title": "Comparative efficacy of naftifine, oxiconazole, and terbinafine in short-term treatment of tinea pedis.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "2189989",
+        "title": "Naftifine cream 1% versus clotrimazole cream 1% in the treatment of tinea pedis. Naftifine Podiatric Study Group.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3301923",
+        "title": "Comparative trial of a two-dosage schedule of ketoconazole 2% cream for the treatment of tinea pedis.",
+        "year": 1987,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2229528",
+        "title": "Treatment of chronic moccasin-type tinea pedis with terbinafine: a double-blind, placebo-controlled trial.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "688767",
+        "title": "Treatment of \"tinea pedis\" with griseofulvin and topical antifungal cream.",
+        "year": 1978,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2689014",
+        "title": "Successful treatment of chronic tinea pedis (moccasin type) with terbinafine (Lamisil).",
+        "year": 1989,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24477462",
+        "title": "Efficacy and safety of 1 % terbinafine film-forming solution in Chinese patients with tinea pedis: a randomized, double-blind, placebo-controlled, multicenter, parallel-group study.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24697872",
+        "title": "Combination treatment of oral terbinafine with topical terbinafine and 10% urea ointment in hyperkeratotic type tinea pedis.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "769697",
+        "title": "Clinical evaluation of clotrimazole. A broad-spectrum antifungal agent.",
+        "year": 1976,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17538805",
+        "title": "Short-duration topical treatment of tinea pedis using terbinafine emulsion gel: results of a dose-ranging clinical trial.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23740211",
+        "title": "Efficacy, tolerability and consumer acceptability of terbinafine topical spray versus terbinafine topical solution: a phase IIa, randomised, observer-blind, comparative study.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase II",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12076488",
+        "title": "Oral treatments for fungal infections of the skin of the foot.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29559597",
+        "title": "Efficacy of combination of ozonated water with oil for treatment of tinea pedis.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15241887",
+        "title": "Clinical and mycological evaluation of therapeutic effectiveness of Solanum chrysotrichum standardized extract on patients with Pityriasis capitis (dandruff). A double blind and randomized clinical trial controlled with ketoconazole.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23763082",
+        "title": "Luliconazole for the treatment of interdigital tinea pedis: A double-blind, vehicle-controlled study.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9039199",
+        "title": "Treatment of interdigital tinea pedis with a 4-week once-daily regimen of butenafine hydrochloride 1% cream.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17062050",
+        "title": "Efficacy and safety of a new single-dose terbinafine 1% formulation in patients with tinea pedis (athlete's foot): a randomized, double-blind, placebo-controlled study.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2913958",
+        "title": "Effect of investigator bias on clinical trials.",
+        "year": 1989,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12000508",
+        "title": "Clinical comparison of the efficacy and tolerability of once daily Canesten with twice daily Nizoral (clotrimazole 1% cream vs. ketoconazole 2% cream) during a 28-day topical treatment of interdigital tinea pedis.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27031556",
+        "title": "Diagnosis and Management of Onychomycosis Perspectives from a Joint Podiatric Medicine-Dermatology Roundtable.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31297182",
+        "title": "Recent advances in therapies for onychomycosis and its management.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9154392",
+        "title": "Tinea pedis: clinical experience and efficacy of short treatment.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26355622",
+        "title": "Onychomycosis Diagnosis and Management: Perspectives from a Joint Dermatology-Podiatry Roundtable.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Conference Proceedings",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30689469",
+        "title": "Pharmacotherapy for onychomycosis: new and emerging treatments.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9418766",
+        "title": "Itraconazole pulse therapy for onychomycosis and dermatomycoses: an overview.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12895184",
+        "title": "Interdigital tinea pedis (dermatophytosis simplex and complex) and treatment with ciclopirox 0.77% gel.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14960127",
+        "title": "Common fungal infections of the feet in patients with diabetes mellitus.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26461826",
+        "title": "Naftifine Hydrochloride Gel 2%: An Effective Topical Treatment for Moccasin-Type Tinea Pedis.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Multicenter Study"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40670739",
+        "title": "In vivo efficacy of atorvastatin in the treatment of Tinea pedis: stepping forward into drug repositioning.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30894136",
+        "title": "Multiple abscesses in the lower extremities caused by Trichophyton rubrum.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11499333",
+        "title": "Role of oral antifungal agents for the treatment of superficial fungal infections in immunocompromised patients.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 25.0,
+      "retrieval_s": 5.1,
+      "translation_s": 26.41,
+      "synthesis_s": 41.8,
+      "synthesis_first_token_s": 24.9,
+      "total_s": 98.31,
+      "crossexam_s": 21.1,
+      "total_with_crossexam_net_s": 65.17
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 315,
+        "output_tokens": 290,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2435,
+        "output_tokens": 1034,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6026,
+        "output_tokens": 736,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6835,
+        "output_tokens": 923,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 54.24
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Antifungal creams are effective, well-proven treatments for athlete's foot.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Multiple drug classes — allylamines (like terbinafine) and azoles (like clotrimazole, luliconazole, bifonazole) — consistently outperform placebo, clearing the fungus in over 80% of cases when used as directed [PMID: 18834482, PMID: 10439936].",
+          "section": "The short answer",
+          "pmids": [
+            "18834482",
+            "10439936"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "For most people, a topical cream applied once or twice daily for 2–4 weeks is all that's needed [PMID: 25403034].",
+          "section": "The short answer",
+          "pmids": [
+            "25403034"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 3,
+          "text": "**Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopirox, tolnaftate, butenafine, and undecanoates all beat inactive vehicle (placebo cream). This has been established since the mid-1970s for azoles and early 1990s for allylamines [PMID: 18834482].",
+          "section": "Key findings",
+          "pmids": [
+            "18834482"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1970",
+              "value": 1970,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "1990",
+              "value": 1990,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 4,
+          "text": "**Terbinafine 1% cream is a top performer.** It achieves mycological (fungus-killing) cure in over 80% of patients with tinea pedis, and outperforms several azole creams including clotrimazole and bifonazole [PMID: 10439936].",
+          "section": "Key findings",
+          "pmids": [
+            "10439936"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Newer azoles also work well.** Luliconazole 1% cream applied once daily for 2 weeks effectively clears athlete's foot and is well tolerated, with side effects limited mostly to mild skin reactions at the application site [PMID: 25285056, PMID: 26559086, PMID: 26848272].",
+          "section": "Key findings",
+          "pmids": [
+            "25285056",
+            "26559086",
+            "26848272"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Neticonazole 1% cream** was non-inferior to bifonazole in a 422-patient trial and showed superior fungal clearance two weeks after stopping treatment [PMID: 43069670].",
+          "section": "Key findings",
+          "pmids": [
+            "43069670"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "422",
+              "value": 422,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Oral medication is sometimes needed.** Extensive disease, failed topical treatment, immunocompromised patients, or the thick \"moccasin-type\" form of athlete's foot may require oral antifungals rather than creams alone [PMID: 25403034, PMID: 26612371].",
+          "section": "Key findings",
+          "pmids": [
+            "25403034",
+            "26612371"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Which cream is definitively \"best\"?** Head-to-head comparisons between all available options are incomplete; most trials compare a single cream to placebo or one competitor [PMID: 21696646].",
+          "section": "What is unknown",
+          "pmids": [
+            "21696646"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term recurrence rates** are not well characterized — athlete's foot commonly comes back, and the papers don't fully address how to prevent that.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Over-the-counter vs. prescription formulations:** the studies don't clearly guide when a consumer should self-treat versus see a doctor.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Multiple systematic reviews, large randomized controlled trials, and decades of consistent evidence all point in the same direction: topical antifungal creams work for athlete's foot.",
+          "section": "Confidence: **High**",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 12,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 8,
+        "numbers_matched": 4,
+        "flagged": 2
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Antifungal creams are effective, well-proven treatments for athlete's foot.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Multiple drug classes — allylamines (like terbinafine) and azoles (like clotrimazole, luliconazole, bifonazole) — consistently outperform placebo [PMID: 18834482].",
+          "section": "The short answer",
+          "pmids": [
+            "18834482"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Topical terbinafine 1% formulations applied once or twice daily for up to 2 weeks achieve mycological cure in over 80% of patients with tinea pedis [PMID: 10439936].",
+          "section": "The short answer",
+          "pmids": [
+            "10439936"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "For most people, inexpensive topical agents such as terbinafine cream or butenafine cream are effective, though oral antifungals may be needed for extensive or severe disease [PMID: 25403034].",
+          "section": "The short answer",
+          "pmids": [
+            "25403034"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopiroxolamine, tolnaftate, butenafine, and undecanoates were all more effective than vehicle controls. Evidence of azole cream superiority over vehicle has been fairly consistent from 1975 onwards, and allylamines have shown superior effects relative to vehicle since 1991 [PMID: 18834482].",
+          "section": "Key findings",
+          "pmids": [
+            "18834482"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1975",
+              "value": 1975,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1991",
+              "value": 1991,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Terbinafine 1% cream is a top performer.** Topical terbinafine 1% formulations applied once or twice daily for up to 2 weeks achieve mycological cure in over 80% of patients with tinea pedis. Its formulations are at least as effective as miconazole 2% cream and naftifine 1% gel in tinea pedis, and more effective than clotrimazole 1% cream, bifonazole 1% cream, and oxiconazole 1% lotion [PMID: 10439936].",
+          "section": "Key findings",
+          "pmids": [
+            "10439936"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Newer azoles also work well.** Luliconazole 1% cream applied once daily for 14 days has been shown to be effective and well tolerated for tinea pedis in clinical trials, with adverse events consisting mainly of localized reactions following application [PMID: 25285056, PMID: 26559086, PMID: 26848272].",
+          "section": "Key findings",
+          "pmids": [
+            "25285056",
+            "26559086",
+            "26848272"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "14",
+              "value": 14,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Neticonazole 1% cream** was non-inferior to bifonazole in a 422-patient trial of Chinese patients with tinea pedis and showed a significantly higher fungal clearance rate two weeks after stopping treatment (84.29% vs. 70.98%) [PMID: 43069670].",
+          "section": "Key findings",
+          "pmids": [
+            "43069670"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "422",
+              "value": 422,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "84.29",
+              "value": 84.29,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "70.98",
+              "value": 70.98,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Oral medication is sometimes needed.** Extensive disease, failed topical treatment, immunocompromised patients, or severe moccasin-type tinea pedis may require oral antifungal agents rather than creams alone [PMID: 25403034]. In immunosuppressed individuals, the presentation can be quite severe, requiring use of more potent antifungal agents [PMID: 26612371].",
+          "section": "Key findings",
+          "pmids": [
+            "25403034",
+            "26612371"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which cream is definitively \"best\"?** Head-to-head comparisons between all available options are incomplete; the systematic review examined topical allylamines, azoles, and ciclopirox olamine but comprehensive comparisons across all agents are limited [PMID: 21696646].",
+          "section": "What is unknown",
+          "pmids": [
+            "21696646"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Long-term recurrence rates** are not well characterized — athlete's foot commonly comes back, and the papers don't fully address how to prevent that.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Over-the-counter vs. prescription formulations:** the studies don't clearly guide when a consumer should self-treat versus see a doctor.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple systematic reviews, large randomized controlled trials, and decades of consistent evidence all point in the same direction: topical antifungal creams work for athlete's foot.",
+          "section": "Confidence: **High**",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 11,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"For most people, a topical cream applied once or twice daily for 2–4 weeks is all that's needed [PMID: 25403034].\"\n  Numbers not found in the cited abstract(s): 2, 4\n- \"**Antifungal creams clearly work.** A systematic review of randomized trials found that allylamines, azoles, ciclopirox, tolnaftate, butenafine, and undecanoates all beat inactive vehicle (placebo cream). This has been established since the mid-1970s for azoles and early 1990s for allylamines [PMID: 18834482].\"\n  Numbers not found in the cited abstract(s): 1970, 1990"
+  },
+  "question_id": "T140",
+  "question": "Can fungal creams treat athlete's foot?",
+  "captured_at": "2026-12-01T19:10:28Z"
+}

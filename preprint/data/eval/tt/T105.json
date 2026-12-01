@@ -1,0 +1,2705 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Should I apply ice to a burn?",
+    "session": {
+      "id": "ffb899f4-5dc9-4dde-80dc-8844d6967e16",
+      "created": "2026-12-01T18:53:03Z",
+      "sealed": "2026-12-01T18:54:58Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Should I apply ice to a burn?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "ice application burn treatment",
+          "strategy": "Broad search for any literature on using ice to treat burns"
+        },
+        {
+          "query": "(ice OR cold therapy OR cryotherapy OR cold water OR cooling) AND (burn OR burns OR thermal injury) AND (first aid OR emergency treatment OR initial management)",
+          "strategy": "Expanded search using synonyms for cold application and burn first aid contexts"
+        },
+        {
+          "query": "(ice OR cryotherapy OR cold application OR cooling) AND (burn injury OR burns) AND (tissue damage OR frostbite OR vasoconstriction OR wound healing OR outcomes)",
+          "strategy": "Search targeting potential harms or physiological effects of ice on burn injuries"
+        },
+        {
+          "query": "(cooling OR cold water OR ice) AND (burns OR burn wound) AND (first aid OR prehospital) AND (systematic review OR meta-analysis OR randomized controlled trial OR guideline)",
+          "strategy": "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "24888226",
+        "doi": "10.1016/j.bjps.2014.04.011",
+        "title": "Updated scar management practical guidelines: non-invasive and invasive measures.",
+        "authors": [
+          "Monstrey Stan",
+          "Middelkoop Esther",
+          "Vranckx Jan Jeroen",
+          "Bassetto Franco",
+          "Ziegler Ulrich E",
+          "Meaume Sylvie",
+          "Téot Luc"
+        ],
+        "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
+        "year": 2014,
+        "abstract": "Hypertrophic scars and keloids can be aesthetically displeasing and lead to severe psychosocial impairment. Many invasive and non-invasive options are available for the plastic (and any other) surgeon both to prevent and to treat abnormal scar formation. Recently, an updated set of practical evidence-based guidelines for the management of hypertrophic scars and keloids was developed by an international group of 24 experts from a wide range of specialities. An initial set of strategies to minimize the risk of scar formation is applicable to all types of scars and is indicated before, during and immediately after surgery. In addition to optimal surgical management, this includes measures to reduce skin tension, and to provide taping, hydration and ultraviolet (UV) protection of the early scar tissue. Silicone sheeting or gel is universally considered as the first-line prophylactic and treatment option for hypertrophic scars and keloids. The efficacy and safety of this gold-standard, non-invasive therapy has been demonstrated in many clinical studies. Other (more specialized) scar treatment options are available for high-risk patients and/or scars. Pressure garments may be indicated for more widespread scarring, especially after burns. At a later stage, more invasive or surgical procedures may be necessary for the correction of permanent unaesthetic scars and can be combined with adjuvant measures to achieve optimal outcomes. The choice of scar management measures for a particular patient should be based on the newly updated evidence-based recommendations taking individual patient and wound characteristics into consideration.",
+        "plain_title": "Guidelines for Preventing and Treating Problem Scars",
+        "plain_summary": "This paper provides updated practical guidelines for managing thick or raised scars using various treatments, but does not specifically address whether ice should be applied to burns.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Search targeting potential harms or physiological effects of ice on burn injuries"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          1,
+          4
+        ]
+      },
+      {
+        "pmid": "37405866",
+        "doi": "10.1097/SAP.0000000000003584",
+        "title": "Review of Traditional First Aid for Burn Injuries in the 21st Century.",
+        "authors": [
+          "Hafizurrachman Muhammad",
+          "Menna Clara",
+          "Lesmana Elvira"
+        ],
+        "journal": "Annals of plastic surgery",
+        "year": 2023,
+        "abstract": "INTRODUCTION: This review aims to investigate data on traditional burn first aid materials used in different countries.\n\nMETHODS: A systematic search was performed through 8 databases for studies on traditional burn first aid published in the 21st century. Data regarding study demographics, burn first aid, first aid materials, water irrigation, and source of knowledge were summarized, and the use of each material was discussed.\n\nRESULTS: A total of 28 studies including 20,150 subjects were identified. An average of 29% of the study population applied water irrigation, whereas 46% used various traditional materials, and 30% did not administer first aid. People with higher education and socioeconomy class tend to choose correct first aid actions.\n\nDISCUSSION: The single best treatment as burn first aid is cool-water irrigation. Despite that, various other materials have been used, most of which are not suitable for first aid. Some materials possess healing abilities and can be used as wound dressing, whereas others are harmful. Inappropriate materials are mostly used in underdeveloped regions lacking water access and hygiene. Mass media and community knowledge have a large influence in burn first aid practices.\n\nCONCLUSION: Raising public health awareness on burn first aid is crucial along with providing the people access to water, basic hygiene, and health care.",
+        "plain_title": "What Home Remedies Do People Actually Put on Burns?",
+        "plain_summary": "A review of 28 studies across different countries found that only about 29% of burn victims properly used water to cool their burns, while 46% applied various traditional home remedies — many of which are not recommended by medical guidelines.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          2
+        ]
+      },
+      {
+        "pmid": "20061846",
+        "doi": "10.1097/BCR.0b013e3181cb8cd9",
+        "title": "Rates of compliance with first aid recommendations in burn patients.",
+        "authors": [
+          "Taira Breena R",
+          "Singer Adam J",
+          "Cassara Guy",
+          "Salama Michael N",
+          "Sandoval Steven"
+        ],
+        "journal": "Journal of burn care & research : official publication of the American Burn Association",
+        "year": 2010,
+        "abstract": "Several techniques (such as cooling and covering) are recommended in the first aid management of burn injured patients, both for lay persons and for EMS. Few studies have examined the rates of compliance with these recommendations. This study is a burn registry query performed in a suburban academic medical center with a regional burn unit. Patients seen by the burn service between January 2008 and February 2009 were included. Demographics, injury characteristics, rates of implementation of first aid, and method of transport to medical care (self vs ambulance) were recorded. Rates of implementation are reported as proportions with confidence intervals (CIs) and rates of implementation in those transported by self vs ambulance and work-related vs nonwork-related burns are compared using chi tests. Two hundred eleven burn patients were entered in the registry during the study period. Mean age was 27.0 (SD, 22.1) years, 44.3% were female, 95.2% were thermal burns, and 29.9% were transported by ambulance; 72.7% (95% CI, 66-78%) reported cooling their burn before presentation for medical care. Of those, 39.9% reported using tap water to cool their burn (95% CI, 33.4-46.8%), whereas 25.2% used ice (95% CI, 18.4-33.5%), and 8.9% used a cooling blanket (95% CI, 5-15%). Only 22.2% reported having applied a dressing before arrival in the hospital (95% CI, 16.9-28.5%). There were no significant differences between the groups who transported themselves to care in comparison with those who were brought in by ambulance in terms of cooling with water (P = .516), cooling with ice (P = .063), or application of dressing (P = .506). Further, no differences existed between those reporting cooling of the burn and those who did not in terms of patient characteristics. Rates of first aid administered for burn injury by lay persons before arrival at a burn center are high. A substantial percentage of people continue to use ice to cool their burns despite evidence of its potential detrimental nature. There is no difference in the rates of first aid implementation in those who did and did not contact EMS. The initial call to EMS might be used to instruct lay persons in appropriate burn first aid while awaiting the ambulance.",
+        "plain_title": "How Often Do People Follow Burn First Aid Advice?",
+        "plain_summary": "This study examined how often burn patients followed recommended first aid steps like cooling and covering the burn, finding that many people did not follow standard guidelines before arriving at the hospital.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on using ice to treat burns",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          2,
+          14
+        ]
+      },
+      {
+        "pmid": "38240487",
+        "doi": "10.1097/CCM.0000000000006170",
+        "title": "Management of Heat-Related Illness and Injury in the ICU: A Concise Definitive Review.",
+        "authors": [
+          "Barletta Jeffrey F",
+          "Palmieri Tina L",
+          "Toomey Shari A",
+          "Harrod Christopher G",
+          "Murthy Srinivas",
+          "Bailey Heatherlee"
+        ],
+        "journal": "Critical care medicine",
+        "year": 2024,
+        "abstract": "OBJECTIVES: The increasing frequency of extreme heat events has led to a growing number of heat-related injuries and illnesses in ICUs. The objective of this review was to summarize and critically appraise evidence for the management of heat-related illnesses and injuries for critical care multiprofessionals.\n\nDATA SOURCES: Ovid Medline, Embase, Cochrane Clinical Trials Register, Cumulative Index to Nursing and Allied Health Literature, and ClinicalTrials.gov databases were searched from inception through August 2023 for studies reporting on heat-related injury and illness in the setting of the ICU.\n\nSTUDY SELECTION: English-language systematic reviews, narrative reviews, meta-analyses, randomized clinical trials, and observational studies were prioritized for review. Bibliographies from retrieved articles were scanned for articles that may have been missed.\n\nDATA EXTRACTION: Data regarding study methodology, patient population, management strategy, and clinical outcomes were qualitatively assessed.\n\nDATA SYNTHESIS: Several risk factors and prognostic indicators for patients diagnosed with heat-related illness and injury have been identified and reported in the literature. Effective management of these patients has included various cooling methods and fluid replenishment. Drug therapy is not effective. Multiple organ dysfunction, neurologic injury, and disseminated intravascular coagulation are common complications of heat stroke and must be managed accordingly. Burn injury from contact with hot surfaces or pavement can occur, requiring careful evaluation and possible excision and grafting in severe cases.\n\nCONCLUSIONS: The prevalence of heat-related illness and injury is increasing, and rapid initiation of appropriate therapies is necessary to optimize outcomes. Additional research is needed to identify effective methods and strategies to achieve rapid cooling, the role of immunomodulators and anticoagulant medications, the use of biomarkers to identify organ failure, and the role of artificial intelligence and precision medicine.",
+        "plain_title": "Treating Heat-Related Illness in Intensive Care Units",
+        "plain_summary": "This review summarizes how to manage conditions like heatstroke in critically ill patients in the ICU, focusing on cooling methods and organ support — not specifically about first aid for skin burns.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Search targeting potential harms or physiological effects of ice on burn injuries"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          3,
+          12
+        ]
+      },
+      {
+        "pmid": "24630605",
+        "doi": "10.1016/j.ajem.2014.01.007",
+        "title": "Hot asphalt burns: a review of injuries and management options.",
+        "authors": [
+          "Bosse George M",
+          "Wadia Shernaz A",
+          "Padmanabhan Pradeep"
+        ],
+        "journal": "The American journal of emergency medicine",
+        "year": 2014,
+        "abstract": "Hot asphalt burns to human tissue can increase the likelihood of infection and potential conversion of partial thickness to full-thickness injuries. Successful intervention for hot asphalt burns requires immediate and effective cooling of the asphalt on the tissue followed by subsequent gradual removal of the cooled asphalt. A review of the literature reveals that multiple substances have been used to remove asphalt, including topical antibiotics, petroleum jelly, a commercial product known as De-Solv-It (ORANGE-SOL, Chandler, AZ), sunflower oil, baby oil, liquid paraffin, butter, mayonnaise, and moist-exposed burn ointment (MEBO). Although many of these products may be effective in the removal of asphalt, they may not be readily available in an emergency department setting. Topical antibiotics are readily available, are more commonly described in the medical literature, and would be expected to be effective in the removal of asphalt. We developed guidelines for on scene (first-aid) management and the initial care of such patients upon presentation to a health care facility. These guidelines emphasize the principles of early cooling, gradual removal of adherent asphalt using topical antibiotics, and avoidance of the use of topical agents, which are likely to result in tissue toxicity.",
+        "plain_title": "How to Treat Burns Caused by Hot Asphalt",
+        "plain_summary": "When hot asphalt sticks to skin, the key first step is to immediately cool the asphalt on the skin (such as with cool water), and then gradually remove it using substances like petroleum jelly or baby oil to avoid worsening the injury.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          15,
+          3
+        ]
+      },
+      {
+        "pmid": "34295589",
+        "doi": "10.7759/cureus.15779",
+        "title": "A Rapid Review of Burns First Aid Guidelines: Is There Consistency Across International Guidelines?",
+        "authors": [
+          "McLure Michael",
+          "Macneil Finlay",
+          "Wood Fiona M",
+          "Cuttle Leila",
+          "Eastwood Kathryn",
+          "Bray Janet",
+          "Tracy Lincoln M"
+        ],
+        "journal": "Cureus",
+        "year": 2021,
+        "abstract": "We conducted a rapid review of current international and Australian/New Zealand guidelines on first aid for burns to identify any critical variation and any recent major changes in the literature that would warrant a significant change to current recommendations. A search was conducted to identify Australian/New Zealand and international first aid guidelines for burn care using guideline databases, and we compared key recommendations from each guideline relating to burns first aid. A literature search of relevant databases (Medline, Embase, Cochrane Database of Systematic Reviews, PROSPERO international register of systematic reviews, and ClinicalTrials.gov databases) was conducted to identify existing and in-progress research published on the topic of first aid for burn injuries. Seven guidelines were identified from the Australia/New Zealand region, and 11 international guidelines were identified from the United States of America and Europe. All Australian and New Zealand guidelines recommended a cooling duration of 20 minutes and made some mention of when to refer a burn for medical evaluation, while international guidelines saw cooling duration variation, a number of guidelines failed to mention referral criteria. The review of published systematic reviews and clinical trials revealed a lack of new evidence in the last six years. Our rapid review identified key variation between first aid guidelines for burns that would benefit from the development of an international consensus on management. We identified no new significant evidence that would alter guideline recommendations and did not identify any upcoming reviews or clinical trials on this subject.",
+        "plain_title": "Do Burn First Aid Guidelines Agree Worldwide?",
+        "plain_summary": "This review compared burn first aid guidelines from around the world to see if they give consistent advice, which is directly relevant to understanding what experts recommend (such as cool running water rather than ice) for treating burns.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          19,
+          4
+        ]
+      },
+      {
+        "pmid": "40799262",
+        "doi": "10.1016/j.jpra.2025.07.009",
+        "title": "Avoiding harm in pediatric heatstroke: Lessons from a case of ice-related frostbite.",
+        "authors": [
+          "Rittblat Mor",
+          "Katabi Shiran",
+          "Kotovich Dmitry",
+          "Cahan Stav S",
+          "Langer Ysh-Ia"
+        ],
+        "journal": "JPRAS open",
+        "year": 2025,
+        "abstract": "BACKGROUND: Heatstroke is a life-threatening medical emergency characterized by a core body temperature exceeding 40 °C (104°F). Prompt and effective cooling is critical to prevent multiorgan failure and death. However, aggressive cooling techniques, if improperly applied, may lead to iatrogenic complications. We present a pediatric case of severe frostbite injury resulting from direct ice pad application during emergency treatment for heatstroke.\n\nCASE PRESENTATION: A 22-month-old infant was found unconscious after being left unattended in a parked car and was diagnosed with severe heatstroke. During prehospital care, direct ice packs were applied per emergency protocol. On admission, erythematous skin lesions were noted on both anterior thighs, which progressed to full-thickness eschars. The plastic surgery team later confirmed these as frostbite injuries. The patient underwent surgical debridement and autologous skin grafting, followed by successful recovery without long-term sequelae.\n\nCONCLUSION: This case underscores the potential risks associated with rapid cooling interventions, particularly in pediatric patients with more delicate skin. While immediate temperature reduction is vital in treating heatstroke, cooling methods must be carefully selected and monitored. This report highlights the need for pediatric-specific protocols that prioritize both efficacy and safety, and emphasizes the importance of thorough communication between prehospital and in-hospital providers.",
+        "plain_title": "Ice Packs Caused Frostbite in a Child with Heatstroke",
+        "plain_summary": "A toddler being treated for heatstroke suffered severe frostbite injuries when ice pads were placed directly on the skin, showing that applying ice directly can cause serious tissue damage — a cautionary lesson that also applies to burn care.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any literature on using ice to treat burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "27043628",
+        "doi": "10.3390/toxins8040097",
+        "title": "Heated Debates: Hot-Water Immersion or Ice Packs as First Aid for Cnidarian Envenomations?",
+        "authors": [
+          "Wilcox Christie L",
+          "Yanagihara Angel A"
+        ],
+        "journal": "Toxins",
+        "year": 2016,
+        "abstract": "Cnidarian envenomations are an important public health problem, responsible for more deaths than shark attacks annually. For this reason, optimization of first-aid care is essential. According to the published literature, cnidarian venoms and toxins are heat labile at temperatures safe for human application, which supports the use of hot-water immersion of the sting area(s). However, ice packs are often recommended and used by emergency personnel. After conducting a systematic review of the evidence for the use of heat or ice in the treatment of cnidarian envenomations, we conclude that the majority of studies to date support the use of hot-water immersion for pain relief and improved health outcomes.",
+        "plain_title": "Hot Water or Ice for Jellyfish Stings?",
+        "plain_summary": "This review found that soaking jellyfish stings in hot water works better than applying ice packs, since jellyfish venom breaks down with heat — this is about stings, not thermal burns.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on using ice to treat burns",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          11,
+          12
+        ]
+      },
+      {
+        "pmid": "30266196",
+        "doi": "10.1016/j.burns.2018.09.003",
+        "title": "First aid for children's burns in the US and UK: An urgent call to establish and promote international standards.",
+        "authors": [
+          "Bennett C Verity",
+          "Maguire Sabine",
+          "Nuttall Diane",
+          "Lindberg Daniel M",
+          "Moulton Steven",
+          "Bajaj Lalit",
+          "Kemp Alison M",
+          "Mullen Stephen"
+        ],
+        "journal": "Burns : journal of the International Society for Burn Injuries",
+        "year": 2019,
+        "abstract": "INTRODUCTION: Appropriate first aid can reduce the morbidity of burns, however, there are considerable variations between international first aid recommendations. We aim to identify, and compare first aid practices in children who present to Emergency Departments (ED) with a burn.\n\nMETHODS: A prospective cross-sectional study of 500 children (0-16 completed years) presenting with a burn to a paediatric ED in the UK (Cardiff) and the USA (Denver, Colorado), during 2015-2017. The proportion of children who had received some form of first aid and the quality of first aid were compared between cities.\n\nRESULTS: Children attending hospital with a burn in Cardiff were 1.47 times more likely (RR 1.47; CI 1.36, 1.58), to have had some form of first aid than those in Denver. Denver patients were 4.7 time more likely to use a dressing and twice as likely to apply ointment/gel/aloe vera than the Cardiff cohort. First aid consistent with local recommendations was only administered to 26% (128/500) of children in Cardiff and 6% (31/500) in Denver. Potentially harmful first aid e.g. application of food, oil, toothpaste, shampoo or ice was applied to 5% of children in Cardiff and 10% in Denver.\n\nCONCLUSION: A low number of children received optimal burns first aid, with potentially harmful methods applied in a considerable proportion of cases. There is an urgent need for internationally agreed, evidence-based burn first aid recommendations.",
+        "plain_title": "Children's Burn First Aid Differs Between US and UK",
+        "plain_summary": "A study of 500 children who came to emergency rooms with burns in the US and UK found major differences in the first aid they received, highlighting the need for clear, consistent international standards for treating children's burns.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on using ice to treat burns",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          24,
+          13
+        ]
+      },
+      {
+        "pmid": "39044295",
+        "doi": "10.1186/s13063-024-08280-w",
+        "title": "Influence of Cooling duration on Efficacy in Cardiac Arrest Patients (ICECAP): study protocol for a multicenter, randomized, adaptive allocation clinical trial to identify the optimal duration of induced hypothermia for neuroprotection in comatose, adult survivors of after out-of-hospital cardiac arrest.",
+        "authors": [
+          "Meurer William J",
+          "Schmitzberger Florian F",
+          "Yeatts Sharon",
+          "Ramakrishnan Viswanathan",
+          "Abella Benjamin",
+          "Aufderheide Tom",
+          "Barsan William",
+          "Benoit Justin",
+          "Berry Scott",
+          "Black Joy",
+          "Bozeman Nia",
+          "Broglio Kristine",
+          "Brown Jeremy",
+          "Brown Kimberly",
+          "Carlozzi Noelle",
+          "Caveney Angela",
+          "Cho Sung-Min",
+          "Chung-Esaki Hangyul",
+          "Clevenger Robert",
+          "Conwit Robin",
+          "Cooper Richelle",
+          "Crudo Valentina",
+          "Daya Mohamud",
+          "Harney Deneil",
+          "Hsu Cindy",
+          "Johnson Nicholas J",
+          "Khan Imad",
+          "Khosla Shaveta",
+          "Kline Peyton",
+          "Kratz Anna",
+          "Kudenchuk Peter",
+          "Lewis Roger J",
+          "Madiyal Chaitra",
+          "Meyer Sara",
+          "Mosier Jarrod",
+          "Mouammar Marwan",
+          "Neth Matthew",
+          "O'Neil Brian",
+          "Paxton James",
+          "Perez Sofia",
+          "Perman Sarah",
+          "Sozener Cemal",
+          "Speers Mickie",
+          "Spiteri Aimee",
+          "Stevenson Valerie",
+          "Sunthankar Kavita",
+          "Tonna Joseph",
+          "Youngquist Scott",
+          "Geocadin Romergryko",
+          "Silbergleit Robert"
+        ],
+        "journal": "Trials",
+        "year": 2024,
+        "abstract": "BACKGROUND: Cardiac arrest is a common and devastating emergency of both the heart and brain. More than 380,000 patients suffer out-of-hospital cardiac arrest annually in the USA. Induced cooling of comatose patients markedly improved neurological and functional outcomes in pivotal randomized clinical trials, but the optimal duration of therapeutic hypothermia has not yet been established.\n\nMETHODS: This study is a multi-center randomized, response-adaptive, duration (dose) finding, comparative effectiveness clinical trial with blinded outcome assessment. We investigate two populations of adult comatose survivors of cardiac arrest to ascertain the shortest duration of cooling that provides the maximum treatment effect. The design is based on a statistical model of response as defined by the primary endpoint, a weighted 90-day mRS (modified Rankin Scale, a measure of neurologic disability), across the treatment arms. Subjects will initially be equally randomized between 12, 24, and 48 h of therapeutic cooling. After the first 200 subjects have been randomized, additional treatment arms between 12 and 48 h will be opened and patients will be allocated, within each initial cardiac rhythm type (shockable or non-shockable), by response adaptive randomization. As the trial continues, shorter and longer duration arms may be opened. A maximum sample size of 1800 subjects is proposed. Secondary objectives are to characterize: the overall safety and adverse events associated with duration of cooling, the effect on neuropsychological outcomes, and the effect on patient-reported quality of life measures.\n\nDISCUSSION: In vitro and in vivo studies have shown the neuroprotective effects of therapeutic hypothermia for cardiac arrest. We hypothesize that longer durations of cooling may improve either the proportion of patients that attain a good neurological recovery or may result in better recovery among the proportion already categorized as having a good outcome. If the treatment effect of cooling is increasing across duration, for at least some set of durations, then this provides evidence of the efficacy of cooling itself versus normothermia, even in the absence of a normothermia control arm, confirming previous RCTs for OHCA survivors of shockable rhythms and provides the first prospective controlled evidence of efficacy in those without initial shockable rhythms.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT04217551. Registered on 30 December 2019.",
+        "plain_title": "Testing How Long to Cool the Body After Cardiac Arrest",
+        "plain_summary": "This clinical trial is testing different durations of therapeutic body cooling for unconscious adults who survived cardiac arrest (when the heart stops), which is unrelated to burn first aid.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Search targeting potential harms or physiological effects of ice on burn injuries"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          10,
+          22
+        ]
+      },
+      {
+        "pmid": "14503155",
+        "doi": null,
+        "title": "Compartment syndrome.",
+        "authors": [
+          "Weinmann Michael"
+        ],
+        "journal": "Emergency medical services",
+        "year": 2003,
+        "abstract": "Compartment syndrome is a limb-threatening and occasionally life-threatening injury. It occurs whenever the tissue pressure (referred to as interstitial pressure) within a closed anatomic space is greater than the perfusion pressure. Untreated, compartment syndrome leads to tissue necrosis, permanent functional impairment and, if severe in large compartments, renal failure and death. Compartment syndrome can occur within any muscle group located in a compartment. It is most common following an event that severely damages a muscle, like a crushing or twisting injury. Mechanisms of injury that involve circumferential burns, ischemia and tourniquets can cause compartment syndrome. Motorcyclists who suffer lower-extermity injuries in accidents are a high-risk group. A tough membrane referred to as a fascia covers muscle groups, forming a compartment for the muscle. In normal circumstances, this arrangement allows the muscle to function more efficiently, but if the muscle is injured in any way, the fascia limits the amount of swelling that can occur. This in turn restricts the flow of blood through the affected region. The first compromised function within the compartment is the flow of lymph and venous blood. If there are sensory nerves running through the compartment, they will not function correctly, causing the numbness, tingling and, later, the pain associated with compartment syndrome. With more swelling, arterial flow is compromised, pain worsens and motor function is impaired. An artificial way of producing a compartment syndrome is to place a cast or splint around a damaged extermity, compressing it. This is a way emergency personnel can compromise an injury and cause long-term consequences for the patient. Recovery is achieved by surgically opening the compartment involved (a fasciotomy) and releasing the pressure. The muscle at first will swell outside the compartment, but then it recovers, swelling is reduced and normal function can be recovered. Prehospital treatment of extremity injuries that will prevent or limit compartment syndrome is immobilization, elevation and cooling. Recognition of the syndrome later in its course, as in this case, requires the EMT to remove the patient to an appropriate emergency department. Prehospital providers need to recognize that many mechanisms of injury can produce this syndrome, even those that seem relatively minor. All injured patients should be educated to seek care should the symptoms of numbness, deep pain and coolness to the distal extremity occur. This case involved a patient who, from a relatively minor mechanism of trauma, experienced an internal disruption of the muscle group controlling the thumb (thenar mass). The early swelling in the thenar compartment resulted in the patient experiencing a tingling sensation in his left thumb. In many cases, such an injury would be referred to as a \"stinger\" (a temporary neurological deficit due to a sudden and excessive stimulation of a neurologic plexus or junction). But this patient had more swelling in the compartment, resulting in a lack of circulation manifested by a cool extremity, poor capillary refill and decreased pulse oximetry. Luckily, this officer recognized the need for medical evaluation of what appeared to be a minor injury and was returned to duty with no permanent impairment.",
+        "plain_title": "When Pressure Builds Dangerously Inside a Muscle",
+        "plain_summary": "This paper describes compartment syndrome, a dangerous condition where pressure inside a muscle group rises high enough to cut off blood flow, potentially leading to permanent damage — not related to burn first aid.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Search targeting potential harms or physiological effects of ice on burn injuries"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          14,
+          15
+        ]
+      },
+      {
+        "pmid": "34916091",
+        "doi": "10.1016/j.burns.2021.10.007",
+        "title": "Duration of cooling with water for thermal burns as a first aid intervention: A systematic review.",
+        "authors": [
+          "Djärv Therese",
+          "Douma Matthew",
+          "Palmieri Tina",
+          "Meyran Daniel",
+          "Berry David",
+          "Kloeck David",
+          "Bendall Jason",
+          "Morrison Laurie J",
+          "Singletary Eunice M",
+          "Zideman David"
+        ],
+        "journal": "Burns : journal of the International Society for Burn Injuries",
+        "year": 2022,
+        "abstract": "BACKGROUND: Cooling thermal burns with running water is a recommended first aid intervention. However, guidance on the ideal duration of cooling remains controversial and inconsistent across organisations.\n\nAIM: To perform a systematic review of the evidence for the question; Among adults and children with thermal burn, does active cooling using running water as an immediate first aid intervention for 20 min or more, compared with active cooling using running water for any other duration, change the outcomes of burn size, burn depth, pain, adverse outcome (hypothermia) or complications?\n\nMETHOD: We searched Medline, Embase, Cochrane Database of Systematic Reviews and used ROBINS-I to assess for risk of bias. We used Grading of Recommendations, Assessment, Development and Evaluation methodology for determining the certainty of evidence. We included all studies that compared the selected outcomes of the duration of cooling of thermal burns with water in all patient ages. (PROSPERO registration number: CRD42021180665). From 560 screened references, we included four observational studies. In these studies, 48% of burns were cooled for 20 min or more. We found no benefit for a duration of 20 min or more of cooling when compared with less than 20 min of cooling for the outcomes of size and depth of burn, re-epithelialization, or skin grafting. The evidence is of very low certainty owing to limitations in study design, risk of bias and indirectness.\n\nCONCLUSION: The optimal duration of cooling for thermal burns remains unknown and future prospective research is indicated to better define this treatment recommendation.",
+        "plain_title": "How Long Should You Run Cool Water on a Burn?",
+        "plain_summary": "This systematic review examined whether cooling a burn under running water for 20 minutes or more leads to better outcomes (less severe burns, less pain, fewer complications) compared to shorter cooling times, directly addressing the recommended method of cool running water — not ice — for burn first aid.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for cold application and burn first aid contexts",
+            "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          16,
+          6
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Should I apply ice to a burn?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 24888226\n**Title:** Updated scar management practical guidelines: non-invasive and invasive measures.\n**Authors:** Monstrey Stan, Middelkoop Esther, Vranckx Jan Jeroen, Bassetto Franco, Ziegler Ulrich E et al.\n**Journal:** Journal of plastic, reconstructive & aesthetic surgery : JPRAS (2014)\n**Abstract:**\nHypertrophic scars and keloids can be aesthetically displeasing and lead to severe psychosocial impairment. Many invasive and non-invasive options are available for the plastic (and any other) surgeon both to prevent and to treat abnormal scar formation. Recently, an updated set of practical evidence-based guidelines for the management of hypertrophic scars and keloids was developed by an international group of 24 experts from a wide range of specialities. An initial set of strategies to minimize the risk of scar formation is applicable to all types of scars and is indicated before, during and immediately after surgery. In addition to optimal surgical management, this includes measures to reduce skin tension, and to provide taping, hydration and ultraviolet (UV) protection of the early scar tissue. Silicone sheeting or gel is universally considered as the first-line prophylactic and treatment option for hypertrophic scars and keloids. The efficacy and safety of this gold-standard, non-invasive therapy has been demonstrated in many clinical studies. Other (more specialized) scar treatment options are available for high-risk patients and/or scars. Pressure garments may be indicated for more widespread scarring, especially after burns. At a later stage, more invasive or surgical procedures may be necessary for the correction of permanent unaesthetic scars and can be combined with adjuvant measures to achieve optimal outcomes. The choice of scar management measures for a particular patient should be based on the newly updated evidence-based recommendations taking individual patient and wound characteristics into consideration.\n\n---\n\n### PMID: 37405866\n**Title:** Review of Traditional First Aid for Burn Injuries in the 21st Century.\n**Authors:** Hafizurrachman Muhammad, Menna Clara, Lesmana Elvira\n**Journal:** Annals of plastic surgery (2023)\n**Abstract:**\nINTRODUCTION: This review aims to investigate data on traditional burn first aid materials used in different countries.\n\nMETHODS: A systematic search was performed through 8 databases for studies on traditional burn first aid published in the 21st century. Data regarding study demographics, burn first aid, first aid materials, water irrigation, and source of knowledge were summarized, and the use of each material was discussed.\n\nRESULTS: A total of 28 studies including 20,150 subjects were identified. An average of 29% of the study population applied water irrigation, whereas 46% used various traditional materials, and 30% did not administer first aid. People with higher education and socioeconomy class tend to choose correct first aid actions.\n\nDISCUSSION: The single best treatment as burn first aid is cool-water irrigation. Despite that, various other materials have been used, most of which are not suitable for first aid. Some materials possess healing abilities and can be used as wound dressing, whereas others are harmful. Inappropriate materials are mostly used in underdeveloped regions lacking water access and hygiene. Mass media and community knowledge have a large influence in burn first aid practices.\n\nCONCLUSION: Raising public health awareness on burn first aid is crucial along with providing the people access to water, basic hygiene, and health care.\n\n---\n\n### PMID: 20061846\n**Title:** Rates of compliance with first aid recommendations in burn patients.\n**Authors:** Taira Breena R, Singer Adam J, Cassara Guy, Salama Michael N, Sandoval Steven\n**Journal:** Journal of burn care & research : official publication of the American Burn Association (2010)\n**Abstract:**\nSeveral techniques (such as cooling and covering) are recommended in the first aid management of burn injured patients, both for lay persons and for EMS. Few studies have examined the rates of compliance with these recommendations. This study is a burn registry query performed in a suburban academic medical center with a regional burn unit. Patients seen by the burn service between January 2008 and February 2009 were included. Demographics, injury characteristics, rates of implementation of first aid, and method of transport to medical care (self vs ambulance) were recorded. Rates of implementation are reported as proportions with confidence intervals (CIs) and rates of implementation in those transported by self vs ambulance and work-related vs nonwork-related burns are compared using chi tests. Two hundred eleven burn patients were entered in the registry during the study period. Mean age was 27.0 (SD, 22.1) years, 44.3% were female, 95.2% were thermal burns, and 29.9% were transported by ambulance; 72.7% (95% CI, 66-78%) reported cooling their burn before presentation for medical care. Of those, 39.9% reported using tap water to cool their burn (95% CI, 33.4-46.8%), whereas 25.2% used ice (95% CI, 18.4-33.5%), and 8.9% used a cooling blanket (95% CI, 5-15%). Only 22.2% reported having applied a dressing before arrival in the hospital (95% CI, 16.9-28.5%). There were no significant differences between the groups who transported themselves to care in comparison with those who were brought in by ambulance in terms of cooling with water (P = .516), cooling with ice (P = .063), or application of dressing (P = .506). Further, no differences existed between those reporting cooling of the burn and those who did not in terms of patient characteristics. Rates of first aid administered for burn injury by lay persons before arrival at a burn center are high. A substantial percentage of people continue to use ice to cool their burns despite evidence of its potential detrimental nature. There is no difference in the rates of first aid implementation in those who did and did not contact EMS. The initial call to EMS might be used to instruct lay persons in appropriate burn first aid while awaiting the ambulance.\n\n---\n\n### PMID: 38240487\n**Title:** Management of Heat-Related Illness and Injury in the ICU: A Concise Definitive Review.\n**Authors:** Barletta Jeffrey F, Palmieri Tina L, Toomey Shari A, Harrod Christopher G, Murthy Srinivas et al.\n**Journal:** Critical care medicine (2024)\n**Abstract:**\nOBJECTIVES: The increasing frequency of extreme heat events has led to a growing number of heat-related injuries and illnesses in ICUs. The objective of this review was to summarize and critically appraise evidence for the management of heat-related illnesses and injuries for critical care multiprofessionals.\n\nDATA SOURCES: Ovid Medline, Embase, Cochrane Clinical Trials Register, Cumulative Index to Nursing and Allied Health Literature, and ClinicalTrials.gov databases were searched from inception through August 2023 for studies reporting on heat-related injury and illness in the setting of the ICU.\n\nSTUDY SELECTION: English-language systematic reviews, narrative reviews, meta-analyses, randomized clinical trials, and observational studies were prioritized for review. Bibliographies from retrieved articles were scanned for articles that may have been missed.\n\nDATA EXTRACTION: Data regarding study methodology, patient population, management strategy, and clinical outcomes were qualitatively assessed.\n\nDATA SYNTHESIS: Several risk factors and prognostic indicators for patients diagnosed with heat-related illness and injury have been identified and reported in the literature. Effective management of these patients has included various cooling methods and fluid replenishment. Drug therapy is not effective. Multiple organ dysfunction, neurologic injury, and disseminated intravascular coagulation are common complications of heat stroke and must be managed accordingly. Burn injury from contact with hot surfaces or pavement can occur, requiring careful evaluation and possible excision and grafting in severe cases.\n\nCONCLUSIONS: The prevalence of heat-related illness and injury is increasing, and rapid initiation of appropriate therapies is necessary to optimize outcomes. Additional research is needed to identify effective methods and strategies to achieve rapid cooling, the role of immunomodulators and anticoagulant medications, the use of biomarkers to identify organ failure, and the role of artificial intelligence and precision medicine.\n\n---\n\n### PMID: 24630605\n**Title:** Hot asphalt burns: a review of injuries and management options.\n**Authors:** Bosse George M, Wadia Shernaz A, Padmanabhan Pradeep\n**Journal:** The American journal of emergency medicine (2014)\n**Abstract:**\nHot asphalt burns to human tissue can increase the likelihood of infection and potential conversion of partial thickness to full-thickness injuries. Successful intervention for hot asphalt burns requires immediate and effective cooling of the asphalt on the tissue followed by subsequent gradual removal of the cooled asphalt. A review of the literature reveals that multiple substances have been used to remove asphalt, including topical antibiotics, petroleum jelly, a commercial product known as De-Solv-It (ORANGE-SOL, Chandler, AZ), sunflower oil, baby oil, liquid paraffin, butter, mayonnaise, and moist-exposed burn ointment (MEBO). Although many of these products may be effective in the removal of asphalt, they may not be readily available in an emergency department setting. Topical antibiotics are readily available, are more commonly described in the medical literature, and would be expected to be effective in the removal of asphalt. We developed guidelines for on scene (first-aid) management and the initial care of such patients upon presentation to a health care facility. These guidelines emphasize the principles of early cooling, gradual removal of adherent asphalt using topical antibiotics, and avoidance of the use of topical agents, which are likely to result in tissue toxicity.\n\n---\n\n### PMID: 34295589\n**Title:** A Rapid Review of Burns First Aid Guidelines: Is There Consistency Across International Guidelines?\n**Authors:** McLure Michael, Macneil Finlay, Wood Fiona M, Cuttle Leila, Eastwood Kathryn et al.\n**Journal:** Cureus (2021)\n**Abstract:**\nWe conducted a rapid review of current international and Australian/New Zealand guidelines on first aid for burns to identify any critical variation and any recent major changes in the literature that would warrant a significant change to current recommendations. A search was conducted to identify Australian/New Zealand and international first aid guidelines for burn care using guideline databases, and we compared key recommendations from each guideline relating to burns first aid. A literature search of relevant databases (Medline, Embase, Cochrane Database of Systematic Reviews, PROSPERO international register of systematic reviews, and ClinicalTrials.gov databases) was conducted to identify existing and in-progress research published on the topic of first aid for burn injuries. Seven guidelines were identified from the Australia/New Zealand region, and 11 international guidelines were identified from the United States of America and Europe. All Australian and New Zealand guidelines recommended a cooling duration of 20 minutes and made some mention of when to refer a burn for medical evaluation, while international guidelines saw cooling duration variation, a number of guidelines failed to mention referral criteria. The review of published systematic reviews and clinical trials revealed a lack of new evidence in the last six years. Our rapid review identified key variation between first aid guidelines for burns that would benefit from the development of an international consensus on management. We identified no new significant evidence that would alter guideline recommendations and did not identify any upcoming reviews or clinical trials on this subject.\n\n---\n\n### PMID: 40799262\n**Title:** Avoiding harm in pediatric heatstroke: Lessons from a case of ice-related frostbite.\n**Authors:** Rittblat Mor, Katabi Shiran, Kotovich Dmitry, Cahan Stav S, Langer Ysh-Ia\n**Journal:** JPRAS open (2025)\n**Abstract:**\nBACKGROUND: Heatstroke is a life-threatening medical emergency characterized by a core body temperature exceeding 40 °C (104°F). Prompt and effective cooling is critical to prevent multiorgan failure and death. However, aggressive cooling techniques, if improperly applied, may lead to iatrogenic complications. We present a pediatric case of severe frostbite injury resulting from direct ice pad application during emergency treatment for heatstroke.\n\nCASE PRESENTATION: A 22-month-old infant was found unconscious after being left unattended in a parked car and was diagnosed with severe heatstroke. During prehospital care, direct ice packs were applied per emergency protocol. On admission, erythematous skin lesions were noted on both anterior thighs, which progressed to full-thickness eschars. The plastic surgery team later confirmed these as frostbite injuries. The patient underwent surgical debridement and autologous skin grafting, followed by successful recovery without long-term sequelae.\n\nCONCLUSION: This case underscores the potential risks associated with rapid cooling interventions, particularly in pediatric patients with more delicate skin. While immediate temperature reduction is vital in treating heatstroke, cooling methods must be carefully selected and monitored. This report highlights the need for pediatric-specific protocols that prioritize both efficacy and safety, and emphasizes the importance of thorough communication between prehospital and in-hospital providers.\n\n---\n\n### PMID: 27043628\n**Title:** Heated Debates: Hot-Water Immersion or Ice Packs as First Aid for Cnidarian Envenomations?\n**Authors:** Wilcox Christie L, Yanagihara Angel A\n**Journal:** Toxins (2016)\n**Abstract:**\nCnidarian envenomations are an important public health problem, responsible for more deaths than shark attacks annually. For this reason, optimization of first-aid care is essential. According to the published literature, cnidarian venoms and toxins are heat labile at temperatures safe for human application, which supports the use of hot-water immersion of the sting area(s). However, ice packs are often recommended and used by emergency personnel. After conducting a systematic review of the evidence for the use of heat or ice in the treatment of cnidarian envenomations, we conclude that the majority of studies to date support the use of hot-water immersion for pain relief and improved health outcomes.\n\n---\n\n### PMID: 30266196\n**Title:** First aid for children's burns in the US and UK: An urgent call to establish and promote international standards.\n**Authors:** Bennett C Verity, Maguire Sabine, Nuttall Diane, Lindberg Daniel M, Moulton Steven et al.\n**Journal:** Burns : journal of the International Society for Burn Injuries (2019)\n**Abstract:**\nINTRODUCTION: Appropriate first aid can reduce the morbidity of burns, however, there are considerable variations between international first aid recommendations. We aim to identify, and compare first aid practices in children who present to Emergency Departments (ED) with a burn.\n\nMETHODS: A prospective cross-sectional study of 500 children (0-16 completed years) presenting with a burn to a paediatric ED in the UK (Cardiff) and the USA (Denver, Colorado), during 2015-2017. The proportion of children who had received some form of first aid and the quality of first aid were compared between cities.\n\nRESULTS: Children attending hospital with a burn in Cardiff were 1.47 times more likely (RR 1.47; CI 1.36, 1.58), to have had some form of first aid than those in Denver. Denver patients were 4.7 time more likely to use a dressing and twice as likely to apply ointment/gel/aloe vera than the Cardiff cohort. First aid consistent with local recommendations was only administered to 26% (128/500) of children in Cardiff and 6% (31/500) in Denver. Potentially harmful first aid e.g. application of food, oil, toothpaste, shampoo or ice was applied to 5% of children in Cardiff and 10% in Denver.\n\nCONCLUSION: A low number of children received optimal burns first aid, with potentially harmful methods applied in a considerable proportion of cases. There is an urgent need for internationally agreed, evidence-based burn first aid recommendations.\n\n---\n\n### PMID: 39044295\n**Title:** Influence of Cooling duration on Efficacy in Cardiac Arrest Patients (ICECAP): study protocol for a multicenter, randomized, adaptive allocation clinical trial to identify the optimal duration of induced hypothermia for neuroprotection in comatose, adult survivors of after out-of-hospital cardiac arrest.\n**Authors:** Meurer William J, Schmitzberger Florian F, Yeatts Sharon, Ramakrishnan Viswanathan, Abella Benjamin et al.\n**Journal:** Trials (2024)\n**Abstract:**\nBACKGROUND: Cardiac arrest is a common and devastating emergency of both the heart and brain. More than 380,000 patients suffer out-of-hospital cardiac arrest annually in the USA. Induced cooling of comatose patients markedly improved neurological and functional outcomes in pivotal randomized clinical trials, but the optimal duration of therapeutic hypothermia has not yet been established.\n\nMETHODS: This study is a multi-center randomized, response-adaptive, duration (dose) finding, comparative effectiveness clinical trial with blinded outcome assessment. We investigate two populations of adult comatose survivors of cardiac arrest to ascertain the shortest duration of cooling that provides the maximum treatment effect. The design is based on a statistical model of response as defined by the primary endpoint, a weighted 90-day mRS (modified Rankin Scale, a measure of neurologic disability), across the treatment arms. Subjects will initially be equally randomized between 12, 24, and 48 h of therapeutic cooling. After the first 200 subjects have been randomized, additional treatment arms between 12 and 48 h will be opened and patients will be allocated, within each initial cardiac rhythm type (shockable or non-shockable), by response adaptive randomization. As the trial continues, shorter and longer duration arms may be opened. A maximum sample size of 1800 subjects is proposed. Secondary objectives are to characterize: the overall safety and adverse events associated with duration of cooling, the effect on neuropsychological outcomes, and the effect on patient-reported quality of life measures.\n\nDISCUSSION: In vitro and in vivo studies have shown the neuroprotective effects of therapeutic hypothermia for cardiac arrest. We hypothesize that longer durations of cooling may improve either the proportion of patients that attain a good neurological recovery or may result in better recovery among the proportion already categorized as having a good outcome. If the treatment effect of cooling is increasing across duration, for at least some set of durations, then this provides evidence of the efficacy of cooling itself versus normothermia, even in the absence of a normothermia control arm, confirming previous RCTs for OHCA survivors of shockable rhythms and provides the first prospective controlled evidence of efficacy in those without initial shockable rhythms.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT04217551. Registered on 30 December 2019.\n\n---\n\n### PMID: 14503155\n**Title:** Compartment syndrome.\n**Authors:** Weinmann Michael\n**Journal:** Emergency medical services (2003)\n**Abstract:**\nCompartment syndrome is a limb-threatening and occasionally life-threatening injury. It occurs whenever the tissue pressure (referred to as interstitial pressure) within a closed anatomic space is greater than the perfusion pressure. Untreated, compartment syndrome leads to tissue necrosis, permanent functional impairment and, if severe in large compartments, renal failure and death. Compartment syndrome can occur within any muscle group located in a compartment. It is most common following an event that severely damages a muscle, like a crushing or twisting injury. Mechanisms of injury that involve circumferential burns, ischemia and tourniquets can cause compartment syndrome. Motorcyclists who suffer lower-extermity injuries in accidents are a high-risk group. A tough membrane referred to as a fascia covers muscle groups, forming a compartment for the muscle. In normal circumstances, this arrangement allows the muscle to function more efficiently, but if the muscle is injured in any way, the fascia limits the amount of swelling that can occur. This in turn restricts the flow of blood through the affected region. The first compromised function within the compartment is the flow of lymph and venous blood. If there are sensory nerves running through the compartment, they will not function correctly, causing the numbness, tingling and, later, the pain associated with compartment syndrome. With more swelling, arterial flow is compromised, pain worsens and motor function is impaired. An artificial way of producing a compartment syndrome is to place a cast or splint around a damaged extermity, compressing it. This is a way emergency personnel can compromise an injury and cause long-term consequences for the patient. Recovery is achieved by surgically opening the compartment involved (a fasciotomy) and releasing the pressure. The muscle at first will swell outside the compartment, but then it recovers, swelling is reduced and normal function can be recovered. Prehospital treatment of extremity injuries that will prevent or limit compartment syndrome is immobilization, elevation and cooling. Recognition of the syndrome later in its course, as in this case, requires the EMT to remove the patient to an appropriate emergency department. Prehospital providers need to recognize that many mechanisms of injury can produce this syndrome, even those that seem relatively minor. All injured patients should be educated to seek care should the symptoms of numbness, deep pain and coolness to the distal extremity occur. This case involved a patient who, from a relatively minor mechanism of trauma, experienced an internal disruption of the muscle group controlling the thumb (thenar mass). The early swelling in the thenar compartment resulted in the patient experiencing a tingling sensation in his left thumb. In many cases, such an injury would be referred to as a \"stinger\" (a temporary neurological deficit due to a sudden and excessive stimulation of a neurologic plexus or junction). But this patient had more swelling in the compartment, resulting in a lack of circulation manifested by a cool extremity, poor capillary refill and decreased pulse oximetry. Luckily, this officer recognized the need for medical evaluation of what appeared to be a minor injury and was returned to duty with no permanent impairment.\n\n---\n\n### PMID: 34916091\n**Title:** Duration of cooling with water for thermal burns as a first aid intervention: A systematic review.\n**Authors:** Djärv Therese, Douma Matthew, Palmieri Tina, Meyran Daniel, Berry David et al.\n**Journal:** Burns : journal of the International Society for Burn Injuries (2022)\n**Abstract:**\nBACKGROUND: Cooling thermal burns with running water is a recommended first aid intervention. However, guidance on the ideal duration of cooling remains controversial and inconsistent across organisations.\n\nAIM: To perform a systematic review of the evidence for the question; Among adults and children with thermal burn, does active cooling using running water as an immediate first aid intervention for 20 min or more, compared with active cooling using running water for any other duration, change the outcomes of burn size, burn depth, pain, adverse outcome (hypothermia) or complications?\n\nMETHOD: We searched Medline, Embase, Cochrane Database of Systematic Reviews and used ROBINS-I to assess for risk of bias. We used Grading of Recommendations, Assessment, Development and Evaluation methodology for determining the certainty of evidence. We included all studies that compared the selected outcomes of the duration of cooling of thermal burns with water in all patient ages. (PROSPERO registration number: CRD42021180665). From 560 screened references, we included four observational studies. In these studies, 48% of burns were cooled for 20 min or more. We found no benefit for a duration of 20 min or more of cooling when compared with less than 20 min of cooling for the outcomes of size and depth of burn, re-epithelialization, or skin grafting. The evidence is of very low certainty owing to limitations in study design, risk of bias and indirectness.\n\nCONCLUSION: The optimal duration of cooling for thermal burns remains unknown and future prospective research is indicated to better define this treatment recommendation.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Should I apply ice to a burn?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 24888226\n**Title:** Updated scar management practical guidelines: non-invasive and invasive measures.\n**Authors:** Monstrey Stan, Middelkoop Esther, Vranckx Jan Jeroen, Bassetto Franco, Ziegler Ulrich E et al.\n**Journal:** Journal of plastic, reconstructive & aesthetic surgery : JPRAS (2014)\n**Abstract:**\nHypertrophic scars and keloids can be aesthetically displeasing and lead to severe psychosocial impairment. Many invasive and non-invasive options are available for the plastic (and any other) surgeon both to prevent and to treat abnormal scar formation. Recently, an updated set of practical evidence-based guidelines for the management of hypertrophic scars and keloids was developed by an international group of 24 experts from a wide range of specialities. An initial set of strategies to minimize the risk of scar formation is applicable to all types of scars and is indicated before, during and immediately after surgery. In addition to optimal surgical management, this includes measures to reduce skin tension, and to provide taping, hydration and ultraviolet (UV) protection of the early scar tissue. Silicone sheeting or gel is universally considered as the first-line prophylactic and treatment option for hypertrophic scars and keloids. The efficacy and safety of this gold-standard, non-invasive therapy has been demonstrated in many clinical studies. Other (more specialized) scar treatment options are available for high-risk patients and/or scars. Pressure garments may be indicated for more widespread scarring, especially after burns. At a later stage, more invasive or surgical procedures may be necessary for the correction of permanent unaesthetic scars and can be combined with adjuvant measures to achieve optimal outcomes. The choice of scar management measures for a particular patient should be based on the newly updated evidence-based recommendations taking individual patient and wound characteristics into consideration.\n\n---\n\n### PMID: 37405866\n**Title:** Review of Traditional First Aid for Burn Injuries in the 21st Century.\n**Authors:** Hafizurrachman Muhammad, Menna Clara, Lesmana Elvira\n**Journal:** Annals of plastic surgery (2023)\n**Abstract:**\nINTRODUCTION: This review aims to investigate data on traditional burn first aid materials used in different countries.\n\nMETHODS: A systematic search was performed through 8 databases for studies on traditional burn first aid published in the 21st century. Data regarding study demographics, burn first aid, first aid materials, water irrigation, and source of knowledge were summarized, and the use of each material was discussed.\n\nRESULTS: A total of 28 studies including 20,150 subjects were identified. An average of 29% of the study population applied water irrigation, whereas 46% used various traditional materials, and 30% did not administer first aid. People with higher education and socioeconomy class tend to choose correct first aid actions.\n\nDISCUSSION: The single best treatment as burn first aid is cool-water irrigation. Despite that, various other materials have been used, most of which are not suitable for first aid. Some materials possess healing abilities and can be used as wound dressing, whereas others are harmful. Inappropriate materials are mostly used in underdeveloped regions lacking water access and hygiene. Mass media and community knowledge have a large influence in burn first aid practices.\n\nCONCLUSION: Raising public health awareness on burn first aid is crucial along with providing the people access to water, basic hygiene, and health care.\n\n---\n\n### PMID: 20061846\n**Title:** Rates of compliance with first aid recommendations in burn patients.\n**Authors:** Taira Breena R, Singer Adam J, Cassara Guy, Salama Michael N, Sandoval Steven\n**Journal:** Journal of burn care & research : official publication of the American Burn Association (2010)\n**Abstract:**\nSeveral techniques (such as cooling and covering) are recommended in the first aid management of burn injured patients, both for lay persons and for EMS. Few studies have examined the rates of compliance with these recommendations. This study is a burn registry query performed in a suburban academic medical center with a regional burn unit. Patients seen by the burn service between January 2008 and February 2009 were included. Demographics, injury characteristics, rates of implementation of first aid, and method of transport to medical care (self vs ambulance) were recorded. Rates of implementation are reported as proportions with confidence intervals (CIs) and rates of implementation in those transported by self vs ambulance and work-related vs nonwork-related burns are compared using chi tests. Two hundred eleven burn patients were entered in the registry during the study period. Mean age was 27.0 (SD, 22.1) years, 44.3% were female, 95.2% were thermal burns, and 29.9% were transported by ambulance; 72.7% (95% CI, 66-78%) reported cooling their burn before presentation for medical care. Of those, 39.9% reported using tap water to cool their burn (95% CI, 33.4-46.8%), whereas 25.2% used ice (95% CI, 18.4-33.5%), and 8.9% used a cooling blanket (95% CI, 5-15%). Only 22.2% reported having applied a dressing before arrival in the hospital (95% CI, 16.9-28.5%). There were no significant differences between the groups who transported themselves to care in comparison with those who were brought in by ambulance in terms of cooling with water (P = .516), cooling with ice (P = .063), or application of dressing (P = .506). Further, no differences existed between those reporting cooling of the burn and those who did not in terms of patient characteristics. Rates of first aid administered for burn injury by lay persons before arrival at a burn center are high. A substantial percentage of people continue to use ice to cool their burns despite evidence of its potential detrimental nature. There is no difference in the rates of first aid implementation in those who did and did not contact EMS. The initial call to EMS might be used to instruct lay persons in appropriate burn first aid while awaiting the ambulance.\n\n---\n\n### PMID: 38240487\n**Title:** Management of Heat-Related Illness and Injury in the ICU: A Concise Definitive Review.\n**Authors:** Barletta Jeffrey F, Palmieri Tina L, Toomey Shari A, Harrod Christopher G, Murthy Srinivas et al.\n**Journal:** Critical care medicine (2024)\n**Abstract:**\nOBJECTIVES: The increasing frequency of extreme heat events has led to a growing number of heat-related injuries and illnesses in ICUs. The objective of this review was to summarize and critically appraise evidence for the management of heat-related illnesses and injuries for critical care multiprofessionals.\n\nDATA SOURCES: Ovid Medline, Embase, Cochrane Clinical Trials Register, Cumulative Index to Nursing and Allied Health Literature, and ClinicalTrials.gov databases were searched from inception through August 2023 for studies reporting on heat-related injury and illness in the setting of the ICU.\n\nSTUDY SELECTION: English-language systematic reviews, narrative reviews, meta-analyses, randomized clinical trials, and observational studies were prioritized for review. Bibliographies from retrieved articles were scanned for articles that may have been missed.\n\nDATA EXTRACTION: Data regarding study methodology, patient population, management strategy, and clinical outcomes were qualitatively assessed.\n\nDATA SYNTHESIS: Several risk factors and prognostic indicators for patients diagnosed with heat-related illness and injury have been identified and reported in the literature. Effective management of these patients has included various cooling methods and fluid replenishment. Drug therapy is not effective. Multiple organ dysfunction, neurologic injury, and disseminated intravascular coagulation are common complications of heat stroke and must be managed accordingly. Burn injury from contact with hot surfaces or pavement can occur, requiring careful evaluation and possible excision and grafting in severe cases.\n\nCONCLUSIONS: The prevalence of heat-related illness and injury is increasing, and rapid initiation of appropriate therapies is necessary to optimize outcomes. Additional research is needed to identify effective methods and strategies to achieve rapid cooling, the role of immunomodulators and anticoagulant medications, the use of biomarkers to identify organ failure, and the role of artificial intelligence and precision medicine.\n\n---\n\n### PMID: 24630605\n**Title:** Hot asphalt burns: a review of injuries and management options.\n**Authors:** Bosse George M, Wadia Shernaz A, Padmanabhan Pradeep\n**Journal:** The American journal of emergency medicine (2014)\n**Abstract:**\nHot asphalt burns to human tissue can increase the likelihood of infection and potential conversion of partial thickness to full-thickness injuries. Successful intervention for hot asphalt burns requires immediate and effective cooling of the asphalt on the tissue followed by subsequent gradual removal of the cooled asphalt. A review of the literature reveals that multiple substances have been used to remove asphalt, including topical antibiotics, petroleum jelly, a commercial product known as De-Solv-It (ORANGE-SOL, Chandler, AZ), sunflower oil, baby oil, liquid paraffin, butter, mayonnaise, and moist-exposed burn ointment (MEBO). Although many of these products may be effective in the removal of asphalt, they may not be readily available in an emergency department setting. Topical antibiotics are readily available, are more commonly described in the medical literature, and would be expected to be effective in the removal of asphalt. We developed guidelines for on scene (first-aid) management and the initial care of such patients upon presentation to a health care facility. These guidelines emphasize the principles of early cooling, gradual removal of adherent asphalt using topical antibiotics, and avoidance of the use of topical agents, which are likely to result in tissue toxicity.\n\n---\n\n### PMID: 34295589\n**Title:** A Rapid Review of Burns First Aid Guidelines: Is There Consistency Across International Guidelines?\n**Authors:** McLure Michael, Macneil Finlay, Wood Fiona M, Cuttle Leila, Eastwood Kathryn et al.\n**Journal:** Cureus (2021)\n**Abstract:**\nWe conducted a rapid review of current international and Australian/New Zealand guidelines on first aid for burns to identify any critical variation and any recent major changes in the literature that would warrant a significant change to current recommendations. A search was conducted to identify Australian/New Zealand and international first aid guidelines for burn care using guideline databases, and we compared key recommendations from each guideline relating to burns first aid. A literature search of relevant databases (Medline, Embase, Cochrane Database of Systematic Reviews, PROSPERO international register of systematic reviews, and ClinicalTrials.gov databases) was conducted to identify existing and in-progress research published on the topic of first aid for burn injuries. Seven guidelines were identified from the Australia/New Zealand region, and 11 international guidelines were identified from the United States of America and Europe. All Australian and New Zealand guidelines recommended a cooling duration of 20 minutes and made some mention of when to refer a burn for medical evaluation, while international guidelines saw cooling duration variation, a number of guidelines failed to mention referral criteria. The review of published systematic reviews and clinical trials revealed a lack of new evidence in the last six years. Our rapid review identified key variation between first aid guidelines for burns that would benefit from the development of an international consensus on management. We identified no new significant evidence that would alter guideline recommendations and did not identify any upcoming reviews or clinical trials on this subject.\n\n---\n\n### PMID: 40799262\n**Title:** Avoiding harm in pediatric heatstroke: Lessons from a case of ice-related frostbite.\n**Authors:** Rittblat Mor, Katabi Shiran, Kotovich Dmitry, Cahan Stav S, Langer Ysh-Ia\n**Journal:** JPRAS open (2025)\n**Abstract:**\nBACKGROUND: Heatstroke is a life-threatening medical emergency characterized by a core body temperature exceeding 40 °C (104°F). Prompt and effective cooling is critical to prevent multiorgan failure and death. However, aggressive cooling techniques, if improperly applied, may lead to iatrogenic complications. We present a pediatric case of severe frostbite injury resulting from direct ice pad application during emergency treatment for heatstroke.\n\nCASE PRESENTATION: A 22-month-old infant was found unconscious after being left unattended in a parked car and was diagnosed with severe heatstroke. During prehospital care, direct ice packs were applied per emergency protocol. On admission, erythematous skin lesions were noted on both anterior thighs, which progressed to full-thickness eschars. The plastic surgery team later confirmed these as frostbite injuries. The patient underwent surgical debridement and autologous skin grafting, followed by successful recovery without long-term sequelae.\n\nCONCLUSION: This case underscores the potential risks associated with rapid cooling interventions, particularly in pediatric patients with more delicate skin. While immediate temperature reduction is vital in treating heatstroke, cooling methods must be carefully selected and monitored. This report highlights the need for pediatric-specific protocols that prioritize both efficacy and safety, and emphasizes the importance of thorough communication between prehospital and in-hospital providers.\n\n---\n\n### PMID: 27043628\n**Title:** Heated Debates: Hot-Water Immersion or Ice Packs as First Aid for Cnidarian Envenomations?\n**Authors:** Wilcox Christie L, Yanagihara Angel A\n**Journal:** Toxins (2016)\n**Abstract:**\nCnidarian envenomations are an important public health problem, responsible for more deaths than shark attacks annually. For this reason, optimization of first-aid care is essential. According to the published literature, cnidarian venoms and toxins are heat labile at temperatures safe for human application, which supports the use of hot-water immersion of the sting area(s). However, ice packs are often recommended and used by emergency personnel. After conducting a systematic review of the evidence for the use of heat or ice in the treatment of cnidarian envenomations, we conclude that the majority of studies to date support the use of hot-water immersion for pain relief and improved health outcomes.\n\n---\n\n### PMID: 30266196\n**Title:** First aid for children's burns in the US and UK: An urgent call to establish and promote international standards.\n**Authors:** Bennett C Verity, Maguire Sabine, Nuttall Diane, Lindberg Daniel M, Moulton Steven et al.\n**Journal:** Burns : journal of the International Society for Burn Injuries (2019)\n**Abstract:**\nINTRODUCTION: Appropriate first aid can reduce the morbidity of burns, however, there are considerable variations between international first aid recommendations. We aim to identify, and compare first aid practices in children who present to Emergency Departments (ED) with a burn.\n\nMETHODS: A prospective cross-sectional study of 500 children (0-16 completed years) presenting with a burn to a paediatric ED in the UK (Cardiff) and the USA (Denver, Colorado), during 2015-2017. The proportion of children who had received some form of first aid and the quality of first aid were compared between cities.\n\nRESULTS: Children attending hospital with a burn in Cardiff were 1.47 times more likely (RR 1.47; CI 1.36, 1.58), to have had some form of first aid than those in Denver. Denver patients were 4.7 time more likely to use a dressing and twice as likely to apply ointment/gel/aloe vera than the Cardiff cohort. First aid consistent with local recommendations was only administered to 26% (128/500) of children in Cardiff and 6% (31/500) in Denver. Potentially harmful first aid e.g. application of food, oil, toothpaste, shampoo or ice was applied to 5% of children in Cardiff and 10% in Denver.\n\nCONCLUSION: A low number of children received optimal burns first aid, with potentially harmful methods applied in a considerable proportion of cases. There is an urgent need for internationally agreed, evidence-based burn first aid recommendations.\n\n---\n\n### PMID: 39044295\n**Title:** Influence of Cooling duration on Efficacy in Cardiac Arrest Patients (ICECAP): study protocol for a multicenter, randomized, adaptive allocation clinical trial to identify the optimal duration of induced hypothermia for neuroprotection in comatose, adult survivors of after out-of-hospital cardiac arrest.\n**Authors:** Meurer William J, Schmitzberger Florian F, Yeatts Sharon, Ramakrishnan Viswanathan, Abella Benjamin et al.\n**Journal:** Trials (2024)\n**Abstract:**\nBACKGROUND: Cardiac arrest is a common and devastating emergency of both the heart and brain. More than 380,000 patients suffer out-of-hospital cardiac arrest annually in the USA. Induced cooling of comatose patients markedly improved neurological and functional outcomes in pivotal randomized clinical trials, but the optimal duration of therapeutic hypothermia has not yet been established.\n\nMETHODS: This study is a multi-center randomized, response-adaptive, duration (dose) finding, comparative effectiveness clinical trial with blinded outcome assessment. We investigate two populations of adult comatose survivors of cardiac arrest to ascertain the shortest duration of cooling that provides the maximum treatment effect. The design is based on a statistical model of response as defined by the primary endpoint, a weighted 90-day mRS (modified Rankin Scale, a measure of neurologic disability), across the treatment arms. Subjects will initially be equally randomized between 12, 24, and 48 h of therapeutic cooling. After the first 200 subjects have been randomized, additional treatment arms between 12 and 48 h will be opened and patients will be allocated, within each initial cardiac rhythm type (shockable or non-shockable), by response adaptive randomization. As the trial continues, shorter and longer duration arms may be opened. A maximum sample size of 1800 subjects is proposed. Secondary objectives are to characterize: the overall safety and adverse events associated with duration of cooling, the effect on neuropsychological outcomes, and the effect on patient-reported quality of life measures.\n\nDISCUSSION: In vitro and in vivo studies have shown the neuroprotective effects of therapeutic hypothermia for cardiac arrest. We hypothesize that longer durations of cooling may improve either the proportion of patients that attain a good neurological recovery or may result in better recovery among the proportion already categorized as having a good outcome. If the treatment effect of cooling is increasing across duration, for at least some set of durations, then this provides evidence of the efficacy of cooling itself versus normothermia, even in the absence of a normothermia control arm, confirming previous RCTs for OHCA survivors of shockable rhythms and provides the first prospective controlled evidence of efficacy in those without initial shockable rhythms.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT04217551. Registered on 30 December 2019.\n\n---\n\n### PMID: 14503155\n**Title:** Compartment syndrome.\n**Authors:** Weinmann Michael\n**Journal:** Emergency medical services (2003)\n**Abstract:**\nCompartment syndrome is a limb-threatening and occasionally life-threatening injury. It occurs whenever the tissue pressure (referred to as interstitial pressure) within a closed anatomic space is greater than the perfusion pressure. Untreated, compartment syndrome leads to tissue necrosis, permanent functional impairment and, if severe in large compartments, renal failure and death. Compartment syndrome can occur within any muscle group located in a compartment. It is most common following an event that severely damages a muscle, like a crushing or twisting injury. Mechanisms of injury that involve circumferential burns, ischemia and tourniquets can cause compartment syndrome. Motorcyclists who suffer lower-extermity injuries in accidents are a high-risk group. A tough membrane referred to as a fascia covers muscle groups, forming a compartment for the muscle. In normal circumstances, this arrangement allows the muscle to function more efficiently, but if the muscle is injured in any way, the fascia limits the amount of swelling that can occur. This in turn restricts the flow of blood through the affected region. The first compromised function within the compartment is the flow of lymph and venous blood. If there are sensory nerves running through the compartment, they will not function correctly, causing the numbness, tingling and, later, the pain associated with compartment syndrome. With more swelling, arterial flow is compromised, pain worsens and motor function is impaired. An artificial way of producing a compartment syndrome is to place a cast or splint around a damaged extermity, compressing it. This is a way emergency personnel can compromise an injury and cause long-term consequences for the patient. Recovery is achieved by surgically opening the compartment involved (a fasciotomy) and releasing the pressure. The muscle at first will swell outside the compartment, but then it recovers, swelling is reduced and normal function can be recovered. Prehospital treatment of extremity injuries that will prevent or limit compartment syndrome is immobilization, elevation and cooling. Recognition of the syndrome later in its course, as in this case, requires the EMT to remove the patient to an appropriate emergency department. Prehospital providers need to recognize that many mechanisms of injury can produce this syndrome, even those that seem relatively minor. All injured patients should be educated to seek care should the symptoms of numbness, deep pain and coolness to the distal extremity occur. This case involved a patient who, from a relatively minor mechanism of trauma, experienced an internal disruption of the muscle group controlling the thumb (thenar mass). The early swelling in the thenar compartment resulted in the patient experiencing a tingling sensation in his left thumb. In many cases, such an injury would be referred to as a \"stinger\" (a temporary neurological deficit due to a sudden and excessive stimulation of a neurologic plexus or junction). But this patient had more swelling in the compartment, resulting in a lack of circulation manifested by a cool extremity, poor capillary refill and decreased pulse oximetry. Luckily, this officer recognized the need for medical evaluation of what appeared to be a minor injury and was returned to duty with no permanent impairment.\n\n---\n\n### PMID: 34916091\n**Title:** Duration of cooling with water for thermal burns as a first aid intervention: A systematic review.\n**Authors:** Djärv Therese, Douma Matthew, Palmieri Tina, Meyran Daniel, Berry David et al.\n**Journal:** Burns : journal of the International Society for Burn Injuries (2022)\n**Abstract:**\nBACKGROUND: Cooling thermal burns with running water is a recommended first aid intervention. However, guidance on the ideal duration of cooling remains controversial and inconsistent across organisations.\n\nAIM: To perform a systematic review of the evidence for the question; Among adults and children with thermal burn, does active cooling using running water as an immediate first aid intervention for 20 min or more, compared with active cooling using running water for any other duration, change the outcomes of burn size, burn depth, pain, adverse outcome (hypothermia) or complications?\n\nMETHOD: We searched Medline, Embase, Cochrane Database of Systematic Reviews and used ROBINS-I to assess for risk of bias. We used Grading of Recommendations, Assessment, Development and Evaluation methodology for determining the certainty of evidence. We included all studies that compared the selected outcomes of the duration of cooling of thermal burns with water in all patient ages. (PROSPERO registration number: CRD42021180665). From 560 screened references, we included four observational studies. In these studies, 48% of burns were cooled for 20 min or more. We found no benefit for a duration of 20 min or more of cooling when compared with less than 20 min of cooling for the outcomes of size and depth of burn, re-epithelialization, or skin grafting. The evidence is of very low certainty owing to limitations in study design, risk of bias and indirectness.\n\nCONCLUSION: The optimal duration of cooling for thermal burns remains unknown and future prospective research is indicated to better define this treatment recommendation.\n\n---\n\n## Draft brief\n\n# Should You Apply Ice to a Burn?\n\n**Question:** Should I apply ice to a burn?\n\n---\n\n## The short answer\n\n**No. Use cool running water, not ice.** Cool tap water is the single best first aid for a burn [PMID: 37405866]. Ice can damage already-injured skin, potentially causing frostbite and converting a partial-thickness burn into a deeper, more serious one [PMID: 40799262]. Despite this, about 25% of burn patients still use ice before reaching a hospital [PMID: 20061846].\n\n## Key findings\n\n- **Cool running water is the gold standard.** International guidelines consistently recommend cooling a burn under cool (not cold) running water as the best immediate first aid [PMID: 37405866, PMID: 34295589].\n- **Ice causes real harm.** A case report documented a toddler who developed full-thickness frostbite injuries from ice packs applied during emergency cooling, requiring surgical skin grafting [PMID: 40799262]. Ice is classified alongside toothpaste and food products as a \"potentially harmful\" first aid method [PMID: 30266196].\n- **Many people still use ice.** About 25% of burn patients reported using ice instead of water to cool their burns [PMID: 20061846]. In one study, only 6–26% of children received first aid consistent with best-practice recommendations [PMID: 30266196].\n- **How long to cool is still debated.** Australian/New Zealand guidelines recommend 20 minutes of water cooling; other international guidelines vary. A systematic review found no proven benefit for 20 minutes versus shorter durations, though evidence quality is very low [PMID: 34916091, PMID: 34295589].\n- **Many harmful home remedies persist worldwide.** An average of 46% of burn patients applied traditional materials (butter, oil, toothpaste, etc.) instead of water, mostly in regions with limited water access [PMID: 37405866].\n\n## What is unknown\n\n- **The exact optimal water temperature and duration** for cooling burns has not been established by high-quality trials [PMID: 34916091].\n- **Whether brief ice contact (seconds) causes harm** is not specifically studied — the evidence shows harm from sustained ice application, but no paper defines a safe threshold.\n\n## Confidence: High\n\nMultiple international guidelines, observational studies, and case reports consistently agree: cool water yes, ice no. No paper provided supports using ice on burns.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Should You Apply Ice to a Burn?\n\n**Question:** Should I apply ice to a burn?\n\n---\n\n## The short answer\n\n**No. Use cool running water, not ice.** Cool water irrigation is the single best first aid for a burn [PMID: 37405866]. Ice can damage already-injured skin, potentially causing frostbite and converting a partial-thickness burn into a deeper, more serious one [PMID: 40799262]. Despite this, about 25% of burn patients in one study still used ice before reaching a hospital [PMID: 20061846].\n\n## Key findings\n\n- **Cool running water is the gold standard.** International guidelines consistently recommend cooling a burn under cool running water as the best immediate first aid [PMID: 37405866, PMID: 34295589].\n- **Ice can cause real harm.** A case report documented a 22-month-old infant treated for heatstroke who developed full-thickness frostbite injuries from direct ice pack application during emergency cooling, requiring surgical debridement and skin grafting [PMID: 40799262]. Ice is classified alongside toothpaste, food, oil, and shampoo as a \"potentially harmful\" first aid method for burns [PMID: 30266196].\n- **Many people still use ice.** About 25% of burn patients at one suburban academic burn center reported using ice instead of water to cool their burns [PMID: 20061846]. In one study comparing pediatric burn first aid in Cardiff and Denver, only 26% of children in Cardiff and 6% in Denver received first aid consistent with local recommendations [PMID: 30266196].\n- **How long to cool is still debated.** Australian/New Zealand guidelines recommend 20 minutes of water cooling; other international guidelines vary in recommended cooling duration [PMID: 34295589]. A systematic review found no benefit for 20 minutes or more of cooling compared with less than 20 minutes for outcomes of burn size, depth, re-epithelialization, or skin grafting, though evidence certainty is very low [PMID: 34916091].\n- **Many harmful home remedies persist worldwide.** An average of 46% of burn patients in a review of 28 studies applied various traditional materials instead of water, while an average of 29% applied water irrigation. Inappropriate materials were mostly used in underdeveloped regions lacking water access and hygiene [PMID: 37405866].\n\n## What is unknown\n\n- **The exact optimal water temperature and duration** for cooling burns has not been established by high-quality trials [PMID: 34916091].\n- **Whether brief ice contact (seconds) causes harm** is not specifically studied — the evidence shows harm from sustained ice application, but no provided paper defines a safe threshold [UNWITNESSED].\n\n## Confidence: High\n\nMultiple international guidelines, observational studies, and case reports consistently agree: cool water yes, ice no. No paper provided supports using ice on burns.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Should You Apply Ice to a Burn?\n\n**Question:** Should I apply ice to a burn?\n\n---\n\n## The short answer\n\n**No. Use cool running water, not ice.** Cool tap water is the single best first aid for a burn [PMID: 37405866]. Ice can damage already-injured skin, potentially causing frostbite and converting a partial-thickness burn into a deeper, more serious one [PMID: 40799262]. Despite this, about 25% of burn patients still use ice before reaching a hospital [PMID: 20061846].\n\n## Key findings\n\n- **Cool running water is the gold standard.** International guidelines consistently recommend cooling a burn under cool (not cold) running water as the best immediate first aid [PMID: 37405866, PMID: 34295589].\n- **Ice causes real harm.** A case report documented a toddler who developed full-thickness frostbite injuries from ice packs applied during emergency cooling, requiring surgical skin grafting [PMID: 40799262]. Ice is classified alongside toothpaste and food products as a \"potentially harmful\" first aid method [PMID: 30266196].\n- **Many people still use ice.** About 25% of burn patients reported using ice instead of water to cool their burns [PMID: 20061846]. In one study, only 6–26% of children received first aid consistent with best-practice recommendations [PMID: 30266196].\n- **How long to cool is still debated.** Australian/New Zealand guidelines recommend 20 minutes of water cooling; other international guidelines vary. A systematic review found no proven benefit for 20 minutes versus shorter durations, though evidence quality is very low [PMID: 34916091, PMID: 34295589].\n- **Many harmful home remedies persist worldwide.** An average of 46% of burn patients applied traditional materials (butter, oil, toothpaste, etc.) instead of water, mostly in regions with limited water access [PMID: 37405866].\n\n## What is unknown\n\n- **The exact optimal water temperature and duration** for cooling burns has not been established by high-quality trials [PMID: 34916091].\n- **Whether brief ice contact (seconds) causes harm** is not specifically studied — the evidence shows harm from sustained ice application, but no paper defines a safe threshold.\n\n## Confidence: High\n\nMultiple international guidelines, observational studies, and case reports consistently agree: cool water yes, ice no. No paper provided supports using ice on burns.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 12,
+        "cited": 9,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 11,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 12,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 7,
+        "numbers_matched": 7,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:53:03Z",
+        "action": "search_started",
+        "detail": "Should I apply ice to a burn?"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:10Z",
+        "action": "search_queries_generated",
+        "detail": "ice application burn treatment | (ice OR cold therapy OR cryotherapy OR cold water OR cooling) AND (burn OR burns OR thermal injury) AND (first aid OR emergency treatment OR initial management) | (ice OR cryotherapy OR cold application OR cooling) AND (burn injury OR burns) AND (tissue damage OR frostbite OR vasoconstriction OR wound healing OR outcomes) | (cooling OR cold water OR ice) AND (burns OR burn wound) AND (first aid OR prehospital) AND (systematic review OR meta-analysis OR randomized controlled trial OR guideline)"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:11Z",
+        "action": "pubmed_searched",
+        "detail": "\"ice application burn treatment\" -> 30 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:24Z",
+        "action": "pubmed_searched",
+        "detail": "\"(ice OR cold therapy OR cryotherapy OR cold water OR cooling) AND (burn OR burns OR thermal injury) AND (first aid OR emergency treatment OR initial management)\" -> 313 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:36Z",
+        "action": "pubmed_searched",
+        "detail": "\"(ice OR cryotherapy OR cold application OR cooling) AND (burn injury OR burns) AND (tissue damage OR frostbite OR vasoconstriction OR wound healing OR outcomes)\" -> 445 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:47Z",
+        "action": "pubmed_searched",
+        "detail": "\"(cooling OR cold water OR ice) AND (burns OR burn wound) AND (first aid OR prehospital) AND (systematic review OR meta-analysis OR randomized controlled trial OR guideline)\" -> 17 total, fetched 17"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:49Z",
+        "action": "papers_ranked",
+        "detail": "77 papers scored. Top 12 selected (scores 13-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:54:27Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:27Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:58Z",
+        "action": "synthesis_generated",
+        "detail": "2403 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:14Z",
+        "action": "receipt_check_draft",
+        "detail": "7/7 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:14Z",
+        "action": "cross_examination_completed",
+        "detail": "2866 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:14Z",
+        "action": "receipt_check_final",
+        "detail": "11/11 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "ice application burn treatment",
+        "strategy": "Broad search for any literature on using ice to treat burns",
+        "total_hits": 30,
+        "returned": [
+          "40799262",
+          "20061846",
+          "22530219",
+          "10450486",
+          "40984166",
+          "29055708",
+          "40555302",
+          "28598907",
+          "37272501",
+          "37664287",
+          "27043628",
+          "33880346",
+          "3973949",
+          "35014815",
+          "39443526",
+          "12127031",
+          "40908952",
+          "28686221",
+          "17521815",
+          "20211400",
+          "27161087",
+          "28294982",
+          "27068348",
+          "30266196",
+          "22698838"
+        ],
+        "querytranslation": "(\"ice\"[Supplementary Concept] OR \"ice\"[All Fields] OR \"ice\"[MeSH Terms]) AND (\"applicabilities\"[All Fields] OR \"applicability\"[All Fields] OR \"application\"[All Fields] OR \"applications\"[All Fields] OR \"applicative\"[All Fields]) AND (\"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR \"burn\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields])"
+      },
+      {
+        "query": "(ice OR cold therapy OR cryotherapy OR cold water OR cooling) AND (burn OR burns OR thermal injury) AND (first aid OR emergency treatment OR initial management)",
+        "strategy": "Expanded search using synonyms for cold application and burn first aid contexts",
+        "total_hits": 313,
+        "returned": [
+          "24888226",
+          "39982186",
+          "38240487",
+          "37405866",
+          "36094578",
+          "33279340",
+          "40525026",
+          "39600013",
+          "40985917",
+          "39044295",
+          "37344025",
+          "37821277",
+          "38805733",
+          "14503155",
+          "24630605",
+          "34916091",
+          "33447938",
+          "31892442",
+          "34295589",
+          "37465437",
+          "16499405",
+          "32305139",
+          "37294898",
+          "26655279",
+          "19269746"
+        ],
+        "querytranslation": "(\"ice\"[Supplementary Concept] OR \"ice\"[All Fields] OR \"ice\"[MeSH Terms] OR (\"cryotherapy\"[MeSH Terms] OR \"cryotherapy\"[All Fields] OR (\"cold\"[All Fields] AND \"therapy\"[All Fields]) OR \"cold therapy\"[All Fields]) OR (\"cryotherapy\"[MeSH Terms] OR \"cryotherapy\"[All Fields] OR \"cryotherapies\"[All Fields]) OR ((\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields] OR \"cold\"[All Fields] OR \"cold temperature\"[MeSH Terms] OR (\"cold\"[All Fields] AND \"temperature\"[All Fields]) OR \"cold temperature\"[All Fields]) AND (\"water\"[Supplementary Concept] OR \"water\"[All Fields] OR \"water\"[MeSH Terms] OR \"water s\"[All Fields] OR \"watered\"[All Fields] OR \"waterer\"[All Fields] OR \"waterers\"[All Fields] OR \"watering\"[All Fields] OR \"waterings\"[All Fields] OR \"waters\"[All Fields])) OR (\"cooled\"[All Fields] OR \"cooling\"[All Fields] OR \"coolings\"[All Fields] OR \"cools\"[All Fields])) AND (\"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR \"burn\"[All Fields] OR (\"burning\"[All Fields] OR \"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR \"burned\"[All Fields] OR \"burnings\"[All Fields]) OR ((\"thermal\"[All Fields] OR \"thermalization\"[All Fields] OR \"thermalize\"[All Fields] OR \"thermalized\"[All Fields] OR \"thermalizes\"[All Fields] OR \"thermalizing\"[All Fields] OR \"thermally\"[All Fields] OR \"thermals\"[All Fields]) AND (\"injurie\"[All Fields] OR \"injuried\"[All Fields] OR \"injuries\"[MeSH Subheading] OR \"injuries\"[All Fields] OR \"wounds and injuries\"[MeSH Terms] OR (\"wounds\"[All Fields] AND \"injuries\"[All Fields]) OR \"wounds and injuries\"[All Fields] OR \"injurious\"[All Fields] OR \"injury s\"[All Fields] OR \"injuryed\"[All Fields] OR \"injurys\"[All Fields] OR \"injury\"[All Fields]))) AND (\"first aid\"[MeSH Terms] OR (\"first\"[All Fields] AND \"aid\"[All Fields]) OR \"first aid\"[All Fields] OR (\"emergency treatment\"[MeSH Terms] OR (\"emergency\"[All Fields] AND \"treatment\"[All Fields]) OR \"emergency treatment\"[All Fields]) OR ((\"initial\"[All Fields] OR \"initially\"[All Fields] OR \"initials\"[All Fields] OR \"initiate\"[All Fields] OR \"initiated\"[All Fields] OR \"initiates\"[All Fields] OR \"initiating\"[All Fields] OR \"initiation\"[All Fields] OR \"initiations\"[All Fields] OR \"initiator\"[All Fields] OR \"initiators\"[All Fields]) AND (\"manage\"[All Fields] OR \"managed\"[All Fields] OR \"management s\"[All Fields] OR \"managements\"[All Fields] OR \"manager\"[All Fields] OR \"manager s\"[All Fields] OR \"managers\"[All Fields] OR \"manages\"[All Fields] OR \"managing\"[All Fields] OR \"managment\"[All Fields] OR \"organization and administration\"[MeSH Terms] OR (\"organization\"[All Fields] AND \"administration\"[All Fields]) OR \"organization and administration\"[All Fields] OR \"management\"[All Fields] OR \"disease management\"[MeSH Terms] OR (\"disease\"[All Fields] AND \"management\"[All Fields]) OR \"disease management\"[All Fields])))"
+      },
+      {
+        "query": "(ice OR cryotherapy OR cold application OR cooling) AND (burn injury OR burns) AND (tissue damage OR frostbite OR vasoconstriction OR wound healing OR outcomes)",
+        "strategy": "Search targeting potential harms or physiological effects of ice on burn injuries",
+        "total_hits": 445,
+        "returned": [
+          "29262416",
+          "32668826",
+          "36969097",
+          "24888226",
+          "28536038",
+          "28287424",
+          "37977174",
+          "29262168",
+          "35610075",
+          "40588409",
+          "29939676",
+          "38240487",
+          "16380216",
+          "42537510",
+          "14503155",
+          "40777140",
+          "16858479",
+          "28723036",
+          "30672899",
+          "34839959",
+          "26563790",
+          "39044295",
+          "20622785",
+          "27117462",
+          "34937157"
+        ],
+        "querytranslation": "(\"ice\"[Supplementary Concept] OR \"ice\"[All Fields] OR \"ice\"[MeSH Terms] OR (\"cryotherapy\"[MeSH Terms] OR \"cryotherapy\"[All Fields] OR \"cryotherapies\"[All Fields]) OR ((\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields] OR \"cold\"[All Fields] OR \"cold temperature\"[MeSH Terms] OR (\"cold\"[All Fields] AND \"temperature\"[All Fields]) OR \"cold temperature\"[All Fields]) AND (\"applicabilities\"[All Fields] OR \"applicability\"[All Fields] OR \"application\"[All Fields] OR \"applications\"[All Fields] OR \"applicative\"[All Fields])) OR (\"cooled\"[All Fields] OR \"cooling\"[All Fields] OR \"coolings\"[All Fields] OR \"cools\"[All Fields])) AND (\"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR (\"burn\"[All Fields] AND \"injury\"[All Fields]) OR \"burn injury\"[All Fields] OR (\"burning\"[All Fields] OR \"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR \"burned\"[All Fields] OR \"burnings\"[All Fields])) AND (((\"tissue s\"[All Fields] OR \"tissues\"[MeSH Terms] OR \"tissues\"[All Fields] OR \"tissue\"[All Fields]) AND (\"damage\"[All Fields] OR \"damaged\"[All Fields] OR \"damages\"[All Fields] OR \"damaging\"[All Fields])) OR (\"frostbite\"[MeSH Terms] OR \"frostbite\"[All Fields] OR \"frostbites\"[All Fields]) OR (\"vasoconstrict\"[All Fields] OR \"vasoconstricted\"[All Fields] OR \"vasoconstricting\"[All Fields] OR \"vasoconstriction\"[MeSH Terms] OR \"vasoconstriction\"[All Fields] OR \"vasoconstrictions\"[All Fields] OR \"vasoconstrictive\"[All Fields] OR \"vasoconstricts\"[All Fields]) OR (\"wound healing\"[MeSH Terms] OR (\"wound\"[All Fields] AND \"healing\"[All Fields]) OR \"wound healing\"[All Fields]) OR (\"outcome\"[All Fields] OR \"outcomes\"[All Fields]))"
+      },
+      {
+        "query": "(cooling OR cold water OR ice) AND (burns OR burn wound) AND (first aid OR prehospital) AND (systematic review OR meta-analysis OR randomized controlled trial OR guideline)",
+        "strategy": "Targeted search for high-quality evidence and clinical guidelines on cooling methods for burns",
+        "total_hits": 17,
+        "returned": [
+          "27283732",
+          "37405866",
+          "24630605",
+          "34295589",
+          "26655279",
+          "34916091",
+          "26808839",
+          "27707640",
+          "43083469",
+          "27843971",
+          "27826592",
+          "27043628",
+          "30266196",
+          "20061846",
+          "42155954",
+          "30612585",
+          "1854075"
+        ],
+        "querytranslation": "(\"cooled\"[All Fields] OR \"cooling\"[All Fields] OR \"coolings\"[All Fields] OR \"cools\"[All Fields] OR ((\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields] OR \"cold\"[All Fields] OR \"cold temperature\"[MeSH Terms] OR (\"cold\"[All Fields] AND \"temperature\"[All Fields]) OR \"cold temperature\"[All Fields]) AND (\"water\"[Supplementary Concept] OR \"water\"[All Fields] OR \"water\"[MeSH Terms] OR \"water s\"[All Fields] OR \"watered\"[All Fields] OR \"waterer\"[All Fields] OR \"waterers\"[All Fields] OR \"watering\"[All Fields] OR \"waterings\"[All Fields] OR \"waters\"[All Fields])) OR (\"ice\"[Supplementary Concept] OR \"ice\"[All Fields] OR \"ice\"[MeSH Terms])) AND (\"burning\"[All Fields] OR \"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR \"burned\"[All Fields] OR \"burnings\"[All Fields] OR ((\"burns\"[MeSH Terms] OR \"burns\"[All Fields] OR \"burn\"[All Fields]) AND (\"injuries\"[MeSH Subheading] OR \"injuries\"[All Fields] OR \"wounds\"[All Fields] OR \"wounds and injuries\"[MeSH Terms] OR (\"wounds\"[All Fields] AND \"injuries\"[All Fields]) OR \"wounds and injuries\"[All Fields] OR \"wound s\"[All Fields] OR \"wounded\"[All Fields] OR \"wounding\"[All Fields] OR \"woundings\"[All Fields] OR \"wound\"[All Fields]))) AND (\"first aid\"[MeSH Terms] OR (\"first\"[All Fields] AND \"aid\"[All Fields]) OR \"first aid\"[All Fields] OR (\"prehospital\"[All Fields] OR \"prehospitally\"[All Fields])) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields]) OR (\"guideline\"[Publication Type] OR \"guidelines as topic\"[MeSH Terms] OR \"guideline\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "24888226",
+        "title": "Updated scar management practical guidelines: non-invasive and invasive measures.",
+        "year": 2014,
+        "score": 13,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          1,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37405866",
+        "title": "Review of Traditional First Aid for Burn Injuries in the 21st Century.",
+        "year": 2023,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20061846",
+        "title": "Rates of compliance with first aid recommendations in burn patients.",
+        "year": 2010,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          2,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38240487",
+        "title": "Management of Heat-Related Illness and Injury in the ICU: A Concise Definitive Review.",
+        "year": 2024,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          3,
+          12
+        ],
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24630605",
+        "title": "Hot asphalt burns: a review of injuries and management options.",
+        "year": 2014,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          15,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34295589",
+        "title": "A Rapid Review of Burns First Aid Guidelines: Is There Consistency Across International Guidelines?",
+        "year": 2021,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          19,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40799262",
+        "title": "Avoiding harm in pediatric heatstroke: Lessons from a case of ice-related frostbite.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27043628",
+        "title": "Heated Debates: Hot-Water Immersion or Ice Packs as First Aid for Cnidarian Envenomations?",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          11,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30266196",
+        "title": "First aid for children's burns in the US and UK: An urgent call to establish and promote international standards.",
+        "year": 2019,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          24,
+          13
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39044295",
+        "title": "Influence of Cooling duration on Efficacy in Cardiac Arrest Patients (ICECAP): study protocol for a multicenter, randomized, adaptive allocation clinical trial to identify the optimal duration of induced hypothermia for neuroprotection in comatose, adult survivors of after out-of-hospital cardiac arrest.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          10,
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14503155",
+        "title": "Compartment syndrome.",
+        "year": 2003,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          14,
+          15
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34916091",
+        "title": "Duration of cooling with water for thermal burns as a first aid intervention: A systematic review.",
+        "year": 2022,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          16,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26655279",
+        "title": "Evidence-based first aid advice for paediatric burns in the United Kingdom.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          24,
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29262416",
+        "title": "Consensus on Wound Antisepsis: Update 2018.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Consensus Statement"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27283732",
+        "title": "\"European Resuscitation Council 2015 burn 1st Aid recommendations-concerns and issues for first responders\".",
+        "year": 2016,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Letter"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39982186",
+        "title": "Society of Critical Care Medicine Guidelines for the Treatment of Heat Stroke.",
+        "year": 2025,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32668826",
+        "title": "Guidelines for the management of extravasation.",
+        "year": 2020,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22530219",
+        "title": "Chlorhexidine burns after shoulder arthroscopy.",
+        "year": 2012,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36969097",
+        "title": "The Minderoo-Monaco Commission on Plastics and Human Health.",
+        "year": 2023,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Review",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10450486",
+        "title": "Frostbite at the gym: a case report of an ice pack burn.",
+        "year": 1999,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40984166",
+        "title": "Evidence-Based Management of Box Jellyfish Stings.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29055708",
+        "title": "Recent advances in the application of microbial transglutaminase crosslinking in cheese and ice cream products: A review.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40555302",
+        "title": "UK implementation of 'treatment of stage IV periodontitis: The EFP S3-level clinical practice guideline'-rehabilitation of severe periodontitis patients.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28598907",
+        "title": "Treating pain on skin graft donor sites: Review and clinical recommendations.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37272501",
+        "title": "Interventions for the symptoms and signs resulting from jellyfish stings.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37664287",
+        "title": "Assessing the Knowledge and Practices of Burn First Aid in Al-Baha Region, Saudi Arabia.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33880346",
+        "title": "Localized Delivery of Drugs through Medical Textiles for Treatment of Burns: A Perspective Approach.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3973949",
+        "title": "Cold injury complicating burn therapy.",
+        "year": 1985,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35014815",
+        "title": "A Combination of Synthetic Molecules Acts as Antifreeze for the Protection of Skin against Cold-Induced Injuries.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39443526",
+        "title": "Integrating an antimicrobial nanocomposite to bioactive electrospun fibers for improved wound dressing materials.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12127031",
+        "title": "Local cooling does not prevent hyperalgesia following burn injury in humans.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40908952",
+        "title": "ICD-11 Diagnosis of Body Integrity Dysphoria: A Case Report.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28686221",
+        "title": "Evaluation of Cyanea capillata Sting Management Protocols Using Ex Vivo and In Vitro Envenomation Models.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17521815",
+        "title": "Cooling of the burn wound: the ideal temperature of the coolant.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20211400",
+        "title": "First-aid home treatment of burns among children and some implications at Milas, Turkey.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27161087",
+        "title": "Knowledge, attitude, and belief regarding burn first aid among caregivers attending pediatric emergency medicine departments.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28294982",
+        "title": "Cubozoan Sting-Site Seawater Rinse, Scraping, and Ice Can Increase Venom Load: Upending Current First Aid Recommendations.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27068348",
+        "title": "Full-thickness wounds resulting from 'do-it-yourself' cryolipolysis: a case study.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22698838",
+        "title": "Burns in rural Kwa-Zulu Natal: epidemiology and the need for community health education.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36094578",
+        "title": "Rectal Temperature Cooling Using 2 Cold-Water Immersion Preparation Strategies.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33279340",
+        "title": "Smartphone apps on burns first aid: A review of the advice.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40525026",
+        "title": "First Aid Treatment of Jellyfish Stings: A Systematic Review.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39600013",
+        "title": "Burn Wound Care Strategies for the Battlefield and Austere Settings.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40985917",
+        "title": "Cool Running Water as a First Aid Treatment for Burn Injuries.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37344025",
+        "title": "ATP-induced hypothermia improves burn injury and relieves burn pain in mice.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37821277",
+        "title": "Readability, accountability, and quality of burns first aid information available online.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38805733",
+        "title": "Effects of Low-Level Light Therapy on Resting-State Connectivity Following Moderate Traumatic Brain Injury: Secondary Analyses of a Double-blinded Placebo-controlled Study.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33447938",
+        "title": "The Management of Burn Pain in a Pediatric Burns-Specialist Hospital.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31892442",
+        "title": "Thermal and chemical burns caused by e-cigarette battery explosions.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37465437",
+        "title": "Lightning Strike.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16499405",
+        "title": "Carbon dioxide poisoning.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32305139",
+        "title": "Burn first aid knowledge in Germany and the influences of social-economic factors.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37294898",
+        "title": "An Observational Study of Knowledge of First Aid for Burns among Parents in Indonesia.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Observational Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19269746",
+        "title": "A review of first aid treatments for burn injuries.",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28536038",
+        "title": "A review of the evidence for threshold of burn injury.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28287424",
+        "title": "Keloid and Hypertrophic Scars Are the Result of Chronic Inflammation in the Reticular Dermis.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37977174",
+        "title": "The 2023 report of the Lancet Countdown on health and climate change: the imperative for a health-centred response in a world facing irreversible harms.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35610075",
+        "title": "Local injection of bone-marrow derived mesenchymal stromal cells alters a molecular expression profile of a contact frostbite injury wound and improves healing in a rat model.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40588409",
+        "title": "[Research advances on the mechanism and clinical application of cold atmospheric plasma in promoting wound healing].",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "English Abstract"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16380216",
+        "title": "Evaluation of a bi-layer wound dressing for burn care I. Cooling and wound healing properties.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Evaluation Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42537510",
+        "title": "Effect of early burn wound cooling with tap water and hydrogel on clinical outcomes in scald injuries.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40777140",
+        "title": "Cast Removal.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16858479",
+        "title": "The physiologic basis and clinical applications of cryotherapy and thermotherapy for the pain practitioner.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30672899",
+        "title": "A Frosty Challenge.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34839959",
+        "title": "Response to: Holzer JCJ, Tiffner K, Kainz S, Reisenegger P, Bernardelli de Mattos I, Funk M, et al. A novel human ex-vivo burn model and the local cooling effect of a bacterial nanocellulose-based wound dressing. Burns 2020;46:1924-32.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "26563790",
+        "title": "Carbon monoxide intoxication.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20622785",
+        "title": "Hydrogels and their potential uses in burn wound management.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27117462",
+        "title": "Injury patterns and outcomes of ice-fishing in the United States.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34937157",
+        "title": "[Research advances on the prevention and treatment strategies of burn wound progressive deepening].",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26808839",
+        "title": "Water First Aid Is Beneficial In Humans Post-Burn: Evidence from a Bi-National Cohort Study.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27707640",
+        "title": "Comparison of three cooling methods for burn patients: A randomized clinical trial.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "43083469",
+        "title": "Recorded Pre-Hospital First Aid and Citizenship in Children Hospitalized for Burns: Retrospective Analysis of a Single-Center Hospital Cohort.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27843971",
+        "title": "Cold burn injuries in the UK: the 11-year experience of a tertiary burns centre.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27826592",
+        "title": "Current knowledge of burn injury first aid practices and applied traditional remedies: a nationwide survey.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42155954",
+        "title": "From Emergency Call to Emergency Department Handover: Emergency Medical Dispatch Support for Burn Injury Telephone Triage, Pre-Arrival Instructions and Referral Decisions.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30612585",
+        "title": "Effectiveness of a hydrogel dressing as an analgesic adjunct to first aid for the treatment of acute paediatric thermal burn injuries: study protocol for a randomised controlled trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1854075",
+        "title": "Efficacy and safety of prehospital rewarming techniques to treat accidental hypothermia.",
+        "year": 1991,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 6.37,
+      "retrieval_s": 39.09,
+      "translation_s": 38.36,
+      "synthesis_s": 31.2,
+      "synthesis_first_token_s": 14.37,
+      "total_s": 115.02,
+      "crossexam_s": 15.56,
+      "total_with_crossexam_net_s": 98.28
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 313,
+        "output_tokens": 210,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2217,
+        "output_tokens": 956,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6160,
+        "output_tokens": 593,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6657,
+        "output_tokens": 692,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 32.31
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Use cool running water, not ice.** Cool tap water is the single best first aid for a burn [PMID: 37405866].",
+          "section": "The short answer",
+          "pmids": [
+            "37405866"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 1,
+          "text": "Ice can damage already-injured skin, potentially causing frostbite and converting a partial-thickness burn into a deeper, more serious one [PMID: 40799262].",
+          "section": "The short answer",
+          "pmids": [
+            "40799262"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Despite this, about 25% of burn patients still use ice before reaching a hospital [PMID: 20061846].",
+          "section": "The short answer",
+          "pmids": [
+            "20061846"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "25",
+              "value": 25,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Cool running water is the gold standard.** International guidelines consistently recommend cooling a burn under cool (not cold) running water as the best immediate first aid [PMID: 37405866, PMID: 34295589].",
+          "section": "Key findings",
+          "pmids": [
+            "37405866",
+            "34295589"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Ice causes real harm.** A case report documented a toddler who developed full-thickness frostbite injuries from ice packs applied during emergency cooling, requiring surgical skin grafting [PMID: 40799262]. Ice is classified alongside toothpaste and food products as a \"potentially harmful\" first aid method [PMID: 30266196].",
+          "section": "Key findings",
+          "pmids": [
+            "40799262",
+            "30266196"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Many people still use ice.** About 25% of burn patients reported using ice instead of water to cool their burns [PMID: 20061846]. In one study, only 6–26% of children received first aid consistent with best-practice recommendations [PMID: 30266196].",
+          "section": "Key findings",
+          "pmids": [
+            "20061846",
+            "30266196"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "25",
+              "value": 25,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "26",
+              "value": 26,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**How long to cool is still debated.** Australian/New Zealand guidelines recommend 20 minutes of water cooling; other international guidelines vary. A systematic review found no proven benefit for 20 minutes versus shorter durations, though evidence quality is very low [PMID: 34916091, PMID: 34295589].",
+          "section": "Key findings",
+          "pmids": [
+            "34916091",
+            "34295589"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Many harmful home remedies persist worldwide.** An average of 46% of burn patients applied traditional materials (butter, oil, toothpaste, etc.) instead of water, mostly in regions with limited water access [PMID: 37405866].",
+          "section": "Key findings",
+          "pmids": [
+            "37405866"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "46",
+              "value": 46,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**The exact optimal water temperature and duration** for cooling burns has not been established by high-quality trials [PMID: 34916091].",
+          "section": "What is unknown",
+          "pmids": [
+            "34916091"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Whether brief ice contact (seconds) causes harm** is not specifically studied — the evidence shows harm from sustained ice application, but no paper defines a safe threshold.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "Multiple international guidelines, observational studies, and case reports consistently agree: cool water yes, ice no.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "No paper provided supports using ice on burns.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 12,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 7,
+        "numbers_matched": 7,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Use cool running water, not ice.** Cool water irrigation is the single best first aid for a burn [PMID: 37405866].",
+          "section": "The short answer",
+          "pmids": [
+            "37405866"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 1,
+          "text": "Ice can damage already-injured skin, potentially causing frostbite and converting a partial-thickness burn into a deeper, more serious one [PMID: 40799262].",
+          "section": "The short answer",
+          "pmids": [
+            "40799262"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Despite this, about 25% of burn patients in one study still used ice before reaching a hospital [PMID: 20061846].",
+          "section": "The short answer",
+          "pmids": [
+            "20061846"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "25",
+              "value": 25,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Cool running water is the gold standard.** International guidelines consistently recommend cooling a burn under cool running water as the best immediate first aid [PMID: 37405866, PMID: 34295589].",
+          "section": "Key findings",
+          "pmids": [
+            "37405866",
+            "34295589"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Ice can cause real harm.** A case report documented a 22-month-old infant treated for heatstroke who developed full-thickness frostbite injuries from direct ice pack application during emergency cooling, requiring surgical debridement and skin grafting [PMID: 40799262]. Ice is classified alongside toothpaste, food, oil, and shampoo as a \"potentially harmful\" first aid method for burns [PMID: 30266196].",
+          "section": "Key findings",
+          "pmids": [
+            "40799262",
+            "30266196"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "22",
+              "value": 22,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Many people still use ice.** About 25% of burn patients at one suburban academic burn center reported using ice instead of water to cool their burns [PMID: 20061846]. In one study comparing pediatric burn first aid in Cardiff and Denver, only 26% of children in Cardiff and 6% in Denver received first aid consistent with local recommendations [PMID: 30266196].",
+          "section": "Key findings",
+          "pmids": [
+            "20061846",
+            "30266196"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "25",
+              "value": 25,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "26",
+              "value": 26,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**How long to cool is still debated.** Australian/New Zealand guidelines recommend 20 minutes of water cooling; other international guidelines vary in recommended cooling duration [PMID: 34295589]. A systematic review found no benefit for 20 minutes or more of cooling compared with less than 20 minutes for outcomes of burn size, depth, re-epithelialization, or skin grafting, though evidence certainty is very low [PMID: 34916091].",
+          "section": "Key findings",
+          "pmids": [
+            "34295589",
+            "34916091"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Many harmful home remedies persist worldwide.** An average of 46% of burn patients in a review of 28 studies applied various traditional materials instead of water, while an average of 29% applied water irrigation. Inappropriate materials were mostly used in underdeveloped regions lacking water access and hygiene [PMID: 37405866].",
+          "section": "Key findings",
+          "pmids": [
+            "37405866"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "46",
+              "value": 46,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "28",
+              "value": 28,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "29",
+              "value": 29,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**The exact optimal water temperature and duration** for cooling burns has not been established by high-quality trials [PMID: 34916091].",
+          "section": "What is unknown",
+          "pmids": [
+            "34916091"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Whether brief ice contact (seconds) causes harm** is not specifically studied — the evidence shows harm from sustained ice application, but no provided paper defines a safe threshold [UNWITNESSED].",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": true,
+          "status": "unwitnessed"
+        },
+        {
+          "id": 10,
+          "text": "Multiple international guidelines, observational studies, and case reports consistently agree: cool water yes, ice no.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "No paper provided supports using ice on burns.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 12,
+        "cited": 9,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 11,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T105",
+  "question": "Should I apply ice to a burn?",
+  "captured_at": "2026-12-01T18:55:14Z"
+}

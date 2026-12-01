@@ -1,0 +1,654 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Great question! Let me search for the latest evidence on this topic.## Can Probiotics Prevent Antibiotic-Associated Diarrhea (AAD) in Children?\n\n**Yes — the evidence strongly supports that probiotics can help prevent antibiotic-associated diarrhea in children.** Here's what the research shows:\n\n### Overall Effectiveness\n\nThe incidence of AAD in the probiotic group was 8% (259/3,232) compared to 19% (598/3,120) in the control group, demonstrating a moderate reduction (11% fewer will suffer diarrhea). [1] According to the Cochrane systematic review (33 trials, 6,352 participants), for every 9 children treated, probiotics will prevent one case of diarrhea. [1]\n\nA more recent 2025 meta-analysis of 24 RCTs with 12,975 children confirmed this: overall, probiotics demonstrated a lower risk of AAD (RR: 0.41; 95% CI: 0.36–0.48). [2]\n\n### Dose Matters\n\nHigh-dose probiotics (5 billion colony-forming units [CFUs] or more per day) were found to be superior in reducing the incidence of antibiotic-associated diarrhea compared with low-dose probiotics (less than 5 billion CFUs per day). [3] Specifically, 8% (162/2,029) of the high-dose probiotics group had AAD compared to 23% (462/2,009) in the control group, demonstrating a moderate to large reduction (15% fewer suffer diarrhea). [1] Based on high-dose probiotics, the number needed to treat to prevent one case of diarrhea is 6 (95% CI 5 to 9). [1]\n\n### Duration of Diarrhea\n\nAfter 10 to 12 weeks of follow-up, eight studies recorded data on the mean duration of diarrhea; with probiotics reducing diarrhea duration by almost one day (MD −0.91; 95% CI −1.38 to −0.44; P <0.00001). [4]\n\n### Which Probiotics Are Recommended?\n\nAmong the various probiotics evaluated, *Lactobacillus rhamnosus* or *Saccharomyces boulardii* at 5 to 40 billion colony-forming units/day appear most appropriate for preventing AAD in children receiving antibiotics. [4]\n\nThe ESPGHAN Working Group recommends using *Lactobacillus rhamnosus* GG (moderate quality of evidence, strong recommendation) or *Saccharomyces boulardii* (moderate quality of evidence, strong recommendation) [5] when risk factors are present. If the use of probiotics for preventing *Clostridium difficile*-associated diarrhea is considered, the Working Group suggests using *S. boulardii*. [5]\n\n### Who Benefits Most?\n\nHigher doses were associated with greater efficacy, and younger children (6–24 months) and those receiving amoxicillin-clavulanate derived the greatest benefit. [6] No consistent benefit was observed in children older than 5 years. [6]\n\nTargeted use is recommended for children at higher baseline risk, including: children aged 6–24 months; children receiving amoxicillin-clavulanate or other broad-spectrum antibiotics; children with a history of previous AAD; and children with underlying gastrointestinal conditions. [6]\n\n### Safety\n\nThe safety profile of probiotics is excellent in healthy children; however, rare serious adverse events have been documented in severely debilitated or immunocompromised children. [7] Probiotics, especially *S. boulardii* and *L. rhamnosus*, are effective and safe for preventing AAD in children. They reduce the chance of diarrhea and the need for medical support like IV fluids, with few side effects. [2]\n\n### Bottom Line\n\nThe evidence consistently shows that co-administering probiotics—particularly *Lactobacillus rhamnosus* GG or *Saccharomyces boulardii* at doses ≥5 billion CFUs/day—alongside antibiotics can meaningfully reduce the risk and duration of antibiotic-associated diarrhea in children. The benefit is most pronounced in younger children and those receiving broad-spectrum antibiotics. Always consult a pediatrician before starting probiotics, especially in immunocompromised children.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children",
+      "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+      "page_age": "530 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/0301/od2.html",
+      "title": "Probiotics to Prevent Antibiotic-Associated Diarrhea in Children",
+      "page_age": "2466 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.cfp.ca/content/66/1/37",
+      "title": "Probiotics for antibiotic-associated diarrhea in children",
+      "page_age": "2526 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub5/full",
+      "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Guo, Q - 2019",
+      "page_age": "2772 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://f1000research.com/articles/15-1920/v1",
+      "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+      "page_age": "15 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10411537/",
+      "title": "Overview of systematic reviews of probiotics in the prevention and treatment of antibiotic-associated diarrhea in children",
+      "page_age": null
+    },
+    {
+      "rank": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/",
+      "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed",
+      "page_age": "3906 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03755765/Prot_SAP_001.pdf",
+      "title": "Mechanisms of Preventing Antibiotic-Associated Diarrhea and the Role for Probiotics",
+      "page_age": null
+    },
+    {
+      "rank": 9,
+      "url": "https://publications.aap.org/pediatrics/article/126/6/1217/65014/Probiotics-and-Prebiotics-in-Pediatrics",
+      "title": "Probiotics and Prebiotics in Pediatrics",
+      "page_age": "5844 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10411537/",
+      "title": "Overview of systematic reviews of probiotics in the prevention and treatment of antibiotic-associated diarrhea in children",
+      "page_age": null
+    },
+    {
+      "rank": 2,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3847198/",
+      "title": "Systematic review of probiotics for the treatment of community-acquired acute diarrhea in children",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children",
+      "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+      "page_age": "530 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12315117/",
+      "title": "The effect of probiotics on the diarrhea and constipation outcomes in children: an umbrella review of systematic reviews and meta-analyses",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/",
+      "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed",
+      "page_age": "3906 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub4/full",
+      "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Goldenberg, JZ - 2015",
+      "page_age": "3997 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://f1000research.com/articles/15-1920/v1",
+      "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+      "page_age": "15 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://scispace.com/pdf/probiotics-for-the-prevention-of-pediatric-antibiotica-4fo67vk8pj.pdf",
+      "title": "Probiotics for the prevention of pediatric antibioticâ€ ...",
+      "page_age": null
+    },
+    {
+      "rank": 9,
+      "url": "https://journals.lww.com/ajg/fulltext/2025/10002/s2943_efficacy_and_safety_of_probiotics_for.2943.aspx",
+      "title": "S2943 Efficacy and Safety of Probiotics for... : Official journal of the American College of Gastroenterology",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children",
+      "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children"
+    },
+    {
+      "n": 2,
+      "url": "https://journals.lww.com/ajg/fulltext/2025/10002/s2943_efficacy_and_safety_of_probiotics_for.2943.aspx",
+      "title": "S2943 Efficacy and Safety of Probiotics for... : Official journal of the American College of Gastroenterology"
+    },
+    {
+      "n": 3,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/0301/od2.html",
+      "title": "Probiotics to Prevent Antibiotic-Associated Diarrhea in Children"
+    },
+    {
+      "n": 4,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub5/full",
+      "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Guo, Q - 2019"
+    },
+    {
+      "n": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/",
+      "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed"
+    },
+    {
+      "n": 6,
+      "url": "https://f1000research.com/articles/15-1920/v1",
+      "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis."
+    },
+    {
+      "n": 7,
+      "url": "https://www.cfp.ca/content/66/1/37",
+      "title": "Probiotics for antibiotic-associated diarrhea in children"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "The incidence of AAD in the probiotic group was 8% (259/3,232) compared to 19% (598/3,120) in the control group, demonstrating a moderate reduction (11% fewer will suffer diarrhea).",
+      "cited_text": "The incidence of AAD in the probiotic group was 8% (259/3232) compared to 19% (598/3120) in the control group, demonstrating a moderate reduction (11%..."
+    },
+    {
+      "n": 1,
+      "text": "for every 9 children treated, probiotics will prevent one case of diarrhea.",
+      "cited_text": "For every 9 children treated, probiotics will prevent one case of diarrhea. "
+    },
+    {
+      "n": 2,
+      "text": "overall, probiotics demonstrated a lower risk of AAD (RR: 0.41; 95% CI: 0.36–0.48).",
+      "cited_text": "Overall, probiotics demonstrated a lower risk of AAD (RR: 0.41; 95% CI: 0.36–0.48).\n\n"
+    },
+    {
+      "n": 3,
+      "text": "High-dose probiotics (5 billion colony-forming units [CFUs] or more per day) were found to be superior in reducing the incidence of antibiotic-associated diarrhea compared with low-dose probiotics (less than 5 billion CFUs per day).",
+      "cited_text": "High-dose probiotics (5 billion colony-forming units [CFUs] or more per day) were found to be superior in reducing the incidence of antibiotic-associa..."
+    },
+    {
+      "n": 1,
+      "text": "8% (162/2,029) of the high-dose probiotics group had AAD compared to 23% (462/2,009) in the control group, demonstrating a moderate to large reduction (15% fewer suffer diarrhea).",
+      "cited_text": "Eight per cent (162/2029) of the high dose probiotics group had AAD compared to 23% (462/2009) in the control group, demonstrating a moderate to large..."
+    },
+    {
+      "n": 1,
+      "text": "Based on high-dose probiotics, the number needed to treat to prevent one case of diarrhea is 6 (95% CI 5 to 9).",
+      "cited_text": "Based on high-dose probiotics, the NNTB to prevent one case of diarrhea is 6 (95% CI 5 to 9).\n\n"
+    },
+    {
+      "n": 4,
+      "text": "After 10 to 12 weeks of follow-up, eight studies recorded data on the mean duration of diarrhea; with probiotics reducing diarrhea duration by almost one day (MD −0.91; 95% CI −1.38 to −0.44; P <0.00001).",
+      "cited_text": "# Probiotics for the prevention of pediatric antibiotic‐associated diarrhea\n## Abstract\n\nAfter 10 days to 12 weeks of follow‐up, eight studies recorde..."
+    },
+    {
+      "n": 4,
+      "text": "Among the various probiotics evaluated, *Lactobacillus rhamnosus* or *Saccharomyces boulardii* at 5 to 40 billion colony-forming units/day appear most appropriate for preventing AAD in children receiving antibiotics.",
+      "cited_text": "Among the various probiotics evaluated, *Lactobacillus rhamnosus* or *Saccharomyces boulardii* at 5 to 40 billion colony forming units/day appear most..."
+    },
+    {
+      "n": 5,
+      "text": "The ESPGHAN Working Group recommends using *Lactobacillus rhamnosus* GG (moderate quality of evidence, strong recommendation) or *Saccharomyces boulardii* (moderate quality of evidence, strong recommendation)",
+      "cited_text": "If the use of probiotics for preventing AAD is considered because of the existence of risk factors such as class of antibiotic(s), duration of antibio..."
+    },
+    {
+      "n": 5,
+      "text": "If the use of probiotics for preventing *Clostridium difficile*-associated diarrhea is considered, the Working Group suggests using *S. boulardii*.",
+      "cited_text": "If the use of probiotics for preventing Clostridium difficile-associated diarrhea is considered, the WG suggests using S boulardii (low QoE, condition..."
+    },
+    {
+      "n": 6,
+      "text": "Higher doses were associated with greater efficacy, and younger children (6–24 months) and those receiving amoxicillin-clavulanate derived the greatest benefit.",
+      "cited_text": "Higher doses were associated with greater efficacy, and younger children (6–24 months) and those receiving amoxicillin-clavulanate derived the greates..."
+    },
+    {
+      "n": 6,
+      "text": "No consistent benefit was observed in children older than 5 years.",
+      "cited_text": "No consistent benefit was observed in children >5 years.\n\n"
+    },
+    {
+      "n": 6,
+      "text": "Targeted use is recommended for children at higher baseline risk, including: children aged 6–24 months; children receiving amoxicillin-clavulanate or other broad-spectrum antibiotics; children with a history of previous AAD; and children with underlying gastrointestinal conditions.",
+      "cited_text": "Targeted use is recommended for children at higher baseline risk, including: children aged 6–24 months; children receiving amoxicillin-clavulanate or ..."
+    },
+    {
+      "n": 7,
+      "text": "The safety profile of probiotics is excellent in healthy children; however, rare serious adverse events have been documented in severely debilitated or immunocompromised children.",
+      "cited_text": "The safety profile of probiotics is excellent in healthy children; however, rare serious adverse events have been documented in severely debilitated o..."
+    },
+    {
+      "n": 2,
+      "text": "Probiotics, especially *S. boulardii* and *L. rhamnosus*, are effective and safe for preventing AAD in children. They reduce the chance of diarrhea and the need for medical support like IV fluids, with few side effects.",
+      "cited_text": "Probiotics, especially *S.\n\nrhamnosus*, are effective and safe for preventing antibiotic-associated diarrhea in children. They reduce the chance of di..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 27.48,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 16898,
+      "output_tokens": 1359,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nGreat question! Let me search for the latest evidence on this topic.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_0167wYnSHXaUgHzhp2Bk44A5",
+        "input": {
+          "query": "probiotics prevent antibiotic-associated diarrhea children"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_017BJ9WzFKUwpH3cQhZnewAy",
+        "input": {
+          "query": "probiotics antibiotic diarrhea children systematic review"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "530 days ago",
+            "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children"
+          },
+          {
+            "page_age": "2466 days ago",
+            "title": "Probiotics to Prevent Antibiotic-Associated Diarrhea in Children",
+            "type": "web_search_result",
+            "url": "https://www.aafp.org/pubs/afp/issues/2020/0301/od2.html"
+          },
+          {
+            "page_age": "2526 days ago",
+            "title": "Probiotics for antibiotic-associated diarrhea in children",
+            "type": "web_search_result",
+            "url": "https://www.cfp.ca/content/66/1/37"
+          },
+          {
+            "page_age": "2772 days ago",
+            "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Guo, Q - 2019",
+            "type": "web_search_result",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub5/full"
+          },
+          {
+            "page_age": "15 days ago",
+            "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+            "type": "web_search_result",
+            "url": "https://f1000research.com/articles/15-1920/v1"
+          },
+          {
+            "title": "Overview of systematic reviews of probiotics in the prevention and treatment of antibiotic-associated diarrhea in children",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10411537/"
+          },
+          {
+            "page_age": "3906 days ago",
+            "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/"
+          },
+          {
+            "title": "Mechanisms of Preventing Antibiotic-Associated Diarrhea and the Role for Probiotics",
+            "type": "web_search_result",
+            "url": "https://cdn.clinicaltrials.gov/large-docs/65/NCT03755765/Prot_SAP_001.pdf"
+          },
+          {
+            "page_age": "5844 days ago",
+            "title": "Probiotics and Prebiotics in Pediatrics",
+            "type": "web_search_result",
+            "url": "https://publications.aap.org/pediatrics/article/126/6/1217/65014/Probiotics-and-Prebiotics-in-Pediatrics"
+          }
+        ],
+        "tool_use_id": "srvtoolu_0167wYnSHXaUgHzhp2Bk44A5",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "title": "Overview of systematic reviews of probiotics in the prevention and treatment of antibiotic-associated diarrhea in children",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10411537/"
+          },
+          {
+            "title": "Systematic review of probiotics for the treatment of community-acquired acute diarrhea in children",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3847198/"
+          },
+          {
+            "page_age": "530 days ago",
+            "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children"
+          },
+          {
+            "title": "The effect of probiotics on the diarrhea and constipation outcomes in children: an umbrella review of systematic reviews and meta-analyses",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12315117/"
+          },
+          {
+            "page_age": "3906 days ago",
+            "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/"
+          },
+          {
+            "page_age": "3997 days ago",
+            "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Goldenberg, JZ - 2015",
+            "type": "web_search_result",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub4/full"
+          },
+          {
+            "page_age": "15 days ago",
+            "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+            "type": "web_search_result",
+            "url": "https://f1000research.com/articles/15-1920/v1"
+          },
+          {
+            "title": "Probiotics for the prevention of pediatric antibioticâ€ ...",
+            "type": "web_search_result",
+            "url": "https://scispace.com/pdf/probiotics-for-the-prevention-of-pediatric-antibiotica-4fo67vk8pj.pdf"
+          },
+          {
+            "title": "S2943 Efficacy and Safety of Probiotics for... : Official journal of the American College of Gastroenterology",
+            "type": "web_search_result",
+            "url": "https://journals.lww.com/ajg/fulltext/2025/10002/s2943_efficacy_and_safety_of_probiotics_for.2943.aspx"
+          }
+        ],
+        "tool_use_id": "srvtoolu_017BJ9WzFKUwpH3cQhZnewAy",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Can Probiotics Prevent Antibiotic-Associated Diarrhea (AAD) in Children?\n\n**Yes — the evidence strongly supports that probiotics can help prevent antibiotic-associated diarrhea in children.** Here's what the research shows:\n\n### Overall Effectiveness\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The incidence of AAD in the probiotic group was 8% (259/3232) compared to 19% (598/3120) in the control group, demonstrating a moderate reduction (11%...",
+            "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children"
+          }
+        ],
+        "text": "The incidence of AAD in the probiotic group was 8% (259/3,232) compared to 19% (598/3,120) in the control group, demonstrating a moderate reduction (11% fewer will suffer diarrhea).",
+        "type": "text"
+      },
+      {
+        "text": " According to the Cochrane systematic review (33 trials, 6,352 participants), ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "For every 9 children treated, probiotics will prevent one case of diarrhea. ",
+            "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children"
+          }
+        ],
+        "text": "for every 9 children treated, probiotics will prevent one case of diarrhea.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA more recent 2025 meta-analysis of 24 RCTs with 12,975 children confirmed this: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Overall, probiotics demonstrated a lower risk of AAD (RR: 0.41; 95% CI: 0.36–0.48).\n\n",
+            "title": "S2943 Efficacy and Safety of Probiotics for... : Official journal of the American College of Gastroenterology",
+            "type": "web_search_result_location",
+            "url": "https://journals.lww.com/ajg/fulltext/2025/10002/s2943_efficacy_and_safety_of_probiotics_for.2943.aspx"
+          }
+        ],
+        "text": "overall, probiotics demonstrated a lower risk of AAD (RR: 0.41; 95% CI: 0.36–0.48).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Dose Matters\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "High-dose probiotics (5 billion colony-forming units [CFUs] or more per day) were found to be superior in reducing the incidence of antibiotic-associa...",
+            "title": "Probiotics to Prevent Antibiotic-Associated Diarrhea in Children",
+            "type": "web_search_result_location",
+            "url": "https://www.aafp.org/pubs/afp/issues/2020/0301/od2.html"
+          }
+        ],
+        "text": "High-dose probiotics (5 billion colony-forming units [CFUs] or more per day) were found to be superior in reducing the incidence of antibiotic-associated diarrhea compared with low-dose probiotics (less than 5 billion CFUs per day).",
+        "type": "text"
+      },
+      {
+        "text": " Specifically, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Eight per cent (162/2029) of the high dose probiotics group had AAD compared to 23% (462/2009) in the control group, demonstrating a moderate to large...",
+            "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children"
+          }
+        ],
+        "text": "8% (162/2,029) of the high-dose probiotics group had AAD compared to 23% (462/2,009) in the control group, demonstrating a moderate to large reduction (15% fewer suffer diarrhea).",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Based on high-dose probiotics, the NNTB to prevent one case of diarrhea is 6 (95% CI 5 to 9).\n\n",
+            "title": "Probiotics for the prevention of antibiotic-associated diarrhea in children",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004827_probiotics-prevention-antibiotic-associated-diarrhea-children"
+          }
+        ],
+        "text": "Based on high-dose probiotics, the number needed to treat to prevent one case of diarrhea is 6 (95% CI 5 to 9).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Duration of Diarrhea\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Probiotics for the prevention of pediatric antibiotic‐associated diarrhea\n## Abstract\n\nAfter 10 days to 12 weeks of follow‐up, eight studies recorde...",
+            "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Guo, Q - 2019",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub5/full"
+          }
+        ],
+        "text": "After 10 to 12 weeks of follow-up, eight studies recorded data on the mean duration of diarrhea; with probiotics reducing diarrhea duration by almost one day (MD −0.91; 95% CI −1.38 to −0.44; P <0.00001).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Which Probiotics Are Recommended?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Among the various probiotics evaluated, *Lactobacillus rhamnosus* or *Saccharomyces boulardii* at 5 to 40 billion colony forming units/day appear most...",
+            "title": "Probiotics for the prevention of pediatric antibiotic‐associated diarrhea - Guo, Q - 2019",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub5/full"
+          }
+        ],
+        "text": "Among the various probiotics evaluated, *Lactobacillus rhamnosus* or *Saccharomyces boulardii* at 5 to 40 billion colony-forming units/day appear most appropriate for preventing AAD in children receiving antibiotics.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "If the use of probiotics for preventing AAD is considered because of the existence of risk factors such as class of antibiotic(s), duration of antibio...",
+            "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/"
+          }
+        ],
+        "text": "The ESPGHAN Working Group recommends using *Lactobacillus rhamnosus* GG (moderate quality of evidence, strong recommendation) or *Saccharomyces boulardii* (moderate quality of evidence, strong recommendation)",
+        "type": "text"
+      },
+      {
+        "text": " when risk factors are present. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "If the use of probiotics for preventing Clostridium difficile-associated diarrhea is considered, the WG suggests using S boulardii (low QoE, condition...",
+            "title": "Probiotics for the Prevention of Antibiotic-Associated Diarrhea in Children - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26756877/"
+          }
+        ],
+        "text": "If the use of probiotics for preventing *Clostridium difficile*-associated diarrhea is considered, the Working Group suggests using *S. boulardii*.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Who Benefits Most?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Higher doses were associated with greater efficacy, and younger children (6–24 months) and those receiving amoxicillin-clavulanate derived the greates...",
+            "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+            "type": "web_search_result_location",
+            "url": "https://f1000research.com/articles/15-1920/v1"
+          }
+        ],
+        "text": "Higher doses were associated with greater efficacy, and younger children (6–24 months) and those receiving amoxicillin-clavulanate derived the greatest benefit.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "No consistent benefit was observed in children >5 years.\n\n",
+            "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+            "type": "web_search_result_location",
+            "url": "https://f1000research.com/articles/15-1920/v1"
+          }
+        ],
+        "text": "No consistent benefit was observed in children older than 5 years.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Targeted use is recommended for children at higher baseline risk, including: children aged 6–24 months; children receiving amoxicillin-clavulanate or ...",
+            "title": "F1000Research Article: Should Probiotics Be Routinely Used to Prevent Antibiotic-Associated Diarrhea in Children? A Systematic Review and Narrative Synthesis.",
+            "type": "web_search_result_location",
+            "url": "https://f1000research.com/articles/15-1920/v1"
+          }
+        ],
+        "text": "Targeted use is recommended for children at higher baseline risk, including: children aged 6–24 months; children receiving amoxicillin-clavulanate or other broad-spectrum antibiotics; children with a history of previous AAD; and children with underlying gastrointestinal conditions.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Safety\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The safety profile of probiotics is excellent in healthy children; however, rare serious adverse events have been documented in severely debilitated o...",
+            "title": "Probiotics for antibiotic-associated diarrhea in children",
+            "type": "web_search_result_location",
+            "url": "https://www.cfp.ca/content/66/1/37"
+          }
+        ],
+        "text": "The safety profile of probiotics is excellent in healthy children; however, rare serious adverse events have been documented in severely debilitated or immunocompromised children.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Probiotics, especially *S.\n\nrhamnosus*, are effective and safe for preventing antibiotic-associated diarrhea in children. They reduce the chance of di...",
+            "title": "S2943 Efficacy and Safety of Probiotics for... : Official journal of the American College of Gastroenterology",
+            "type": "web_search_result_location",
+            "url": "https://journals.lww.com/ajg/fulltext/2025/10002/s2943_efficacy_and_safety_of_probiotics_for.2943.aspx"
+          }
+        ],
+        "text": "Probiotics, especially *S. boulardii* and *L. rhamnosus*, are effective and safe for preventing AAD in children. They reduce the chance of diarrhea and the need for medical support like IV fluids, with few side effects.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\nThe evidence consistently shows that co-administering probiotics—particularly *Lactobacillus rhamnosus* GG or *Saccharomyces boulardii* at doses ≥5 billion CFUs/day—alongside antibiotics can meaningfully reduce the risk and duration of antibiotic-associated diarrhea in children. The benefit is most pronounced in younger children and those receiving broad-spectrum antibiotics. Always consult a pediatrician before starting probiotics, especially in immunocompromised children.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T142",
+  "question": "Can probiotics prevent diarrhea caused by antibiotics in children?",
+  "captured_at": "2026-12-01T19:12:32Z"
+}

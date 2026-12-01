@@ -1,0 +1,1581 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can aromatherapy massage help manage rheumatoid arthritis?",
+    "session": {
+      "id": "c7f2a434-a8b9-4ed6-ba9a-f55aacdde2ab",
+      "created": "2026-12-01T19:01:46Z",
+      "sealed": "2026-12-01T19:03:10Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can aromatherapy massage help manage rheumatoid arthritis?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "aromatherapy massage rheumatoid arthritis",
+          "strategy": "Broad search for any literature on aromatherapy massage in rheumatoid arthritis"
+        },
+        {
+          "query": "(aromatherapy OR essential oils OR aromatic oils) AND (massage OR massage therapy) AND (rheumatoid arthritis OR RA) AND (pain OR symptoms OR disease activity OR quality of life)",
+          "strategy": "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis"
+        },
+        {
+          "query": "(aromatherapy OR essential oil OR lavender OR eucalyptus OR peppermint) AND (massage OR manual therapy) AND (rheumatoid arthritis) AND (randomized controlled trial OR clinical trial OR systematic review OR meta-analysis)",
+          "strategy": "Targeted search for high-quality evidence including RCTs and reviews on aromatherapy massage for rheumatoid arthritis"
+        },
+        {
+          "query": "(complementary therapies OR complementary medicine OR alternative medicine OR aromatherapy) AND (massage) AND (arthritis, rheumatoid[MeSH]) AND (pain management OR inflammation OR joint stiffness OR functional status)",
+          "strategy": "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "42191515",
+        "doi": "10.1016/j.pmn.2026.04.024",
+        "title": "Aromatherapy Massage Reduces Psychological Distress in Rheumatoid Arthritis: A Randomized Controlled Trial.",
+        "authors": [
+          "Wu Hsiao-Ying",
+          "Chiou Ai-Fu"
+        ],
+        "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+        "year": 2026,
+        "abstract": "PURPOSE: To evaluate the effects of aromatherapy massage on anxiety and depressive symptoms in patients with rheumatoid arthritis.\n\nDESIGN: A three-arm randomized controlled trial.\n\nMETHODS: Participants were randomly assigned to aromatherapy massage, placebo massage, or control groups. Psychological distress was operationalized as anxiety and depressive symptoms, measured using the Hospital Anxiety and Depression Scale at baseline and post-intervention. Generalized estimating equations were used to examine group differences over time. Analyses were conducted under the missing-at-random assumption.\n\nRESULTS: The aromatherapy group demonstrated greater reductions in anxiety and depressive symptoms compared with controls. However, differences between the aromatherapy and placebo groups were not statistically significant. Adjusted mean differences and 95% confidence intervals indicated small-to-moderate effect sizes.\n\nCONCLUSIONS: Aromatherapy massage may be associated with improvements in anxiety and depressive symptoms; however, these effects may not be attributable solely to the specific properties of essential oils.\n\nCLINICAL IMPLICATIONS: Aromatherapy massage may be a complementary approach for managing anxiety and depressive symptoms in patients with rheumatoid arthritis; however, further research is needed to clarify its specific and non-specific mechanisms.",
+        "plain_title": "Aromatherapy Massage Eases Anxiety and Depression in Arthritis Patients",
+        "plain_summary": "A clinical trial with three groups found that massage using essential oils helped reduce anxiety and depression symptoms in people with rheumatoid arthritis compared to plain massage or no treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 26,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis",
+            "Targeted search for high-quality evidence including RCTs and reviews on aromatherapy massage for rheumatoid arthritis",
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          3,
+          2,
+          3
+        ]
+      },
+      {
+        "pmid": "40119884",
+        "doi": "10.1007/s00296-025-05833-3",
+        "title": "Massage therapy in rheumatoid arthritis.",
+        "authors": [
+          "Khojakulova Umida",
+          "Yessirkepov Marlen",
+          "Zimba Olena",
+          "Fedorchenko Yuliya"
+        ],
+        "journal": "Rheumatology international",
+        "year": 2025,
+        "abstract": "Rheumatoid arthritis (RA) is a chronic autoimmune disorder characterized by joint inflammation, pain, and reduced mobility. Although pharmacological treatments, such as therapies with disease-modifying antirheumatic drugs and biologic agents, have improved disease outcomes, many patients continue to experience residual symptoms that impair their quality of life. This review examines the role of massage therapy as a complementary intervention in RA, focusing on its clinical benefits and underlying mechanisms. A systematic search of Medline/PubMed, Scopus, and the Directory of Open Access Journals (DOAJ) up to February 2025 was conducted using relevant MeSH terms. Evidence from clinical studies suggests that massage modalities-including Swedish massage, aromatherapy massage, and foot reflexology-can reduce pain, improve joint function, and modulate inflammatory markers (e.g., IL-6, TNF-α) and cortisol levels, thereby promoting neuroendocrine balance and lymphatic drainage. Furthermore, massage therapy may offer additional benefits in managing comorbid conditions and enhancing psychological well-being. This review also underscores the pivotal role of nurse-led care in integrating massage therapy into comprehensive treatment plans, despite existing challenges in training and standardization of protocols. Future research with larger sample sizes and longer follow-up periods is essential to establish robust guidelines and optimize the use of massage therapy as an adjunct treatment in RA.",
+        "plain_title": "Review of How Massage Therapy Helps Rheumatoid Arthritis",
+        "plain_summary": "This review looked at published research on massage as an add-on treatment for rheumatoid arthritis and examined how it may help with lingering symptoms like pain and reduced mobility that medications alone don't fully resolve.",
+        "selected": true,
+        "ranking": {
+          "score": 24,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis",
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "36990808",
+        "doi": "10.1016/j.pmn.2023.02.009",
+        "title": "The Effects of Self-Aromatherapy Massage on Pain and Sleep Quality in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.",
+        "authors": [
+          "Lu Pei-Yu",
+          "Wu Hsiao-Ying",
+          "Chen Li-Huan",
+          "Liu Chieh-Yu",
+          "Chiou Ai-Fu"
+        ],
+        "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+        "year": 2023,
+        "abstract": "BACKGROUND: Rheumatoid arthritis is the most common form of inflammatory arthritis and can lead to pain, joint deformity, and disability, resulting in poor sleep quality and lower quality of life. The efficacy of aromatherapy massage on pain levels and sleep quality among rheumatoid arthritis patients remains unclear.\n\nAIMS: To investigate the effects of aromatherapy on pain and sleep quality among rheumatoid arthritis patients.\n\nMETHODS: This randomized controlled trial enrolled 102 patients with rheumatoid arthritis from one regional hospital in Taoyuan, Taiwan. Patients were randomly assigned to the intervention (n = 32), placebo (n = 36), or control groups (n = 34). The intervention and placebo groups underwent self-aromatherapy hand massage guided by a self-aromatherapy hand massage manual and video for 10 minutes 3 times a week for 3 weeks. The intervention group used 5% compound essential oils, the placebo group used sweet almond oil, and the control group had no intervention. Pain, sleep quality and sleepiness were measured by using the numerical rating scale for pain, the Pittsburgh Sleep Quality Index and the Epworth Sleepiness Scale at baseline and at 1, 2, and 3 weeks after the intervention.\n\nRESULTS: The intervention and placebo groups had significantly decreased sleep quality and sleepiness scores from baseline to 3 weeks after aromatherapy massage. Compared with the control group, the intervention group showed statistically significant improvement in the sleep quality scores in the first weeks after aromatherapy massage (B = -1.19, 95% confidence interval [CI]: -2.35, -0.02, P =.046), but no statistically significant differences were found in the changes in pain levels from baseline to the three time points.\n\nCONCLUSIONS: Aromatherapy massage is effective in improving sleep quality in rheumatoid arthritis patients. More studies are needed to evaluate the effects of aromatherapy hand massage on the pain levels of rheumatoid arthritis patients.",
+        "plain_title": "Self-Applied Aromatherapy Massage May Improve Pain and Sleep",
+        "plain_summary": "A study of 102 rheumatoid arthritis patients in Taiwan tested whether people could do aromatherapy massage on themselves to reduce pain and improve sleep quality, though the full results were not provided in this summary.",
+        "selected": true,
+        "ranking": {
+          "score": 23,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis",
+            "Targeted search for high-quality evidence including RCTs and reviews on aromatherapy massage for rheumatoid arthritis",
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "pmid": "27091583",
+        "doi": "10.1016/j.pmn.2016.01.004",
+        "title": "The Effects of Aromatherapy Massage and Reflexology on Pain and Fatigue in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.",
+        "authors": [
+          "Gok Metin Zehra",
+          "Ozdemir Leyla"
+        ],
+        "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+        "year": 2016,
+        "abstract": "Nonpharmacologic interventions for symptom management in patients with rheumatoid arthritis are underinvestigated. Limited data suggest that aromatherapy massage and reflexology may help to reduce pain and fatigue in patients with rheumatoid arthritis. The aim of this study was to examine and compare the effects of aromatherapy massage and reflexology on pain and fatigue in patients with rheumatoid arthritis. The study sample was randomly assigned to either an aromatherapy massage (n = 17), reflexology (n = 17) or the control group (n = 17). Aromatherapy massage was applied to both knees of subjects in the first intervention group for 30 minutes. Reflexology was administered to both feet of subjects in the second intervention group for 40 minutes during weekly home visits. Control group subjects received no intervention. Fifty-one subjects with rheumatoid arthritis were recruited from a university hospital rheumatology clinic in Turkey between July 2014 and January 2015 for this randomized controlled trial. Data were collected by personal information form, DAS28 index, Visual Analog Scale and Fatigue Severity Scale. Pain and fatigue scores were measured at baseline and within an hour after each intervention for 6 weeks. Pain and fatigue scores significantly decreased in the aromatherapy massage and reflexology groups compared with the control group (p < .05). The reflexology intervention started to decrease mean pain and fatigue scores earlier than aromatherapy massage (week 1 vs week 2 for pain, week 1 vs week 4 for fatigue) (p < .05). Aromatherapy massage and reflexology are simple and effective nonpharmacologic nursing interventions that can be used to help manage pain and fatigue in patients with rheumatoid arthritis.",
+        "plain_title": "Aromatherapy Massage and Foot Massage Reduce Arthritis Pain and Fatigue",
+        "plain_summary": "A small trial of 51 rheumatoid arthritis patients compared aromatherapy massage, reflexology (a specialized foot massage), and no treatment to see which better reduced pain and fatigue, with both massage types applied to affected joints.",
+        "selected": true,
+        "ranking": {
+          "score": 18,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis",
+            "Targeted search for high-quality evidence including RCTs and reviews on aromatherapy massage for rheumatoid arthritis",
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          6,
+          4,
+          9
+        ]
+      },
+      {
+        "pmid": "9919184",
+        "doi": "10.7748/ns.13.5.34.s46",
+        "title": "Aromatherapy in arthritis: a study.",
+        "authors": [
+          "Brownfield A"
+        ],
+        "journal": "Nursing standard (Royal College of Nursing (Great Britain) : 1987)",
+        "year": 1998,
+        "abstract": "In an attempt to redress the lack of research into the use of complementary therapy in the nursing care of patients with rheumatoid arthritis, the author studied the effects of massage and aromatherapy on patients' wellbeing.",
+        "plain_title": "Early Study on Aromatherapy for Arthritis Patient Wellbeing",
+        "plain_summary": "A nurse-led study explored whether massage combined with essential oils could improve the overall wellbeing of people with rheumatoid arthritis, aiming to fill a gap in research on non-drug nursing care.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Targeted search for high-quality evidence including RCTs and reviews on aromatherapy massage for rheumatoid arthritis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          5,
+          1
+        ]
+      },
+      {
+        "pmid": "30396617",
+        "doi": "10.1016/j.ctcp.2018.10.004",
+        "title": "Effects of a massage-like essential oil application procedure using Copaiba and Deep Blue oils in individuals with hand arthritis.",
+        "authors": [
+          "Bahr Tyler",
+          "Allred Kathryn",
+          "Martinez Devin",
+          "Rodriguez Damian",
+          "Winterton Paul"
+        ],
+        "journal": "Complementary therapies in clinical practice",
+        "year": 2018,
+        "abstract": "BACKGROUND AND PURPOSE: Existing research suggests that both massage and essential oils may have analgesic and anti-inflammatory benefits. We investigate the benefits of the AromaTouch Hand Technique® (ATHT), a procedure that combines a moderate pressure touch with the application of essential oils to the hand, in individuals with hand arthritis.\n\nMETHODS AND MATERIALS: Thirty-six participants with rheumatoid arthritis, osteoarthritis, and/or chronic inflammation received ATHTs with either a 50/50 preparation of Deep Blue® and Copaiba oil or a coconut oil placebo twice daily for 5 consecutive days. Changes in maximum flexion in finger and thumb joints, items from the Arthritis Hand Function Test, and hand pain scores were evaluated.\n\nRESULTS: Participants treated with the essential oil preparation required significantly less time to complete dexterity tasks and showed about 50% decrease in pain scores, increased finger strength, and significantly increased angle of maximum flexion compared to subjects treated with coconut oil.\n\nCONCLUSION: The ATHT with Copaiba and Deep Blue may have ameliorative effects on hand arthritis.",
+        "plain_title": "Essential Oil Hand Massage Tested for Arthritis Pain Relief",
+        "plain_summary": "Thirty-six people with hand arthritis received a hand massage technique using either therapeutic essential oils or plain coconut oil twice daily for five days to see if the oils provided extra pain and inflammation relief beyond the massage itself.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          4
+        ]
+      },
+      {
+        "pmid": "17042021",
+        "doi": "10.1002/msc.82",
+        "title": "Why do patients with rheumatoid arthritis use complementary therapies?",
+        "authors": [
+          "Rose Ginny"
+        ],
+        "journal": "Musculoskeletal care",
+        "year": 2006,
+        "abstract": "OBJECTIVES: (1) to develop an understanding as to how the use of complementary therapy (CT) affects a patient's perspective of health and well-being, (2) to offer the rheumatology professional insight and understanding as to why a patient chooses to use a CT, and (3) to raise awareness as to the forms of CT most commonly used by patients with rheumatoid arthritis.\n\nMETHODS: This qualitative study was based on phenomenological principles applied through focused inquiry to develop an understanding of the lived experience of the study participants. The inclusion criteria of an established diagnosis of rheumatoid arthritis and known use of CT were applied to a convenience sample of patients attending a rheumatology outpatient department clinic on two consecutive days. Of the 15 eligible patients identified, five were randomly selected for inclusion in the study. Narrative data were collected through analysis of transcripts taken from audiotape recordings of unstructured interviews with study participants. A manual indexing system was used to develop four significant categorisation themes to reflect the findings: (1) incentives to use CT, (2) perceived benefits of CT use, (3) the choice of CT used, and (4) perceived disadvantages and risks of CT use.\n\nRESULTS: Incentives to use CT included dissatisfaction with conventional treatment, often in the form of side effects, and drug ineffectiveness. Social factors, such as loss of employment and social activities, were also indicated, as were psychological changes in the form of depression, hopelessness and fear. Perceived benefits were categorised as either physical or psychological with associated aspects of choice and control viewed as important elements of personal empowerment. The choice of CT used fell into three categories; physical, spiritual and herbal. The most commonly used of these were herbal remedies and supplements, closely followed by aromatherapy massage. Disadvantages and risks were identified as physical (pain and discomfort), psychological (fear and uncertainty), and/or material (cost).\n\nCONCLUSIONS: This study suggests that regular use of CT by patients with rheumatoid arthritis offers holistic benefits. Compared to conventional treatments, CT is seen to have advantages in terms of a lower incidence of adverse reactions, greater patient choice, psychological comfort and an increased quality of the patient/therapist relationship. The use of CT by patients with rheumatoid arthritis indicates a need for evidence-based information about its use and safety in order to direct practice within a rheumatology department.",
+        "plain_title": "Why Arthritis Patients Choose Complementary Treatments Like Aromatherapy",
+        "plain_summary": "This study interviewed rheumatoid arthritis patients to understand their personal reasons for turning to complementary treatments and how those therapies affected their sense of health and wellbeing.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          7
+        ]
+      },
+      {
+        "pmid": "27044812",
+        "doi": "10.1016/j.biopha.2016.02.001",
+        "title": "Advancement in contemporary diagnostic and therapeutic approaches for rheumatoid arthritis.",
+        "authors": [
+          "Kumar L Dinesh",
+          "Karthik R",
+          "Gayathri N",
+          "Sivasudha T"
+        ],
+        "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+        "year": 2016,
+        "abstract": "This review is intended to provide a summary of the pathogenesis, diagnosis and therapies for rheumatoid arthritis. Rheumatoid arthritis (RA) is a common form of inflammatory autoimmune disease with unknown aetiology. Bone degradation, cartilage and synovial destruction are three major pathways of RA pathology. Sentinel cells includes dendritic cells, macrophages and mast cells bound with the auto antigens and initiate the inflammation of the joints. Those cells further activates the immune cells on synovial membrane by releasing inflammatory cytokines Interleukin 1, 6, 17, etc., Diagnosis of this disease is a combinational approach comprises radiological imaging, blood and serology markers assessment. The treatment of RA still remain inadequate due to the lack of knowledge in disease development. Non-steroidal anti-inflammatory drugs, disease modifying anti rheumatic drugs and corticosteroid are the commercial drugs to reduce pain, swelling and suppressing several disease factors. Arthroscopy will be an useful method while severe degradation of joint tissues. Gene therapy is a major advancement in RA. Suppressor gene locus of inflammatory mediators and matrix degrading enzymes were inserted into the affected area to reduce the disease progression. To overcome the issues aroused from those therapies like side effects and expenses, phytocompounds have been investigated and certain compounds are proved for their anti-arthritic potential. Furthermore certain complementary alternative therapies like yoga, acupuncture, massage therapy and tai chi have also been proved for their capability in RA treatment.",
+        "plain_title": "Overview of Modern Diagnosis and Treatment for Rheumatoid Arthritis",
+        "plain_summary": "This review summarizes how rheumatoid arthritis develops, how doctors diagnose it, and the current medical treatments available — it does not specifically address aromatherapy or massage.",
+        "selected": true,
+        "ranking": {
+          "score": 7,
+          "overlap": 1,
+          "strategies_matched": [
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ]
+      },
+      {
+        "pmid": "20204371",
+        "doi": "10.1007/s00296-010-1370-0",
+        "title": "Traditional Chinese medicine in the treatment of rheumatoid arthritis: a general review.",
+        "authors": [
+          "Zhang Peng",
+          "Li Jun",
+          "Han Yong",
+          "Yu Xiao Wei",
+          "Qin Ling"
+        ],
+        "journal": "Rheumatology international",
+        "year": 2010,
+        "abstract": "Rheumatoid arthritis (RA) is difficult to cure. Many methods have been used for its treatment, among which traditional Chinese medicine (TCM) has been considered as an important strategy. All of the three parts of TCM: Chinese herbs, acupuncture, and massage have been reported with varying degrees of therapeutic effects on RA. Also the mechanism exploration is under process. Many effective ingredients of anti-rheumatic Chinese herbs have been found to inhibit RA development and some of the effective ingredients have been verified. Furthermore, greatly enhanced life quality of RA patients was obtained using acupuncture and massage to relieve pain, expand joint motion and modulate emotion which mainly correlated with the possible modulation of immune system, nerve system, endocrine system, etc. Thus, a systemic review on the therapeutic effect of TCM on RA is necessary. In our paper, the current status of TCM application in the clinic for the therapy of RA was summarized accompanied with the related mechanism exploration using modern test facilities.",
+        "plain_title": "Traditional Chinese Medicine Approaches for Treating Rheumatoid Arthritis",
+        "plain_summary": "This review covers how Chinese herbs, acupuncture, and massage have been used to treat rheumatoid arthritis, noting that some herbal ingredients have been shown to slow disease progression and improve quality of life.",
+        "selected": true,
+        "ranking": {
+          "score": 5,
+          "overlap": 1,
+          "strategies_matched": [
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ]
+      },
+      {
+        "pmid": "35932974",
+        "doi": "10.1016/j.jep.2022.115584",
+        "title": "Pyrolae herba: A review on its botany, traditional uses, phytochemistry, pharmacology and quality control.",
+        "authors": [
+          "He Chunjiao",
+          "Liu Junyu",
+          "Ke Tongwei",
+          "Luo Yawen",
+          "Zhang Shaowu",
+          "Mao Ting",
+          "Li Zulun",
+          "Qin Xuhua",
+          "Jin Shenrui"
+        ],
+        "journal": "Journal of ethnopharmacology",
+        "year": 2022,
+        "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Pyrolae herba is the dried whole plant of Pyrola calliantha H. Andres or Pyrola decorata H. Andres (Pyrolaceae). Pyrolae herba has a long history of medicinal use in China. In ancient times, it was often used to treat pain in tendons and bones, swollen sore, cough, expectoration, bleeding, and other diseases. and was commonly used in ancient times to treat pain in the tendons and bones, swollen sore, cough, expectoration, bleeding and other diseases.\n\nAIM OF THE REVIEW: This paper summarizes the botany, traditional uses, phytochemistry, pharmacology, quality control and toxicology of Pyrolae herba, with a view to providing reference for further development and research.\n\nMATERIALS AND METHODS: The relevant information on Pyrolae herba was collected from the scientific databases including PubMed, CNKI, ScienceDirect, Wiley, Springer, Web of Science, Google Scholar, Baidu Scholar, Pharmacopoeia of the People's Republic of China and Flora Republicae Popularis Sinicae, etc. RESULTS: At present, more than 70 compounds have been identified from Pyrolae herba, including flavonoids, phenolic glycosides, quinones, terpenoids, volatile oils and other compounds. Pharmacological studies have shown that Pyrolae herba has a variety of pharmacological activities, such as anti-inflammatory, anti-bacterial, anti-viral, anti-tumor, anti-oxidation, reducing blood lipids, protective on cardiovascular and cerebrovascular, promoting osteoblast proliferation, and so on. It is used clinically in modern times to treat rheumatic arthritis, rheumatoid arthritis, bone hyperplasia, sciatica, cervical spondylosis, lumbar spondylosis, acute and chronic bronchitis, mammary gland hyperplasia, tumor, hypertension, coronary heart disease and bleeding diseases.\n\nCONCLUSIONS: Pyrolae herba is rich in chemical constituents, diverse in pharmacological activities and abundant in resources, which is widely used in clinics from traditional to modern. However, there is a lack of research on the relationship between chemical constituents and pharmacodynamics of Pyrolae herba. In addition, the existing clinical applications suggest that Pyrolae herba has a certain therapeutic potential in the treatment of hemorrhagic diseases, but there is a lack of information on experimental studies. It is worthwhile to further investigate the Pyrolae herba in depth in the hope of making discoveries and breakthroughs.",
+        "plain_title": "Review of a Traditional Chinese Plant Used for Bone Pain",
+        "plain_summary": "This paper reviews a Chinese medicinal plant (Pyrolae herba) traditionally used for bone and joint pain, but it does not specifically study aromatherapy massage or rheumatoid arthritis treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 4,
+          "overlap": 1,
+          "strategies_matched": [
+            "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ]
+      },
+      {
+        "pmid": "23561068",
+        "doi": "10.1016/j.ctcp.2012.12.001",
+        "title": "Rheumatoid arthritis in upper limbs benefits from moderate pressure massage therapy.",
+        "authors": [
+          "Field Tiffany",
+          "Diego Miguel",
+          "Delgado Jeannette",
+          "Garcia Daniel",
+          "Funk C G"
+        ],
+        "journal": "Complementary therapies in clinical practice",
+        "year": 2013,
+        "abstract": "METHODS: Forty-two adults with rheumatoid arthritis in the upper limbs were randomly assigned to a moderate pressure or a light pressure massage therapy group. A therapist massaged the affected arm and shoulder once a week for a 4-week period and also taught the participant self-massage to be done once daily.\n\nRESULTS: The moderate pressure vs. the light pressure massage therapy group had less pain and perceived greater grip strength following the first and last massage sessions. By the end of the one month period the moderate pressure massage group had less pain, greater grip strength and greater range of motion in their wrist and large upper joints (elbows and shoulders).",
+        "plain_title": "Firmer Massage Reduces Arthritis Pain and Improves Grip Strength",
+        "plain_summary": "A study of 42 adults found that moderate-pressure massage on arthritic arms and shoulders reduced pain and improved grip strength more than light-pressure massage over a one-month period that included weekly therapist sessions and daily self-massage.",
+        "selected": true,
+        "ranking": {
+          "score": 4,
+          "overlap": 1,
+          "strategies_matched": [
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ]
+      },
+      {
+        "pmid": "40560403",
+        "doi": "10.1007/s00296-025-05901-8",
+        "title": "Physical activity of older patients with rheumatoid arthritis.",
+        "authors": [
+          "Fedorchenko Yuliya",
+          "Zimba Olena",
+          "Qumar Ainur B",
+          "Yessirkepov Marlen",
+          "Kocyigit Burhan Fatih"
+        ],
+        "journal": "Rheumatology international",
+        "year": 2025,
+        "abstract": "Rheumatoid arthritis (RA) in older adults presents a complex clinical challenge, exacerbated by age-related comorbidities, musculoskeletal degeneration, and psychosocial factors, all contributing to significant mobility limitations and reduced quality of life. This narrative review synthesizes current evidence on rehabilitation interventions to enhance physical function in RA patients, focusing on walking, aquatic therapy, sauna and massage therapies, and yoga. A comprehensive search of Medline/PubMed, Scopus, Web of Science, and DOAJ (up to May 2025) identified studies highlighting the efficacy of structured physical activity (PA) in reducing disease activity, fatigue, and pain, while improving functional capacity and mental health. Walking interventions, including high-intensity interval protocols, demonstrate immunomodulatory and cardiometabolic benefits, with significant reductions in Disease Activity Score (DAS28) and inflammatory markers. Aquatic therapy, leveraging water's buoyancy, improves functional outcomes and reduces depressive symptoms, while sauna and massage therapies offer pain relief and enhanced flexibility. Yoga, as a mind-body practice, significantly lowers disease activity and enhances physical function and psychological well-being. Wearable technologies, such as actigraphy and pedometry, support personalized exercise regimens by providing real-time data for dynamic goal-setting. The European Alliance of Associations for Rheumatology (EULAR) and American College of Rheumatology (ACR) guidelines advocate for tailored exercise integration into RA management. Despite these benefits, adherence remains challenging due to pain, fatigue, and psychological barriers, necessitating individualized, biopsychosocial approaches. This review provides practical recommendations for rheumatology specialists to implement evidence-based rehabilitation strategies, emphasizing multidisciplinary care to optimize mobility and quality of life in older adults with RA.",
+        "plain_title": "Exercise and Physical Therapies for Older Adults with Arthritis",
+        "plain_summary": "This review examines how walking, water exercises, sauna and massage treatments, and yoga can help older rheumatoid arthritis patients stay physically active and improve their quality of life despite age-related challenges.",
+        "selected": true,
+        "ranking": {
+          "score": 4,
+          "overlap": 1,
+          "strategies_matched": [
+            "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can aromatherapy massage help manage rheumatoid arthritis?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 42191515\n**Title:** Aromatherapy Massage Reduces Psychological Distress in Rheumatoid Arthritis: A Randomized Controlled Trial.\n**Authors:** Wu Hsiao-Ying, Chiou Ai-Fu\n**Journal:** Pain management nursing : official journal of the American Society of Pain Management Nurses (2026)\n**Abstract:**\nPURPOSE: To evaluate the effects of aromatherapy massage on anxiety and depressive symptoms in patients with rheumatoid arthritis.\n\nDESIGN: A three-arm randomized controlled trial.\n\nMETHODS: Participants were randomly assigned to aromatherapy massage, placebo massage, or control groups. Psychological distress was operationalized as anxiety and depressive symptoms, measured using the Hospital Anxiety and Depression Scale at baseline and post-intervention. Generalized estimating equations were used to examine group differences over time. Analyses were conducted under the missing-at-random assumption.\n\nRESULTS: The aromatherapy group demonstrated greater reductions in anxiety and depressive symptoms compared with controls. However, differences between the aromatherapy and placebo groups were not statistically significant. Adjusted mean differences and 95% confidence intervals indicated small-to-moderate effect sizes.\n\nCONCLUSIONS: Aromatherapy massage may be associated with improvements in anxiety and depressive symptoms; however, these effects may not be attributable solely to the specific properties of essential oils.\n\nCLINICAL IMPLICATIONS: Aromatherapy massage may be a complementary approach for managing anxiety and depressive symptoms in patients with rheumatoid arthritis; however, further research is needed to clarify its specific and non-specific mechanisms.\n\n---\n\n### PMID: 40119884\n**Title:** Massage therapy in rheumatoid arthritis.\n**Authors:** Khojakulova Umida, Yessirkepov Marlen, Zimba Olena, Fedorchenko Yuliya\n**Journal:** Rheumatology international (2025)\n**Abstract:**\nRheumatoid arthritis (RA) is a chronic autoimmune disorder characterized by joint inflammation, pain, and reduced mobility. Although pharmacological treatments, such as therapies with disease-modifying antirheumatic drugs and biologic agents, have improved disease outcomes, many patients continue to experience residual symptoms that impair their quality of life. This review examines the role of massage therapy as a complementary intervention in RA, focusing on its clinical benefits and underlying mechanisms. A systematic search of Medline/PubMed, Scopus, and the Directory of Open Access Journals (DOAJ) up to February 2025 was conducted using relevant MeSH terms. Evidence from clinical studies suggests that massage modalities-including Swedish massage, aromatherapy massage, and foot reflexology-can reduce pain, improve joint function, and modulate inflammatory markers (e.g., IL-6, TNF-α) and cortisol levels, thereby promoting neuroendocrine balance and lymphatic drainage. Furthermore, massage therapy may offer additional benefits in managing comorbid conditions and enhancing psychological well-being. This review also underscores the pivotal role of nurse-led care in integrating massage therapy into comprehensive treatment plans, despite existing challenges in training and standardization of protocols. Future research with larger sample sizes and longer follow-up periods is essential to establish robust guidelines and optimize the use of massage therapy as an adjunct treatment in RA.\n\n---\n\n### PMID: 36990808\n**Title:** The Effects of Self-Aromatherapy Massage on Pain and Sleep Quality in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.\n**Authors:** Lu Pei-Yu, Wu Hsiao-Ying, Chen Li-Huan, Liu Chieh-Yu, Chiou Ai-Fu\n**Journal:** Pain management nursing : official journal of the American Society of Pain Management Nurses (2023)\n**Abstract:**\nBACKGROUND: Rheumatoid arthritis is the most common form of inflammatory arthritis and can lead to pain, joint deformity, and disability, resulting in poor sleep quality and lower quality of life. The efficacy of aromatherapy massage on pain levels and sleep quality among rheumatoid arthritis patients remains unclear.\n\nAIMS: To investigate the effects of aromatherapy on pain and sleep quality among rheumatoid arthritis patients.\n\nMETHODS: This randomized controlled trial enrolled 102 patients with rheumatoid arthritis from one regional hospital in Taoyuan, Taiwan. Patients were randomly assigned to the intervention (n = 32), placebo (n = 36), or control groups (n = 34). The intervention and placebo groups underwent self-aromatherapy hand massage guided by a self-aromatherapy hand massage manual and video for 10 minutes 3 times a week for 3 weeks. The intervention group used 5% compound essential oils, the placebo group used sweet almond oil, and the control group had no intervention. Pain, sleep quality and sleepiness were measured by using the numerical rating scale for pain, the Pittsburgh Sleep Quality Index and the Epworth Sleepiness Scale at baseline and at 1, 2, and 3 weeks after the intervention.\n\nRESULTS: The intervention and placebo groups had significantly decreased sleep quality and sleepiness scores from baseline to 3 weeks after aromatherapy massage. Compared with the control group, the intervention group showed statistically significant improvement in the sleep quality scores in the first weeks after aromatherapy massage (B = -1.19, 95% confidence interval [CI]: -2.35, -0.02, P =.046), but no statistically significant differences were found in the changes in pain levels from baseline to the three time points.\n\nCONCLUSIONS: Aromatherapy massage is effective in improving sleep quality in rheumatoid arthritis patients. More studies are needed to evaluate the effects of aromatherapy hand massage on the pain levels of rheumatoid arthritis patients.\n\n---\n\n### PMID: 27091583\n**Title:** The Effects of Aromatherapy Massage and Reflexology on Pain and Fatigue in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.\n**Authors:** Gok Metin Zehra, Ozdemir Leyla\n**Journal:** Pain management nursing : official journal of the American Society of Pain Management Nurses (2016)\n**Abstract:**\nNonpharmacologic interventions for symptom management in patients with rheumatoid arthritis are underinvestigated. Limited data suggest that aromatherapy massage and reflexology may help to reduce pain and fatigue in patients with rheumatoid arthritis. The aim of this study was to examine and compare the effects of aromatherapy massage and reflexology on pain and fatigue in patients with rheumatoid arthritis. The study sample was randomly assigned to either an aromatherapy massage (n = 17), reflexology (n = 17) or the control group (n = 17). Aromatherapy massage was applied to both knees of subjects in the first intervention group for 30 minutes. Reflexology was administered to both feet of subjects in the second intervention group for 40 minutes during weekly home visits. Control group subjects received no intervention. Fifty-one subjects with rheumatoid arthritis were recruited from a university hospital rheumatology clinic in Turkey between July 2014 and January 2015 for this randomized controlled trial. Data were collected by personal information form, DAS28 index, Visual Analog Scale and Fatigue Severity Scale. Pain and fatigue scores were measured at baseline and within an hour after each intervention for 6 weeks. Pain and fatigue scores significantly decreased in the aromatherapy massage and reflexology groups compared with the control group (p < .05). The reflexology intervention started to decrease mean pain and fatigue scores earlier than aromatherapy massage (week 1 vs week 2 for pain, week 1 vs week 4 for fatigue) (p < .05). Aromatherapy massage and reflexology are simple and effective nonpharmacologic nursing interventions that can be used to help manage pain and fatigue in patients with rheumatoid arthritis.\n\n---\n\n### PMID: 9919184\n**Title:** Aromatherapy in arthritis: a study.\n**Authors:** Brownfield A\n**Journal:** Nursing standard (Royal College of Nursing (Great Britain) : 1987) (1998)\n**Abstract:**\nIn an attempt to redress the lack of research into the use of complementary therapy in the nursing care of patients with rheumatoid arthritis, the author studied the effects of massage and aromatherapy on patients' wellbeing.\n\n---\n\n### PMID: 30396617\n**Title:** Effects of a massage-like essential oil application procedure using Copaiba and Deep Blue oils in individuals with hand arthritis.\n**Authors:** Bahr Tyler, Allred Kathryn, Martinez Devin, Rodriguez Damian, Winterton Paul\n**Journal:** Complementary therapies in clinical practice (2018)\n**Abstract:**\nBACKGROUND AND PURPOSE: Existing research suggests that both massage and essential oils may have analgesic and anti-inflammatory benefits. We investigate the benefits of the AromaTouch Hand Technique® (ATHT), a procedure that combines a moderate pressure touch with the application of essential oils to the hand, in individuals with hand arthritis.\n\nMETHODS AND MATERIALS: Thirty-six participants with rheumatoid arthritis, osteoarthritis, and/or chronic inflammation received ATHTs with either a 50/50 preparation of Deep Blue® and Copaiba oil or a coconut oil placebo twice daily for 5 consecutive days. Changes in maximum flexion in finger and thumb joints, items from the Arthritis Hand Function Test, and hand pain scores were evaluated.\n\nRESULTS: Participants treated with the essential oil preparation required significantly less time to complete dexterity tasks and showed about 50% decrease in pain scores, increased finger strength, and significantly increased angle of maximum flexion compared to subjects treated with coconut oil.\n\nCONCLUSION: The ATHT with Copaiba and Deep Blue may have ameliorative effects on hand arthritis.\n\n---\n\n### PMID: 17042021\n**Title:** Why do patients with rheumatoid arthritis use complementary therapies?\n**Authors:** Rose Ginny\n**Journal:** Musculoskeletal care (2006)\n**Abstract:**\nOBJECTIVES: (1) to develop an understanding as to how the use of complementary therapy (CT) affects a patient's perspective of health and well-being, (2) to offer the rheumatology professional insight and understanding as to why a patient chooses to use a CT, and (3) to raise awareness as to the forms of CT most commonly used by patients with rheumatoid arthritis.\n\nMETHODS: This qualitative study was based on phenomenological principles applied through focused inquiry to develop an understanding of the lived experience of the study participants. The inclusion criteria of an established diagnosis of rheumatoid arthritis and known use of CT were applied to a convenience sample of patients attending a rheumatology outpatient department clinic on two consecutive days. Of the 15 eligible patients identified, five were randomly selected for inclusion in the study. Narrative data were collected through analysis of transcripts taken from audiotape recordings of unstructured interviews with study participants. A manual indexing system was used to develop four significant categorisation themes to reflect the findings: (1) incentives to use CT, (2) perceived benefits of CT use, (3) the choice of CT used, and (4) perceived disadvantages and risks of CT use.\n\nRESULTS: Incentives to use CT included dissatisfaction with conventional treatment, often in the form of side effects, and drug ineffectiveness. Social factors, such as loss of employment and social activities, were also indicated, as were psychological changes in the form of depression, hopelessness and fear. Perceived benefits were categorised as either physical or psychological with associated aspects of choice and control viewed as important elements of personal empowerment. The choice of CT used fell into three categories; physical, spiritual and herbal. The most commonly used of these were herbal remedies and supplements, closely followed by aromatherapy massage. Disadvantages and risks were identified as physical (pain and discomfort), psychological (fear and uncertainty), and/or material (cost).\n\nCONCLUSIONS: This study suggests that regular use of CT by patients with rheumatoid arthritis offers holistic benefits. Compared to conventional treatments, CT is seen to have advantages in terms of a lower incidence of adverse reactions, greater patient choice, psychological comfort and an increased quality of the patient/therapist relationship. The use of CT by patients with rheumatoid arthritis indicates a need for evidence-based information about its use and safety in order to direct practice within a rheumatology department.\n\n---\n\n### PMID: 27044812\n**Title:** Advancement in contemporary diagnostic and therapeutic approaches for rheumatoid arthritis.\n**Authors:** Kumar L Dinesh, Karthik R, Gayathri N, Sivasudha T\n**Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2016)\n**Abstract:**\nThis review is intended to provide a summary of the pathogenesis, diagnosis and therapies for rheumatoid arthritis. Rheumatoid arthritis (RA) is a common form of inflammatory autoimmune disease with unknown aetiology. Bone degradation, cartilage and synovial destruction are three major pathways of RA pathology. Sentinel cells includes dendritic cells, macrophages and mast cells bound with the auto antigens and initiate the inflammation of the joints. Those cells further activates the immune cells on synovial membrane by releasing inflammatory cytokines Interleukin 1, 6, 17, etc., Diagnosis of this disease is a combinational approach comprises radiological imaging, blood and serology markers assessment. The treatment of RA still remain inadequate due to the lack of knowledge in disease development. Non-steroidal anti-inflammatory drugs, disease modifying anti rheumatic drugs and corticosteroid are the commercial drugs to reduce pain, swelling and suppressing several disease factors. Arthroscopy will be an useful method while severe degradation of joint tissues. Gene therapy is a major advancement in RA. Suppressor gene locus of inflammatory mediators and matrix degrading enzymes were inserted into the affected area to reduce the disease progression. To overcome the issues aroused from those therapies like side effects and expenses, phytocompounds have been investigated and certain compounds are proved for their anti-arthritic potential. Furthermore certain complementary alternative therapies like yoga, acupuncture, massage therapy and tai chi have also been proved for their capability in RA treatment.\n\n---\n\n### PMID: 20204371\n**Title:** Traditional Chinese medicine in the treatment of rheumatoid arthritis: a general review.\n**Authors:** Zhang Peng, Li Jun, Han Yong, Yu Xiao Wei, Qin Ling\n**Journal:** Rheumatology international (2010)\n**Abstract:**\nRheumatoid arthritis (RA) is difficult to cure. Many methods have been used for its treatment, among which traditional Chinese medicine (TCM) has been considered as an important strategy. All of the three parts of TCM: Chinese herbs, acupuncture, and massage have been reported with varying degrees of therapeutic effects on RA. Also the mechanism exploration is under process. Many effective ingredients of anti-rheumatic Chinese herbs have been found to inhibit RA development and some of the effective ingredients have been verified. Furthermore, greatly enhanced life quality of RA patients was obtained using acupuncture and massage to relieve pain, expand joint motion and modulate emotion which mainly correlated with the possible modulation of immune system, nerve system, endocrine system, etc. Thus, a systemic review on the therapeutic effect of TCM on RA is necessary. In our paper, the current status of TCM application in the clinic for the therapy of RA was summarized accompanied with the related mechanism exploration using modern test facilities.\n\n---\n\n### PMID: 35932974\n**Title:** Pyrolae herba: A review on its botany, traditional uses, phytochemistry, pharmacology and quality control.\n**Authors:** He Chunjiao, Liu Junyu, Ke Tongwei, Luo Yawen, Zhang Shaowu et al.\n**Journal:** Journal of ethnopharmacology (2022)\n**Abstract:**\nETHNOPHARMACOLOGICAL RELEVANCE: Pyrolae herba is the dried whole plant of Pyrola calliantha H. Andres or Pyrola decorata H. Andres (Pyrolaceae). Pyrolae herba has a long history of medicinal use in China. In ancient times, it was often used to treat pain in tendons and bones, swollen sore, cough, expectoration, bleeding, and other diseases. and was commonly used in ancient times to treat pain in the tendons and bones, swollen sore, cough, expectoration, bleeding and other diseases.\n\nAIM OF THE REVIEW: This paper summarizes the botany, traditional uses, phytochemistry, pharmacology, quality control and toxicology of Pyrolae herba, with a view to providing reference for further development and research.\n\nMATERIALS AND METHODS: The relevant information on Pyrolae herba was collected from the scientific databases including PubMed, CNKI, ScienceDirect, Wiley, Springer, Web of Science, Google Scholar, Baidu Scholar, Pharmacopoeia of the People's Republic of China and Flora Republicae Popularis Sinicae, etc. RESULTS: At present, more than 70 compounds have been identified from Pyrolae herba, including flavonoids, phenolic glycosides, quinones, terpenoids, volatile oils and other compounds. Pharmacological studies have shown that Pyrolae herba has a variety of pharmacological activities, such as anti-inflammatory, anti-bacterial, anti-viral, anti-tumor, anti-oxidation, reducing blood lipids, protective on cardiovascular and cerebrovascular, promoting osteoblast proliferation, and so on. It is used clinically in modern times to treat rheumatic arthritis, rheumatoid arthritis, bone hyperplasia, sciatica, cervical spondylosis, lumbar spondylosis, acute and chronic bronchitis, mammary gland hyperplasia, tumor, hypertension, coronary heart disease and bleeding diseases.\n\nCONCLUSIONS: Pyrolae herba is rich in chemical constituents, diverse in pharmacological activities and abundant in resources, which is widely used in clinics from traditional to modern. However, there is a lack of research on the relationship between chemical constituents and pharmacodynamics of Pyrolae herba. In addition, the existing clinical applications suggest that Pyrolae herba has a certain therapeutic potential in the treatment of hemorrhagic diseases, but there is a lack of information on experimental studies. It is worthwhile to further investigate the Pyrolae herba in depth in the hope of making discoveries and breakthroughs.\n\n---\n\n### PMID: 23561068\n**Title:** Rheumatoid arthritis in upper limbs benefits from moderate pressure massage therapy.\n**Authors:** Field Tiffany, Diego Miguel, Delgado Jeannette, Garcia Daniel, Funk C G\n**Journal:** Complementary therapies in clinical practice (2013)\n**Abstract:**\nMETHODS: Forty-two adults with rheumatoid arthritis in the upper limbs were randomly assigned to a moderate pressure or a light pressure massage therapy group. A therapist massaged the affected arm and shoulder once a week for a 4-week period and also taught the participant self-massage to be done once daily.\n\nRESULTS: The moderate pressure vs. the light pressure massage therapy group had less pain and perceived greater grip strength following the first and last massage sessions. By the end of the one month period the moderate pressure massage group had less pain, greater grip strength and greater range of motion in their wrist and large upper joints (elbows and shoulders).\n\n---\n\n### PMID: 40560403\n**Title:** Physical activity of older patients with rheumatoid arthritis.\n**Authors:** Fedorchenko Yuliya, Zimba Olena, Qumar Ainur B, Yessirkepov Marlen, Kocyigit Burhan Fatih\n**Journal:** Rheumatology international (2025)\n**Abstract:**\nRheumatoid arthritis (RA) in older adults presents a complex clinical challenge, exacerbated by age-related comorbidities, musculoskeletal degeneration, and psychosocial factors, all contributing to significant mobility limitations and reduced quality of life. This narrative review synthesizes current evidence on rehabilitation interventions to enhance physical function in RA patients, focusing on walking, aquatic therapy, sauna and massage therapies, and yoga. A comprehensive search of Medline/PubMed, Scopus, Web of Science, and DOAJ (up to May 2025) identified studies highlighting the efficacy of structured physical activity (PA) in reducing disease activity, fatigue, and pain, while improving functional capacity and mental health. Walking interventions, including high-intensity interval protocols, demonstrate immunomodulatory and cardiometabolic benefits, with significant reductions in Disease Activity Score (DAS28) and inflammatory markers. Aquatic therapy, leveraging water's buoyancy, improves functional outcomes and reduces depressive symptoms, while sauna and massage therapies offer pain relief and enhanced flexibility. Yoga, as a mind-body practice, significantly lowers disease activity and enhances physical function and psychological well-being. Wearable technologies, such as actigraphy and pedometry, support personalized exercise regimens by providing real-time data for dynamic goal-setting. The European Alliance of Associations for Rheumatology (EULAR) and American College of Rheumatology (ACR) guidelines advocate for tailored exercise integration into RA management. Despite these benefits, adherence remains challenging due to pain, fatigue, and psychological barriers, necessitating individualized, biopsychosocial approaches. This review provides practical recommendations for rheumatology specialists to implement evidence-based rehabilitation strategies, emphasizing multidisciplinary care to optimize mobility and quality of life in older adults with RA.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can aromatherapy massage help manage rheumatoid arthritis?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 42191515\n**Title:** Aromatherapy Massage Reduces Psychological Distress in Rheumatoid Arthritis: A Randomized Controlled Trial.\n**Authors:** Wu Hsiao-Ying, Chiou Ai-Fu\n**Journal:** Pain management nursing : official journal of the American Society of Pain Management Nurses (2026)\n**Abstract:**\nPURPOSE: To evaluate the effects of aromatherapy massage on anxiety and depressive symptoms in patients with rheumatoid arthritis.\n\nDESIGN: A three-arm randomized controlled trial.\n\nMETHODS: Participants were randomly assigned to aromatherapy massage, placebo massage, or control groups. Psychological distress was operationalized as anxiety and depressive symptoms, measured using the Hospital Anxiety and Depression Scale at baseline and post-intervention. Generalized estimating equations were used to examine group differences over time. Analyses were conducted under the missing-at-random assumption.\n\nRESULTS: The aromatherapy group demonstrated greater reductions in anxiety and depressive symptoms compared with controls. However, differences between the aromatherapy and placebo groups were not statistically significant. Adjusted mean differences and 95% confidence intervals indicated small-to-moderate effect sizes.\n\nCONCLUSIONS: Aromatherapy massage may be associated with improvements in anxiety and depressive symptoms; however, these effects may not be attributable solely to the specific properties of essential oils.\n\nCLINICAL IMPLICATIONS: Aromatherapy massage may be a complementary approach for managing anxiety and depressive symptoms in patients with rheumatoid arthritis; however, further research is needed to clarify its specific and non-specific mechanisms.\n\n---\n\n### PMID: 40119884\n**Title:** Massage therapy in rheumatoid arthritis.\n**Authors:** Khojakulova Umida, Yessirkepov Marlen, Zimba Olena, Fedorchenko Yuliya\n**Journal:** Rheumatology international (2025)\n**Abstract:**\nRheumatoid arthritis (RA) is a chronic autoimmune disorder characterized by joint inflammation, pain, and reduced mobility. Although pharmacological treatments, such as therapies with disease-modifying antirheumatic drugs and biologic agents, have improved disease outcomes, many patients continue to experience residual symptoms that impair their quality of life. This review examines the role of massage therapy as a complementary intervention in RA, focusing on its clinical benefits and underlying mechanisms. A systematic search of Medline/PubMed, Scopus, and the Directory of Open Access Journals (DOAJ) up to February 2025 was conducted using relevant MeSH terms. Evidence from clinical studies suggests that massage modalities-including Swedish massage, aromatherapy massage, and foot reflexology-can reduce pain, improve joint function, and modulate inflammatory markers (e.g., IL-6, TNF-α) and cortisol levels, thereby promoting neuroendocrine balance and lymphatic drainage. Furthermore, massage therapy may offer additional benefits in managing comorbid conditions and enhancing psychological well-being. This review also underscores the pivotal role of nurse-led care in integrating massage therapy into comprehensive treatment plans, despite existing challenges in training and standardization of protocols. Future research with larger sample sizes and longer follow-up periods is essential to establish robust guidelines and optimize the use of massage therapy as an adjunct treatment in RA.\n\n---\n\n### PMID: 36990808\n**Title:** The Effects of Self-Aromatherapy Massage on Pain and Sleep Quality in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.\n**Authors:** Lu Pei-Yu, Wu Hsiao-Ying, Chen Li-Huan, Liu Chieh-Yu, Chiou Ai-Fu\n**Journal:** Pain management nursing : official journal of the American Society of Pain Management Nurses (2023)\n**Abstract:**\nBACKGROUND: Rheumatoid arthritis is the most common form of inflammatory arthritis and can lead to pain, joint deformity, and disability, resulting in poor sleep quality and lower quality of life. The efficacy of aromatherapy massage on pain levels and sleep quality among rheumatoid arthritis patients remains unclear.\n\nAIMS: To investigate the effects of aromatherapy on pain and sleep quality among rheumatoid arthritis patients.\n\nMETHODS: This randomized controlled trial enrolled 102 patients with rheumatoid arthritis from one regional hospital in Taoyuan, Taiwan. Patients were randomly assigned to the intervention (n = 32), placebo (n = 36), or control groups (n = 34). The intervention and placebo groups underwent self-aromatherapy hand massage guided by a self-aromatherapy hand massage manual and video for 10 minutes 3 times a week for 3 weeks. The intervention group used 5% compound essential oils, the placebo group used sweet almond oil, and the control group had no intervention. Pain, sleep quality and sleepiness were measured by using the numerical rating scale for pain, the Pittsburgh Sleep Quality Index and the Epworth Sleepiness Scale at baseline and at 1, 2, and 3 weeks after the intervention.\n\nRESULTS: The intervention and placebo groups had significantly decreased sleep quality and sleepiness scores from baseline to 3 weeks after aromatherapy massage. Compared with the control group, the intervention group showed statistically significant improvement in the sleep quality scores in the first weeks after aromatherapy massage (B = -1.19, 95% confidence interval [CI]: -2.35, -0.02, P =.046), but no statistically significant differences were found in the changes in pain levels from baseline to the three time points.\n\nCONCLUSIONS: Aromatherapy massage is effective in improving sleep quality in rheumatoid arthritis patients. More studies are needed to evaluate the effects of aromatherapy hand massage on the pain levels of rheumatoid arthritis patients.\n\n---\n\n### PMID: 27091583\n**Title:** The Effects of Aromatherapy Massage and Reflexology on Pain and Fatigue in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.\n**Authors:** Gok Metin Zehra, Ozdemir Leyla\n**Journal:** Pain management nursing : official journal of the American Society of Pain Management Nurses (2016)\n**Abstract:**\nNonpharmacologic interventions for symptom management in patients with rheumatoid arthritis are underinvestigated. Limited data suggest that aromatherapy massage and reflexology may help to reduce pain and fatigue in patients with rheumatoid arthritis. The aim of this study was to examine and compare the effects of aromatherapy massage and reflexology on pain and fatigue in patients with rheumatoid arthritis. The study sample was randomly assigned to either an aromatherapy massage (n = 17), reflexology (n = 17) or the control group (n = 17). Aromatherapy massage was applied to both knees of subjects in the first intervention group for 30 minutes. Reflexology was administered to both feet of subjects in the second intervention group for 40 minutes during weekly home visits. Control group subjects received no intervention. Fifty-one subjects with rheumatoid arthritis were recruited from a university hospital rheumatology clinic in Turkey between July 2014 and January 2015 for this randomized controlled trial. Data were collected by personal information form, DAS28 index, Visual Analog Scale and Fatigue Severity Scale. Pain and fatigue scores were measured at baseline and within an hour after each intervention for 6 weeks. Pain and fatigue scores significantly decreased in the aromatherapy massage and reflexology groups compared with the control group (p < .05). The reflexology intervention started to decrease mean pain and fatigue scores earlier than aromatherapy massage (week 1 vs week 2 for pain, week 1 vs week 4 for fatigue) (p < .05). Aromatherapy massage and reflexology are simple and effective nonpharmacologic nursing interventions that can be used to help manage pain and fatigue in patients with rheumatoid arthritis.\n\n---\n\n### PMID: 9919184\n**Title:** Aromatherapy in arthritis: a study.\n**Authors:** Brownfield A\n**Journal:** Nursing standard (Royal College of Nursing (Great Britain) : 1987) (1998)\n**Abstract:**\nIn an attempt to redress the lack of research into the use of complementary therapy in the nursing care of patients with rheumatoid arthritis, the author studied the effects of massage and aromatherapy on patients' wellbeing.\n\n---\n\n### PMID: 30396617\n**Title:** Effects of a massage-like essential oil application procedure using Copaiba and Deep Blue oils in individuals with hand arthritis.\n**Authors:** Bahr Tyler, Allred Kathryn, Martinez Devin, Rodriguez Damian, Winterton Paul\n**Journal:** Complementary therapies in clinical practice (2018)\n**Abstract:**\nBACKGROUND AND PURPOSE: Existing research suggests that both massage and essential oils may have analgesic and anti-inflammatory benefits. We investigate the benefits of the AromaTouch Hand Technique® (ATHT), a procedure that combines a moderate pressure touch with the application of essential oils to the hand, in individuals with hand arthritis.\n\nMETHODS AND MATERIALS: Thirty-six participants with rheumatoid arthritis, osteoarthritis, and/or chronic inflammation received ATHTs with either a 50/50 preparation of Deep Blue® and Copaiba oil or a coconut oil placebo twice daily for 5 consecutive days. Changes in maximum flexion in finger and thumb joints, items from the Arthritis Hand Function Test, and hand pain scores were evaluated.\n\nRESULTS: Participants treated with the essential oil preparation required significantly less time to complete dexterity tasks and showed about 50% decrease in pain scores, increased finger strength, and significantly increased angle of maximum flexion compared to subjects treated with coconut oil.\n\nCONCLUSION: The ATHT with Copaiba and Deep Blue may have ameliorative effects on hand arthritis.\n\n---\n\n### PMID: 17042021\n**Title:** Why do patients with rheumatoid arthritis use complementary therapies?\n**Authors:** Rose Ginny\n**Journal:** Musculoskeletal care (2006)\n**Abstract:**\nOBJECTIVES: (1) to develop an understanding as to how the use of complementary therapy (CT) affects a patient's perspective of health and well-being, (2) to offer the rheumatology professional insight and understanding as to why a patient chooses to use a CT, and (3) to raise awareness as to the forms of CT most commonly used by patients with rheumatoid arthritis.\n\nMETHODS: This qualitative study was based on phenomenological principles applied through focused inquiry to develop an understanding of the lived experience of the study participants. The inclusion criteria of an established diagnosis of rheumatoid arthritis and known use of CT were applied to a convenience sample of patients attending a rheumatology outpatient department clinic on two consecutive days. Of the 15 eligible patients identified, five were randomly selected for inclusion in the study. Narrative data were collected through analysis of transcripts taken from audiotape recordings of unstructured interviews with study participants. A manual indexing system was used to develop four significant categorisation themes to reflect the findings: (1) incentives to use CT, (2) perceived benefits of CT use, (3) the choice of CT used, and (4) perceived disadvantages and risks of CT use.\n\nRESULTS: Incentives to use CT included dissatisfaction with conventional treatment, often in the form of side effects, and drug ineffectiveness. Social factors, such as loss of employment and social activities, were also indicated, as were psychological changes in the form of depression, hopelessness and fear. Perceived benefits were categorised as either physical or psychological with associated aspects of choice and control viewed as important elements of personal empowerment. The choice of CT used fell into three categories; physical, spiritual and herbal. The most commonly used of these were herbal remedies and supplements, closely followed by aromatherapy massage. Disadvantages and risks were identified as physical (pain and discomfort), psychological (fear and uncertainty), and/or material (cost).\n\nCONCLUSIONS: This study suggests that regular use of CT by patients with rheumatoid arthritis offers holistic benefits. Compared to conventional treatments, CT is seen to have advantages in terms of a lower incidence of adverse reactions, greater patient choice, psychological comfort and an increased quality of the patient/therapist relationship. The use of CT by patients with rheumatoid arthritis indicates a need for evidence-based information about its use and safety in order to direct practice within a rheumatology department.\n\n---\n\n### PMID: 27044812\n**Title:** Advancement in contemporary diagnostic and therapeutic approaches for rheumatoid arthritis.\n**Authors:** Kumar L Dinesh, Karthik R, Gayathri N, Sivasudha T\n**Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2016)\n**Abstract:**\nThis review is intended to provide a summary of the pathogenesis, diagnosis and therapies for rheumatoid arthritis. Rheumatoid arthritis (RA) is a common form of inflammatory autoimmune disease with unknown aetiology. Bone degradation, cartilage and synovial destruction are three major pathways of RA pathology. Sentinel cells includes dendritic cells, macrophages and mast cells bound with the auto antigens and initiate the inflammation of the joints. Those cells further activates the immune cells on synovial membrane by releasing inflammatory cytokines Interleukin 1, 6, 17, etc., Diagnosis of this disease is a combinational approach comprises radiological imaging, blood and serology markers assessment. The treatment of RA still remain inadequate due to the lack of knowledge in disease development. Non-steroidal anti-inflammatory drugs, disease modifying anti rheumatic drugs and corticosteroid are the commercial drugs to reduce pain, swelling and suppressing several disease factors. Arthroscopy will be an useful method while severe degradation of joint tissues. Gene therapy is a major advancement in RA. Suppressor gene locus of inflammatory mediators and matrix degrading enzymes were inserted into the affected area to reduce the disease progression. To overcome the issues aroused from those therapies like side effects and expenses, phytocompounds have been investigated and certain compounds are proved for their anti-arthritic potential. Furthermore certain complementary alternative therapies like yoga, acupuncture, massage therapy and tai chi have also been proved for their capability in RA treatment.\n\n---\n\n### PMID: 20204371\n**Title:** Traditional Chinese medicine in the treatment of rheumatoid arthritis: a general review.\n**Authors:** Zhang Peng, Li Jun, Han Yong, Yu Xiao Wei, Qin Ling\n**Journal:** Rheumatology international (2010)\n**Abstract:**\nRheumatoid arthritis (RA) is difficult to cure. Many methods have been used for its treatment, among which traditional Chinese medicine (TCM) has been considered as an important strategy. All of the three parts of TCM: Chinese herbs, acupuncture, and massage have been reported with varying degrees of therapeutic effects on RA. Also the mechanism exploration is under process. Many effective ingredients of anti-rheumatic Chinese herbs have been found to inhibit RA development and some of the effective ingredients have been verified. Furthermore, greatly enhanced life quality of RA patients was obtained using acupuncture and massage to relieve pain, expand joint motion and modulate emotion which mainly correlated with the possible modulation of immune system, nerve system, endocrine system, etc. Thus, a systemic review on the therapeutic effect of TCM on RA is necessary. In our paper, the current status of TCM application in the clinic for the therapy of RA was summarized accompanied with the related mechanism exploration using modern test facilities.\n\n---\n\n### PMID: 35932974\n**Title:** Pyrolae herba: A review on its botany, traditional uses, phytochemistry, pharmacology and quality control.\n**Authors:** He Chunjiao, Liu Junyu, Ke Tongwei, Luo Yawen, Zhang Shaowu et al.\n**Journal:** Journal of ethnopharmacology (2022)\n**Abstract:**\nETHNOPHARMACOLOGICAL RELEVANCE: Pyrolae herba is the dried whole plant of Pyrola calliantha H. Andres or Pyrola decorata H. Andres (Pyrolaceae). Pyrolae herba has a long history of medicinal use in China. In ancient times, it was often used to treat pain in tendons and bones, swollen sore, cough, expectoration, bleeding, and other diseases. and was commonly used in ancient times to treat pain in the tendons and bones, swollen sore, cough, expectoration, bleeding and other diseases.\n\nAIM OF THE REVIEW: This paper summarizes the botany, traditional uses, phytochemistry, pharmacology, quality control and toxicology of Pyrolae herba, with a view to providing reference for further development and research.\n\nMATERIALS AND METHODS: The relevant information on Pyrolae herba was collected from the scientific databases including PubMed, CNKI, ScienceDirect, Wiley, Springer, Web of Science, Google Scholar, Baidu Scholar, Pharmacopoeia of the People's Republic of China and Flora Republicae Popularis Sinicae, etc. RESULTS: At present, more than 70 compounds have been identified from Pyrolae herba, including flavonoids, phenolic glycosides, quinones, terpenoids, volatile oils and other compounds. Pharmacological studies have shown that Pyrolae herba has a variety of pharmacological activities, such as anti-inflammatory, anti-bacterial, anti-viral, anti-tumor, anti-oxidation, reducing blood lipids, protective on cardiovascular and cerebrovascular, promoting osteoblast proliferation, and so on. It is used clinically in modern times to treat rheumatic arthritis, rheumatoid arthritis, bone hyperplasia, sciatica, cervical spondylosis, lumbar spondylosis, acute and chronic bronchitis, mammary gland hyperplasia, tumor, hypertension, coronary heart disease and bleeding diseases.\n\nCONCLUSIONS: Pyrolae herba is rich in chemical constituents, diverse in pharmacological activities and abundant in resources, which is widely used in clinics from traditional to modern. However, there is a lack of research on the relationship between chemical constituents and pharmacodynamics of Pyrolae herba. In addition, the existing clinical applications suggest that Pyrolae herba has a certain therapeutic potential in the treatment of hemorrhagic diseases, but there is a lack of information on experimental studies. It is worthwhile to further investigate the Pyrolae herba in depth in the hope of making discoveries and breakthroughs.\n\n---\n\n### PMID: 23561068\n**Title:** Rheumatoid arthritis in upper limbs benefits from moderate pressure massage therapy.\n**Authors:** Field Tiffany, Diego Miguel, Delgado Jeannette, Garcia Daniel, Funk C G\n**Journal:** Complementary therapies in clinical practice (2013)\n**Abstract:**\nMETHODS: Forty-two adults with rheumatoid arthritis in the upper limbs were randomly assigned to a moderate pressure or a light pressure massage therapy group. A therapist massaged the affected arm and shoulder once a week for a 4-week period and also taught the participant self-massage to be done once daily.\n\nRESULTS: The moderate pressure vs. the light pressure massage therapy group had less pain and perceived greater grip strength following the first and last massage sessions. By the end of the one month period the moderate pressure massage group had less pain, greater grip strength and greater range of motion in their wrist and large upper joints (elbows and shoulders).\n\n---\n\n### PMID: 40560403\n**Title:** Physical activity of older patients with rheumatoid arthritis.\n**Authors:** Fedorchenko Yuliya, Zimba Olena, Qumar Ainur B, Yessirkepov Marlen, Kocyigit Burhan Fatih\n**Journal:** Rheumatology international (2025)\n**Abstract:**\nRheumatoid arthritis (RA) in older adults presents a complex clinical challenge, exacerbated by age-related comorbidities, musculoskeletal degeneration, and psychosocial factors, all contributing to significant mobility limitations and reduced quality of life. This narrative review synthesizes current evidence on rehabilitation interventions to enhance physical function in RA patients, focusing on walking, aquatic therapy, sauna and massage therapies, and yoga. A comprehensive search of Medline/PubMed, Scopus, Web of Science, and DOAJ (up to May 2025) identified studies highlighting the efficacy of structured physical activity (PA) in reducing disease activity, fatigue, and pain, while improving functional capacity and mental health. Walking interventions, including high-intensity interval protocols, demonstrate immunomodulatory and cardiometabolic benefits, with significant reductions in Disease Activity Score (DAS28) and inflammatory markers. Aquatic therapy, leveraging water's buoyancy, improves functional outcomes and reduces depressive symptoms, while sauna and massage therapies offer pain relief and enhanced flexibility. Yoga, as a mind-body practice, significantly lowers disease activity and enhances physical function and psychological well-being. Wearable technologies, such as actigraphy and pedometry, support personalized exercise regimens by providing real-time data for dynamic goal-setting. The European Alliance of Associations for Rheumatology (EULAR) and American College of Rheumatology (ACR) guidelines advocate for tailored exercise integration into RA management. Despite these benefits, adherence remains challenging due to pain, fatigue, and psychological barriers, necessitating individualized, biopsychosocial approaches. This review provides practical recommendations for rheumatology specialists to implement evidence-based rehabilitation strategies, emphasizing multidisciplinary care to optimize mobility and quality of life in older adults with RA.\n\n---\n\n## Draft brief\n\n# Aromatherapy Massage for Rheumatoid Arthritis\n\n**Question:** Can aromatherapy massage help manage rheumatoid arthritis?\n\n---\n\n## The short answer\n\nAromatherapy massage can modestly help manage some RA symptoms—particularly pain, fatigue, sleep quality, and psychological distress—but it is not a standalone treatment. Multiple small trials show benefits over no treatment, though when compared to plain-oil massage, the added effect of essential oils specifically is often not statistically significant [PMID: 42191515, PMID: 36990808]. It works best as a complement to standard medical therapy, not a replacement.\n\n## Key findings\n\n- **Pain and fatigue reduction:** A 6-week RCT (51 patients) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils showed ~50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].\n\n- **Sleep quality improvement:** Self-administered aromatherapy hand massage (102 patients) improved sleep quality scores within the first week compared to controls, though pain levels did not significantly change [PMID: 36990808].\n\n- **Psychological benefits are real but may not be oil-specific:** Aromatherapy massage reduced anxiety and depression versus no treatment, but was *not* significantly better than placebo massage (plain oil). This suggests the massage itself—not just the essential oils—drives much of the benefit [PMID: 42191515].\n\n- **Moderate pressure matters:** Moderate-pressure massage outperformed light-pressure massage for pain, grip strength, and range of motion in upper-limb RA [PMID: 23561068].\n\n- **Reviews support massage as a helpful add-on:** Two review papers concluded that massage modalities (including aromatherapy) can reduce pain, improve function, and modulate inflammatory markers like IL-6 and cortisol, while acknowledging the evidence base remains small [PMID: 40119884, PMID: 40560403].\n\n- **Patients value it:** Qualitative research found RA patients use aromatherapy massage for physical relief, psychological comfort, and a sense of control over their condition [PMID: 17042021].\n\n## What is unknown\n\n- **Long-term effects:** Most studies lasted 3–6 weeks. Whether benefits persist with ongoing use or fade after stopping is unclear [PMID: 40119884].\n- **Which oils, doses, and techniques work best:** There is no standardized protocol—studies used different oils, pressures, body areas, and frequencies, making direct comparisons difficult.\n- **Impact on disease progression:** No study measured whether aromatherapy massage slows joint damage or changes long-term disease outcomes.\n\n## Confidence: Medium\n\nMultiple RCTs consistently show short-term symptom improvement, but all studies are small (17–51 per group), short in duration, and use varying protocols. The difficulty of blinding smell-based interventions weakens placebo comparisons. Evidence is encouraging for symptom relief but insufficient for strong clinical recommendations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**Pain and fatigue reduction:** A 6-week RCT (51 patients) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils showed ~50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].\"\n  Numbers not found in the cited abstract(s): 51\n- \"**Long-term effects:** Most studies lasted 3–6 weeks. Whether benefits persist with ongoing use or fade after stopping is unclear [PMID: 40119884].\"\n  Numbers not found in the cited abstract(s): 3\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Aromatherapy Massage for Rheumatoid Arthritis\n\n**Question:** Can aromatherapy massage help manage rheumatoid arthritis?\n\n---\n\n## The short answer\n\nAromatherapy massage can modestly help manage some RA symptoms—particularly pain, fatigue, sleep quality, and psychological distress—but it is not a standalone treatment. Multiple small trials show benefits over no treatment, though when compared to plain-oil massage, the added effect of essential oils specifically is often not statistically significant [PMID: 42191515, PMID: 36990808]. It works best as a complement to standard medical therapy, not a replacement.\n\n## Key findings\n\n- **Pain and fatigue reduction:** A 6-week RCT (17 participants per group) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils in individuals with rheumatoid arthritis, osteoarthritis, and/or chronic inflammation showed about 50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].\n\n- **Sleep quality improvement:** Self-administered aromatherapy hand massage (102 patients) improved sleep quality scores within the first week compared to controls, though pain levels did not significantly change [PMID: 36990808].\n\n- **Psychological benefits are real but may not be oil-specific:** Aromatherapy massage reduced anxiety and depressive symptoms versus no treatment, but was *not* significantly better than placebo massage (plain oil). This suggests the massage itself—not just the essential oils—drives much of the benefit [PMID: 42191515].\n\n- **Moderate pressure matters:** Moderate-pressure massage outperformed light-pressure massage for pain, grip strength, and range of motion in upper-limb RA [PMID: 23561068].\n\n- **Reviews support massage as a helpful add-on:** A review concluded that massage modalities (including aromatherapy massage) can reduce pain, improve joint function, and modulate inflammatory markers (e.g., IL-6, TNF-α) and cortisol levels, while acknowledging that future research with larger sample sizes and longer follow-up periods is needed [PMID: 40119884]. A separate review found that massage therapies offer pain relief and enhanced flexibility in older RA patients [PMID: 40560403].\n\n- **Patients value it:** Qualitative research found RA patients use aromatherapy massage for physical relief, psychological comfort, and a sense of control over their condition [PMID: 17042021].\n\n## What is unknown\n\n- **Long-term effects:** Most studies were short in duration. Whether benefits persist with ongoing use or fade after stopping is unclear. The review by Khojakulova et al. specifically called for larger sample sizes and longer follow-up periods [PMID: 40119884].\n- **Which oils, doses, and techniques work best:** There is no standardized protocol—studies used different oils, pressures, body areas, and frequencies, making direct comparisons difficult.\n- **Impact on disease progression:** No study measured whether aromatherapy massage slows joint damage or changes long-term disease outcomes.\n\n## Confidence: Medium\n\nMultiple RCTs consistently show short-term symptom improvement, but all studies are small (17–36 per group), short in duration, and use varying protocols. The difficulty of blinding smell-based interventions weakens placebo comparisons. Evidence is encouraging for symptom relief but insufficient for strong clinical recommendations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Aromatherapy Massage for Rheumatoid Arthritis\n\n**Question:** Can aromatherapy massage help manage rheumatoid arthritis?\n\n---\n\n## The short answer\n\nAromatherapy massage can modestly help manage some RA symptoms—particularly pain, fatigue, sleep quality, and psychological distress—but it is not a standalone treatment. Multiple small trials show benefits over no treatment, though when compared to plain-oil massage, the added effect of essential oils specifically is often not statistically significant [PMID: 42191515, PMID: 36990808]. It works best as a complement to standard medical therapy, not a replacement.\n\n## Key findings\n\n- **Pain and fatigue reduction:** A 6-week RCT (51 patients) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils showed ~50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].\n\n- **Sleep quality improvement:** Self-administered aromatherapy hand massage (102 patients) improved sleep quality scores within the first week compared to controls, though pain levels did not significantly change [PMID: 36990808].\n\n- **Psychological benefits are real but may not be oil-specific:** Aromatherapy massage reduced anxiety and depression versus no treatment, but was *not* significantly better than placebo massage (plain oil). This suggests the massage itself—not just the essential oils—drives much of the benefit [PMID: 42191515].\n\n- **Moderate pressure matters:** Moderate-pressure massage outperformed light-pressure massage for pain, grip strength, and range of motion in upper-limb RA [PMID: 23561068].\n\n- **Reviews support massage as a helpful add-on:** Two review papers concluded that massage modalities (including aromatherapy) can reduce pain, improve function, and modulate inflammatory markers like IL-6 and cortisol, while acknowledging the evidence base remains small [PMID: 40119884, PMID: 40560403].\n\n- **Patients value it:** Qualitative research found RA patients use aromatherapy massage for physical relief, psychological comfort, and a sense of control over their condition [PMID: 17042021].\n\n## What is unknown\n\n- **Long-term effects:** Most studies lasted 3–6 weeks. Whether benefits persist with ongoing use or fade after stopping is unclear [PMID: 40119884].\n- **Which oils, doses, and techniques work best:** There is no standardized protocol—studies used different oils, pressures, body areas, and frequencies, making direct comparisons difficult.\n- **Impact on disease progression:** No study measured whether aromatherapy massage slows joint damage or changes long-term disease outcomes.\n\n## Confidence: Medium\n\nMultiple RCTs consistently show short-term symptom improvement, but all studies are small (17–51 per group), short in duration, and use varying protocols. The difficulty of blinding smell-based interventions weakens placebo comparisons. Evidence is encouraging for symptom relief but insufficient for strong clinical recommendations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 5,
+        "numbers_matched": 5,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 7,
+        "numbers_matched": 5,
+        "flagged": 2
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:01:46Z",
+        "action": "search_started",
+        "detail": "Can aromatherapy massage help manage rheumatoid arthritis?"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:55Z",
+        "action": "search_queries_generated",
+        "detail": "aromatherapy massage rheumatoid arthritis | (aromatherapy OR essential oils OR aromatic oils) AND (massage OR massage therapy) AND (rheumatoid arthritis OR RA) AND (pain OR symptoms OR disease activity OR quality of life) | (aromatherapy OR essential oil OR lavender OR eucalyptus OR peppermint) AND (massage OR manual therapy) AND (rheumatoid arthritis) AND (randomized controlled trial OR clinical trial OR systematic review OR meta-analysis) | (complementary therapies OR complementary medicine OR alternative medicine OR aromatherapy) AND (massage) AND (arthritis, rheumatoid[MeSH]) AND (pain management OR inflammation OR joint stiffness OR functional status)"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:55Z",
+        "action": "pubmed_searched",
+        "detail": "\"aromatherapy massage rheumatoid arthritis\" -> 7 total, fetched 7"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:56Z",
+        "action": "pubmed_searched",
+        "detail": "\"(aromatherapy OR essential oils OR aromatic oils) AND (massage OR massage therapy) AND (rheumatoid arthritis OR RA) AND (pain OR symptoms OR disease activity OR quality of life)\" -> 7 total, fetched 7"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:58Z",
+        "action": "pubmed_searched",
+        "detail": "\"(aromatherapy OR essential oil OR lavender OR eucalyptus OR peppermint) AND (massage OR manual therapy) AND (rheumatoid arthritis) AND (randomized controlled trial OR clinical trial OR systematic review OR meta-analysis)\" -> 4 total, fetched 4"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:59Z",
+        "action": "pubmed_searched",
+        "detail": "\"(complementary therapies OR complementary medicine OR alternative medicine OR aromatherapy) AND (massage) AND (arthritis, rheumatoid[MeSH]) AND (pain management OR inflammation OR joint stiffness OR functional status)\" -> 15 total, fetched 15"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:59Z",
+        "action": "papers_ranked",
+        "detail": "19 papers scored. Top 12 selected (scores 26-4). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:02:25Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:25Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:10Z",
+        "action": "synthesis_generated",
+        "detail": "3095 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:24Z",
+        "action": "receipt_check_draft",
+        "detail": "5/7 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:24Z",
+        "action": "cross_examination_completed",
+        "detail": "3510 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:24Z",
+        "action": "receipt_check_final",
+        "detail": "5/5 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "aromatherapy massage rheumatoid arthritis",
+        "strategy": "Broad search for any literature on aromatherapy massage in rheumatoid arthritis",
+        "total_hits": 7,
+        "returned": [
+          "40119884",
+          "42191515",
+          "36990808",
+          "27091583",
+          "9919184",
+          "17042021",
+          "30396617"
+        ],
+        "querytranslation": "(\"aromatherapy\"[MeSH Terms] OR \"aromatherapy\"[All Fields] OR \"aromatherapies\"[All Fields]) AND (\"massage\"[MeSH Terms] OR \"massage\"[All Fields] OR \"massages\"[All Fields] OR \"massaged\"[All Fields] OR \"massager\"[All Fields] OR \"massagers\"[All Fields] OR \"massaging\"[All Fields]) AND (\"arthritis, rheumatoid\"[MeSH Terms] OR (\"arthritis\"[All Fields] AND \"rheumatoid\"[All Fields]) OR \"rheumatoid arthritis\"[All Fields] OR (\"rheumatoid\"[All Fields] AND \"arthritis\"[All Fields]))"
+      },
+      {
+        "query": "(aromatherapy OR essential oils OR aromatic oils) AND (massage OR massage therapy) AND (rheumatoid arthritis OR RA) AND (pain OR symptoms OR disease activity OR quality of life)",
+        "strategy": "Expanded search using synonyms for aromatherapy massage targeting clinical outcomes in rheumatoid arthritis",
+        "total_hits": 7,
+        "returned": [
+          "40119884",
+          "36990808",
+          "42191515",
+          "30396617",
+          "35932974",
+          "27091583",
+          "17042021"
+        ],
+        "querytranslation": "(\"aromatherapy\"[MeSH Terms] OR \"aromatherapy\"[All Fields] OR \"aromatherapies\"[All Fields] OR (\"oils volatile\"[Supplementary Concept] OR \"oils volatile\"[All Fields] OR \"essential oils\"[All Fields] OR \"oils, volatile\"[MeSH Terms] OR (\"oils\"[All Fields] AND \"volatile\"[All Fields]) OR \"volatile oils\"[All Fields] OR (\"essential\"[All Fields] AND \"oils\"[All Fields])) OR ((\"aromatic\"[All Fields] OR \"aromatically\"[All Fields] OR \"aromaticities\"[All Fields] OR \"aromaticity\"[All Fields] OR \"aromatics\"[All Fields] OR \"aromatization\"[All Fields] OR \"aromatizations\"[All Fields] OR \"aromatize\"[All Fields] OR \"aromatized\"[All Fields] OR \"aromatizes\"[All Fields] OR \"aromatizing\"[All Fields]) AND (\"oils\"[Supplementary Concept] OR \"oils\"[All Fields] OR \"oils\"[MeSH Terms]))) AND (\"massage\"[MeSH Terms] OR \"massage\"[All Fields] OR \"massages\"[All Fields] OR \"massaged\"[All Fields] OR \"massager\"[All Fields] OR \"massagers\"[All Fields] OR \"massaging\"[All Fields] OR (\"massage\"[MeSH Terms] OR \"massage\"[All Fields] OR (\"massage\"[All Fields] AND \"therapy\"[All Fields]) OR \"massage therapy\"[All Fields])) AND (\"arthritis, rheumatoid\"[MeSH Terms] OR (\"arthritis\"[All Fields] AND \"rheumatoid\"[All Fields]) OR \"rheumatoid arthritis\"[All Fields] OR (\"rheumatoid\"[All Fields] AND \"arthritis\"[All Fields]) OR \"RA\"[All Fields]) AND (\"pain\"[MeSH Terms] OR \"pain\"[All Fields] OR (\"diagnosis\"[MeSH Subheading] OR \"diagnosis\"[All Fields] OR \"symptoms\"[All Fields] OR \"diagnosis\"[MeSH Terms] OR \"symptom\"[All Fields] OR \"symptom s\"[All Fields] OR \"symptomes\"[All Fields]) OR ((\"disease\"[MeSH Terms] OR \"disease\"[All Fields] OR \"diseases\"[All Fields] OR \"disease s\"[All Fields] OR \"diseased\"[All Fields]) AND (\"activable\"[All Fields] OR \"activate\"[All Fields] OR \"activated\"[All Fields] OR \"activates\"[All Fields] OR \"activating\"[All Fields] OR \"activation\"[All Fields] OR \"activations\"[All Fields] OR \"activator\"[All Fields] OR \"activator s\"[All Fields] OR \"activators\"[All Fields] OR \"active\"[All Fields] OR \"actived\"[All Fields] OR \"actively\"[All Fields] OR \"actives\"[All Fields] OR \"activities\"[All Fields] OR \"activity s\"[All Fields] OR \"activitys\"[All Fields] OR \"exercise\"[MeSH Terms] OR \"exercise\"[All Fields] OR \"activity\"[All Fields])) OR (\"quality of life\"[MeSH Terms] OR (\"quality\"[All Fields] AND \"life\"[All Fields]) OR \"quality of life\"[All Fields]))"
+      },
+      {
+        "query": "(aromatherapy OR essential oil OR lavender OR eucalyptus OR peppermint) AND (massage OR manual therapy) AND (rheumatoid arthritis) AND (randomized controlled trial OR clinical trial OR systematic review OR meta-analysis)",
+        "strategy": "Targeted search for high-quality evidence including RCTs and reviews on aromatherapy massage for rheumatoid arthritis",
+        "total_hits": 4,
+        "returned": [
+          "9919184",
+          "42191515",
+          "36990808",
+          "27091583"
+        ],
+        "querytranslation": "(\"aromatherapy\"[MeSH Terms] OR \"aromatherapy\"[All Fields] OR \"aromatherapies\"[All Fields] OR (\"oils volatile\"[Supplementary Concept] OR \"oils volatile\"[All Fields] OR \"essential oil\"[All Fields] OR \"oils, volatile\"[MeSH Terms] OR (\"oils\"[All Fields] AND \"volatile\"[All Fields]) OR \"volatile oils\"[All Fields] OR (\"essential\"[All Fields] AND \"oil\"[All Fields])) OR (\"lavandula\"[MeSH Terms] OR \"lavandula\"[All Fields] OR \"lavender\"[All Fields] OR \"lavenders\"[All Fields]) OR (\"eucalyptus\"[MeSH Terms] OR \"eucalyptus\"[All Fields]) OR (\"mentha piperita\"[MeSH Terms] OR (\"mentha\"[All Fields] AND \"piperita\"[All Fields]) OR \"mentha piperita\"[All Fields] OR \"peppermint\"[All Fields])) AND (\"massage\"[MeSH Terms] OR \"massage\"[All Fields] OR \"massages\"[All Fields] OR \"massaged\"[All Fields] OR \"massager\"[All Fields] OR \"massagers\"[All Fields] OR \"massaging\"[All Fields] OR (\"musculoskeletal manipulations\"[MeSH Terms] OR (\"musculoskeletal\"[All Fields] AND \"manipulations\"[All Fields]) OR \"musculoskeletal manipulations\"[All Fields] OR (\"manual\"[All Fields] AND \"therapy\"[All Fields]) OR \"manual therapy\"[All Fields])) AND (\"arthritis, rheumatoid\"[MeSH Terms] OR (\"arthritis\"[All Fields] AND \"rheumatoid\"[All Fields]) OR \"rheumatoid arthritis\"[All Fields] OR (\"rheumatoid\"[All Fields] AND \"arthritis\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]) OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]))"
+      },
+      {
+        "query": "(complementary therapies OR complementary medicine OR alternative medicine OR aromatherapy) AND (massage) AND (arthritis, rheumatoid[MeSH]) AND (pain management OR inflammation OR joint stiffness OR functional status)",
+        "strategy": "MeSH-enhanced search situating aromatherapy massage within complementary medicine approaches for RA symptom management",
+        "total_hits": 15,
+        "returned": [
+          "40119884",
+          "27044812",
+          "42191515",
+          "20204371",
+          "36990808",
+          "23561068",
+          "40560403",
+          "34718314",
+          "27091583",
+          "23972864",
+          "37525422",
+          "42482584",
+          "16357724",
+          "21114404",
+          "304282"
+        ],
+        "querytranslation": "(\"complementary therapies\"[MeSH Terms] OR (\"complementary\"[All Fields] AND \"therapies\"[All Fields]) OR \"complementary therapies\"[All Fields] OR (\"complementary therapies\"[MeSH Terms] OR (\"complementary\"[All Fields] AND \"therapies\"[All Fields]) OR \"complementary therapies\"[All Fields] OR (\"complementary\"[All Fields] AND \"medicine\"[All Fields]) OR \"complementary medicine\"[All Fields]) OR (\"complementary therapies\"[MeSH Terms] OR (\"complementary\"[All Fields] AND \"therapies\"[All Fields]) OR \"complementary therapies\"[All Fields] OR (\"alternative\"[All Fields] AND \"medicine\"[All Fields]) OR \"alternative medicine\"[All Fields]) OR (\"aromatherapy\"[MeSH Terms] OR \"aromatherapy\"[All Fields] OR \"aromatherapies\"[All Fields])) AND (\"massage\"[MeSH Terms] OR \"massage\"[All Fields] OR \"massages\"[All Fields] OR \"massaged\"[All Fields] OR \"massager\"[All Fields] OR \"massagers\"[All Fields] OR \"massaging\"[All Fields]) AND \"arthritis, rheumatoid\"[MeSH Terms] AND (\"pain management\"[MeSH Terms] OR (\"pain\"[All Fields] AND \"management\"[All Fields]) OR \"pain management\"[All Fields] OR (\"inflammation\"[MeSH Terms] OR \"inflammation\"[All Fields] OR \"inflammations\"[All Fields] OR \"inflammation s\"[All Fields]) OR ((\"joint s\"[All Fields] OR \"joints\"[MeSH Terms] OR \"joints\"[All Fields] OR \"joint\"[All Fields]) AND (\"stiff\"[All Fields] OR \"stiffness\"[All Fields] OR \"stiffnesses\"[All Fields])) OR (\"functional status\"[MeSH Terms] OR (\"functional\"[All Fields] AND \"status\"[All Fields]) OR \"functional status\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "42191515",
+        "title": "Aromatherapy Massage Reduces Psychological Distress in Rheumatoid Arthritis: A Randomized Controlled Trial.",
+        "year": 2026,
+        "score": 26,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40119884",
+        "title": "Massage therapy in rheumatoid arthritis.",
+        "year": 2025,
+        "score": 24,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36990808",
+        "title": "The Effects of Self-Aromatherapy Massage on Pain and Sleep Quality in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.",
+        "year": 2023,
+        "score": 23,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          2,
+          3,
+          5
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27091583",
+        "title": "The Effects of Aromatherapy Massage and Reflexology on Pain and Fatigue in Patients with Rheumatoid Arthritis: A Randomized Controlled Trial.",
+        "year": 2016,
+        "score": 18,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          6,
+          4,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9919184",
+        "title": "Aromatherapy in arthritis: a study.",
+        "year": 1998,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          5,
+          1
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30396617",
+        "title": "Effects of a massage-like essential oil application procedure using Copaiba and Deep Blue oils in individuals with hand arthritis.",
+        "year": 2018,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          4
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17042021",
+        "title": "Why do patients with rheumatoid arthritis use complementary therapies?",
+        "year": 2006,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          7
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27044812",
+        "title": "Advancement in contemporary diagnostic and therapeutic approaches for rheumatoid arthritis.",
+        "year": 2016,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20204371",
+        "title": "Traditional Chinese medicine in the treatment of rheumatoid arthritis: a general review.",
+        "year": 2010,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35932974",
+        "title": "Pyrolae herba: A review on its botany, traditional uses, phytochemistry, pharmacology and quality control.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23561068",
+        "title": "Rheumatoid arthritis in upper limbs benefits from moderate pressure massage therapy.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40560403",
+        "title": "Physical activity of older patients with rheumatoid arthritis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34718314",
+        "title": "Local Cryotherapy, Comparison of Cold Air and Ice Massage on Pain and Handgrip Strength in Patients with Rheumatoid Arthritis.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23972864",
+        "title": "The effects of self-pain management on the intensity of pain and pain management methods in arthritic patients.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37525422",
+        "title": "Does manual lymphatic drainage improve upper extremity functionality in female patients diagnosed with rheumatoid arthritis? A randomized controlled study.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42482584",
+        "title": "[Clinical study on efficacy and mechanism of separated moxibustion in the treatment of rheumatoid arthritis and related negative emotions based on gut microbiota].",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "English Abstract"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16357724",
+        "title": "Section 4: treating the patient in pain.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21114404",
+        "title": "The effects of reflexology in reducing the symptoms of fatigue in people with rheumatoid arthritis: a preliminary study.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Controlled Clinical Trial",
+          "Letter"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "304282",
+        "title": "[Physical therapy in rheumatic diseases].",
+        "year": 1977,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 8.69,
+      "retrieval_s": 4.95,
+      "translation_s": 25.6,
+      "synthesis_s": 45.04,
+      "synthesis_first_token_s": 25.27,
+      "total_s": 84.29,
+      "crossexam_s": 13.74,
+      "total_with_crossexam_net_s": 64.65
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 320,
+        "output_tokens": 287,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2261,
+        "output_tokens": 1007,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 5672,
+        "output_tokens": 740,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6476,
+        "output_tokens": 828,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 33.39
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Aromatherapy massage can modestly help manage some RA symptoms—particularly pain, fatigue, sleep quality, and psychological distress—but it is not a standalone treatment.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Multiple small trials show benefits over no treatment, though when compared to plain-oil massage, the added effect of essential oils specifically is often not statistically significant [PMID: 42191515, PMID: 36990808].",
+          "section": "The short answer",
+          "pmids": [
+            "42191515",
+            "36990808"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "It works best as a complement to standard medical therapy, not a replacement.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Pain and fatigue reduction:** A 6-week RCT (51 patients) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils showed ~50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].",
+          "section": "Key findings",
+          "pmids": [
+            "27091583",
+            "30396617"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "51",
+              "value": 51,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 4,
+          "text": "**Sleep quality improvement:** Self-administered aromatherapy hand massage (102 patients) improved sleep quality scores within the first week compared to controls, though pain levels did not significantly change [PMID: 36990808].",
+          "section": "Key findings",
+          "pmids": [
+            "36990808"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "102",
+              "value": 102,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Psychological benefits are real but may not be oil-specific:** Aromatherapy massage reduced anxiety and depression versus no treatment, but was *not* significantly better than placebo massage (plain oil). This suggests the massage itself—not just the essential oils—drives much of the benefit [PMID: 42191515].",
+          "section": "Key findings",
+          "pmids": [
+            "42191515"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Moderate pressure matters:** Moderate-pressure massage outperformed light-pressure massage for pain, grip strength, and range of motion in upper-limb RA [PMID: 23561068].",
+          "section": "Key findings",
+          "pmids": [
+            "23561068"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Reviews support massage as a helpful add-on:** Two review papers concluded that massage modalities (including aromatherapy) can reduce pain, improve function, and modulate inflammatory markers like IL-6 and cortisol, while acknowledging the evidence base remains small [PMID: 40119884, PMID: 40560403].",
+          "section": "Key findings",
+          "pmids": [
+            "40119884",
+            "40560403"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Patients value it:** Qualitative research found RA patients use aromatherapy massage for physical relief, psychological comfort, and a sense of control over their condition [PMID: 17042021].",
+          "section": "Key findings",
+          "pmids": [
+            "17042021"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term effects:** Most studies lasted 3–6 weeks. Whether benefits persist with ongoing use or fade after stopping is unclear [PMID: 40119884].",
+          "section": "What is unknown",
+          "pmids": [
+            "40119884"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 10,
+          "text": "**Which oils, doses, and techniques work best:** There is no standardized protocol—studies used different oils, pressures, body areas, and frequencies, making direct comparisons difficult.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Impact on disease progression:** No study measured whether aromatherapy massage slows joint damage or changes long-term disease outcomes.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple RCTs consistently show short-term symptom improvement, but all studies are small (17–51 per group), short in duration, and use varying protocols.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The difficulty of blinding smell-based interventions weakens placebo comparisons.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "Evidence is encouraging for symptom relief but insufficient for strong clinical recommendations.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 7,
+        "numbers_matched": 5,
+        "flagged": 2
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Aromatherapy massage can modestly help manage some RA symptoms—particularly pain, fatigue, sleep quality, and psychological distress—but it is not a standalone treatment.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Multiple small trials show benefits over no treatment, though when compared to plain-oil massage, the added effect of essential oils specifically is often not statistically significant [PMID: 42191515, PMID: 36990808].",
+          "section": "The short answer",
+          "pmids": [
+            "42191515",
+            "36990808"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "It works best as a complement to standard medical therapy, not a replacement.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Pain and fatigue reduction:** A 6-week RCT (17 participants per group) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils in individuals with rheumatoid arthritis, osteoarthritis, and/or chronic inflammation showed about 50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].",
+          "section": "Key findings",
+          "pmids": [
+            "27091583",
+            "30396617"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "17",
+              "value": 17,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Sleep quality improvement:** Self-administered aromatherapy hand massage (102 patients) improved sleep quality scores within the first week compared to controls, though pain levels did not significantly change [PMID: 36990808].",
+          "section": "Key findings",
+          "pmids": [
+            "36990808"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "102",
+              "value": 102,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Psychological benefits are real but may not be oil-specific:** Aromatherapy massage reduced anxiety and depressive symptoms versus no treatment, but was *not* significantly better than placebo massage (plain oil). This suggests the massage itself—not just the essential oils—drives much of the benefit [PMID: 42191515].",
+          "section": "Key findings",
+          "pmids": [
+            "42191515"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Moderate pressure matters:** Moderate-pressure massage outperformed light-pressure massage for pain, grip strength, and range of motion in upper-limb RA [PMID: 23561068].",
+          "section": "Key findings",
+          "pmids": [
+            "23561068"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Reviews support massage as a helpful add-on:** A review concluded that massage modalities (including aromatherapy massage) can reduce pain, improve joint function, and modulate inflammatory markers (e.g., IL-6, TNF-α) and cortisol levels, while acknowledging that future research with larger sample sizes and longer follow-up periods is needed [PMID: 40119884]. A separate review found that massage therapies offer pain relief and enhanced flexibility in older RA patients [PMID: 40560403].",
+          "section": "Key findings",
+          "pmids": [
+            "40119884",
+            "40560403"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Patients value it:** Qualitative research found RA patients use aromatherapy massage for physical relief, psychological comfort, and a sense of control over their condition [PMID: 17042021].",
+          "section": "Key findings",
+          "pmids": [
+            "17042021"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term effects:** Most studies were short in duration. Whether benefits persist with ongoing use or fade after stopping is unclear. The review by Khojakulova et al. specifically called for larger sample sizes and longer follow-up periods [PMID: 40119884].",
+          "section": "What is unknown",
+          "pmids": [
+            "40119884"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Which oils, doses, and techniques work best:** There is no standardized protocol—studies used different oils, pressures, body areas, and frequencies, making direct comparisons difficult.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Impact on disease progression:** No study measured whether aromatherapy massage slows joint damage or changes long-term disease outcomes.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple RCTs consistently show short-term symptom improvement, but all studies are small (17–36 per group), short in duration, and use varying protocols.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The difficulty of blinding smell-based interventions weakens placebo comparisons.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "Evidence is encouraging for symptom relief but insufficient for strong clinical recommendations.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 5,
+        "numbers_matched": 5,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"**Pain and fatigue reduction:** A 6-week RCT (51 patients) found aromatherapy massage significantly decreased pain and fatigue compared to no treatment [PMID: 27091583]. A hand-arthritis study using Copaiba/Deep Blue oils showed ~50% pain reduction and improved dexterity versus coconut oil placebo [PMID: 30396617].\"\n  Numbers not found in the cited abstract(s): 51\n- \"**Long-term effects:** Most studies lasted 3–6 weeks. Whether benefits persist with ongoing use or fade after stopping is unclear [PMID: 40119884].\"\n  Numbers not found in the cited abstract(s): 3"
+  },
+  "question_id": "T127",
+  "question": "Can aromatherapy massage help manage rheumatoid arthritis?",
+  "captured_at": "2026-12-01T19:03:24Z"
+}

@@ -1,0 +1,482 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Great question! Let me search for the latest medical guidance on this topic.## Does Steam From a Shower Help Croup?\n\n**The short answer: Probably not, according to current medical evidence.**\n\nWhile sitting in a steamy bathroom has been a go-to home remedy for generations, the medical consensus has shifted significantly:\n\n### What the Evidence Says\n\nSteam from a hot shower has not been shown to shorten croup. [1] More recent studies, including a large review of clinical studies and the Canadian Paediatric Society guideline, have not shown that humidified or steamy air shortens croup or reduces how severe it gets. [1]\n\nThe Mayo Clinic says there is no evidence of benefit from humidified or cool air, while noting that many parents believe these measures help. [2] The American Academy of Pediatrics makes the same point about steam and cool night air. [2]\n\nWhile there is plenty of research on the use of moisture in the emergency room for croup, no research supports the use of hot and steam showers at home. In fact, in every study, humidity didn't seem to help. [3]\n\n### Is It Harmful?\n\nIt probably will not hurt, and the warm, quiet bathroom may calm both you and your child. [1] However, very hot steam also creates a risk of burns. [4]\n\n### What Actually Helps\n\n- **Keep your child calm.** Crying and agitation increase airflow through the narrowed airway and can make both stridor and the barking cough sound significantly worse. [4]\n- **Cool outside air.** A short trip into cool outside air may help comfort symptoms while you decide what to do next. [1]\n- **Medical treatment.** A single dose of oral dexamethasone from your pediatrician helps moderate cases. [1]\n- **Fluids and rest.** Most cases are mild and improve at home with calm reassurance, cool air, and rest. [1]\n- Do not use cough medicines or decongestants as these do not help ease the symptoms of croup. [5]\n\n### When to Seek Medical Attention\n\nCroup is a viral infection that swells the upper airway and causes a barking, seal-like cough, a hoarse voice, and a high-pitched sound when your child breathes in. [1] If your child shows signs of significant breathing difficulty (retractions between the ribs, excessive sleepiness, or is unresponsive to home care), seek emergency medical attention.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents",
+      "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+      "page_age": "183 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://emedicine.medscape.com/article/962972-treatment",
+      "title": "Croup Treatment & Management: Approach Considerations, Corticosteroids, Epinephrine",
+      "page_age": "1048 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.respiratorytherapyzone.com/humidifier-for-croup/",
+      "title": "Humidifier for Croup: Does It Help and How to Use It",
+      "page_age": "1 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://designandhealth.com/blogs/news/steam-shower-for-croup",
+      "title": "Steam Shower for Croup",
+      "page_age": "489 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.clearchemist.co.uk/az-health/croup/treating-croup",
+      "title": "Croup - Treating croup",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://modernsaunaspa.com/blogs/news/steam-shower-for-croup",
+      "title": "Steam Shower for Croup: Does It Really Help? (A Parent’s Guide) — Modern Sauna Spa",
+      "page_age": "244 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.elitepediatricconcierge.com/blog/croup-in-children",
+      "title": "Croup in Children: Barking Cough, Stridor & When to Seek Care",
+      "page_age": "91 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.advocaremainlinepeds.com/discipline-article/31",
+      "title": "Common Childhood Illnesses",
+      "page_age": null
+    },
+    {
+      "rank": 9,
+      "url": "https://vigortip.com/can-humidity-really-relieve-croup/",
+      "title": "Can Humidity Really Relieve Croup? - Vigor Tip",
+      "page_age": "1739 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents",
+      "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics"
+    },
+    {
+      "n": 2,
+      "url": "https://www.respiratorytherapyzone.com/humidifier-for-croup/",
+      "title": "Humidifier for Croup: Does It Help and How to Use It"
+    },
+    {
+      "n": 3,
+      "url": "https://vigortip.com/can-humidity-really-relieve-croup/",
+      "title": "Can Humidity Really Relieve Croup? - Vigor Tip"
+    },
+    {
+      "n": 4,
+      "url": "https://www.elitepediatricconcierge.com/blog/croup-in-children",
+      "title": "Croup in Children: Barking Cough, Stridor & When to Seek Care"
+    },
+    {
+      "n": 5,
+      "url": "https://www.clearchemist.co.uk/az-health/croup/treating-croup",
+      "title": "Croup - Treating croup"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Steam from a hot shower has not been shown to shorten croup.",
+      "cited_text": "- Steam from a hot shower has not been shown to shorten croup. "
+    },
+    {
+      "n": 1,
+      "text": "More recent studies, including a large review of clinical studies and the Canadian Paediatric Society guideline, have not shown that humidified or steamy air shortens croup or reduces how severe it gets.",
+      "cited_text": "Here is the honest answer: more recent studies (including a large review of clinical studies and the Canadian Paediatric Society guideline) have not s..."
+    },
+    {
+      "n": 2,
+      "text": "The Mayo Clinic says there is no evidence of benefit from humidified or cool air, while noting that many parents believe these measures help.",
+      "cited_text": "- **Mayo Clinic:** Says there is no evidence of benefit from humidified or cool air, while noting that many parents believe these measures help.\n"
+    },
+    {
+      "n": 2,
+      "text": "The American Academy of Pediatrics makes the same point about steam and cool night air.",
+      "cited_text": "The American Academy of Pediatrics makes the same point about steam and cool night air.\n\n"
+    },
+    {
+      "n": 3,
+      "text": "While there is plenty of research on the use of moisture in the emergency room for croup, no research supports the use of hot and steam showers at home. In fact, in every study, humidity didn't seem to help.",
+      "cited_text": "But while there is plenty of research on the use of moisture in the emergency room for croup, no research supports the use of hot and steam showers at..."
+    },
+    {
+      "n": 1,
+      "text": "It probably will not hurt, and the warm, quiet bathroom may calm both you and your child.",
+      "cited_text": "It probably will not hurt, and the warm, quiet bathroom may calm both you and your child.\n\n"
+    },
+    {
+      "n": 4,
+      "text": "very hot steam also creates a risk of burns.",
+      "cited_text": "Very hot steam also creates a risk of burns.\n\n"
+    },
+    {
+      "n": 4,
+      "text": "Crying and agitation increase airflow through the narrowed airway and can make both stridor and the barking cough sound significantly worse.",
+      "cited_text": "## Caring for mild croup at home\n### Keep your child calm\nCrying and agitation increase airflow through the narrowed airway and can make both stridor ..."
+    },
+    {
+      "n": 1,
+      "text": "A short trip into cool outside air may help comfort symptoms while you decide what to do next.",
+      "cited_text": "A short trip into cool outside air may help comfort symptoms while you decide what to do next.\n\n"
+    },
+    {
+      "n": 1,
+      "text": "A single dose of oral dexamethasone from your pediatrician helps moderate cases.",
+      "cited_text": "A single dose of oral dexamethasone from your pediatrician helps moderate cases.\n"
+    },
+    {
+      "n": 1,
+      "text": "Most cases are mild and improve at home with calm reassurance, cool air, and rest.",
+      "cited_text": "Most cases are mild and improve at home with calm reassurance, cool air, and rest.\n\n"
+    },
+    {
+      "n": 5,
+      "text": "Do not use cough medicines or decongestants as these do not help ease the symptoms of croup.",
+      "cited_text": "#### Painkillers for children\nDo not use cough medicines or decongestants as these do not help ease the symptoms of croup. "
+    },
+    {
+      "n": 1,
+      "text": "Croup is a viral infection that swells the upper airway and causes a barking, seal-like cough, a hoarse voice, and a high-pitched sound when your child breathes in.",
+      "cited_text": "Croup is a viral infection that swells the upper airway and causes a barking, seal-like cough, a hoarse voice, and a high-pitched sound when your chil..."
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 19.97,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 10987,
+      "output_tokens": 791,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nGreat question! Let me search for the latest medical guidance on this topic.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_0188cR5HJTCAFvZnnC87ARbg",
+        "input": {
+          "query": "does steam from shower help croup"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "183 days ago",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          },
+          {
+            "page_age": "1048 days ago",
+            "title": "Croup Treatment & Management: Approach Considerations, Corticosteroids, Epinephrine",
+            "type": "web_search_result",
+            "url": "https://emedicine.medscape.com/article/962972-treatment"
+          },
+          {
+            "page_age": "1 days ago",
+            "title": "Humidifier for Croup: Does It Help and How to Use It",
+            "type": "web_search_result",
+            "url": "https://www.respiratorytherapyzone.com/humidifier-for-croup/"
+          },
+          {
+            "page_age": "489 days ago",
+            "title": "Steam Shower for Croup",
+            "type": "web_search_result",
+            "url": "https://designandhealth.com/blogs/news/steam-shower-for-croup"
+          },
+          {
+            "title": "Croup - Treating croup",
+            "type": "web_search_result",
+            "url": "https://www.clearchemist.co.uk/az-health/croup/treating-croup"
+          },
+          {
+            "page_age": "244 days ago",
+            "title": "Steam Shower for Croup: Does It Really Help? (A Parent’s Guide) — Modern Sauna Spa",
+            "type": "web_search_result",
+            "url": "https://modernsaunaspa.com/blogs/news/steam-shower-for-croup"
+          },
+          {
+            "page_age": "91 days ago",
+            "title": "Croup in Children: Barking Cough, Stridor & When to Seek Care",
+            "type": "web_search_result",
+            "url": "https://www.elitepediatricconcierge.com/blog/croup-in-children"
+          },
+          {
+            "title": "Common Childhood Illnesses",
+            "type": "web_search_result",
+            "url": "https://www.advocaremainlinepeds.com/discipline-article/31"
+          },
+          {
+            "page_age": "1739 days ago",
+            "title": "Can Humidity Really Relieve Croup? - Vigor Tip",
+            "type": "web_search_result",
+            "url": "https://vigortip.com/can-humidity-really-relieve-croup/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_0188cR5HJTCAFvZnnC87ARbg",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Does Steam From a Shower Help Croup?\n\n**The short answer: Probably not, according to current medical evidence.**\n\nWhile sitting in a steamy bathroom has been a go-to home remedy for generations, the medical consensus has shifted significantly:\n\n### What the Evidence Says\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "- Steam from a hot shower has not been shown to shorten croup. ",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "Steam from a hot shower has not been shown to shorten croup.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Here is the honest answer: more recent studies (including a large review of clinical studies and the Canadian Paediatric Society guideline) have not s...",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "More recent studies, including a large review of clinical studies and the Canadian Paediatric Society guideline, have not shown that humidified or steamy air shortens croup or reduces how severe it gets.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "- **Mayo Clinic:** Says there is no evidence of benefit from humidified or cool air, while noting that many parents believe these measures help.\n",
+            "title": "Humidifier for Croup: Does It Help and How to Use It",
+            "type": "web_search_result_location",
+            "url": "https://www.respiratorytherapyzone.com/humidifier-for-croup/"
+          }
+        ],
+        "text": "The Mayo Clinic says there is no evidence of benefit from humidified or cool air, while noting that many parents believe these measures help.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The American Academy of Pediatrics makes the same point about steam and cool night air.\n\n",
+            "title": "Humidifier for Croup: Does It Help and How to Use It",
+            "type": "web_search_result_location",
+            "url": "https://www.respiratorytherapyzone.com/humidifier-for-croup/"
+          }
+        ],
+        "text": "The American Academy of Pediatrics makes the same point about steam and cool night air.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "But while there is plenty of research on the use of moisture in the emergency room for croup, no research supports the use of hot and steam showers at...",
+            "title": "Can Humidity Really Relieve Croup? - Vigor Tip",
+            "type": "web_search_result_location",
+            "url": "https://vigortip.com/can-humidity-really-relieve-croup/"
+          }
+        ],
+        "text": "While there is plenty of research on the use of moisture in the emergency room for croup, no research supports the use of hot and steam showers at home. In fact, in every study, humidity didn't seem to help.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Is It Harmful?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "It probably will not hurt, and the warm, quiet bathroom may calm both you and your child.\n\n",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "It probably will not hurt, and the warm, quiet bathroom may calm both you and your child.",
+        "type": "text"
+      },
+      {
+        "text": " However, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Very hot steam also creates a risk of burns.\n\n",
+            "title": "Croup in Children: Barking Cough, Stridor & When to Seek Care",
+            "type": "web_search_result_location",
+            "url": "https://www.elitepediatricconcierge.com/blog/croup-in-children"
+          }
+        ],
+        "text": "very hot steam also creates a risk of burns.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### What Actually Helps\n\n- **Keep your child calm.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Caring for mild croup at home\n### Keep your child calm\nCrying and agitation increase airflow through the narrowed airway and can make both stridor ...",
+            "title": "Croup in Children: Barking Cough, Stridor & When to Seek Care",
+            "type": "web_search_result_location",
+            "url": "https://www.elitepediatricconcierge.com/blog/croup-in-children"
+          }
+        ],
+        "text": "Crying and agitation increase airflow through the narrowed airway and can make both stridor and the barking cough sound significantly worse.",
+        "type": "text"
+      },
+      {
+        "text": "\n- **Cool outside air.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A short trip into cool outside air may help comfort symptoms while you decide what to do next.\n\n",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "A short trip into cool outside air may help comfort symptoms while you decide what to do next.",
+        "type": "text"
+      },
+      {
+        "text": "\n- **Medical treatment.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A single dose of oral dexamethasone from your pediatrician helps moderate cases.\n",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "A single dose of oral dexamethasone from your pediatrician helps moderate cases.",
+        "type": "text"
+      },
+      {
+        "text": "\n- **Fluids and rest.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Most cases are mild and improve at home with calm reassurance, cool air, and rest.\n\n",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "Most cases are mild and improve at home with calm reassurance, cool air, and rest.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "#### Painkillers for children\nDo not use cough medicines or decongestants as these do not help ease the symptoms of croup. ",
+            "title": "Croup - Treating croup",
+            "type": "web_search_result_location",
+            "url": "https://www.clearchemist.co.uk/az-health/croup/treating-croup"
+          }
+        ],
+        "text": "Do not use cough medicines or decongestants as these do not help ease the symptoms of croup.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### When to Seek Medical Attention\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Croup is a viral infection that swells the upper airway and causes a barking, seal-like cough, a hoarse voice, and a high-pitched sound when your chil...",
+            "title": "Croup Symptoms in Kids: What Parents Need to Know (and When to Call 911) - Blueberry Pediatrics",
+            "type": "web_search_result_location",
+            "url": "https://www.blueberrypediatrics.com/health-tips/croup-symptoms-in-kids-a-pediatricians-guide-for-parents"
+          }
+        ],
+        "text": "Croup is a viral infection that swells the upper airway and causes a barking, seal-like cough, a hoarse voice, and a high-pitched sound when your child breathes in.",
+        "type": "text"
+      },
+      {
+        "text": " If your child shows signs of significant breathing difficulty (retractions between the ribs, excessive sleepiness, or is unresponsive to home care), seek emergency medical attention.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T128",
+  "question": "Does steam from a shower help croup?",
+  "captured_at": "2026-12-01T19:06:24Z"
+}

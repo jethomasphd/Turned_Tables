@@ -41,6 +41,7 @@ REPO = PREPRINT.parent                                        # repo root
 SYNTHESIS_JS = REPO / "commons-table" / "js" / "synthesis.js"
 CONFIG = PREPRINT / "config"
 DATA = PREPRINT / "data"
+PILOT = DATA / "pilot"          # September 2026 pilot (six questions); frozen
 FIGURES = PREPRINT / "figures"
 
 # Production Worker (see worker/wrangler.toml). The Worker ignores the request
@@ -60,7 +61,7 @@ def write_json(path: pathlib.Path, obj: Any) -> None:
 
 
 def load_questions() -> dict:
-    return read_json(CONFIG / "questions.json")
+    return read_json(CONFIG / "pilot_questions.json")
 
 
 def now_iso() -> str:

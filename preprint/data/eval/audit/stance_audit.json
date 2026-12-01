@@ -1,0 +1,28 @@
+[
+  {
+    "question_id": "T104",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "tt_final",
+      "C": "chat",
+      "D": "web"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer explicitly states 'Probably not' and concludes the weight of evidence argues against duct tape as a reliable treatment, while acknowledging some uncertainty about silver vs. clear tape and children vs. adults."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "Nearly identical to Answer A, explicitly stating 'Probably not' and concluding that the weight of evidence argues against duct tape as a reliable treatment."
+    },
+    "chat": {
+      "bottom_line": "uncertain",
+      "reason": "The answer presents mixed evidence and concludes it is 'not definitively proven' but also says it's 'reasonable to try' given low risk. It does not commit to a clear yes or no."
+    },
+    "web": {
+      "bottom_line": "uncertain",
+      "reason": "The answer says evidence is 'mixed' and 'inconclusive,' presents arguments on both sides, and does not commit to a definitive bottom line either way."
+    }
+  }
+]

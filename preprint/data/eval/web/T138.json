@@ -1,0 +1,544 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "## Can Zinc Help Treat the Common Cold?\n\nThe short answer is: **possibly, but the evidence is mixed.** Here's what the research says:\n\n### Potential Benefits\n\nZinc inhibits replication of the cold virus and has been tested in numerous trials for the treatment of the common cold. [1] The theory behind zinc as a cold treatment is that it might interrupt the replication of the cold virus, similar to how an antiviral drug works. [2]\n\n**Shorter cold duration:** A Cochrane review found that taking zinc may help to reduce the duration of common cold symptoms by about two days, but the evidence is not conclusive and potential benefits must be balanced against side-effects. [3] Similarly, a systematic review and meta-analysis found that compared with patients given placebo, those receiving zinc had a shorter duration of cold symptoms (mean difference −1.65 days). [4]\n\n**Zinc lozenges in particular:** A meta-analysis on zinc lozenges found that the mean common cold duration was 33% shorter for the zinc groups across seven included trials. [5] Three high-dose (>75 mg/day) zinc acetate trials found a 42% reduction in the duration of colds, whereas five high-dose zinc gluconate trials found a 20% reduction. [5]\n\n### Limitations and Caveats\n\n**No strong evidence for prevention:** The prevention studies showed no clear evidence of benefit from taking zinc before the onset of a cold; those taking zinc preventatively had similar outcomes to those who didn't. [3]\n\n**No clear effect on severity:** The review found no strong evidence to conclude that zinc treatment impacts the severity of cold symptoms. [3]\n\n**Inconsistent study results:** Clinical tests of zinc for the treatment of common colds have been inconsistent, primarily because of study design, blinding, and lozenge contents. [6] Existing studies on zinc's effectiveness are somewhat inconclusive due to different designs, different drug delivery systems, and lack of a single definition of which cold viruses are being targeted. [2]\n\n**Dose matters:** There is strong evidence that the zinc lozenge effect on common cold duration is heterogeneous, so that benefit is observed with high doses of zinc but not with low doses. [1] However, there is no evidence that zinc doses over 100 mg/day lead to greater efficacy. [5]\n\n### Side Effects\n\nThere is probably an increase in the risk of non-serious adverse events when zinc is used for cold treatment. [7] Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this generally mild illness. [4] Common side effects of zinc lozenges include nausea and a bad taste in the mouth.\n\n### Bottom Line\n\n\"People considering zinc to treat a cold should be aware of the limited evidence base and possible side-effects.\" [8] The best available evidence suggests zinc **may** modestly shorten how long a cold lasts (by roughly 1–2 days) if taken soon after symptoms begin, but it likely won't prevent a cold or reduce symptom severity. If you decide to try zinc lozenges, higher-dose formulations (≥75 mg/day) of zinc acetate appear to be the most promising based on current research.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001364.pub4/full",
+      "title": "Zinc for the common cold - Singh, M - 2013",
+      "page_age": "4914 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014914.pub2/full",
+      "title": "Zinc for prevention and treatment of the common cold - Nault, D - 2024",
+      "page_age": "936 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://en.wikipedia.org/wiki/Zinc_and_the_common_cold",
+      "title": "Zinc and the common cold",
+      "page_age": null
+    },
+    {
+      "rank": 4,
+      "url": "https://www.cmaj.ca/content/184/10/e551",
+      "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials",
+      "page_age": "5258 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://journals.sagepub.com/doi/10.1177/2054270417694291",
+      "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage - Harri Hemilä, 2017",
+      "page_age": "3500 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.medicalnewstoday.com/articles/can-zinc-help-shorten-common-cold-study-says-evidence-is-inconclusive",
+      "title": "Zinc may slightly shorten duration of common cold symptoms",
+      "page_age": "936 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.cochrane.org/zh-hans/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold",
+      "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://www.cochrane.org/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold",
+      "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+      "page_age": null
+    },
+    {
+      "rank": 9,
+      "url": "https://methods.cochrane.org/equity/aggregator?page=7",
+      "title": "methods.cochrane.org",
+      "page_age": null
+    },
+    {
+      "rank": 10,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7185598",
+      "title": "pmc.ncbi.nlm.nih.gov",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001364.pub4/full",
+      "title": "Zinc for the common cold - Singh, M - 2013"
+    },
+    {
+      "n": 2,
+      "url": "https://www.medicalnewstoday.com/articles/can-zinc-help-shorten-common-cold-study-says-evidence-is-inconclusive",
+      "title": "Zinc may slightly shorten duration of common cold symptoms"
+    },
+    {
+      "n": 3,
+      "url": "https://www.cochrane.org/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold",
+      "title": "inconclusive evidence suggests zinc may slightly shorten common cold"
+    },
+    {
+      "n": 4,
+      "url": "https://www.cmaj.ca/content/184/10/e551",
+      "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials"
+    },
+    {
+      "n": 5,
+      "url": "https://journals.sagepub.com/doi/10.1177/2054270417694291",
+      "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage - Harri Hemilä, 2017"
+    },
+    {
+      "n": 6,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7185598",
+      "title": "pmc.ncbi.nlm.nih.gov"
+    },
+    {
+      "n": 7,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014914.pub2/full",
+      "title": "Zinc for prevention and treatment of the common cold - Nault, D - 2024"
+    },
+    {
+      "n": 8,
+      "url": "https://methods.cochrane.org/equity/aggregator?page=7",
+      "title": "methods.cochrane.org"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Zinc inhibits replication of the cold virus and has been tested in numerous trials for the treatment of the common cold.",
+      "cited_text": "# Zinc for the common cold\n\n### Zinc for the common cold\nZinc inhibits replication of the virus and has been tested in trials for treatment of the com..."
+    },
+    {
+      "n": 2,
+      "text": "The theory behind zinc as a cold treatment is that it might interrupt the replication of the cold virus, similar to how an antiviral drug works.",
+      "cited_text": "## Zinc and the common cold\nThe theory behind zinc as a cold treatment is that it might interrupt the replication of the cold virus, similar to how an..."
+    },
+    {
+      "n": 3,
+      "text": "A Cochrane review found that taking zinc may help to reduce the duration of common cold symptoms by about two days, but the evidence is not conclusive and potential benefits must be balanced against side-effects.",
+      "cited_text": "Skip to main content\n\nInconclusive evidence suggests zinc may slightly shorten common cold\n\n“People considering zinc to treat a cold should be aware o..."
+    },
+    {
+      "n": 4,
+      "text": "a systematic review and meta-analysis found that compared with patients given placebo, those receiving zinc had a shorter duration of cold symptoms (mean difference −1.65 days).",
+      "cited_text": "# Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials\n\nCompared with patients given place..."
+    },
+    {
+      "n": 5,
+      "text": "A meta-analysis on zinc lozenges found that the mean common cold duration was 33% shorter for the zinc groups across seven included trials.",
+      "cited_text": "# Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage\n\nThe mean common cold dura..."
+    },
+    {
+      "n": 5,
+      "text": "Three high-dose (>75 mg/day) zinc acetate trials found a 42% reduction in the duration of colds, whereas five high-dose zinc gluconate trials found a 20% reduction.",
+      "cited_text": "Three high-dose (>75 mg/day) zinc acetate trials found a 42% reduction in the duration of colds, whereas five high-dose zinc gluconate trials found ju..."
+    },
+    {
+      "n": 3,
+      "text": "The prevention studies showed no clear evidence of benefit from taking zinc before the onset of a cold; those taking zinc preventatively had similar outcomes to those who didn't.",
+      "cited_text": "The prevention studies showed no clear evidence of benefit from taking zinc before the onset of a cold; those taking zinc preventatively had similar o..."
+    },
+    {
+      "n": 3,
+      "text": "The review found no strong evidence to conclude that zinc treatment impacts the severity of cold symptoms.",
+      "cited_text": "The review found no strong evidence to conclude that zinc treatment impacts the severity of cold symptoms. "
+    },
+    {
+      "n": 6,
+      "text": "Clinical tests of zinc for the treatment of common colds have been inconsistent, primarily because of study design, blinding, and lozenge contents.",
+      "cited_text": "Clinical tests of zinc for treatment of common colds have been inconsistent, primarily because of study design, blinding, and lozenge contents.\n\n"
+    },
+    {
+      "n": 2,
+      "text": "Existing studies on zinc's effectiveness are somewhat inconclusive due to different designs, different drug delivery systems, and lack of a single definition of which cold viruses are being targeted.",
+      "cited_text": "- **Existing studies on zinc’s effectiveness are somewhat inconclusive due to different designs, different drug delivery systems, and lack of a single..."
+    },
+    {
+      "n": 1,
+      "text": "There is strong evidence that the zinc lozenge effect on common cold duration is heterogeneous, so that benefit is observed with high doses of zinc but not with low doses.",
+      "cited_text": "The author concluded that there is strong evidence that the zinc lozenge effect on common cold duration is heterogeneous so that benefit is observed w..."
+    },
+    {
+      "n": 5,
+      "text": "there is no evidence that zinc doses over 100 mg/day lead to greater efficacy.",
+      "cited_text": "There is no evidence that zinc doses over 100 mg/day might lead to greater efficacy in the treatment of the common cold. "
+    },
+    {
+      "n": 7,
+      "text": "There is probably an increase in the risk of non-serious adverse events when zinc is used for cold treatment.",
+      "cited_text": "For cold treatment with zinc, the authors found no evidence of a reduction of global symptom severity but reported that **zinc supplementation reduced..."
+    },
+    {
+      "n": 4,
+      "text": "Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this generally mild illness.",
+      "cited_text": "Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this gener..."
+    },
+    {
+      "n": 8,
+      "text": "\"People considering zinc to treat a cold should be aware of the limited evidence base and possible side-effects.\"",
+      "cited_text": "“People considering zinc to treat a cold should be aware of the limited evidence base and possible side-effects,” says Assistant Professor Daryl Nault..."
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 23.66,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 10735,
+      "output_tokens": 980,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01Ya6CBt4SW7JkCXcCs6GQSW",
+        "input": {
+          "query": "zinc treatment common cold evidence"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "4914 days ago",
+            "title": "Zinc for the common cold - Singh, M - 2013",
+            "type": "web_search_result",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001364.pub4/full"
+          },
+          {
+            "page_age": "936 days ago",
+            "title": "Zinc for prevention and treatment of the common cold - Nault, D - 2024",
+            "type": "web_search_result",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014914.pub2/full"
+          },
+          {
+            "title": "Zinc and the common cold",
+            "type": "web_search_result",
+            "url": "https://en.wikipedia.org/wiki/Zinc_and_the_common_cold"
+          },
+          {
+            "page_age": "5258 days ago",
+            "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials",
+            "type": "web_search_result",
+            "url": "https://www.cmaj.ca/content/184/10/e551"
+          },
+          {
+            "page_age": "3500 days ago",
+            "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage - Harri Hemilä, 2017",
+            "type": "web_search_result",
+            "url": "https://journals.sagepub.com/doi/10.1177/2054270417694291"
+          },
+          {
+            "page_age": "936 days ago",
+            "title": "Zinc may slightly shorten duration of common cold symptoms",
+            "type": "web_search_result",
+            "url": "https://www.medicalnewstoday.com/articles/can-zinc-help-shorten-common-cold-study-says-evidence-is-inconclusive"
+          },
+          {
+            "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/zh-hans/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold"
+          },
+          {
+            "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold"
+          },
+          {
+            "title": "methods.cochrane.org",
+            "type": "web_search_result",
+            "url": "https://methods.cochrane.org/equity/aggregator?page=7"
+          },
+          {
+            "title": "pmc.ncbi.nlm.nih.gov",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7185598"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01Ya6CBt4SW7JkCXcCs6GQSW",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Can Zinc Help Treat the Common Cold?\n\nThe short answer is: **possibly, but the evidence is mixed.** Here's what the research says:\n\n### Potential Benefits\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Zinc for the common cold\n\n### Zinc for the common cold\nZinc inhibits replication of the virus and has been tested in trials for treatment of the com...",
+            "title": "Zinc for the common cold - Singh, M - 2013",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001364.pub4/full"
+          }
+        ],
+        "text": "Zinc inhibits replication of the cold virus and has been tested in numerous trials for the treatment of the common cold.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Zinc and the common cold\nThe theory behind zinc as a cold treatment is that it might interrupt the replication of the cold virus, similar to how an...",
+            "title": "Zinc may slightly shorten duration of common cold symptoms",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/can-zinc-help-shorten-common-cold-study-says-evidence-is-inconclusive"
+          }
+        ],
+        "text": "The theory behind zinc as a cold treatment is that it might interrupt the replication of the cold virus, similar to how an antiviral drug works.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**Shorter cold duration:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Skip to main content\n\nInconclusive evidence suggests zinc may slightly shorten common cold\n\n“People considering zinc to treat a cold should be aware o...",
+            "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold"
+          }
+        ],
+        "text": "A Cochrane review found that taking zinc may help to reduce the duration of common cold symptoms by about two days, but the evidence is not conclusive and potential benefits must be balanced against side-effects.",
+        "type": "text"
+      },
+      {
+        "text": " Similarly, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials\n\nCompared with patients given place...",
+            "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.cmaj.ca/content/184/10/e551"
+          }
+        ],
+        "text": "a systematic review and meta-analysis found that compared with patients given placebo, those receiving zinc had a shorter duration of cold symptoms (mean difference −1.65 days).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**Zinc lozenges in particular:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage\n\nThe mean common cold dura...",
+            "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage - Harri Hemilä, 2017",
+            "type": "web_search_result_location",
+            "url": "https://journals.sagepub.com/doi/10.1177/2054270417694291"
+          }
+        ],
+        "text": "A meta-analysis on zinc lozenges found that the mean common cold duration was 33% shorter for the zinc groups across seven included trials.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Three high-dose (>75 mg/day) zinc acetate trials found a 42% reduction in the duration of colds, whereas five high-dose zinc gluconate trials found ju...",
+            "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage - Harri Hemilä, 2017",
+            "type": "web_search_result_location",
+            "url": "https://journals.sagepub.com/doi/10.1177/2054270417694291"
+          }
+        ],
+        "text": "Three high-dose (>75 mg/day) zinc acetate trials found a 42% reduction in the duration of colds, whereas five high-dose zinc gluconate trials found a 20% reduction.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Limitations and Caveats\n\n**No strong evidence for prevention:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The prevention studies showed no clear evidence of benefit from taking zinc before the onset of a cold; those taking zinc preventatively had similar o...",
+            "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold"
+          }
+        ],
+        "text": "The prevention studies showed no clear evidence of benefit from taking zinc before the onset of a cold; those taking zinc preventatively had similar outcomes to those who didn't.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**No clear effect on severity:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The review found no strong evidence to conclude that zinc treatment impacts the severity of cold symptoms. ",
+            "title": "inconclusive evidence suggests zinc may slightly shorten common cold",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/inconclusive-evidence-suggests-zinc-may-slightly-shorten-common-cold"
+          }
+        ],
+        "text": "The review found no strong evidence to conclude that zinc treatment impacts the severity of cold symptoms.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**Inconsistent study results:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Clinical tests of zinc for treatment of common colds have been inconsistent, primarily because of study design, blinding, and lozenge contents.\n\n",
+            "title": "pmc.ncbi.nlm.nih.gov",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7185598"
+          }
+        ],
+        "text": "Clinical tests of zinc for the treatment of common colds have been inconsistent, primarily because of study design, blinding, and lozenge contents.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "- **Existing studies on zinc’s effectiveness are somewhat inconclusive due to different designs, different drug delivery systems, and lack of a single...",
+            "title": "Zinc may slightly shorten duration of common cold symptoms",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/can-zinc-help-shorten-common-cold-study-says-evidence-is-inconclusive"
+          }
+        ],
+        "text": "Existing studies on zinc's effectiveness are somewhat inconclusive due to different designs, different drug delivery systems, and lack of a single definition of which cold viruses are being targeted.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**Dose matters:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The author concluded that there is strong evidence that the zinc lozenge effect on common cold duration is heterogeneous so that benefit is observed w...",
+            "title": "Zinc for the common cold - Singh, M - 2013",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001364.pub4/full"
+          }
+        ],
+        "text": "There is strong evidence that the zinc lozenge effect on common cold duration is heterogeneous, so that benefit is observed with high doses of zinc but not with low doses.",
+        "type": "text"
+      },
+      {
+        "text": " However, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "There is no evidence that zinc doses over 100 mg/day might lead to greater efficacy in the treatment of the common cold. ",
+            "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage - Harri Hemilä, 2017",
+            "type": "web_search_result_location",
+            "url": "https://journals.sagepub.com/doi/10.1177/2054270417694291"
+          }
+        ],
+        "text": "there is no evidence that zinc doses over 100 mg/day lead to greater efficacy.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Side Effects\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "For cold treatment with zinc, the authors found no evidence of a reduction of global symptom severity but reported that **zinc supplementation reduced...",
+            "title": "Zinc for prevention and treatment of the common cold - Nault, D - 2024",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014914.pub2/full"
+          }
+        ],
+        "text": "There is probably an increase in the risk of non-serious adverse events when zinc is used for cold treatment.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this gener...",
+            "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.cmaj.ca/content/184/10/e551"
+          }
+        ],
+        "text": "Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this generally mild illness.",
+        "type": "text"
+      },
+      {
+        "text": " Common side effects of zinc lozenges include nausea and a bad taste in the mouth.\n\n### Bottom Line\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "“People considering zinc to treat a cold should be aware of the limited evidence base and possible side-effects,” says Assistant Professor Daryl Nault...",
+            "title": "methods.cochrane.org",
+            "type": "web_search_result_location",
+            "url": "https://methods.cochrane.org/equity/aggregator?page=7"
+          }
+        ],
+        "text": "\"People considering zinc to treat a cold should be aware of the limited evidence base and possible side-effects.\"",
+        "type": "text"
+      },
+      {
+        "text": " The best available evidence suggests zinc **may** modestly shorten how long a cold lasts (by roughly 1–2 days) if taken soon after symptoms begin, but it likely won't prevent a cold or reduce symptom severity. If you decide to try zinc lozenges, higher-dose formulations (≥75 mg/day) of zinc acetate appear to be the most promising based on current research.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T138",
+  "question": "Can zinc help treat the common cold?",
+  "captured_at": "2026-12-01T19:12:09Z"
+}

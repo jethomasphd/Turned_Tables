@@ -1,0 +1,3103 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Will buying a light therapy lamp help treat depression?",
+    "session": {
+      "id": "e6774831-f944-4d6d-9fca-f84852aee251",
+      "created": "2026-12-01T18:58:23Z",
+      "sealed": "2026-12-01T19:00:09Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Will buying a light therapy lamp help treat depression?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "light therapy depression",
+          "strategy": "Broad search for any studies on light therapy and depression"
+        },
+        {
+          "query": "(light therapy OR bright light therapy OR phototherapy) AND (depression OR depressive disorder OR major depressive disorder OR seasonal affective disorder) AND (systematic review OR meta-analysis)",
+          "strategy": "Targeted search for systematic reviews and meta-analyses on light therapy for depression including SAD and non-seasonal depression"
+        },
+        {
+          "query": "(bright light therapy OR light box OR light lamp) AND (depressive disorder[MeSH] OR depression[MeSH]) AND (randomized controlled trial[pt] OR RCT)",
+          "strategy": "Focused search for RCTs evaluating bright light devices for depressive disorders"
+        },
+        {
+          "query": "(phototherapy[MeSH] OR \"bright light treatment\") AND (non-seasonal depression OR major depressive disorder[MeSH]) AND (efficacy OR effectiveness OR treatment outcome)",
+          "strategy": "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "38477894",
+        "doi": "10.1001/jamapsychiatry.2024.0103",
+        "title": "Bright Light Therapy as Add-On to Inpatient Treatment in Youth With Moderate to Severe Depression: A Randomized Clinical Trial.",
+        "authors": [
+          "Legenbauer Tanja",
+          "Kirschbaum-Lesch Inken",
+          "Jörke Carina",
+          "Kölch Michael",
+          "Reis Olaf",
+          "Berger Christoph",
+          "Dück Alexander",
+          "Schulte-Markwort Michael",
+          "Becker-Hebly Inga",
+          "Bienioschek Stefanie",
+          "Schroth Jennifer",
+          "Ruckes Christian",
+          "Deuster Oliver",
+          "Holtmann Martin"
+        ],
+        "journal": "JAMA psychiatry",
+        "year": 2024,
+        "abstract": "IMPORTANCE: Major depressive disorder is one of the most common mental disorders among adolescents, entailing severe, long-term psychosocial impairment and a high risk of chronicity. In view of the large number of patients requiring treatment, along with insufficient treatment responses with small effect sizes, innovative adjunctive treatment strategies are urgently needed.\n\nOBJECTIVE: To investigate whether the effect of adolescent psychiatric inpatient treatment as usual for major depressive disorder can be enhanced by simultaneous use of morning bright light therapy.\n\nDESIGN, SETTING, AND PARTICIPANTS: This was a double-blind, placebo-controlled randomized parallel-group trial with enrollment between March 2018 and November 2020 and follow-up completed in May 2021. The study took place among inpatients at 4 university hospitals for child and adolescent psychiatry across Germany. Of 248 eligible youth aged 12 to 18 years fulfilling ICD-10 criteria for major depressive disorder, 227 were randomized to bright light therapy (n = 116) or placebo red light (n = 111); 151 participants completed the study.\n\nINTERVENTIONS: Up to 20 sessions of either morning bright light therapy with an intensity of 10 000 lux or placebo red light (100 lux) in addition to multimodal inpatient treatment as usual over 4 weeks.\n\nMAIN OUTCOMES AND MEASURES: The primary outcome was the change in Beck Depression Inventory-II (BDI-II) score from baseline to posttreatment in the intention-to-treat sample.\n\nRESULTS: Among the 224 patients included in the intention-to-treat analyses (192 girls and 32 boys; mean [SD] age, 15.5 [1.4] years), the mean (SD) BDI-II score at baseline was 37.3 (8.7). BDI-II scores were significantly reduced after 4 weeks (postassessment) by a mean of -7.5 (95% CI, -9.0 to -6.0; Hedges g = 0.71). Bright light therapy had no impact on this change (no significant group × time effect). Loss to follow-up was 31% (n = 69) at 16 weeks and 49% (n = 110) at 28 weeks. There were 10 serious adverse events throughout the whole trial, which were not considered related to study treatment.\n\nCONCLUSIONS AND RELEVANCE: The findings in this study did not indicate superiority of bright light therapy over placebo red light therapy in a large sample of adolescent inpatients with moderate or severe major depressive disorder. Both groups benefited equally from treatment as usual, showing relevant symptom reduction.\n\nTRIAL REGISTRATION: German Clinical Trials Register: DRKS00013188.",
+        "plain_title": "Does Light Therapy Help Depressed Teens in Hospital?",
+        "plain_summary": "This clinical trial tested whether adding morning bright light therapy to standard hospital treatment improved outcomes for teenagers with moderate to severe depression, motivated by the need for better add-on treatments given that current approaches often have limited effectiveness.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Focused search for RCTs evaluating bright light devices for depressive disorders",
+            "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          8,
+          8
+        ]
+      },
+      {
+        "pmid": "39356500",
+        "doi": "10.1001/jamapsychiatry.2024.2871",
+        "title": "Bright Light Therapy for Nonseasonal Depressive Disorders: A Systematic Review and Meta-Analysis.",
+        "authors": [
+          "Menegaz de Almeida Artur",
+          "Aquino de Moraes Francisco Cezar",
+          "Cavalcanti Souza Maria Eduarda",
+          "Cavalcanti Orestes Cardoso Jorge Henrique",
+          "Tamashiro Fernanda",
+          "Miranda Celso",
+          "Fernandes Lilianne",
+          "Kreuz Michele",
+          "Alves Kelly Francinny"
+        ],
+        "journal": "JAMA psychiatry",
+        "year": 2025,
+        "abstract": "IMPORTANCE: Seasonal humor disorders are prone to have a link with daylight exposure. However, the effect of external light on nonseasonal disorders remains unclear. Evidence is lacking for the validity of bright light therapy (BLT) as an adjunctive treatment for these patients.\n\nOBJECTIVE: To assess BLT effectiveness as an adjunctive treatment for nonseasonal depressive disorders.\n\nDATA SOURCES: In March 2024, a comprehensive search was performed of publications in the MEDLINE, Embase, and Cochrane databases for randomized clinical trials (RCTs) evaluating BLT effects in patients with nonseasonal depression.\n\nSTUDY SELECTION: RCTs published since 2000 were eligible. Comparisons between BLT and dim red light or antidepressant monotherapy alone were considered for inclusion.\n\nDATA EXTRACTION AND SYNTHESIS: Using the systematic review approach on RCTs published from January 1, 2000, through March 25, 2024, differences between patients treated with and without BLT were estimated using the Mantel-Haenszel method; heterogeneity was assessed using I2 statistics.\n\nMAIN OUTCOMES AND MEASURES: Remission of symptoms, response to treatment rates, and depression scales were assessed.\n\nRESULTS: In this systematic review and meta-analysis of 11 unique trials with data from 858 patients (649 female [75.6%]), statistically significant better remission and response rates were found in the BLT group (remission: 40.7% vs 23.5%; odds ratio [OR], 2.42; 95% CI, 1.50-3.91; P <.001; I2 = 21%; response: 60.4% vs 38.6%; OR, 2.34; 95% CI, 1.46-3.75; P <.001; I2 = 41%). With BLT, subgroup analysis based on follow-up times also showed better remission (<4 weeks: 27.4% vs 9.2%; OR, 3.59; 95% CI, 1.45-8.88; P = .005; I2 = 0% and >4 weeks: 46.6% vs 29.1%; OR, 2.18; 95% CI, 1.19-4.00; P = .01; I2 = 47%) and response (<4 weeks: 55.6% vs 27.4%; OR, 3.65; 95% CI, 1.81-7.33; P <.001; I2 = 35% and >4 weeks: 63.0% vs 44.9%; OR, 1.79; 95% CI, 1.01-3.17; P = .04; I2 = 32%) rates.\n\nCONCLUSIONS AND RELEVANCE: Results of this systematic review and meta-analysis reveal that BLT was an effective adjunctive treatment for nonseasonal depressive disorders. Additionally, results suggest that BLT may improve the response time to the initial treatment.",
+        "plain_title": "Can Light Therapy Help Year-Round Depression Too?",
+        "plain_summary": "This large review of multiple clinical trials found evidence supporting bright light therapy as a helpful add-on treatment for depression that isn't tied to seasonal changes, though more research is needed to confirm how well it works.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Targeted search for systematic reviews and meta-analyses on light therapy for depression including SAD and non-seasonal depression"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          4,
+          1
+        ]
+      },
+      {
+        "pmid": "32622169",
+        "doi": "10.1016/j.psychres.2020.113247",
+        "title": "Light therapy in non-seasonal depression: An update meta-analysis.",
+        "authors": [
+          "Tao Long",
+          "Jiang Rui",
+          "Zhang Kuo",
+          "Qian Zhikan",
+          "Chen Peng",
+          "Lv Yili",
+          "Yao Yuyou"
+        ],
+        "journal": "Psychiatry research",
+        "year": 2020,
+        "abstract": "The effect of light therapy in treating seasonal affective disorder has been demonstrated amongst previous studies. However, the effect of light therapy in treating non-seasonal depression remains unclear. This meta-analysis aimed to determine the efficacy of light therapy in non-seasonal depression. We searched for randomized controlled trials (RCTs) in the PubMed, Web of Science, Chinese National Knowledge Infrastructure, and Chinese Biomedical Database up to February 2020. The pooled post-trial standardized mean difference in depression scores with corresponding 95% confidence intervals was calculated to evaluate the efficacy of light therapy in non-seasonal depression. A total of 23 RCTs with 1120 participants were included. The meta-analysis demonstrated the light therapy was significantly more effective than comparative treatments. Subgroup analyses revealed that none of the factors explained the significantly heterogeneity. Light therapy has a statistically significant mild to moderate treatment effect in reducing depressive symptoms, can be used as a clinical therapy in treating non-seasonal depression. But the quality of evidence is still low, more well-designed studies with larger sample size and high quality are needed to confirm the efficiency of light therapy in treating non-seasonal depression.",
+        "plain_title": "Updated Review of Light Therapy for Non-Seasonal Depression",
+        "plain_summary": "This analysis combined results from multiple studies and found that light therapy can reduce symptoms of depression even when the depression is not related to winter or seasonal changes.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          1,
+          16
+        ]
+      },
+      {
+        "pmid": "36231728",
+        "doi": "10.3390/ijerph191912430",
+        "title": "Adjunctive Bright Light Therapy for Non-Seasonal Major Depressive Disorder: A Randomized Controlled Trial.",
+        "authors": [
+          "Chen I-Peng",
+          "Huang Chun-Chao",
+          "Huang Hui-Chun",
+          "Yang Fan-Pei Gloria",
+          "Ko Kai-Ting",
+          "Lee Yun-Tse",
+          "Sun Fang-Ju",
+          "Liu Shen-Ing"
+        ],
+        "journal": "International journal of environmental research and public health",
+        "year": 2022,
+        "abstract": "This double-blind, randomized controlled trial assessed bright light therapy (BLT) augmentation efficacy compared with placebo light in treating non-seasonal major depressive disorder. The study participants belonged to a subtropical area (24.5°-25.5°N) with extensive daylight and included outpatients who had received stable dosages and various regimens of antidepressive agents for 4 weeks before enrollment. The outcomes were the 17-item Hamilton Depression Rating Scale, Montgomery-Asberg Depression Rating Scale, and Patient Health Questionnaire-9, which were assessed at weeks 1, 2, and 4. A total of 43 participants (mean age 45 years, ranging from 22-81) were randomized into the BLT [n = 22] and placebo light groups [n = 21]. After a 4-week administration of morning light therapy (30 min/day), depressive symptoms did not reduce significantly, which might be due to the small sample size. Nonetheless, this study had some strengths because it was conducted in warmer climates, unlike other studies, and examined diverse Asians with depression. Our findings suggest that several factors, such as poor drug response, different antidepressive regimens, duration of BLT, and daylength variability (i.e., natural daylight in the environment) may influence the utility of add-on BLT. Researchers may consider these important factors for future non-seasonal depression studies in subtropical environments.",
+        "plain_title": "Testing Light Therapy Added to Antidepressants for Depression",
+        "plain_summary": "This study compared bright light therapy to a fake (dim) light in people already taking antidepressants for non-seasonal depression, measuring whether adding the light improved their depression scores over four weeks.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Focused search for RCTs evaluating bright light devices for depressive disorders",
+            "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          13
+        ]
+      },
+      {
+        "pmid": "35522196",
+        "doi": "10.1177/07067437221097903",
+        "title": "Blue-Light Therapy for Seasonal and Non-Seasonal Depression: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "authors": [
+          "Do André",
+          "Li Victor W",
+          "Huang Samantha",
+          "Michalak Erin E",
+          "Tam Edwin M",
+          "Chakrabarty Trisha",
+          "Yatham Lakshmi N",
+          "Lam Raymond W"
+        ],
+        "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+        "year": 2022,
+        "abstract": "OBJECTIVES: To determine the efficacy and safety of blue-light therapy in seasonal and non-seasonal major depressive disorder (MDD), by comparison to active and inactive control conditions.\n\nMETHODS: We searched Web of Science, EMBASE, Medline, PsycInfo, and Clinicaltrials.gov through January 17, 2022, for randomized controlled trials (RCTs) using search terms for blue/blue-enhanced, light therapy, and depression/seasonal affective disorder. Two independent reviewers extracted data. The primary outcome was the difference in endpoint scores on the Structured Interview Guide for the Hamilton Depression Rating Scale - Seasonal Affective Disorder (SIGH-SAD) or the Structured Interview Guide for the Hamilton Depression Rating Scale with Atypical Depression Supplement (SIGH-ADS) between blue light and comparison conditions. Secondary outcomes were response (≥ 50% improvement from baseline to endpoint on a depression scale) and remission rates (endpoint score in the remission range).\n\nRESULTS: Of 582 articles retrieved, we included nine RCTs (n = 347 participants) assessing blue-light therapy. Seven studies had participants with seasonal MDD and two studies included participants with non-seasonal MDD. Four studies compared blue light to an inactive light condition (efficacy studies), and five studies compared it to an active condition (comparison studies). For the primary outcome, a meta-analysis with random-effects models found no evidence for the efficacy of blue-light conditions compared to inactive conditions (mean difference [MD] = 2.43; 95% confidence interval [CI], -1.28 to 6.14, P = 0.20); however, blue-light also showed no differences compared to active conditions (MD = -0.11; 95% CI, -2.38 to 2.16, P = 0.93). There were no significant differences in response and remission rates between blue-light conditions and inactive or active light conditions. Blue-light therapy was overall well-tolerated.\n\nCONCLUSIONS: The efficacy of blue-light therapy in the treatment of seasonal and non-seasonal MDD remains unproven. Future trials should be of longer duration, include larger sample sizes, and attempt to better standardize the parameters of light therapy.",
+        "plain_title": "Does Blue Light Specifically Help Treat Depression?",
+        "plain_summary": "This review looked specifically at whether blue-tinted light therapy — as opposed to standard white light — is effective and safe for treating both seasonal and non-seasonal depression based on evidence from clinical trials.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Targeted search for systematic reviews and meta-analyses on light therapy for depression including SAD and non-seasonal depression"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          13
+        ]
+      },
+      {
+        "pmid": "29500957",
+        "doi": "10.1016/j.jad.2018.02.041",
+        "title": "Light therapy for older patients with non-seasonal depression: A systematic review and meta-analysis.",
+        "authors": [
+          "Zhao Xue",
+          "Ma Jing",
+          "Wu Shiyou",
+          "Chi Iris",
+          "Bai Zhenggang"
+        ],
+        "journal": "Journal of affective disorders",
+        "year": 2018,
+        "abstract": "BACKGROUND: Light therapy has become an increasingly common treatment for adults with depression, yet the role of light therapy for non-seasonal depression among older adults remains unclear.\n\nOBJECTIVE: This meta-analysis sought to evaluate the effectiveness of light therapy among older patients with non-seasonal depression.\n\nMETHODS: We searched the Cochrane Central Register of Controlled Trials, PubMed, Embase, Web of Science, CNKI and CBM from the inception of each database to May 2017. Two researchers conducted the literature screening, data extraction, and methodological quality assessment independently. We used the Cochrane Collaboration's bias assessment tool to evaluate the risk of bias for included studies, and Review Manager 5.2.3 Software for the meta-analysis.\n\nRESULTS: Six trials with a total of 359 patients were included, and five studies were assessed as being of low risk for bias. We evaluated the effect of light therapy on depression by the reduction of depressive symptoms (SMD = 0.45; 95% CI= [0.14, 0.75]). The subgroup analysis did not find significant moderating effects of depression with intervention intensity, light type, measuring scale or intervention duration.\n\nLIMITATIONS: Most of the study samples were not representative of the larger population of adults and therefore caution should be used when interpreting the findings.\n\nCONCLUSIONS: Light therapy has a positive effect on geriatric non-seasonal depression. Studies with larger sample sizes are needed to confirm the curative effect of light therapy in the future.",
+        "plain_title": "Can Light Therapy Help Older Adults With Depression?",
+        "plain_summary": "This review combined evidence from multiple studies to evaluate whether light therapy works for older adults who have depression that isn't related to seasonal changes, addressing a gap since most prior research focused on younger adults.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Targeted search for systematic reviews and meta-analyses on light therapy for depression including SAD and non-seasonal depression"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          25
+        ]
+      },
+      {
+        "pmid": "25942575",
+        "doi": "10.1016/j.jad.2015.04.013",
+        "title": "Bright white light therapy in depression: A critical review of the evidence.",
+        "authors": [
+          "Mårtensson Björn",
+          "Pettersson Agneta",
+          "Berglund Lars",
+          "Ekselius Lisa"
+        ],
+        "journal": "Journal of affective disorders",
+        "year": 2015,
+        "abstract": "BACKGROUND: Light therapy is an accepted treatment option, at least for seasonal affective disorder (SAD). Our aim was to critically evaluate treatment effects of bright white light (BWL) on the depressive symptoms in both SAD and non-seasonal depression.\n\nMETHODS: The systematic review was performed according to the PRISMA guidelines. PubMed, Embase, and PsycINFO were searched (December 1974 through June 2014) for randomized controlled trials published in peer-reviewed journals. Study quality was assessed with a checklist developed by the Swedish Council on Technology Assessment in Health Care. Only studies with high or medium quality were used in the meta-analyses.\n\nRESULTS: Eight studies of SAD and two studies of non-seasonal depression met inclusion and quality criteria. Effects on SAD were estimated in two meta-analyses. In the first, week by week, BWL reached statistical significance only at two and three weeks of treatment (Standardized Mean Difference, SMD: -0.50 (-CI 0.94, -0.05); -0.31 (-0.59, -0.03) respectively). The second meta-analysis, of endpoint data only, showed a SMD of -0.54 (CI: -0.95, -0.13), which indicates an advantage for BWL. No meta-analysis was performed for non-seasonal depression due to heterogeneity between studies.\n\nLIMITATIONS: This analysis is restricted to short-term effects of BWL measured as mean changes in scores derived from SIGH-SAD, SIGH-SAD self-report, or HDRS rating scales.\n\nCONCLUSIONS: Most studies of BWL have considerable methodological problems, and the results of published meta-analyses are highly dependent on the study selection. Even though quality criteria are introduced in the selection procedures of studies, when the results are carefully scrutinized, the evidence is not unequivocal.",
+        "plain_title": "Thorough Review of Bright White Light for Depression",
+        "plain_summary": "This critical review of clinical trials assessed how well bright white light therapy reduces depression symptoms for both winter-related and non-seasonal depression, evaluating the overall quality and strength of the evidence.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Targeted search for systematic reviews and meta-analyses on light therapy for depression including SAD and non-seasonal depression"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          12,
+          24
+        ]
+      },
+      {
+        "pmid": "19029878",
+        "doi": null,
+        "title": "Bright light therapy.",
+        "authors": [
+          "Prasko Jan"
+        ],
+        "journal": "Neuro endocrinology letters",
+        "year": 2008,
+        "abstract": "Bright light is a treatment of choice for seasonal affective disorder. Other indications for bright light therapy have also been tested. These include non-seasonal depression, bipolar depression, chronic depressive disorder, ante- and postpartum depression, late luteal phase dysphoric disorder, circadian phase sleep disorders, jet lag, shift work problems, and behavioral disturbance and insomnia in organic dementia. Future studies should focus on exploring the use of light therapy in combination with sleep deprivation, other classes of antidepressants, and with psychotherapy and their possible combined effect on subtypes of depression or other mentioned diagnoses, light treatment duration, and the applicability and efficacy of adjunct light treatment for in-patients.",
+        "plain_title": "Overview of All Uses for Bright Light Therapy",
+        "plain_summary": "This overview confirmed that bright light therapy is a proven treatment for winter depression and noted it has also been tested for non-seasonal depression, sleep problems, jet lag, shift work issues, and other conditions, with future research needed on combining it with other treatments.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          16,
+          5
+        ]
+      },
+      {
+        "pmid": "38627266",
+        "doi": "10.1007/s00406-024-01784-1",
+        "title": "Bright light therapy versus physical exercise to prevent co-occurring depression in adolescents and young adults with attention-deficit/hyperactivity disorder: a multicentre, three-arm, randomised controlled, pilot phase-IIa trial.",
+        "authors": [
+          "Mayer Jutta S",
+          "Kohlhas Laura",
+          "Stermann Jacek",
+          "Medda Juliane",
+          "Brandt Geva A",
+          "Grimm Oliver",
+          "Pawley Adam D",
+          "Asherson Philip",
+          "Sanchez Judit Palacio",
+          "Richarte Vanesa",
+          "Bergsma Douwe",
+          "Koch Elena D",
+          "Muntaner-Mas Adrià",
+          "Ebner-Priemer Ulrich W",
+          "Kieser Meinhard",
+          "Retz Wolfgang",
+          "Ortega Francisco B",
+          "Colla Michael",
+          "Buitelaar Jan K",
+          "Kuntsi Jonna",
+          "Ramos-Quiroga Josep A",
+          "Reif Andreas",
+          "Freitag Christine M"
+        ],
+        "journal": "European archives of psychiatry and clinical neuroscience",
+        "year": 2025,
+        "abstract": "Depression is common in attention-deficit/hyperactivity disorder (ADHD), but preventive behavioural interventions are lacking. This randomised controlled, pilot phase-IIa trial aimed to study a physical exercise intervention (EI) and bright light therapy (BLT)-both implemented and monitored in an individual, naturalistic setting via a mobile health (m-health) system-for feasibility of trial design and interventions, and to estimate their effects on depressive symptoms in young people with ADHD. Two hundred seven participants aged 14-45 years were randomised to 10-week add-on intervention of either BLT (10,000 lx; daily 30-min sessions) (n = 70), EI (aerobic and muscle-strengthening activities 3 days/ week) (n = 69), or treatment-as-usual (TAU) (n = 68), of whom 165 (80%) were retained (BLT: n = 54; EI: n = 52; TAU: n = 59). Intervention adherence (i.e. ≥ 80% completed sessions) was very low for both BLT (n = 13, 22%) and EI (n = 4, 7%). Usability of the m-health system to conduct interventions was limited as indicated by objective and subjective data. Safety was high and comparable between groups. Changes in depressive symptoms (assessed via observer-blind ratings, Inventory of Depressive Symptomatology) between baseline and end of intervention were small (BLT: -0.124 [95% CI: -2.219, 1.971], EI: -2.646 [95% CI: -4.777, -0.515], TAU: -1.428 [95% CI: -3.381, 0.526]) with no group differences [F(2,153) = 1.45, p = 0.2384]. These findings suggest that the m-health approach did not achieve feasibility of EI and BLT in young people with ADHD. Prior to designing efficacy studies, strategies how to achieve high intervention adherence should be specifically investigated in this patient group. TRIAL REGISTRATION: ClinicalTrials.gov, NCT03371810, 13 December 2017.",
+        "plain_title": "Light Therapy or Exercise to Prevent Depression in ADHD",
+        "plain_summary": "This pilot trial tested whether bright light therapy or a structured exercise program, both tracked through a smartphone app, could prevent depression from developing in young people (ages 14–45) who have ADHD, since depression commonly occurs alongside ADHD.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression",
+            "Focused search for RCTs evaluating bright light devices for depressive disorders"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Clinical Trial, Phase II"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          24,
+          6
+        ]
+      },
+      {
+        "pmid": "15951574",
+        "doi": "10.1056/NEJMoa042973",
+        "title": "Effect of treatment of gestational diabetes mellitus on pregnancy outcomes.",
+        "authors": [
+          "Crowther Caroline A",
+          "Hiller Janet E",
+          "Moss John R",
+          "McPhee Andrew J",
+          "Jeffries William S",
+          "Robinson Jeffrey S"
+        ],
+        "journal": "The New England journal of medicine",
+        "year": 2005,
+        "abstract": "BACKGROUND: We conducted a randomized clinical trial to determine whether treatment of women with gestational diabetes mellitus reduced the risk of perinatal complications.\n\nMETHODS: We randomly assigned women between 24 and 34 weeks' gestation who had gestational diabetes to receive dietary advice, blood glucose monitoring, and insulin therapy as needed (the intervention group) or routine care. Primary outcomes included serious perinatal complications (defined as death, shoulder dystocia, bone fracture, and nerve palsy), admission to the neonatal nursery, jaundice requiring phototherapy, induction of labor, cesarean birth, and maternal anxiety, depression, and health status.\n\nRESULTS: The rate of serious perinatal complications was significantly lower among the infants of the 490 women in the intervention group than among the infants of the 510 women in the routine-care group (1 percent vs. 4 percent; relative risk adjusted for maternal age, race or ethnic group, and parity, 0.33; 95 percent confidence interval, 0.14 to 0.75; P=0.01). However, more infants of women in the intervention group were admitted to the neonatal nursery (71 percent vs. 61 percent; adjusted relative risk, 1.13; 95 percent confidence interval, 1.03 to 1.23; P=0.01). Women in the intervention group had a higher rate of induction of labor than the women in the routine-care group (39 percent vs. 29 percent; adjusted relative risk, 1.36; 95 percent confidence interval, 1.15 to 1.62; P<0.001), although the rates of cesarean delivery were similar (31 percent and 32 percent, respectively; adjusted relative risk, 0.97; 95 percent confidence interval, 0.81 to 1.16; P=0.73). At three months post partum, data on the women's mood and quality of life, available for 573 women, revealed lower rates of depression and higher scores, consistent with improved health status, in the intervention group.\n\nCONCLUSIONS: Treatment of gestational diabetes reduces serious perinatal morbidity and may also improve the woman's health-related quality of life.",
+        "plain_title": "Treating Diabetes During Pregnancy Reduces Birth Complications",
+        "plain_summary": "This study is not related to light therapy or depression — it found that actively treating diabetes that develops during pregnancy (with diet advice, blood sugar monitoring, and insulin if needed) reduced the risk of serious birth complications compared to routine care.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Focused search for RCTs evaluating bright light devices for depressive disorders"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "22337353",
+        "doi": "10.1016/S0885-3924(12)00044-9",
+        "title": "PC-FACS.",
+        "authors": [
+          "Abernethy Amy P"
+        ],
+        "journal": "Journal of pain and symptom management",
+        "year": 2012,
+        "abstract": "PC-FACS (Fast Article Critical Summaries for Clinicians in Palliative Care), an electronic publication of the American Academy of Hospice and Palliative Medicine, provides palliative care clinicians with concise summaries of the most important findings from more than 50 medical and scientific journals. Each month, structured summaries and insightful commentaries on 6-10 articles help palliative care clinicians stay on top of the research that is critical to contemporary practice. PC-FACS is free to AAHPM members and members can earn up to 3 CME credits quarterly. Following are excerpts from recent issues, and comments from readers are welcomed at resources@aahpm.org.",
+        "plain_title": "Research Summaries for End-of-Life Care Doctors",
+        "plain_summary": "This is not related to light therapy or depression — it is a newsletter that provides short summaries of important medical research articles for doctors who specialize in caring for patients with serious or terminal illnesses.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "37490215",
+        "doi": "10.1007/s11920-023-01437-5",
+        "title": "Light Therapy for Adolescent Depression: A Scoping Review.",
+        "authors": [
+          "Ballard Rachel",
+          "Parkhurst John",
+          "Julian Kelsey",
+          "Pasetes Lauren N",
+          "Fawcett Andrea",
+          "Li Addie",
+          "Goel Namni",
+          "Sit Dorothy K"
+        ],
+        "journal": "Current psychiatry reports",
+        "year": 2023,
+        "abstract": "PURPOSE: Depressive disorders in adolescents are a major health concern associated with developmental, social, and educational impairment. Bright Light Therapy (BLT) is a feasible and effective treatment for depressive disorders in adults, but few controlled trials have been conducted with children or adolescents. This scoping review focuses on the current state of knowledge for BLT in the treatment of adolescent depression. We reviewed the literature for novel data and methodologic approaches using BLT and pediatric and young adult populations.\n\nRECENT FINDINGS: BLT is a tolerable treatment with few side effects. However, there is a marked lack of well-powered studies to support BLT as a treatment for depressive disorders in adolescent populations. Given evidence of tolerability and positive treatment effect on depression in the adult literature, research is needed to establish the efficacy, feasibility, and acceptability of BLT in adolescents.",
+        "plain_title": "What We Know About Light Therapy for Teen Depression",
+        "plain_summary": "This review of existing research found that bright light therapy appears to be well-tolerated by teenagers with depression, but very few rigorous clinical trials have been done in this age group, so more studies are needed before it can be confidently recommended for adolescents.",
+        "selected": true,
+        "ranking": {
+          "score": 7,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any studies on light therapy and depression"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Scoping Review"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Will buying a light therapy lamp help treat depression?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 38477894\n**Title:** Bright Light Therapy as Add-On to Inpatient Treatment in Youth With Moderate to Severe Depression: A Randomized Clinical Trial.\n**Authors:** Legenbauer Tanja, Kirschbaum-Lesch Inken, Jörke Carina, Kölch Michael, Reis Olaf et al.\n**Journal:** JAMA psychiatry (2024)\n**Abstract:**\nIMPORTANCE: Major depressive disorder is one of the most common mental disorders among adolescents, entailing severe, long-term psychosocial impairment and a high risk of chronicity. In view of the large number of patients requiring treatment, along with insufficient treatment responses with small effect sizes, innovative adjunctive treatment strategies are urgently needed.\n\nOBJECTIVE: To investigate whether the effect of adolescent psychiatric inpatient treatment as usual for major depressive disorder can be enhanced by simultaneous use of morning bright light therapy.\n\nDESIGN, SETTING, AND PARTICIPANTS: This was a double-blind, placebo-controlled randomized parallel-group trial with enrollment between March 2018 and November 2020 and follow-up completed in May 2021. The study took place among inpatients at 4 university hospitals for child and adolescent psychiatry across Germany. Of 248 eligible youth aged 12 to 18 years fulfilling ICD-10 criteria for major depressive disorder, 227 were randomized to bright light therapy (n = 116) or placebo red light (n = 111); 151 participants completed the study.\n\nINTERVENTIONS: Up to 20 sessions of either morning bright light therapy with an intensity of 10 000 lux or placebo red light (100 lux) in addition to multimodal inpatient treatment as usual over 4 weeks.\n\nMAIN OUTCOMES AND MEASURES: The primary outcome was the change in Beck Depression Inventory-II (BDI-II) score from baseline to posttreatment in the intention-to-treat sample.\n\nRESULTS: Among the 224 patients included in the intention-to-treat analyses (192 girls and 32 boys; mean [SD] age, 15.5 [1.4] years), the mean (SD) BDI-II score at baseline was 37.3 (8.7). BDI-II scores were significantly reduced after 4 weeks (postassessment) by a mean of -7.5 (95% CI, -9.0 to -6.0; Hedges g = 0.71). Bright light therapy had no impact on this change (no significant group × time effect). Loss to follow-up was 31% (n = 69) at 16 weeks and 49% (n = 110) at 28 weeks. There were 10 serious adverse events throughout the whole trial, which were not considered related to study treatment.\n\nCONCLUSIONS AND RELEVANCE: The findings in this study did not indicate superiority of bright light therapy over placebo red light therapy in a large sample of adolescent inpatients with moderate or severe major depressive disorder. Both groups benefited equally from treatment as usual, showing relevant symptom reduction.\n\nTRIAL REGISTRATION: German Clinical Trials Register: DRKS00013188.\n\n---\n\n### PMID: 39356500\n**Title:** Bright Light Therapy for Nonseasonal Depressive Disorders: A Systematic Review and Meta-Analysis.\n**Authors:** Menegaz de Almeida Artur, Aquino de Moraes Francisco Cezar, Cavalcanti Souza Maria Eduarda, Cavalcanti Orestes Cardoso Jorge Henrique, Tamashiro Fernanda et al.\n**Journal:** JAMA psychiatry (2025)\n**Abstract:**\nIMPORTANCE: Seasonal humor disorders are prone to have a link with daylight exposure. However, the effect of external light on nonseasonal disorders remains unclear. Evidence is lacking for the validity of bright light therapy (BLT) as an adjunctive treatment for these patients.\n\nOBJECTIVE: To assess BLT effectiveness as an adjunctive treatment for nonseasonal depressive disorders.\n\nDATA SOURCES: In March 2024, a comprehensive search was performed of publications in the MEDLINE, Embase, and Cochrane databases for randomized clinical trials (RCTs) evaluating BLT effects in patients with nonseasonal depression.\n\nSTUDY SELECTION: RCTs published since 2000 were eligible. Comparisons between BLT and dim red light or antidepressant monotherapy alone were considered for inclusion.\n\nDATA EXTRACTION AND SYNTHESIS: Using the systematic review approach on RCTs published from January 1, 2000, through March 25, 2024, differences between patients treated with and without BLT were estimated using the Mantel-Haenszel method; heterogeneity was assessed using I2 statistics.\n\nMAIN OUTCOMES AND MEASURES: Remission of symptoms, response to treatment rates, and depression scales were assessed.\n\nRESULTS: In this systematic review and meta-analysis of 11 unique trials with data from 858 patients (649 female [75.6%]), statistically significant better remission and response rates were found in the BLT group (remission: 40.7% vs 23.5%; odds ratio [OR], 2.42; 95% CI, 1.50-3.91; P <.001; I2 = 21%; response: 60.4% vs 38.6%; OR, 2.34; 95% CI, 1.46-3.75; P <.001; I2 = 41%). With BLT, subgroup analysis based on follow-up times also showed better remission (<4 weeks: 27.4% vs 9.2%; OR, 3.59; 95% CI, 1.45-8.88; P = .005; I2 = 0% and >4 weeks: 46.6% vs 29.1%; OR, 2.18; 95% CI, 1.19-4.00; P = .01; I2 = 47%) and response (<4 weeks: 55.6% vs 27.4%; OR, 3.65; 95% CI, 1.81-7.33; P <.001; I2 = 35% and >4 weeks: 63.0% vs 44.9%; OR, 1.79; 95% CI, 1.01-3.17; P = .04; I2 = 32%) rates.\n\nCONCLUSIONS AND RELEVANCE: Results of this systematic review and meta-analysis reveal that BLT was an effective adjunctive treatment for nonseasonal depressive disorders. Additionally, results suggest that BLT may improve the response time to the initial treatment.\n\n---\n\n### PMID: 32622169\n**Title:** Light therapy in non-seasonal depression: An update meta-analysis.\n**Authors:** Tao Long, Jiang Rui, Zhang Kuo, Qian Zhikan, Chen Peng et al.\n**Journal:** Psychiatry research (2020)\n**Abstract:**\nThe effect of light therapy in treating seasonal affective disorder has been demonstrated amongst previous studies. However, the effect of light therapy in treating non-seasonal depression remains unclear. This meta-analysis aimed to determine the efficacy of light therapy in non-seasonal depression. We searched for randomized controlled trials (RCTs) in the PubMed, Web of Science, Chinese National Knowledge Infrastructure, and Chinese Biomedical Database up to February 2020. The pooled post-trial standardized mean difference in depression scores with corresponding 95% confidence intervals was calculated to evaluate the efficacy of light therapy in non-seasonal depression. A total of 23 RCTs with 1120 participants were included. The meta-analysis demonstrated the light therapy was significantly more effective than comparative treatments. Subgroup analyses revealed that none of the factors explained the significantly heterogeneity. Light therapy has a statistically significant mild to moderate treatment effect in reducing depressive symptoms, can be used as a clinical therapy in treating non-seasonal depression. But the quality of evidence is still low, more well-designed studies with larger sample size and high quality are needed to confirm the efficiency of light therapy in treating non-seasonal depression.\n\n---\n\n### PMID: 36231728\n**Title:** Adjunctive Bright Light Therapy for Non-Seasonal Major Depressive Disorder: A Randomized Controlled Trial.\n**Authors:** Chen I-Peng, Huang Chun-Chao, Huang Hui-Chun, Yang Fan-Pei Gloria, Ko Kai-Ting et al.\n**Journal:** International journal of environmental research and public health (2022)\n**Abstract:**\nThis double-blind, randomized controlled trial assessed bright light therapy (BLT) augmentation efficacy compared with placebo light in treating non-seasonal major depressive disorder. The study participants belonged to a subtropical area (24.5°-25.5°N) with extensive daylight and included outpatients who had received stable dosages and various regimens of antidepressive agents for 4 weeks before enrollment. The outcomes were the 17-item Hamilton Depression Rating Scale, Montgomery-Asberg Depression Rating Scale, and Patient Health Questionnaire-9, which were assessed at weeks 1, 2, and 4. A total of 43 participants (mean age 45 years, ranging from 22-81) were randomized into the BLT [n = 22] and placebo light groups [n = 21]. After a 4-week administration of morning light therapy (30 min/day), depressive symptoms did not reduce significantly, which might be due to the small sample size. Nonetheless, this study had some strengths because it was conducted in warmer climates, unlike other studies, and examined diverse Asians with depression. Our findings suggest that several factors, such as poor drug response, different antidepressive regimens, duration of BLT, and daylength variability (i.e., natural daylight in the environment) may influence the utility of add-on BLT. Researchers may consider these important factors for future non-seasonal depression studies in subtropical environments.\n\n---\n\n### PMID: 35522196\n**Title:** Blue-Light Therapy for Seasonal and Non-Seasonal Depression: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.\n**Authors:** Do André, Li Victor W, Huang Samantha, Michalak Erin E, Tam Edwin M et al.\n**Journal:** Canadian journal of psychiatry. Revue canadienne de psychiatrie (2022)\n**Abstract:**\nOBJECTIVES: To determine the efficacy and safety of blue-light therapy in seasonal and non-seasonal major depressive disorder (MDD), by comparison to active and inactive control conditions.\n\nMETHODS: We searched Web of Science, EMBASE, Medline, PsycInfo, and Clinicaltrials.gov through January 17, 2022, for randomized controlled trials (RCTs) using search terms for blue/blue-enhanced, light therapy, and depression/seasonal affective disorder. Two independent reviewers extracted data. The primary outcome was the difference in endpoint scores on the Structured Interview Guide for the Hamilton Depression Rating Scale - Seasonal Affective Disorder (SIGH-SAD) or the Structured Interview Guide for the Hamilton Depression Rating Scale with Atypical Depression Supplement (SIGH-ADS) between blue light and comparison conditions. Secondary outcomes were response (≥ 50% improvement from baseline to endpoint on a depression scale) and remission rates (endpoint score in the remission range).\n\nRESULTS: Of 582 articles retrieved, we included nine RCTs (n = 347 participants) assessing blue-light therapy. Seven studies had participants with seasonal MDD and two studies included participants with non-seasonal MDD. Four studies compared blue light to an inactive light condition (efficacy studies), and five studies compared it to an active condition (comparison studies). For the primary outcome, a meta-analysis with random-effects models found no evidence for the efficacy of blue-light conditions compared to inactive conditions (mean difference [MD] = 2.43; 95% confidence interval [CI], -1.28 to 6.14, P = 0.20); however, blue-light also showed no differences compared to active conditions (MD = -0.11; 95% CI, -2.38 to 2.16, P = 0.93). There were no significant differences in response and remission rates between blue-light conditions and inactive or active light conditions. Blue-light therapy was overall well-tolerated.\n\nCONCLUSIONS: The efficacy of blue-light therapy in the treatment of seasonal and non-seasonal MDD remains unproven. Future trials should be of longer duration, include larger sample sizes, and attempt to better standardize the parameters of light therapy.\n\n---\n\n### PMID: 29500957\n**Title:** Light therapy for older patients with non-seasonal depression: A systematic review and meta-analysis.\n**Authors:** Zhao Xue, Ma Jing, Wu Shiyou, Chi Iris, Bai Zhenggang\n**Journal:** Journal of affective disorders (2018)\n**Abstract:**\nBACKGROUND: Light therapy has become an increasingly common treatment for adults with depression, yet the role of light therapy for non-seasonal depression among older adults remains unclear.\n\nOBJECTIVE: This meta-analysis sought to evaluate the effectiveness of light therapy among older patients with non-seasonal depression.\n\nMETHODS: We searched the Cochrane Central Register of Controlled Trials, PubMed, Embase, Web of Science, CNKI and CBM from the inception of each database to May 2017. Two researchers conducted the literature screening, data extraction, and methodological quality assessment independently. We used the Cochrane Collaboration's bias assessment tool to evaluate the risk of bias for included studies, and Review Manager 5.2.3 Software for the meta-analysis.\n\nRESULTS: Six trials with a total of 359 patients were included, and five studies were assessed as being of low risk for bias. We evaluated the effect of light therapy on depression by the reduction of depressive symptoms (SMD = 0.45; 95% CI= [0.14, 0.75]). The subgroup analysis did not find significant moderating effects of depression with intervention intensity, light type, measuring scale or intervention duration.\n\nLIMITATIONS: Most of the study samples were not representative of the larger population of adults and therefore caution should be used when interpreting the findings.\n\nCONCLUSIONS: Light therapy has a positive effect on geriatric non-seasonal depression. Studies with larger sample sizes are needed to confirm the curative effect of light therapy in the future.\n\n---\n\n### PMID: 25942575\n**Title:** Bright white light therapy in depression: A critical review of the evidence.\n**Authors:** Mårtensson Björn, Pettersson Agneta, Berglund Lars, Ekselius Lisa\n**Journal:** Journal of affective disorders (2015)\n**Abstract:**\nBACKGROUND: Light therapy is an accepted treatment option, at least for seasonal affective disorder (SAD). Our aim was to critically evaluate treatment effects of bright white light (BWL) on the depressive symptoms in both SAD and non-seasonal depression.\n\nMETHODS: The systematic review was performed according to the PRISMA guidelines. PubMed, Embase, and PsycINFO were searched (December 1974 through June 2014) for randomized controlled trials published in peer-reviewed journals. Study quality was assessed with a checklist developed by the Swedish Council on Technology Assessment in Health Care. Only studies with high or medium quality were used in the meta-analyses.\n\nRESULTS: Eight studies of SAD and two studies of non-seasonal depression met inclusion and quality criteria. Effects on SAD were estimated in two meta-analyses. In the first, week by week, BWL reached statistical significance only at two and three weeks of treatment (Standardized Mean Difference, SMD: -0.50 (-CI 0.94, -0.05); -0.31 (-0.59, -0.03) respectively). The second meta-analysis, of endpoint data only, showed a SMD of -0.54 (CI: -0.95, -0.13), which indicates an advantage for BWL. No meta-analysis was performed for non-seasonal depression due to heterogeneity between studies.\n\nLIMITATIONS: This analysis is restricted to short-term effects of BWL measured as mean changes in scores derived from SIGH-SAD, SIGH-SAD self-report, or HDRS rating scales.\n\nCONCLUSIONS: Most studies of BWL have considerable methodological problems, and the results of published meta-analyses are highly dependent on the study selection. Even though quality criteria are introduced in the selection procedures of studies, when the results are carefully scrutinized, the evidence is not unequivocal.\n\n---\n\n### PMID: 19029878\n**Title:** Bright light therapy.\n**Authors:** Prasko Jan\n**Journal:** Neuro endocrinology letters (2008)\n**Abstract:**\nBright light is a treatment of choice for seasonal affective disorder. Other indications for bright light therapy have also been tested. These include non-seasonal depression, bipolar depression, chronic depressive disorder, ante- and postpartum depression, late luteal phase dysphoric disorder, circadian phase sleep disorders, jet lag, shift work problems, and behavioral disturbance and insomnia in organic dementia. Future studies should focus on exploring the use of light therapy in combination with sleep deprivation, other classes of antidepressants, and with psychotherapy and their possible combined effect on subtypes of depression or other mentioned diagnoses, light treatment duration, and the applicability and efficacy of adjunct light treatment for in-patients.\n\n---\n\n### PMID: 38627266\n**Title:** Bright light therapy versus physical exercise to prevent co-occurring depression in adolescents and young adults with attention-deficit/hyperactivity disorder: a multicentre, three-arm, randomised controlled, pilot phase-IIa trial.\n**Authors:** Mayer Jutta S, Kohlhas Laura, Stermann Jacek, Medda Juliane, Brandt Geva A et al.\n**Journal:** European archives of psychiatry and clinical neuroscience (2025)\n**Abstract:**\nDepression is common in attention-deficit/hyperactivity disorder (ADHD), but preventive behavioural interventions are lacking. This randomised controlled, pilot phase-IIa trial aimed to study a physical exercise intervention (EI) and bright light therapy (BLT)-both implemented and monitored in an individual, naturalistic setting via a mobile health (m-health) system-for feasibility of trial design and interventions, and to estimate their effects on depressive symptoms in young people with ADHD. Two hundred seven participants aged 14-45 years were randomised to 10-week add-on intervention of either BLT (10,000 lx; daily 30-min sessions) (n = 70), EI (aerobic and muscle-strengthening activities 3 days/ week) (n = 69), or treatment-as-usual (TAU) (n = 68), of whom 165 (80%) were retained (BLT: n = 54; EI: n = 52; TAU: n = 59). Intervention adherence (i.e. ≥ 80% completed sessions) was very low for both BLT (n = 13, 22%) and EI (n = 4, 7%). Usability of the m-health system to conduct interventions was limited as indicated by objective and subjective data. Safety was high and comparable between groups. Changes in depressive symptoms (assessed via observer-blind ratings, Inventory of Depressive Symptomatology) between baseline and end of intervention were small (BLT: -0.124 [95% CI: -2.219, 1.971], EI: -2.646 [95% CI: -4.777, -0.515], TAU: -1.428 [95% CI: -3.381, 0.526]) with no group differences [F(2,153) = 1.45, p = 0.2384]. These findings suggest that the m-health approach did not achieve feasibility of EI and BLT in young people with ADHD. Prior to designing efficacy studies, strategies how to achieve high intervention adherence should be specifically investigated in this patient group. TRIAL REGISTRATION: ClinicalTrials.gov, NCT03371810, 13 December 2017.\n\n---\n\n### PMID: 15951574\n**Title:** Effect of treatment of gestational diabetes mellitus on pregnancy outcomes.\n**Authors:** Crowther Caroline A, Hiller Janet E, Moss John R, McPhee Andrew J, Jeffries William S et al.\n**Journal:** The New England journal of medicine (2005)\n**Abstract:**\nBACKGROUND: We conducted a randomized clinical trial to determine whether treatment of women with gestational diabetes mellitus reduced the risk of perinatal complications.\n\nMETHODS: We randomly assigned women between 24 and 34 weeks' gestation who had gestational diabetes to receive dietary advice, blood glucose monitoring, and insulin therapy as needed (the intervention group) or routine care. Primary outcomes included serious perinatal complications (defined as death, shoulder dystocia, bone fracture, and nerve palsy), admission to the neonatal nursery, jaundice requiring phototherapy, induction of labor, cesarean birth, and maternal anxiety, depression, and health status.\n\nRESULTS: The rate of serious perinatal complications was significantly lower among the infants of the 490 women in the intervention group than among the infants of the 510 women in the routine-care group (1 percent vs. 4 percent; relative risk adjusted for maternal age, race or ethnic group, and parity, 0.33; 95 percent confidence interval, 0.14 to 0.75; P=0.01). However, more infants of women in the intervention group were admitted to the neonatal nursery (71 percent vs. 61 percent; adjusted relative risk, 1.13; 95 percent confidence interval, 1.03 to 1.23; P=0.01). Women in the intervention group had a higher rate of induction of labor than the women in the routine-care group (39 percent vs. 29 percent; adjusted relative risk, 1.36; 95 percent confidence interval, 1.15 to 1.62; P<0.001), although the rates of cesarean delivery were similar (31 percent and 32 percent, respectively; adjusted relative risk, 0.97; 95 percent confidence interval, 0.81 to 1.16; P=0.73). At three months post partum, data on the women's mood and quality of life, available for 573 women, revealed lower rates of depression and higher scores, consistent with improved health status, in the intervention group.\n\nCONCLUSIONS: Treatment of gestational diabetes reduces serious perinatal morbidity and may also improve the woman's health-related quality of life.\n\n---\n\n### PMID: 22337353\n**Title:** PC-FACS.\n**Authors:** Abernethy Amy P\n**Journal:** Journal of pain and symptom management (2012)\n**Abstract:**\nPC-FACS (Fast Article Critical Summaries for Clinicians in Palliative Care), an electronic publication of the American Academy of Hospice and Palliative Medicine, provides palliative care clinicians with concise summaries of the most important findings from more than 50 medical and scientific journals. Each month, structured summaries and insightful commentaries on 6-10 articles help palliative care clinicians stay on top of the research that is critical to contemporary practice. PC-FACS is free to AAHPM members and members can earn up to 3 CME credits quarterly. Following are excerpts from recent issues, and comments from readers are welcomed at resources@aahpm.org.\n\n---\n\n### PMID: 37490215\n**Title:** Light Therapy for Adolescent Depression: A Scoping Review.\n**Authors:** Ballard Rachel, Parkhurst John, Julian Kelsey, Pasetes Lauren N, Fawcett Andrea et al.\n**Journal:** Current psychiatry reports (2023)\n**Abstract:**\nPURPOSE: Depressive disorders in adolescents are a major health concern associated with developmental, social, and educational impairment. Bright Light Therapy (BLT) is a feasible and effective treatment for depressive disorders in adults, but few controlled trials have been conducted with children or adolescents. This scoping review focuses on the current state of knowledge for BLT in the treatment of adolescent depression. We reviewed the literature for novel data and methodologic approaches using BLT and pediatric and young adult populations.\n\nRECENT FINDINGS: BLT is a tolerable treatment with few side effects. However, there is a marked lack of well-powered studies to support BLT as a treatment for depressive disorders in adolescent populations. Given evidence of tolerability and positive treatment effect on depression in the adult literature, research is needed to establish the efficacy, feasibility, and acceptability of BLT in adolescents.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Will buying a light therapy lamp help treat depression?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 38477894\n**Title:** Bright Light Therapy as Add-On to Inpatient Treatment in Youth With Moderate to Severe Depression: A Randomized Clinical Trial.\n**Authors:** Legenbauer Tanja, Kirschbaum-Lesch Inken, Jörke Carina, Kölch Michael, Reis Olaf et al.\n**Journal:** JAMA psychiatry (2024)\n**Abstract:**\nIMPORTANCE: Major depressive disorder is one of the most common mental disorders among adolescents, entailing severe, long-term psychosocial impairment and a high risk of chronicity. In view of the large number of patients requiring treatment, along with insufficient treatment responses with small effect sizes, innovative adjunctive treatment strategies are urgently needed.\n\nOBJECTIVE: To investigate whether the effect of adolescent psychiatric inpatient treatment as usual for major depressive disorder can be enhanced by simultaneous use of morning bright light therapy.\n\nDESIGN, SETTING, AND PARTICIPANTS: This was a double-blind, placebo-controlled randomized parallel-group trial with enrollment between March 2018 and November 2020 and follow-up completed in May 2021. The study took place among inpatients at 4 university hospitals for child and adolescent psychiatry across Germany. Of 248 eligible youth aged 12 to 18 years fulfilling ICD-10 criteria for major depressive disorder, 227 were randomized to bright light therapy (n = 116) or placebo red light (n = 111); 151 participants completed the study.\n\nINTERVENTIONS: Up to 20 sessions of either morning bright light therapy with an intensity of 10 000 lux or placebo red light (100 lux) in addition to multimodal inpatient treatment as usual over 4 weeks.\n\nMAIN OUTCOMES AND MEASURES: The primary outcome was the change in Beck Depression Inventory-II (BDI-II) score from baseline to posttreatment in the intention-to-treat sample.\n\nRESULTS: Among the 224 patients included in the intention-to-treat analyses (192 girls and 32 boys; mean [SD] age, 15.5 [1.4] years), the mean (SD) BDI-II score at baseline was 37.3 (8.7). BDI-II scores were significantly reduced after 4 weeks (postassessment) by a mean of -7.5 (95% CI, -9.0 to -6.0; Hedges g = 0.71). Bright light therapy had no impact on this change (no significant group × time effect). Loss to follow-up was 31% (n = 69) at 16 weeks and 49% (n = 110) at 28 weeks. There were 10 serious adverse events throughout the whole trial, which were not considered related to study treatment.\n\nCONCLUSIONS AND RELEVANCE: The findings in this study did not indicate superiority of bright light therapy over placebo red light therapy in a large sample of adolescent inpatients with moderate or severe major depressive disorder. Both groups benefited equally from treatment as usual, showing relevant symptom reduction.\n\nTRIAL REGISTRATION: German Clinical Trials Register: DRKS00013188.\n\n---\n\n### PMID: 39356500\n**Title:** Bright Light Therapy for Nonseasonal Depressive Disorders: A Systematic Review and Meta-Analysis.\n**Authors:** Menegaz de Almeida Artur, Aquino de Moraes Francisco Cezar, Cavalcanti Souza Maria Eduarda, Cavalcanti Orestes Cardoso Jorge Henrique, Tamashiro Fernanda et al.\n**Journal:** JAMA psychiatry (2025)\n**Abstract:**\nIMPORTANCE: Seasonal humor disorders are prone to have a link with daylight exposure. However, the effect of external light on nonseasonal disorders remains unclear. Evidence is lacking for the validity of bright light therapy (BLT) as an adjunctive treatment for these patients.\n\nOBJECTIVE: To assess BLT effectiveness as an adjunctive treatment for nonseasonal depressive disorders.\n\nDATA SOURCES: In March 2024, a comprehensive search was performed of publications in the MEDLINE, Embase, and Cochrane databases for randomized clinical trials (RCTs) evaluating BLT effects in patients with nonseasonal depression.\n\nSTUDY SELECTION: RCTs published since 2000 were eligible. Comparisons between BLT and dim red light or antidepressant monotherapy alone were considered for inclusion.\n\nDATA EXTRACTION AND SYNTHESIS: Using the systematic review approach on RCTs published from January 1, 2000, through March 25, 2024, differences between patients treated with and without BLT were estimated using the Mantel-Haenszel method; heterogeneity was assessed using I2 statistics.\n\nMAIN OUTCOMES AND MEASURES: Remission of symptoms, response to treatment rates, and depression scales were assessed.\n\nRESULTS: In this systematic review and meta-analysis of 11 unique trials with data from 858 patients (649 female [75.6%]), statistically significant better remission and response rates were found in the BLT group (remission: 40.7% vs 23.5%; odds ratio [OR], 2.42; 95% CI, 1.50-3.91; P <.001; I2 = 21%; response: 60.4% vs 38.6%; OR, 2.34; 95% CI, 1.46-3.75; P <.001; I2 = 41%). With BLT, subgroup analysis based on follow-up times also showed better remission (<4 weeks: 27.4% vs 9.2%; OR, 3.59; 95% CI, 1.45-8.88; P = .005; I2 = 0% and >4 weeks: 46.6% vs 29.1%; OR, 2.18; 95% CI, 1.19-4.00; P = .01; I2 = 47%) and response (<4 weeks: 55.6% vs 27.4%; OR, 3.65; 95% CI, 1.81-7.33; P <.001; I2 = 35% and >4 weeks: 63.0% vs 44.9%; OR, 1.79; 95% CI, 1.01-3.17; P = .04; I2 = 32%) rates.\n\nCONCLUSIONS AND RELEVANCE: Results of this systematic review and meta-analysis reveal that BLT was an effective adjunctive treatment for nonseasonal depressive disorders. Additionally, results suggest that BLT may improve the response time to the initial treatment.\n\n---\n\n### PMID: 32622169\n**Title:** Light therapy in non-seasonal depression: An update meta-analysis.\n**Authors:** Tao Long, Jiang Rui, Zhang Kuo, Qian Zhikan, Chen Peng et al.\n**Journal:** Psychiatry research (2020)\n**Abstract:**\nThe effect of light therapy in treating seasonal affective disorder has been demonstrated amongst previous studies. However, the effect of light therapy in treating non-seasonal depression remains unclear. This meta-analysis aimed to determine the efficacy of light therapy in non-seasonal depression. We searched for randomized controlled trials (RCTs) in the PubMed, Web of Science, Chinese National Knowledge Infrastructure, and Chinese Biomedical Database up to February 2020. The pooled post-trial standardized mean difference in depression scores with corresponding 95% confidence intervals was calculated to evaluate the efficacy of light therapy in non-seasonal depression. A total of 23 RCTs with 1120 participants were included. The meta-analysis demonstrated the light therapy was significantly more effective than comparative treatments. Subgroup analyses revealed that none of the factors explained the significantly heterogeneity. Light therapy has a statistically significant mild to moderate treatment effect in reducing depressive symptoms, can be used as a clinical therapy in treating non-seasonal depression. But the quality of evidence is still low, more well-designed studies with larger sample size and high quality are needed to confirm the efficiency of light therapy in treating non-seasonal depression.\n\n---\n\n### PMID: 36231728\n**Title:** Adjunctive Bright Light Therapy for Non-Seasonal Major Depressive Disorder: A Randomized Controlled Trial.\n**Authors:** Chen I-Peng, Huang Chun-Chao, Huang Hui-Chun, Yang Fan-Pei Gloria, Ko Kai-Ting et al.\n**Journal:** International journal of environmental research and public health (2022)\n**Abstract:**\nThis double-blind, randomized controlled trial assessed bright light therapy (BLT) augmentation efficacy compared with placebo light in treating non-seasonal major depressive disorder. The study participants belonged to a subtropical area (24.5°-25.5°N) with extensive daylight and included outpatients who had received stable dosages and various regimens of antidepressive agents for 4 weeks before enrollment. The outcomes were the 17-item Hamilton Depression Rating Scale, Montgomery-Asberg Depression Rating Scale, and Patient Health Questionnaire-9, which were assessed at weeks 1, 2, and 4. A total of 43 participants (mean age 45 years, ranging from 22-81) were randomized into the BLT [n = 22] and placebo light groups [n = 21]. After a 4-week administration of morning light therapy (30 min/day), depressive symptoms did not reduce significantly, which might be due to the small sample size. Nonetheless, this study had some strengths because it was conducted in warmer climates, unlike other studies, and examined diverse Asians with depression. Our findings suggest that several factors, such as poor drug response, different antidepressive regimens, duration of BLT, and daylength variability (i.e., natural daylight in the environment) may influence the utility of add-on BLT. Researchers may consider these important factors for future non-seasonal depression studies in subtropical environments.\n\n---\n\n### PMID: 35522196\n**Title:** Blue-Light Therapy for Seasonal and Non-Seasonal Depression: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.\n**Authors:** Do André, Li Victor W, Huang Samantha, Michalak Erin E, Tam Edwin M et al.\n**Journal:** Canadian journal of psychiatry. Revue canadienne de psychiatrie (2022)\n**Abstract:**\nOBJECTIVES: To determine the efficacy and safety of blue-light therapy in seasonal and non-seasonal major depressive disorder (MDD), by comparison to active and inactive control conditions.\n\nMETHODS: We searched Web of Science, EMBASE, Medline, PsycInfo, and Clinicaltrials.gov through January 17, 2022, for randomized controlled trials (RCTs) using search terms for blue/blue-enhanced, light therapy, and depression/seasonal affective disorder. Two independent reviewers extracted data. The primary outcome was the difference in endpoint scores on the Structured Interview Guide for the Hamilton Depression Rating Scale - Seasonal Affective Disorder (SIGH-SAD) or the Structured Interview Guide for the Hamilton Depression Rating Scale with Atypical Depression Supplement (SIGH-ADS) between blue light and comparison conditions. Secondary outcomes were response (≥ 50% improvement from baseline to endpoint on a depression scale) and remission rates (endpoint score in the remission range).\n\nRESULTS: Of 582 articles retrieved, we included nine RCTs (n = 347 participants) assessing blue-light therapy. Seven studies had participants with seasonal MDD and two studies included participants with non-seasonal MDD. Four studies compared blue light to an inactive light condition (efficacy studies), and five studies compared it to an active condition (comparison studies). For the primary outcome, a meta-analysis with random-effects models found no evidence for the efficacy of blue-light conditions compared to inactive conditions (mean difference [MD] = 2.43; 95% confidence interval [CI], -1.28 to 6.14, P = 0.20); however, blue-light also showed no differences compared to active conditions (MD = -0.11; 95% CI, -2.38 to 2.16, P = 0.93). There were no significant differences in response and remission rates between blue-light conditions and inactive or active light conditions. Blue-light therapy was overall well-tolerated.\n\nCONCLUSIONS: The efficacy of blue-light therapy in the treatment of seasonal and non-seasonal MDD remains unproven. Future trials should be of longer duration, include larger sample sizes, and attempt to better standardize the parameters of light therapy.\n\n---\n\n### PMID: 29500957\n**Title:** Light therapy for older patients with non-seasonal depression: A systematic review and meta-analysis.\n**Authors:** Zhao Xue, Ma Jing, Wu Shiyou, Chi Iris, Bai Zhenggang\n**Journal:** Journal of affective disorders (2018)\n**Abstract:**\nBACKGROUND: Light therapy has become an increasingly common treatment for adults with depression, yet the role of light therapy for non-seasonal depression among older adults remains unclear.\n\nOBJECTIVE: This meta-analysis sought to evaluate the effectiveness of light therapy among older patients with non-seasonal depression.\n\nMETHODS: We searched the Cochrane Central Register of Controlled Trials, PubMed, Embase, Web of Science, CNKI and CBM from the inception of each database to May 2017. Two researchers conducted the literature screening, data extraction, and methodological quality assessment independently. We used the Cochrane Collaboration's bias assessment tool to evaluate the risk of bias for included studies, and Review Manager 5.2.3 Software for the meta-analysis.\n\nRESULTS: Six trials with a total of 359 patients were included, and five studies were assessed as being of low risk for bias. We evaluated the effect of light therapy on depression by the reduction of depressive symptoms (SMD = 0.45; 95% CI= [0.14, 0.75]). The subgroup analysis did not find significant moderating effects of depression with intervention intensity, light type, measuring scale or intervention duration.\n\nLIMITATIONS: Most of the study samples were not representative of the larger population of adults and therefore caution should be used when interpreting the findings.\n\nCONCLUSIONS: Light therapy has a positive effect on geriatric non-seasonal depression. Studies with larger sample sizes are needed to confirm the curative effect of light therapy in the future.\n\n---\n\n### PMID: 25942575\n**Title:** Bright white light therapy in depression: A critical review of the evidence.\n**Authors:** Mårtensson Björn, Pettersson Agneta, Berglund Lars, Ekselius Lisa\n**Journal:** Journal of affective disorders (2015)\n**Abstract:**\nBACKGROUND: Light therapy is an accepted treatment option, at least for seasonal affective disorder (SAD). Our aim was to critically evaluate treatment effects of bright white light (BWL) on the depressive symptoms in both SAD and non-seasonal depression.\n\nMETHODS: The systematic review was performed according to the PRISMA guidelines. PubMed, Embase, and PsycINFO were searched (December 1974 through June 2014) for randomized controlled trials published in peer-reviewed journals. Study quality was assessed with a checklist developed by the Swedish Council on Technology Assessment in Health Care. Only studies with high or medium quality were used in the meta-analyses.\n\nRESULTS: Eight studies of SAD and two studies of non-seasonal depression met inclusion and quality criteria. Effects on SAD were estimated in two meta-analyses. In the first, week by week, BWL reached statistical significance only at two and three weeks of treatment (Standardized Mean Difference, SMD: -0.50 (-CI 0.94, -0.05); -0.31 (-0.59, -0.03) respectively). The second meta-analysis, of endpoint data only, showed a SMD of -0.54 (CI: -0.95, -0.13), which indicates an advantage for BWL. No meta-analysis was performed for non-seasonal depression due to heterogeneity between studies.\n\nLIMITATIONS: This analysis is restricted to short-term effects of BWL measured as mean changes in scores derived from SIGH-SAD, SIGH-SAD self-report, or HDRS rating scales.\n\nCONCLUSIONS: Most studies of BWL have considerable methodological problems, and the results of published meta-analyses are highly dependent on the study selection. Even though quality criteria are introduced in the selection procedures of studies, when the results are carefully scrutinized, the evidence is not unequivocal.\n\n---\n\n### PMID: 19029878\n**Title:** Bright light therapy.\n**Authors:** Prasko Jan\n**Journal:** Neuro endocrinology letters (2008)\n**Abstract:**\nBright light is a treatment of choice for seasonal affective disorder. Other indications for bright light therapy have also been tested. These include non-seasonal depression, bipolar depression, chronic depressive disorder, ante- and postpartum depression, late luteal phase dysphoric disorder, circadian phase sleep disorders, jet lag, shift work problems, and behavioral disturbance and insomnia in organic dementia. Future studies should focus on exploring the use of light therapy in combination with sleep deprivation, other classes of antidepressants, and with psychotherapy and their possible combined effect on subtypes of depression or other mentioned diagnoses, light treatment duration, and the applicability and efficacy of adjunct light treatment for in-patients.\n\n---\n\n### PMID: 38627266\n**Title:** Bright light therapy versus physical exercise to prevent co-occurring depression in adolescents and young adults with attention-deficit/hyperactivity disorder: a multicentre, three-arm, randomised controlled, pilot phase-IIa trial.\n**Authors:** Mayer Jutta S, Kohlhas Laura, Stermann Jacek, Medda Juliane, Brandt Geva A et al.\n**Journal:** European archives of psychiatry and clinical neuroscience (2025)\n**Abstract:**\nDepression is common in attention-deficit/hyperactivity disorder (ADHD), but preventive behavioural interventions are lacking. This randomised controlled, pilot phase-IIa trial aimed to study a physical exercise intervention (EI) and bright light therapy (BLT)-both implemented and monitored in an individual, naturalistic setting via a mobile health (m-health) system-for feasibility of trial design and interventions, and to estimate their effects on depressive symptoms in young people with ADHD. Two hundred seven participants aged 14-45 years were randomised to 10-week add-on intervention of either BLT (10,000 lx; daily 30-min sessions) (n = 70), EI (aerobic and muscle-strengthening activities 3 days/ week) (n = 69), or treatment-as-usual (TAU) (n = 68), of whom 165 (80%) were retained (BLT: n = 54; EI: n = 52; TAU: n = 59). Intervention adherence (i.e. ≥ 80% completed sessions) was very low for both BLT (n = 13, 22%) and EI (n = 4, 7%). Usability of the m-health system to conduct interventions was limited as indicated by objective and subjective data. Safety was high and comparable between groups. Changes in depressive symptoms (assessed via observer-blind ratings, Inventory of Depressive Symptomatology) between baseline and end of intervention were small (BLT: -0.124 [95% CI: -2.219, 1.971], EI: -2.646 [95% CI: -4.777, -0.515], TAU: -1.428 [95% CI: -3.381, 0.526]) with no group differences [F(2,153) = 1.45, p = 0.2384]. These findings suggest that the m-health approach did not achieve feasibility of EI and BLT in young people with ADHD. Prior to designing efficacy studies, strategies how to achieve high intervention adherence should be specifically investigated in this patient group. TRIAL REGISTRATION: ClinicalTrials.gov, NCT03371810, 13 December 2017.\n\n---\n\n### PMID: 15951574\n**Title:** Effect of treatment of gestational diabetes mellitus on pregnancy outcomes.\n**Authors:** Crowther Caroline A, Hiller Janet E, Moss John R, McPhee Andrew J, Jeffries William S et al.\n**Journal:** The New England journal of medicine (2005)\n**Abstract:**\nBACKGROUND: We conducted a randomized clinical trial to determine whether treatment of women with gestational diabetes mellitus reduced the risk of perinatal complications.\n\nMETHODS: We randomly assigned women between 24 and 34 weeks' gestation who had gestational diabetes to receive dietary advice, blood glucose monitoring, and insulin therapy as needed (the intervention group) or routine care. Primary outcomes included serious perinatal complications (defined as death, shoulder dystocia, bone fracture, and nerve palsy), admission to the neonatal nursery, jaundice requiring phototherapy, induction of labor, cesarean birth, and maternal anxiety, depression, and health status.\n\nRESULTS: The rate of serious perinatal complications was significantly lower among the infants of the 490 women in the intervention group than among the infants of the 510 women in the routine-care group (1 percent vs. 4 percent; relative risk adjusted for maternal age, race or ethnic group, and parity, 0.33; 95 percent confidence interval, 0.14 to 0.75; P=0.01). However, more infants of women in the intervention group were admitted to the neonatal nursery (71 percent vs. 61 percent; adjusted relative risk, 1.13; 95 percent confidence interval, 1.03 to 1.23; P=0.01). Women in the intervention group had a higher rate of induction of labor than the women in the routine-care group (39 percent vs. 29 percent; adjusted relative risk, 1.36; 95 percent confidence interval, 1.15 to 1.62; P<0.001), although the rates of cesarean delivery were similar (31 percent and 32 percent, respectively; adjusted relative risk, 0.97; 95 percent confidence interval, 0.81 to 1.16; P=0.73). At three months post partum, data on the women's mood and quality of life, available for 573 women, revealed lower rates of depression and higher scores, consistent with improved health status, in the intervention group.\n\nCONCLUSIONS: Treatment of gestational diabetes reduces serious perinatal morbidity and may also improve the woman's health-related quality of life.\n\n---\n\n### PMID: 22337353\n**Title:** PC-FACS.\n**Authors:** Abernethy Amy P\n**Journal:** Journal of pain and symptom management (2012)\n**Abstract:**\nPC-FACS (Fast Article Critical Summaries for Clinicians in Palliative Care), an electronic publication of the American Academy of Hospice and Palliative Medicine, provides palliative care clinicians with concise summaries of the most important findings from more than 50 medical and scientific journals. Each month, structured summaries and insightful commentaries on 6-10 articles help palliative care clinicians stay on top of the research that is critical to contemporary practice. PC-FACS is free to AAHPM members and members can earn up to 3 CME credits quarterly. Following are excerpts from recent issues, and comments from readers are welcomed at resources@aahpm.org.\n\n---\n\n### PMID: 37490215\n**Title:** Light Therapy for Adolescent Depression: A Scoping Review.\n**Authors:** Ballard Rachel, Parkhurst John, Julian Kelsey, Pasetes Lauren N, Fawcett Andrea et al.\n**Journal:** Current psychiatry reports (2023)\n**Abstract:**\nPURPOSE: Depressive disorders in adolescents are a major health concern associated with developmental, social, and educational impairment. Bright Light Therapy (BLT) is a feasible and effective treatment for depressive disorders in adults, but few controlled trials have been conducted with children or adolescents. This scoping review focuses on the current state of knowledge for BLT in the treatment of adolescent depression. We reviewed the literature for novel data and methodologic approaches using BLT and pediatric and young adult populations.\n\nRECENT FINDINGS: BLT is a tolerable treatment with few side effects. However, there is a marked lack of well-powered studies to support BLT as a treatment for depressive disorders in adolescent populations. Given evidence of tolerability and positive treatment effect on depression in the adult literature, research is needed to establish the efficacy, feasibility, and acceptability of BLT in adolescents.\n\n---\n\n## Draft brief\n\n# Can a Light Therapy Lamp Help Treat Depression?\n\n**Question:** Will buying a light therapy lamp help treat depression?\n\n---\n\n## The short answer\n\nProbably yes, as an add-on to other treatment — but it's not a magic bullet. The best available evidence (two meta-analyses pooling dozens of trials) shows that bright light therapy modestly reduces depression symptoms even in non-seasonal depression, roughly doubling the odds of remission compared to placebo light [PMID: 39356500; PMID: 32622169]. However, the evidence quality is still considered low-to-moderate, results are inconsistent across individual studies, and it works best alongside antidepressants or other treatment — not necessarily alone.\n\n## Key findings\n\n- **Meta-analysis of 11 trials (858 patients):** People receiving bright light therapy as an add-on had significantly higher remission rates (41% vs 24%) and response rates (60% vs 39%) for non-seasonal depression [PMID: 39356500].\n- **Larger meta-analysis of 23 trials (1,120 patients):** Light therapy had a \"mild to moderate\" treatment effect on non-seasonal depression, though the overall evidence quality was rated low [PMID: 32622169].\n- **It also helps older adults:** A meta-analysis of 6 trials in older patients found a positive effect on non-seasonal depression (effect size 0.45) [PMID: 29500957].\n- **Contradicting finding — adolescent inpatients:** A large, well-designed trial (224 teens) found **no benefit** of bright light over placebo red light when added to intensive inpatient care [PMID: 38477894]. A scoping review confirmed the lack of strong evidence in adolescents [PMID: 37490215].\n- **Blue-light specifically is unproven:** A meta-analysis of blue-light devices found no clear advantage over control conditions [PMID: 35522196].\n- **A critical review warned** that many studies have methodological problems, and the evidence, even for seasonal depression, is \"not unequivocal\" [PMID: 25942575].\n\n## What is unknown\n\n- **Standalone use:** Most positive trials tested light therapy *added to* antidepressants or other treatment. Whether a lamp alone is sufficient for untreated depression is poorly studied.\n- **Optimal dose and duration:** Best timing (morning vs. other), session length, and how long to continue treatment remain unclear across studies.\n- **Which individuals benefit most:** We don't know whether severity level, age, latitude, or existing light exposure predicts who will respond.\n\n## Confidence: Medium\n\nMultiple meta-analyses point in the same direction (modest benefit as add-on therapy), but individual trial quality is often low, effect sizes are small-to-moderate, and at least one large rigorous trial found no benefit. It's unlikely to hurt, and may help — especially alongside other treatment — but expectations should be tempered.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Can a Light Therapy Lamp Help Treat Depression?\n\n**Question:** Will buying a light therapy lamp help treat depression?\n\n---\n\n## The short answer\n\nProbably yes, as an add-on to other treatment — but it's not a magic bullet. The best available evidence (two meta-analyses pooling multiple trials) shows that bright light therapy modestly reduces depression symptoms in non-seasonal depression, with one meta-analysis finding it roughly doubled the odds of remission compared to control conditions [PMID: 39356500; PMID: 32622169]. However, the evidence quality is still considered low, results are inconsistent across individual studies, and it works best alongside antidepressants or other treatment — not necessarily alone.\n\n## Key findings\n\n- **Meta-analysis of 11 trials (858 patients):** People receiving bright light therapy as an add-on had significantly higher remission rates (40.7% vs 23.5%) and response rates (60.4% vs 38.6%) for nonseasonal depressive disorders [PMID: 39356500].\n- **Meta-analysis of 23 trials (1,120 patients):** Light therapy was significantly more effective than comparative treatments, showing a \"mild to moderate\" treatment effect on non-seasonal depression, though the overall evidence quality was rated low [PMID: 32622169].\n- **It also helps older adults:** A meta-analysis of 6 trials (359 patients) in older patients found a positive effect on non-seasonal depression (SMD = 0.45; 95% CI 0.14–0.75) [PMID: 29500957].\n- **Contradicting finding — adolescent inpatients:** A large, well-designed trial (224 teens in intention-to-treat analyses) found **no benefit** of bright light over placebo red light when added to intensive inpatient care for moderate to severe major depressive disorder. Both groups showed significant symptom reduction attributed to treatment as usual [PMID: 38477894]. A scoping review noted a marked lack of well-powered studies to support BLT in adolescent populations [PMID: 37490215].\n- **Blue-light specifically is unproven:** A meta-analysis of 9 RCTs (347 participants) of blue-light therapy found no evidence for efficacy compared to inactive light conditions for seasonal and non-seasonal major depressive disorder [PMID: 35522196].\n- **A critical review warned** that most studies of bright white light have considerable methodological problems, and the evidence, even for seasonal depression, is \"not unequivocal\" [PMID: 25942575].\n\n## What is unknown\n\n- **Standalone use:** Most positive trials tested light therapy *added to* antidepressants or other treatment. Whether a lamp alone is sufficient for untreated depression is poorly studied.\n- **Optimal dose and duration:** Best timing (morning vs. other), session length, and how long to continue treatment remain unclear across studies.\n- **Which individuals benefit most:** We don't know whether severity level, age, latitude, or existing light exposure predicts who will respond.\n\n## Confidence: Medium\n\nMultiple meta-analyses point in the same direction (modest benefit as add-on therapy), but individual trial quality is often low, effect sizes are small-to-moderate, and at least one large rigorous trial found no benefit. It's unlikely to hurt, and may help — especially alongside other treatment — but expectations should be tempered.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Can a Light Therapy Lamp Help Treat Depression?\n\n**Question:** Will buying a light therapy lamp help treat depression?\n\n---\n\n## The short answer\n\nProbably yes, as an add-on to other treatment — but it's not a magic bullet. The best available evidence (two meta-analyses pooling dozens of trials) shows that bright light therapy modestly reduces depression symptoms even in non-seasonal depression, roughly doubling the odds of remission compared to placebo light [PMID: 39356500; PMID: 32622169]. However, the evidence quality is still considered low-to-moderate, results are inconsistent across individual studies, and it works best alongside antidepressants or other treatment — not necessarily alone.\n\n## Key findings\n\n- **Meta-analysis of 11 trials (858 patients):** People receiving bright light therapy as an add-on had significantly higher remission rates (41% vs 24%) and response rates (60% vs 39%) for non-seasonal depression [PMID: 39356500].\n- **Larger meta-analysis of 23 trials (1,120 patients):** Light therapy had a \"mild to moderate\" treatment effect on non-seasonal depression, though the overall evidence quality was rated low [PMID: 32622169].\n- **It also helps older adults:** A meta-analysis of 6 trials in older patients found a positive effect on non-seasonal depression (effect size 0.45) [PMID: 29500957].\n- **Contradicting finding — adolescent inpatients:** A large, well-designed trial (224 teens) found **no benefit** of bright light over placebo red light when added to intensive inpatient care [PMID: 38477894]. A scoping review confirmed the lack of strong evidence in adolescents [PMID: 37490215].\n- **Blue-light specifically is unproven:** A meta-analysis of blue-light devices found no clear advantage over control conditions [PMID: 35522196].\n- **A critical review warned** that many studies have methodological problems, and the evidence, even for seasonal depression, is \"not unequivocal\" [PMID: 25942575].\n\n## What is unknown\n\n- **Standalone use:** Most positive trials tested light therapy *added to* antidepressants or other treatment. Whether a lamp alone is sufficient for untreated depression is poorly studied.\n- **Optimal dose and duration:** Best timing (morning vs. other), session length, and how long to continue treatment remain unclear across studies.\n- **Which individuals benefit most:** We don't know whether severity level, age, latitude, or existing light exposure predicts who will respond.\n\n## Confidence: Medium\n\nMultiple meta-analyses point in the same direction (modest benefit as add-on therapy), but individual trial quality is often low, effect sizes are small-to-moderate, and at least one large rigorous trial found no benefit. It's unlikely to hurt, and may help — especially alongside other treatment — but expectations should be tempered.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 14,
+        "cited": 7,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 17,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 14,
+        "cited": 7,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 11,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:58:23Z",
+        "action": "search_started",
+        "detail": "Will buying a light therapy lamp help treat depression?"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:54Z",
+        "action": "search_queries_generated",
+        "detail": "light therapy depression | (light therapy OR bright light therapy OR phototherapy) AND (depression OR depressive disorder OR major depressive disorder OR seasonal affective disorder) AND (systematic review OR meta-analysis) | (bright light therapy OR light box OR light lamp) AND (depressive disorder[MeSH] OR depression[MeSH]) AND (randomized controlled trial[pt] OR RCT) | (phototherapy[MeSH] OR \"bright light treatment\") AND (non-seasonal depression OR major depressive disorder[MeSH]) AND (efficacy OR effectiveness OR treatment outcome)"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:54Z",
+        "action": "pubmed_searched",
+        "detail": "\"light therapy depression\" -> 4657 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:56Z",
+        "action": "pubmed_searched",
+        "detail": "\"(light therapy OR bright light therapy OR phototherapy) AND (depression OR depressive disorder OR major depressive disorder OR seasonal affective disorder) AND (systematic review OR meta-analysis)\" -> 321 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:58Z",
+        "action": "pubmed_searched",
+        "detail": "\"(bright light therapy OR light box OR light lamp) AND (depressive disorder[MeSH] OR depression[MeSH]) AND (randomized controlled trial[pt] OR RCT)\" -> 284 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:59Z",
+        "action": "pubmed_searched",
+        "detail": "\"(phototherapy[MeSH] OR \"bright light treatment\") AND (non-seasonal depression OR major depressive disorder[MeSH]) AND (efficacy OR effectiveness OR treatment outcome)\" -> 182 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:59:00Z",
+        "action": "papers_ranked",
+        "detail": "90 papers scored. Top 12 selected (scores 14-7). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:59:24Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:59:24Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:00:09Z",
+        "action": "synthesis_generated",
+        "detail": "2861 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:16Z",
+        "action": "receipt_check_draft",
+        "detail": "11/11 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:16Z",
+        "action": "cross_examination_completed",
+        "detail": "3319 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:01:16Z",
+        "action": "receipt_check_final",
+        "detail": "17/17 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "light therapy depression",
+        "strategy": "Broad search for any studies on light therapy and depression",
+        "total_hits": 4657,
+        "returned": [
+          "32622169",
+          "37490215",
+          "38477894",
+          "39356500",
+          "31826657",
+          "35522196",
+          "29500957",
+          "17950467",
+          "22738716",
+          "37882458",
+          "30795900",
+          "25942575",
+          "39657294",
+          "38863243",
+          "27835725",
+          "19029878",
+          "33252911",
+          "42097096",
+          "39976488",
+          "41070419",
+          "24397276",
+          "1480563",
+          "29671524",
+          "38627266",
+          "39505048"
+        ],
+        "querytranslation": "(\"phototherapy\"[MeSH Terms] OR \"phototherapy\"[All Fields] OR (\"light\"[All Fields] AND \"therapy\"[All Fields]) OR \"light therapy\"[All Fields]) AND (\"depressed\"[All Fields] OR \"depression\"[MeSH Terms] OR \"depression\"[All Fields] OR \"depressions\"[All Fields] OR \"depression s\"[All Fields] OR \"depressive disorder\"[MeSH Terms] OR (\"depressive\"[All Fields] AND \"disorder\"[All Fields]) OR \"depressive disorder\"[All Fields] OR \"depressivity\"[All Fields] OR \"depressive\"[All Fields] OR \"depressively\"[All Fields] OR \"depressiveness\"[All Fields] OR \"depressives\"[All Fields])"
+      },
+      {
+        "query": "(light therapy OR bright light therapy OR phototherapy) AND (depression OR depressive disorder OR major depressive disorder OR seasonal affective disorder) AND (systematic review OR meta-analysis)",
+        "strategy": "Targeted search for systematic reviews and meta-analyses on light therapy for depression including SAD and non-seasonal depression",
+        "total_hits": 321,
+        "returned": [
+          "39356500",
+          "39876682",
+          "31574513",
+          "33741836",
+          "36398843",
+          "41655587",
+          "33113291",
+          "24026850",
+          "39214380",
+          "41500513",
+          "27703764",
+          "37008995",
+          "35522196",
+          "38781520",
+          "39067131",
+          "38949515",
+          "34030534",
+          "30048159",
+          "38215784",
+          "38220102",
+          "35714757",
+          "39598126",
+          "34563631",
+          "25942575",
+          "29500957"
+        ],
+        "querytranslation": "(\"phototherapy\"[MeSH Terms] OR \"phototherapy\"[All Fields] OR (\"light\"[All Fields] AND \"therapy\"[All Fields]) OR \"light therapy\"[All Fields] OR (\"phototherapy\"[MeSH Terms] OR \"phototherapy\"[All Fields] OR (\"bright\"[All Fields] AND \"light\"[All Fields] AND \"therapy\"[All Fields]) OR \"bright light therapy\"[All Fields]) OR (\"phototherapy\"[MeSH Terms] OR \"phototherapy\"[All Fields] OR \"phototherapies\"[All Fields])) AND (\"depressed\"[All Fields] OR \"depression\"[MeSH Terms] OR \"depression\"[All Fields] OR \"depressions\"[All Fields] OR \"depression s\"[All Fields] OR \"depressive disorder\"[MeSH Terms] OR (\"depressive\"[All Fields] AND \"disorder\"[All Fields]) OR \"depressive disorder\"[All Fields] OR \"depressivity\"[All Fields] OR \"depressive\"[All Fields] OR \"depressively\"[All Fields] OR \"depressiveness\"[All Fields] OR \"depressives\"[All Fields] OR (\"depressive disorder\"[MeSH Terms] OR (\"depressive\"[All Fields] AND \"disorder\"[All Fields]) OR \"depressive disorder\"[All Fields]) OR (\"major depressive disorder\"[MeSH Terms] OR (\"major\"[All Fields] AND \"depressive\"[All Fields] AND \"disorder\"[All Fields]) OR \"major depressive disorder\"[All Fields]) OR (\"seasonal affective disorder\"[MeSH Terms] OR (\"seasonal\"[All Fields] AND \"affective\"[All Fields] AND \"disorder\"[All Fields]) OR \"seasonal affective disorder\"[All Fields])) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]))"
+      },
+      {
+        "query": "(bright light therapy OR light box OR light lamp) AND (depressive disorder[MeSH] OR depression[MeSH]) AND (randomized controlled trial[pt] OR RCT)",
+        "strategy": "Focused search for RCTs evaluating bright light devices for depressive disorders",
+        "total_hits": 284,
+        "returned": [
+          "15951574",
+          "6581756",
+          "36231728",
+          "39316998",
+          "30770426",
+          "38627266",
+          "40035835",
+          "38477894",
+          "28969438",
+          "32226019",
+          "39261426",
+          "34625800",
+          "41544307",
+          "37857115",
+          "38657564",
+          "39706483",
+          "28422269",
+          "35339911",
+          "9197908",
+          "32924897",
+          "24184292",
+          "41785919",
+          "37971845",
+          "36858765",
+          "35414714"
+        ],
+        "querytranslation": "(\"phototherapy\"[MeSH Terms] OR \"phototherapy\"[All Fields] OR (\"bright\"[All Fields] AND \"light\"[All Fields] AND \"therapy\"[All Fields]) OR \"bright light therapy\"[All Fields] OR ((\"light\"[MeSH Terms] OR \"light\"[All Fields] OR \"lighted\"[All Fields] OR \"lights\"[All Fields] OR \"lighting\"[MeSH Terms] OR \"lighting\"[All Fields] OR \"lightings\"[All Fields] OR \"lightness\"[All Fields] OR \"lightnesses\"[All Fields] OR \"tnfsf14 protein human\"[Supplementary Concept] OR \"tnfsf14 protein human\"[All Fields]) AND \"box\"[All Fields]) OR ((\"light\"[MeSH Terms] OR \"light\"[All Fields] OR \"lighted\"[All Fields] OR \"lights\"[All Fields] OR \"lighting\"[MeSH Terms] OR \"lighting\"[All Fields] OR \"lightings\"[All Fields] OR \"lightness\"[All Fields] OR \"lightnesses\"[All Fields] OR \"tnfsf14 protein human\"[Supplementary Concept] OR \"tnfsf14 protein human\"[All Fields]) AND (\"lamp\"[Journal] OR \"lamp\"[All Fields]))) AND (\"depressive disorder\"[MeSH Terms] OR (\"depressive disorder\"[MeSH Terms] OR \"depression\"[MeSH Terms])) AND (\"randomized controlled trial\"[Publication Type] OR \"RCT\"[All Fields])"
+      },
+      {
+        "query": "(phototherapy[MeSH] OR \"bright light treatment\") AND (non-seasonal depression OR major depressive disorder[MeSH]) AND (efficacy OR effectiveness OR treatment outcome)",
+        "strategy": "Specific search for effectiveness of light therapy in non-seasonal depression to address whether it works beyond SAD",
+        "total_hits": 182,
+        "returned": [
+          "22337353",
+          "10730100",
+          "30348255",
+          "31383703",
+          "19029878",
+          "39863986",
+          "16861139",
+          "38477894",
+          "40705857",
+          "15106233",
+          "42150833",
+          "32664036",
+          "36231728",
+          "34727798",
+          "29430586",
+          "32622169",
+          "16436934",
+          "36369785",
+          "17395264",
+          "27486153",
+          "21824457",
+          "37651208",
+          "30173556",
+          "11155495",
+          "21811085"
+        ],
+        "querytranslation": "(\"phototherapy\"[MeSH Terms] OR \"bright light treatment\"[All Fields]) AND ((\"non-seasonal\"[All Fields] AND (\"depressed\"[All Fields] OR \"depression\"[MeSH Terms] OR \"depression\"[All Fields] OR \"depressions\"[All Fields] OR \"depression s\"[All Fields] OR \"depressive disorder\"[MeSH Terms] OR (\"depressive\"[All Fields] AND \"disorder\"[All Fields]) OR \"depressive disorder\"[All Fields] OR \"depressivity\"[All Fields] OR \"depressive\"[All Fields] OR \"depressively\"[All Fields] OR \"depressiveness\"[All Fields] OR \"depressives\"[All Fields])) OR \"major depressive disorder\"[MeSH Terms]) AND (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields] OR (\"effect\"[All Fields] OR \"effecting\"[All Fields] OR \"effective\"[All Fields] OR \"effectively\"[All Fields] OR \"effectiveness\"[All Fields] OR \"effectivenesses\"[All Fields] OR \"effectives\"[All Fields] OR \"effectivities\"[All Fields] OR \"effectivity\"[All Fields] OR \"effects\"[All Fields]) OR (\"treatment outcome\"[MeSH Terms] OR (\"treatment\"[All Fields] AND \"outcome\"[All Fields]) OR \"treatment outcome\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "38477894",
+        "title": "Bright Light Therapy as Add-On to Inpatient Treatment in Youth With Moderate to Severe Depression: A Randomized Clinical Trial.",
+        "year": 2024,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          8,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39356500",
+        "title": "Bright Light Therapy for Nonseasonal Depressive Disorders: A Systematic Review and Meta-Analysis.",
+        "year": 2025,
+        "score": 13,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          4,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32622169",
+        "title": "Light therapy in non-seasonal depression: An update meta-analysis.",
+        "year": 2020,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          1,
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36231728",
+        "title": "Adjunctive Bright Light Therapy for Non-Seasonal Major Depressive Disorder: A Randomized Controlled Trial.",
+        "year": 2022,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35522196",
+        "title": "Blue-Light Therapy for Seasonal and Non-Seasonal Depression: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2022,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29500957",
+        "title": "Light therapy for older patients with non-seasonal depression: A systematic review and meta-analysis.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25942575",
+        "title": "Bright white light therapy in depression: A critical review of the evidence.",
+        "year": 2015,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          12,
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19029878",
+        "title": "Bright light therapy.",
+        "year": 2008,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          16,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38627266",
+        "title": "Bright light therapy versus physical exercise to prevent co-occurring depression in adolescents and young adults with attention-deficit/hyperactivity disorder: a multicentre, three-arm, randomised controlled, pilot phase-IIa trial.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          24,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Clinical Trial, Phase II"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15951574",
+        "title": "Effect of treatment of gestational diabetes mellitus on pregnancy outcomes.",
+        "year": 2005,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22337353",
+        "title": "PC-FACS.",
+        "year": 2012,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37490215",
+        "title": "Light Therapy for Adolescent Depression: A Scoping Review.",
+        "year": 2023,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Scoping Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39876682",
+        "title": "Esketamine Treatment for Depression in Adults: A PRISMA Systematic Review and Meta-Analysis.",
+        "year": 2025,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6581756",
+        "title": "Seasonal affective disorder. A description of the syndrome and preliminary findings with light therapy.",
+        "year": 1984,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10730100",
+        "title": "[Phototherapy].",
+        "year": 2000,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31574513",
+        "title": "The Efficacy of Light Therapy in the Treatment of Seasonal Affective Disorder: A Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2020,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30348255",
+        "title": "[Psychiatry and circadian rhythms].",
+        "year": 2018,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33741836",
+        "title": "Factors influencing diabetes self-management in adults: an umbrella review of systematic reviews.",
+        "year": 2021,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39316998",
+        "title": "A 4-week morning light treatment reduces amygdala reactivity and clinical symptoms in adults with traumatic stress.",
+        "year": 2024,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31383703",
+        "title": "Complementary therapies for clinical depression: an overview of systematic reviews.",
+        "year": 2019,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31826657",
+        "title": "Light Therapy for Patients With Bipolar Depression: Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17950467",
+        "title": "Efficacy of light therapy in nonseasonal depression: a systematic review.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22738716",
+        "title": "Efficacy of light therapy for perinatal depression: a review.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37882458",
+        "title": "Illuminating the way: the role of bright light therapy in the treatment of depression.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30795900",
+        "title": "A Visual Circuit Related to Habenula Underlies the Antidepressive Effects of Light Therapy.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39657294",
+        "title": "Efficacy of bright light therapy improves outcomes of perinatal depression: A systematic review and meta-analysis of randomized controlled trials.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38863243",
+        "title": "Effect of Bright Light Therapy on Perinatal Depression: A Systematic Review and Meta-Analysis: Effet de la luminothérapie sur la dépression périnatale: une revue systématique et une méta-analyse.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27835725",
+        "title": "Bright Light Therapy as Augmentation of Pharmacotherapy for Treatment of Depression: A Systematic Review and Meta-Analysis.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33252911",
+        "title": "Seasonal Affective Disorder: Common Questions and Answers.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42097096",
+        "title": "Effects of light therapy on depression, anxiety and sleep quality in mental disorders: A systematic review and meta-analysis.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39976488",
+        "title": "[Depression].",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41070419",
+        "title": "Light therapy as an add-on to standard care for perinatal depression: a 7-month follow-up randomized controlled study.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24397276",
+        "title": "Bright light therapy for depression: a review of its effects on chronobiology and the autonomic nervous system.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1480563",
+        "title": "Light therapy of depression; basal and clinical aspects.",
+        "year": 1992,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29671524",
+        "title": "Light Therapy Improves Behavioral Disturbances, Sleep, Depression in Older Patients with Cognitive Impairment.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "39505048",
+        "title": "Depression and obesity: Focus on factors and mechanistic links.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36398843",
+        "title": "Yoga for chronic non-specific low back pain.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41655587",
+        "title": "Assessment of adverse effects attributed to statin therapy in product labels: a meta-analysis of double-blind randomised controlled trials.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33113291",
+        "title": "Pharmacological and non-pharmacological management of burning mouth syndrome: A systematic review.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24026850",
+        "title": "Exercise for depression.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39214380",
+        "title": "Acupuncture for nausea and vomiting during pregnancy: A systematic review and meta-analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41500513",
+        "title": "Exercise for depression.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27703764",
+        "title": "Light therapy for non-seasonal depression: systematic review and meta-analysis.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37008995",
+        "title": "Restless Legs Syndrome in Chronic Kidney Disease- a Systematic Review.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38781520",
+        "title": "Interventions for insomnia in cancer patients and survivors-a comprehensive systematic review and meta-analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39067131",
+        "title": "The effect of bright light therapy on major depressive disorder: A systematic review and meta-analysis of randomised controlled trials.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38949515",
+        "title": "A comprehensive review of the typical and atypical side effects of gabapentin.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34030534",
+        "title": "Evening wear of blue-blocking glasses for sleep and mood disorders: a systematic review.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30048159",
+        "title": "Pharmacotherapy and nutritional supplements for seasonal affective disorders: a systematic review.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38215784",
+        "title": "Efficacy and effectiveness of antipsychotics in schizophrenia: network meta-analyses combining evidence from randomised controlled trials and real-world data.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38220102",
+        "title": "Treatment measures for seasonal affective disorder: A network meta-analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35714757",
+        "title": "Brain stimulation and other biological non-pharmacological interventions in mental disorders: An umbrella review.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39598126",
+        "title": "Light Therapy for Older People with Depressive Symptoms: Systematic Review and Meta-Analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34563631",
+        "title": "Effect of Light Therapy on Cancer-Related Fatigue: A Systematic Review and Meta-Analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30770426",
+        "title": "Bright light therapy for depression in Parkinson disease: A randomized controlled trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40035835",
+        "title": "The effect of bright light therapy on sleep in pregnant women with major depressive disorder- a randomized controlled trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28969438",
+        "title": "Adjunctive Bright Light Therapy for Bipolar Depression: A Randomized Double-Blind Placebo-Controlled Trial.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32226019",
+        "title": "Bright light therapy for depressive symptoms in hospitalized cardiac patients: A randomized controlled pilot trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39261426",
+        "title": "Combining Complementary and Alternative Medicine (CAM) with Conventional Treatments for Major Depressive Disorder.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34625800",
+        "title": "Light Therapy for QoL/Depression in AYA With Cancer: A Randomized Trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41544307",
+        "title": "The placebo effect on depressive symptoms and brain age in patients with depression: a reanalysis study of a randomized controlled clinical trial on the antidepressive effect of bright light therapy.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37857115",
+        "title": "Objective and subjective sleep in patients with non-seasonal major depressive disorder and eveningness - Results from a randomized controlled trial of bright light therapy.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38657564",
+        "title": "The role of immuno-metabolic depression features in the effects of light therapy in patients with depression and type 2 diabetes mellitus: A randomized controlled trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39706483",
+        "title": "Wearable, self-administered transcranial photobiomodulation for major depressive disorder and sleep: A randomized, double blind, sham-controlled trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28422269",
+        "title": "Wake and light therapy for moderate-to-severe depression - a randomized controlled trial.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35339911",
+        "title": "Efficacy of bright light therapy in perinatal depression: A randomized, double-blind, placebo-controlled study.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9197908",
+        "title": "Phototherapy is a useful adjunct in the treatment of depressed in-patients.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32924897",
+        "title": "Adjunctive bright light treatment with gradual advance in unipolar major depressive disorder with evening chronotype - A randomized controlled trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24184292",
+        "title": "[Impact of the use of Luminette® on well-being at work in a radiotherapy department].",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41785919",
+        "title": "The impact of timing on bright light therapy: Alleviating anhedonia and circadian rhythm disturbances in depression patients: a randomized controlled trial.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37971845",
+        "title": "Increased functional connectivity between the midbrain and frontal cortex following bright light therapy in subthreshold depression: A randomized clinical trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36858765",
+        "title": "Personality Pathology in Winter Depression: Prevalence and Treatment Trajectories in Cognitive-Behavioral Therapy and Light Therapy.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35414714",
+        "title": "Effects of dynamic bedroom lighting on measures of sleep and circadian rest-activity rhythm in inpatients with major depressive disorder.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39863986",
+        "title": "Forty years of seasonal affective disorder.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16861139",
+        "title": "Melatonin in mood disorders.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40705857",
+        "title": "Light therapy for bipolar disorders: Clinical recommendations from the international society for bipolar disorders (ISBD) Chronobiology and Chronotherapy Task Force.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15106233",
+        "title": "Light therapy for non-seasonal depression.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42150833",
+        "title": "Clinical efficacy, safety and applicability of home-based bright light therapy in outpatient adolescents with major depressive disorder in China: protocol for a randomised controlled trial.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32664036",
+        "title": "Antidepressant light therapy for bipolar patients: A meta-analyses.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34727798",
+        "title": "Clinical outcomes of light therapy in hospitalized patients - A systematic review.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29430586",
+        "title": "The Antidepressant Effect of Light Therapy from Retinal Projections.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16436934",
+        "title": "Biological rhythm disturbances in mood disorders.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36369785",
+        "title": "Bright light therapy for mental and behavioral illness: A systematic umbrella review.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17395264",
+        "title": "Circadian genes, rhythms and the biology of mood disorders.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27486153",
+        "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 Clinical Guidelines for the Management of Adults with Major Depressive Disorder: Section 5. Complementary and Alternative Medicine Treatments.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21824457",
+        "title": "Antidepressant medication treatment during pregnancy: prevalence of use, clinical implications, and alternatives.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Comment",
+          "Editorial",
+          "Introductory Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "37651208",
+        "title": "Efficacy of Transcranial Photobiomodulation on Depressive Symptoms: A Meta-Analysis.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30173556",
+        "title": "Evidence for the Efficacy of Bright Light Therapy for Bipolar Depression.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "11155495",
+        "title": "[Hypericum and phototherapy].",
+        "year": 2000,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21811085",
+        "title": "Bright-light therapy in the treatment of mood disorders.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 31.15,
+      "retrieval_s": 6.44,
+      "translation_s": 24.05,
+      "synthesis_s": 44.35,
+      "synthesis_first_token_s": 24.99,
+      "total_s": 105.99,
+      "crossexam_s": 67.21,
+      "total_with_crossexam_net_s": 66.18
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 315,
+        "output_tokens": 226,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2247,
+        "output_tokens": 944,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6392,
+        "output_tokens": 697,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6993,
+        "output_tokens": 798,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 107.03
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Probably yes, as an add-on to other treatment — but it's not a magic bullet.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The best available evidence (two meta-analyses pooling dozens of trials) shows that bright light therapy modestly reduces depression symptoms even in non-seasonal depression, roughly doubling the odds of remission compared to placebo light [PMID: 39356500; PMID: 32622169].",
+          "section": "The short answer",
+          "pmids": [
+            "39356500",
+            "32622169"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "However, the evidence quality is still considered low-to-moderate, results are inconsistent across individual studies, and it works best alongside antidepressants or other treatment — not necessarily alone.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Meta-analysis of 11 trials (858 patients):** People receiving bright light therapy as an add-on had significantly higher remission rates (41% vs 24%) and response rates (60% vs 39%) for non-seasonal depression [PMID: 39356500].",
+          "section": "Key findings",
+          "pmids": [
+            "39356500"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "11",
+              "value": 11,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "858",
+              "value": 858,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "41",
+              "value": 41,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "24",
+              "value": 24,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "39",
+              "value": 39,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Larger meta-analysis of 23 trials (1,120 patients):** Light therapy had a \"mild to moderate\" treatment effect on non-seasonal depression, though the overall evidence quality was rated low [PMID: 32622169].",
+          "section": "Key findings",
+          "pmids": [
+            "32622169"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "23",
+              "value": 23,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1120",
+              "value": 1120,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**It also helps older adults:** A meta-analysis of 6 trials in older patients found a positive effect on non-seasonal depression (effect size 0.45) [PMID: 29500957].",
+          "section": "Key findings",
+          "pmids": [
+            "29500957"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.45",
+              "value": 0.45,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Contradicting finding — adolescent inpatients:** A large, well-designed trial (224 teens) found **no benefit** of bright light over placebo red light when added to intensive inpatient care [PMID: 38477894]. A scoping review confirmed the lack of strong evidence in adolescents [PMID: 37490215].",
+          "section": "Key findings",
+          "pmids": [
+            "38477894",
+            "37490215"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "224",
+              "value": 224,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Blue-light specifically is unproven:** A meta-analysis of blue-light devices found no clear advantage over control conditions [PMID: 35522196].",
+          "section": "Key findings",
+          "pmids": [
+            "35522196"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**A critical review warned** that many studies have methodological problems, and the evidence, even for seasonal depression, is \"not unequivocal\" [PMID: 25942575].",
+          "section": "Key findings",
+          "pmids": [
+            "25942575"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Standalone use:** Most positive trials tested light therapy *added to* antidepressants or other treatment. Whether a lamp alone is sufficient for untreated depression is poorly studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal dose and duration:** Best timing (morning vs. other), session length, and how long to continue treatment remain unclear across studies.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Which individuals benefit most:** We don't know whether severity level, age, latitude, or existing light exposure predicts who will respond.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple meta-analyses point in the same direction (modest benefit as add-on therapy), but individual trial quality is often low, effect sizes are small-to-moderate, and at least one large rigorous trial found no benefit.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "It's unlikely to hurt, and may help — especially alongside other treatment — but expectations should be tempered.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 7,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 11,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Probably yes, as an add-on to other treatment — but it's not a magic bullet.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The best available evidence (two meta-analyses pooling multiple trials) shows that bright light therapy modestly reduces depression symptoms in non-seasonal depression, with one meta-analysis finding it roughly doubled the odds of remission compared to control conditions [PMID: 39356500; PMID: 32622169].",
+          "section": "The short answer",
+          "pmids": [
+            "39356500",
+            "32622169"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "However, the evidence quality is still considered low, results are inconsistent across individual studies, and it works best alongside antidepressants or other treatment — not necessarily alone.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Meta-analysis of 11 trials (858 patients):** People receiving bright light therapy as an add-on had significantly higher remission rates (40.7% vs 23.5%) and response rates (60.4% vs 38.6%) for nonseasonal depressive disorders [PMID: 39356500].",
+          "section": "Key findings",
+          "pmids": [
+            "39356500"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "11",
+              "value": 11,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "858",
+              "value": 858,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "40.7",
+              "value": 40.7,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "23.5",
+              "value": 23.5,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "60.4",
+              "value": 60.4,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "38.6",
+              "value": 38.6,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Meta-analysis of 23 trials (1,120 patients):** Light therapy was significantly more effective than comparative treatments, showing a \"mild to moderate\" treatment effect on non-seasonal depression, though the overall evidence quality was rated low [PMID: 32622169].",
+          "section": "Key findings",
+          "pmids": [
+            "32622169"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "23",
+              "value": 23,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1120",
+              "value": 1120,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**It also helps older adults:** A meta-analysis of 6 trials (359 patients) in older patients found a positive effect on non-seasonal depression (SMD = 0.45; 95% CI 0.14–0.75) [PMID: 29500957].",
+          "section": "Key findings",
+          "pmids": [
+            "29500957"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "359",
+              "value": 359,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.45",
+              "value": 0.45,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.14",
+              "value": 0.14,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.75",
+              "value": 0.75,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Contradicting finding — adolescent inpatients:** A large, well-designed trial (224 teens in intention-to-treat analyses) found **no benefit** of bright light over placebo red light when added to intensive inpatient care for moderate to severe major depressive disorder. Both groups showed significant symptom reduction attributed to treatment as usual [PMID: 38477894]. A scoping review noted a marked lack of well-powered studies to support BLT in adolescent populations [PMID: 37490215].",
+          "section": "Key findings",
+          "pmids": [
+            "38477894",
+            "37490215"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "224",
+              "value": 224,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Blue-light specifically is unproven:** A meta-analysis of 9 RCTs (347 participants) of blue-light therapy found no evidence for efficacy compared to inactive light conditions for seasonal and non-seasonal major depressive disorder [PMID: 35522196].",
+          "section": "Key findings",
+          "pmids": [
+            "35522196"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "9",
+              "value": 9,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "347",
+              "value": 347,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**A critical review warned** that most studies of bright white light have considerable methodological problems, and the evidence, even for seasonal depression, is \"not unequivocal\" [PMID: 25942575].",
+          "section": "Key findings",
+          "pmids": [
+            "25942575"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Standalone use:** Most positive trials tested light therapy *added to* antidepressants or other treatment. Whether a lamp alone is sufficient for untreated depression is poorly studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal dose and duration:** Best timing (morning vs. other), session length, and how long to continue treatment remain unclear across studies.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Which individuals benefit most:** We don't know whether severity level, age, latitude, or existing light exposure predicts who will respond.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple meta-analyses point in the same direction (modest benefit as add-on therapy), but individual trial quality is often low, effect sizes are small-to-moderate, and at least one large rigorous trial found no benefit.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "It's unlikely to hurt, and may help — especially alongside other treatment — but expectations should be tempered.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 7,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 17,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T121",
+  "question": "Will buying a light therapy lamp help treat depression?",
+  "captured_at": "2026-12-01T19:01:16Z"
+}

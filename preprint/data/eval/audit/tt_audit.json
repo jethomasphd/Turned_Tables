@@ -1,0 +1,1158 @@
+[
+  {
+    "question_id": "T104",
+    "draft": {
+      "summary": {
+        "claims": 14,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 15,
+        "flagged": 2
+      },
+      "claims": [
+        {
+          "id": 0,
+          "text": "The best-quality evidence shows duct tape is no better than a placebo for removing warts [PMID: 22972052, PMID: 17372095].",
+          "section": "The short answer",
+          "pmids": [
+            "22972052",
+            "17372095"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) states that two trials of clear duct tape showed no advantage over placebo (RR 1.43, 95% CI 0.51–4.05), and the 2007 RCT (PMID 17372095) found no significant difference between duct tape and moleskin placebo, supporting the claim that the best-quality evidence shows duct tape is no better than placebo."
+        },
+        {
+          "id": 1,
+          "text": "One early, small trial in children found duct tape beat cryotherapy (freezing), but that study had significant limitations and has not been reliably replicated [PMID: 12361440].",
+          "section": "The short answer",
+          "pmids": [
+            "12361440"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "partially_supported",
+          "reason": "The cited source (PMID 12361440) confirms it was a small trial (51 completers) primarily in children (ages 3–22) that found duct tape beat cryotherapy, but the source does not itself discuss its own 'significant limitations' or the fact that it has 'not been reliably replicated' — those assessments come from external evaluation not contained in this paper."
+        },
+        {
+          "id": 2,
+          "text": "**The landmark positive study:** A 2002 trial of 51 children found 85% of warts resolved with duct tape vs. 60% with cryotherapy [PMID: 12361440]. This generated widespread enthusiasm but used **silver** duct tape (not transparent) and was small, unblinded, and mostly in children.",
+          "section": "Key findings",
+          "pmids": [
+            "12361440"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2002",
+              "value": 2002,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "51",
+              "value": 51,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "85",
+              "value": 85,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "partially_supported",
+          "reason": "The source confirms the 2002 trial of 51 patients found 85% vs 60% resolution and that it was small, unblinded, and mostly in children (ages 3–22). However, the source does not specify that silver duct tape was used (it just says 'duct tape'), so the claim about silver duct tape and 'widespread enthusiasm' is not directly supported by the cited abstract."
+        },
+        {
+          "id": 3,
+          "text": "**The key negative study:** A 2007 double-blind trial in 80 adults found **no difference** between transparent duct tape and a moleskin placebo — 21% vs. 22% resolution. Recurrence was actually higher in the duct tape group [PMID: 17372095].",
+          "section": "Key findings",
+          "pmids": [
+            "17372095"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2007",
+              "value": 2007,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "21",
+              "value": 21,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "22",
+              "value": 22,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched",
+          "verdict": "supported",
+          "reason": "The source (PMID 17372095) confirms it was a double-blind trial, 80 completers (adults), transparent duct tape vs moleskin, 21% vs 22% resolution with no significant difference, and recurrence was higher in the duct tape group (75% vs 33%)."
+        },
+        {
+          "id": 4,
+          "text": "**Cochrane review conclusion:** Two trials using **clear** duct tape (193 participants total) showed no advantage over placebo (RR 1.43, 95% CI 0.51–4.05) [PMID: 22972052].",
+          "section": "Key findings",
+          "pmids": [
+            "22972052"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "193",
+              "value": 193,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.43",
+              "value": 1.43,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.51",
+              "value": 0.51,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "4.05",
+              "value": 4.05,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) explicitly states: 'Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05),' which matches the claim exactly."
+        },
+        {
+          "id": 5,
+          "text": "**Plantar warts specifically:** A 2020 trial found duct tape far inferior to cryotherapy for plantar warts in adults — 20% vs. 58% complete resolution [PMID: 32223010].",
+          "section": "Key findings",
+          "pmids": [
+            "32223010"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2020",
+              "value": 2020,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "58",
+              "value": 58,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The cited source (PMID 32223010) reports a 2020 trial finding 20% vs 58% complete resolution for duct tape vs cryotherapy in plantar warts in adults (P = .0001), directly supporting all elements of the claim."
+        },
+        {
+          "id": 6,
+          "text": "**A large French trial withdrew its duct tape arm** during the study, though reasons weren't detailed [PMID: 40743833].",
+          "section": "Key findings",
+          "pmids": [
+            "40743833"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The source states the trial had a fifth arm treated with duct tape that 'was withdrawn during the study,' and the abstract does not detail the reasons for withdrawal. The claim also characterizes it as a large French trial, which is consistent with it being a multicentre French pragmatic RCT."
+        },
+        {
+          "id": 7,
+          "text": "**Salicylic acid (the drugstore wart remover) has the most consistent evidence** of actually working, and it's cheap and safe [PMID: 22972052, PMID: 16855978].",
+          "section": "Key findings",
+          "pmids": [
+            "22972052",
+            "16855978"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "Both Cochrane reviews (2006 and 2012) state that the evidence is more consistent for salicylic acid than other treatments, that it is clearly better than placebo, and the 2006 review notes it is a 'simpler and safer' treatment compared to cryotherapy, supporting the claim that it is cheap and safe with the most consistent evidence."
+        },
+        {
+          "id": 8,
+          "text": "**Silver vs. clear duct tape may matter.** The positive 2002 study used silver duct tape; later negative studies used transparent tape. Whether the rubber adhesive in silver tape is the active ingredient remains untested in a rigorous trial [PMID: 22972052, PMID: 17372095].",
+          "section": "What is unknown",
+          "pmids": [
+            "22972052",
+            "17372095"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2002",
+              "value": 2002,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched",
+          "verdict": "partially_supported",
+          "reason": "The Cochrane review (PMID 22972052) notes that two trials of clear duct tape showed no advantage over placebo, and PMID 17372095 used transparent duct tape and found no effect. The claim that the positive 2002 study used silver duct tape is not explicitly stated in either source (though the Cochrane review refers to the distinction between clear duct tape trials and an earlier positive trial). The specific claim that 'rubber adhesive in silver tape' may be the active ingredient and that this remains untested in a rigorous trial is not discussed in the sources."
+        },
+        {
+          "id": 9,
+          "text": "**Children vs. adults:** The only positive trial was in children. Whether duct tape works differently in kids (perhaps via stronger immune response or different wart types) is unclear.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Mechanism:** If duct tape ever works, we don't know if it's occlusion, irritation, or something else.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Multiple controlled trials and a Cochrane meta-analysis consistently show no benefit for clear duct tape over placebo.",
+          "section": "Confidence: Medium-High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The single positive trial was small, unblinded, and hasn't been replicated.",
+          "section": "Confidence: Medium-High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The weight of evidence argues against duct tape as a reliable treatment.",
+          "section": "Confidence: Medium-High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "fkgl": {
+        "fkgl": 7.4,
+        "words": 320,
+        "sentences": 37,
+        "syllables_per_word": 1.663,
+        "words_per_sentence": 8.65
+      },
+      "words": 354,
+      "_judge_input": [
+        {
+          "id": 0,
+          "text": "The best-quality evidence shows duct tape is no better than a placebo for removing warts [PMID: 22972052, PMID: 17372095].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts.",
+            "[PMID 17372095] Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial. (Archives of dermatology, 2007)\nOBJECTIVE: To evaluate the efficacy of duct tape occlusion therapy for the treatment of common warts in adults.\n\nDESIGN: Double-blind controlled clinical intervention trial.\n\nSETTING: Veterans Affairs medical center.\n\nPARTICIPANTS: A total of 90 immunocompetent adult volunteers with at least 1 wart measuring 2 to 15 mm were enrolled between October 1, 2004, and July 31, 2005. Eighty patients completed the study.\n\nINTERVENTION: Patients were randomized by a computer-generated code to receive pads consisting of either moleskin with transparent duct tape (treatment group) or moleskin alone (control group). Patients were instructed to wear the pads for 7 consecutive days and leave the pad off on the seventh evening. This process was repeated for 2 months or until the wart resolved, whichever occurred first. Follow-up visits occurred at 1 and 2 months.\n\nMAIN OUTCOME MEASURE: Complete resolution of the target wart. Secondary outcomes included change in size of the target wart and recurrence rates at 6 months for warts with complete resolution.\n\nRESULTS: There were no statistically significant differences in the proportions of patients with resolution of the target wart (8 [21%] of 39 patients in the treatment group vs 9 [22%] of 41 in the control group). Of patients with complete resolution, 6 (75%) in the treatment group and 3 (33%) in the control group had recurrence of the target wart by the sixth month.\n\nCONCLUSION: We found no statistically significant difference between duct tape and moleskin for the treatment of warts in an adult population."
+          ]
+        },
+        {
+          "id": 1,
+          "text": "One early, small trial in children found duct tape beat cryotherapy (freezing), but that study had significant limitations and has not been reliably replicated [PMID: 12361440].",
+          "sources": [
+            "[PMID 12361440] The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart). (Archives of pediatrics & adolescent medicine, 2002)\nOBJECTIVE: To determine if application of duct tape is as effective as cryotherapy in the treatment of common warts.\n\nDESIGN: A prospective, randomized controlled trial with 2 treatment arms for warts in children.\n\nSETTING: The general pediatric and adolescent clinics at a military medical center.\n\nPATIENTS: A total of 61 patients (age range, 3-22 years) were enrolled in the study from October 31, 2000, to July 25, 2001; 51 patients completed the study and were available for analysis.\n\nINTERVENTION: Patients were randomized using computer-generated codes to receive either cryotherapy (liquid nitrogen applied to each wart for 10 seconds every 2-3 weeks) for a maximum of 6 treatments or duct tape occlusion (applied directly to the wart) for a maximum of 2 months. Patients had their warts measured at baseline and with return visits.\n\nMAIN OUTCOME MEASURE: Complete resolution of the wart being studied.\n\nRESULTS: Of the 51 patients completing the study, 26 (51%) were treated with duct tape, and 25 (49%) were treated with cryotherapy. Twenty-two patients (85%) in the duct tape arm vs 15 patients (60%) enrolled in the cryotherapy arm had complete resolution of their warts (P =.05 by chi(2) analysis). The majority of warts that responded to either therapy did so within the first month of treatment.\n\nCONCLUSION: Duct tape occlusion therapy was significantly more effective than cryotherapy for treatment of the common wart."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "**The landmark positive study:** A 2002 trial of 51 children found 85% of warts resolved with duct tape vs. 60% with cryotherapy [PMID: 12361440]. This generated widespread enthusiasm but used **silver** duct tape (not transparent) and was small, unblinded, and mostly in children.",
+          "sources": [
+            "[PMID 12361440] The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart). (Archives of pediatrics & adolescent medicine, 2002)\nOBJECTIVE: To determine if application of duct tape is as effective as cryotherapy in the treatment of common warts.\n\nDESIGN: A prospective, randomized controlled trial with 2 treatment arms for warts in children.\n\nSETTING: The general pediatric and adolescent clinics at a military medical center.\n\nPATIENTS: A total of 61 patients (age range, 3-22 years) were enrolled in the study from October 31, 2000, to July 25, 2001; 51 patients completed the study and were available for analysis.\n\nINTERVENTION: Patients were randomized using computer-generated codes to receive either cryotherapy (liquid nitrogen applied to each wart for 10 seconds every 2-3 weeks) for a maximum of 6 treatments or duct tape occlusion (applied directly to the wart) for a maximum of 2 months. Patients had their warts measured at baseline and with return visits.\n\nMAIN OUTCOME MEASURE: Complete resolution of the wart being studied.\n\nRESULTS: Of the 51 patients completing the study, 26 (51%) were treated with duct tape, and 25 (49%) were treated with cryotherapy. Twenty-two patients (85%) in the duct tape arm vs 15 patients (60%) enrolled in the cryotherapy arm had complete resolution of their warts (P =.05 by chi(2) analysis). The majority of warts that responded to either therapy did so within the first month of treatment.\n\nCONCLUSION: Duct tape occlusion therapy was significantly more effective than cryotherapy for treatment of the common wart."
+          ]
+        },
+        {
+          "id": 3,
+          "text": "**The key negative study:** A 2007 double-blind trial in 80 adults found **no difference** between transparent duct tape and a moleskin placebo — 21% vs. 22% resolution. Recurrence was actually higher in the duct tape group [PMID: 17372095].",
+          "sources": [
+            "[PMID 17372095] Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial. (Archives of dermatology, 2007)\nOBJECTIVE: To evaluate the efficacy of duct tape occlusion therapy for the treatment of common warts in adults.\n\nDESIGN: Double-blind controlled clinical intervention trial.\n\nSETTING: Veterans Affairs medical center.\n\nPARTICIPANTS: A total of 90 immunocompetent adult volunteers with at least 1 wart measuring 2 to 15 mm were enrolled between October 1, 2004, and July 31, 2005. Eighty patients completed the study.\n\nINTERVENTION: Patients were randomized by a computer-generated code to receive pads consisting of either moleskin with transparent duct tape (treatment group) or moleskin alone (control group). Patients were instructed to wear the pads for 7 consecutive days and leave the pad off on the seventh evening. This process was repeated for 2 months or until the wart resolved, whichever occurred first. Follow-up visits occurred at 1 and 2 months.\n\nMAIN OUTCOME MEASURE: Complete resolution of the target wart. Secondary outcomes included change in size of the target wart and recurrence rates at 6 months for warts with complete resolution.\n\nRESULTS: There were no statistically significant differences in the proportions of patients with resolution of the target wart (8 [21%] of 39 patients in the treatment group vs 9 [22%] of 41 in the control group). Of patients with complete resolution, 6 (75%) in the treatment group and 3 (33%) in the control group had recurrence of the target wart by the sixth month.\n\nCONCLUSION: We found no statistically significant difference between duct tape and moleskin for the treatment of warts in an adult population."
+          ]
+        },
+        {
+          "id": 4,
+          "text": "**Cochrane review conclusion:** Two trials using **clear** duct tape (193 participants total) showed no advantage over placebo (RR 1.43, 95% CI 0.51–4.05) [PMID: 22972052].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts."
+          ]
+        },
+        {
+          "id": 5,
+          "text": "**Plantar warts specifically:** A 2020 trial found duct tape far inferior to cryotherapy for plantar warts in adults — 20% vs. 58% complete resolution [PMID: 32223010].",
+          "sources": [
+            "[PMID 32223010] Silver duct tape occlusion in treatment of plantar warts in adults: Is it effective? (Dermatologic therapy, 2020)\nDuct tape occlusive therapy may represent a convenient alternative to the standard wart therapies. The objective of the current study is to assess the therapeutic effect of duct tape occlusion in comparison to cryotherapy in treatment of plantar warts in adults, in a prospective comparative randomized non-inferiority design. A total of 100 patients presenting with plantar warts were divided into two equal groups. First group was treated with silver duct tape occlusion for up to 8 weeks or disappearance of warts, whichever occurred first. Second group was treated with cryotherapy every 2 to 3 weeks for a maximum of four sessions or disappearance of warts. There was a statistically significant lower rate of complete resolution in duct tape than cryotherapy group (20% vs 58%, P = .0001, respectively). Degree of response to treatment in the duct tape and cryotherapy groups was not correlated to patients' age (P = .361 and .334, respectively) or disease duration (P = .266 and .285, respectively), while there was a statistically significant inverse relationship between the number (P = .0032 and .001, respectively) and diameter of warts (P = .013 and .003, respectively) and the degree of response in the two studied groups. Cryotherapy has higher efficacy than duct tape in the treatment of plantar warts in adults; however, duct tape may represent a practical and convenient alternative to cryotherapy in certain circumstances."
+          ]
+        },
+        {
+          "id": 6,
+          "text": "**A large French trial withdrew its duct tape arm** during the study, though reasons weren't detailed [PMID: 40743833].",
+          "sources": [
+            "[PMID 40743833] A multicentre pragmatic randomized controlled trial comparing 50% salicylic acid, liquid nitrogen, 5% 5-fluorouracil cream, and 5% imiquimod cream in previously treated plantar warts. The VRAIE (VeRrues plAntaIres en villE) study. (Annales de dermatologie et de venereologie, 2025)\nBACKGROUND: Plantar warts are common among the general population. After failure of first-line treatment, they are challenging to treat.\n\nOBJECTIVES: To compare 4 second-line treatments - 50 % salicylic acid ointment (SA) under occlusion, liquid nitrogen, 5 % 5-fluorouracil (5-FU) cream under occlusion, and 5 % imiquimod cream - in terms of complete remission after 90 days.\n\nMETHODS: A multicentre, pragmatic, randomized, controlled trial. Screened patients with plantar warts were initially treated with a 5-week regimen of SA, followed by a 1-week washout period. Patients exhibiting treatment failure were randomly assigned to one of five treatments, with the allocation ratio fixed at 1:1:1:1:1. The fifth arm, treated with duct tape, was withdrawn during the study. We aimed to enrol 436 patients (109 in each treatment), but based on an anticipated response rate of 33 % in the pre-inclusion period, the target enrolment figure was increased to 660. An ancillary study (BIOVRAIE) was planned to analyse wart genotypes. The trial was registered on ClinicalTrials.gov (NCT01059110).\n\nRESULTS: A total of 358 patients (54 % of the target) were enrolled in the pre-inclusion period; 140 patients achieved complete remission during this period and 174 were included. Myrmecia warts constituted the most prevalent form of plantar warts (83.9 %), followed by mosaic warts (13.2 %) and a combination of both (2.8 %). Human papilloma virus (HPV) 27 and HPV1 infection were predominant (90 % and 84 %, respectively). At inclusion, 22 patients were assigned to the duct tape arm before its withdrawal, 41 to SA, 36 to cryotherapy, 33 to 5-FU, and 42 to imiquimod. On Day 90, 6 (20 %) patients in the SA group were in complete remission, as well as 3 (11 %) in the cryotherapy group, 1 (3.5 %) in the 5-FU group, 2 (6.6 %) in the imiquimod group.\n\nCONCLUSIONS: While the trial failed to enrol the planned number of patients, the study showed that no treatment had a substantial positive effect as second-line treatment of plantar warts."
+          ]
+        },
+        {
+          "id": 7,
+          "text": "**Salicylic acid (the drugstore wart remover) has the most consistent evidence** of actually working, and it's cheap and safe [PMID: 22972052, PMID: 16855978].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts.",
+            "[PMID 16855978] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2006)\nBACKGROUND: Viral warts are common and usually harmless but very troublesome. A very wide range of local treatments are used.\n\nOBJECTIVES: To assess the effects of different local treatments for cutaneous, non-genital warts in healthy people.\n\nSEARCH STRATEGY: We searched the Cochrane Skin Group Specialised Register (March 2005), the Cochrane Central Register of Controlled Trials (The Cochrane Library Issue 1, 2005), MEDLINE (1966 to March 2005), EMBASE (1980 to March 2005) and a number of other biomedical databases. The references of all trials and selected review articles were also searched. In addition, we contacted pharmaceutical companies involved in local treatments for warts and experts in the field\n\nSELECTION CRITERIA: Randomised controlled trials of local treatments for cutaneous non-genital viral warts in immunocompetent (healthy) people.\n\nDATA COLLECTION AND ANALYSIS: Data was extracted and two authors independently selected the trials and assessed methodological quality.\n\nMAIN RESULTS: Sixty trials were identified that fulfilled the criteria for inclusion. The evidence provided by these studies was generally weak due to poor methodology and reporting. In 21 trials with placebo groups that used participants as the unit of analysis, the average cure rate of placebo preparations was 27% (range 0 to 73%) after an average period of 15 weeks (range 4 to 24 weeks). The best available evidence was for simple topical treatments containing salicylic acid, which were clearly better than placebo. Data pooled from five placebo-controlled trials showed a cure rate of 117/160 (73%) compared with 78/162 (48%) in controls, which translates to a risk ratio of 1.60 (95% confidence interval 1.16 to 2.23), using a random effects model. Evidence for the absolute efficacy of cryotherapy was surprisingly lacking. Two trials comparing cryotherapy with salicylic acid and one comparing duct tape with cryotherapy showed no significant difference in efficacy. Evidence for the efficacy of the remaining treatments reviewed was limited.\n\nAUTHORS' CONCLUSIONS: There is a considerable lack of evidence on which to base the rational use of topical treatments for common warts. The reviewed trials are highly variable in method and quality. Cure rates with placebo preparations are variable but nevertheless considerable. There is certainly evidence that simple topical treatments containing salicylic acid have a therapeutic effect. There is less evidence for the efficacy of cryotherapy, but reasonable evidence that it is only of equivalent efficacy to simpler and safer treatments. The benefits and risks of topical dinitrochlorobenzene and 5-fluorouracil, intralesional bleomycin and interferons, photodynamic therapy and other miscellaneous treatments remain to be determined."
+          ]
+        },
+        {
+          "id": 8,
+          "text": "**Silver vs. clear duct tape may matter.** The positive 2002 study used silver duct tape; later negative studies used transparent tape. Whether the rubber adhesive in silver tape is the active ingredient remains untested in a rigorous trial [PMID: 22972052, PMID: 17372095].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts.",
+            "[PMID 17372095] Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial. (Archives of dermatology, 2007)\nOBJECTIVE: To evaluate the efficacy of duct tape occlusion therapy for the treatment of common warts in adults.\n\nDESIGN: Double-blind controlled clinical intervention trial.\n\nSETTING: Veterans Affairs medical center.\n\nPARTICIPANTS: A total of 90 immunocompetent adult volunteers with at least 1 wart measuring 2 to 15 mm were enrolled between October 1, 2004, and July 31, 2005. Eighty patients completed the study.\n\nINTERVENTION: Patients were randomized by a computer-generated code to receive pads consisting of either moleskin with transparent duct tape (treatment group) or moleskin alone (control group). Patients were instructed to wear the pads for 7 consecutive days and leave the pad off on the seventh evening. This process was repeated for 2 months or until the wart resolved, whichever occurred first. Follow-up visits occurred at 1 and 2 months.\n\nMAIN OUTCOME MEASURE: Complete resolution of the target wart. Secondary outcomes included change in size of the target wart and recurrence rates at 6 months for warts with complete resolution.\n\nRESULTS: There were no statistically significant differences in the proportions of patients with resolution of the target wart (8 [21%] of 39 patients in the treatment group vs 9 [22%] of 41 in the control group). Of patients with complete resolution, 6 (75%) in the treatment group and 3 (33%) in the control group had recurrence of the target wart by the sixth month.\n\nCONCLUSION: We found no statistically significant difference between duct tape and moleskin for the treatment of warts in an adult population."
+          ]
+        }
+      ]
+    },
+    "final": {
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 21,
+        "numbers_matched": 20,
+        "flagged": 1
+      },
+      "claims": [
+        {
+          "id": 0,
+          "text": "The best-quality evidence shows duct tape is no better than a placebo for removing warts [PMID: 22972052, PMID: 17372095].",
+          "section": "The short answer",
+          "pmids": [
+            "22972052",
+            "17372095"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) states that two trials of clear duct tape with 193 participants demonstrated no advantage over placebo, and the 2007 RCT (PMID 17372095) found no significant difference between duct tape and moleskin placebo, both supporting the claim that the best-quality evidence shows duct tape is no better than placebo."
+        },
+        {
+          "id": 1,
+          "text": "One early, small trial in children found duct tape beat cryotherapy (freezing), but that study had significant limitations and has not been reliably replicated [PMID: 12361440].",
+          "section": "The short answer",
+          "pmids": [
+            "12361440"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "partially_supported",
+          "reason": "The cited source (PMID 12361440) confirms duct tape beat cryotherapy in a small trial (51 patients completing, ages 3-22), but the claim characterizes the study as being exclusively in children when the age range extended to 22; also, the claim's assertion that the study 'has not been reliably replicated' is an editorial judgment not found in this source itself."
+        },
+        {
+          "id": 2,
+          "text": "**The landmark positive study:** A 2002 trial of 51 patients (age range 3–22 years) found 85% of warts resolved with duct tape vs. 60% with cryotherapy [PMID: 12361440]. This generated widespread enthusiasm but was small and unblinded.",
+          "section": "Key findings",
+          "pmids": [
+            "12361440"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2002",
+              "value": 2002,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "51",
+              "value": 51,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "22",
+              "value": 22,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "85",
+              "value": 85,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The source confirms 51 patients completed the study, age range 3-22, 85% duct tape resolution vs 60% cryotherapy, and the study was indeed small and unblinded (described as a prospective randomized controlled trial with no blinding mentioned)."
+        },
+        {
+          "id": 3,
+          "text": "**The key negative study:** A 2007 double-blind trial in adults (90 enrolled, 80 completed) found **no difference** between transparent duct tape and a moleskin placebo — 21% vs. 22% resolution. Of patients with complete resolution, 75% in the duct tape group vs. 33% in the control group had recurrence by six months [PMID: 17372095].",
+          "section": "Key findings",
+          "pmids": [
+            "17372095"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2007",
+              "value": 2007,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "90",
+              "value": 90,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "21",
+              "value": 21,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "22",
+              "value": 22,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "75",
+              "value": 75,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "33",
+              "value": 33,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched",
+          "verdict": "supported",
+          "reason": "The source (PMID 17372095) confirms all stated details: 90 enrolled, 80 completed, double-blind, adults, 21% vs 22% resolution, and 75% vs 33% recurrence rates at six months."
+        },
+        {
+          "id": 4,
+          "text": "**Cochrane review conclusion:** Two trials using **clear** duct tape (193 participants total) showed no advantage over placebo (RR 1.43, 95% CI 0.51–4.05) [PMID: 22972052].",
+          "section": "Key findings",
+          "pmids": [
+            "22972052"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "193",
+              "value": 193,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.43",
+              "value": 1.43,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.51",
+              "value": 0.51,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "4.05",
+              "value": 4.05,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) explicitly states: 'Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05),' matching all elements of the claim."
+        },
+        {
+          "id": 5,
+          "text": "**Plantar warts specifically:** A 2020 trial found silver duct tape inferior to cryotherapy for plantar warts in adults — 20% vs. 58% complete resolution [PMID: 32223010].",
+          "section": "Key findings",
+          "pmids": [
+            "32223010"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2020",
+              "value": 2020,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "58",
+              "value": 58,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The source (PMID 32223010) confirms it was a 2020 trial finding silver duct tape inferior to cryotherapy for plantar warts in adults with 20% vs 58% complete resolution (P = .0001)."
+        },
+        {
+          "id": 6,
+          "text": "**A large French trial withdrew its duct tape arm** during the study, though reasons weren't detailed [PMID: 40743833].",
+          "section": "Key findings",
+          "pmids": [
+            "40743833"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "The source states 'The fifth arm, treated with duct tape, was withdrawn during the study' and does not provide specific reasons for the withdrawal, consistent with the claim."
+        },
+        {
+          "id": 7,
+          "text": "**Salicylic acid (the drugstore wart remover) has the most consistent evidence** of actually working, and it's cheap and safe [PMID: 22972052, PMID: 16855978].",
+          "section": "Key findings",
+          "pmids": [
+            "22972052",
+            "16855978"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "Both Cochrane reviews (2006 and 2012) conclude that salicylic acid has the most consistent evidence of efficacy among topical wart treatments, with the 2012 review stating 'The evidence remains more consistent for SA' and the 2006 review noting it is a simpler and safer treatment compared to alternatives like cryotherapy."
+        },
+        {
+          "id": 8,
+          "text": "**Silver vs. clear duct tape may matter.** The positive trial in children used duct tape applied directly to the wart; the later negative adult trial used transparent duct tape over moleskin. Whether the type of tape or adhesive matters remains untested in a rigorous trial [PMID: 12361440, PMID: 17372095].",
+          "section": "What is unknown",
+          "pmids": [
+            "12361440",
+            "17372095"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "supported",
+          "reason": "PMID 12361440 confirms duct tape was applied directly to the wart in a predominantly pediatric population with positive results, and PMID 17372095 confirms the negative adult trial used transparent duct tape over moleskin as the treatment; neither source reports a rigorous trial comparing tape types."
+        },
+        {
+          "id": 9,
+          "text": "**Children vs. adults:** The only positive trial was predominantly in children [PMID: 12361440]. Whether duct tape works differently in kids (perhaps via stronger immune response or different wart types) is unclear.",
+          "section": "What is unknown",
+          "pmids": [
+            "12361440"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked",
+          "verdict": "partially_supported",
+          "reason": "The source confirms the trial was predominantly in children (age range 3-22, conducted in pediatric and adolescent clinics) and showed positive results, but the claim's speculation about stronger immune response or different wart types is not addressed in the source; also calling it 'the only positive trial' is an inference from the broader literature, not explicitly stated in this single source."
+        },
+        {
+          "id": 10,
+          "text": "**Mechanism:** If duct tape ever works, we don't know if it's occlusion, irritation, or something else.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Multiple controlled trials and a Cochrane meta-analysis consistently show no benefit for clear duct tape over placebo.",
+          "section": "Confidence: Medium-High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The single positive trial was small, unblinded, and hasn't been replicated.",
+          "section": "Confidence: Medium-High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The weight of evidence argues against duct tape as a reliable treatment.",
+          "section": "Confidence: Medium-High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "fkgl": {
+        "fkgl": 7.33,
+        "words": 335,
+        "sentences": 38,
+        "syllables_per_word": 1.651,
+        "words_per_sentence": 8.82
+      },
+      "words": 372,
+      "_judge_input": [
+        {
+          "id": 0,
+          "text": "The best-quality evidence shows duct tape is no better than a placebo for removing warts [PMID: 22972052, PMID: 17372095].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts.",
+            "[PMID 17372095] Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial. (Archives of dermatology, 2007)\nOBJECTIVE: To evaluate the efficacy of duct tape occlusion therapy for the treatment of common warts in adults.\n\nDESIGN: Double-blind controlled clinical intervention trial.\n\nSETTING: Veterans Affairs medical center.\n\nPARTICIPANTS: A total of 90 immunocompetent adult volunteers with at least 1 wart measuring 2 to 15 mm were enrolled between October 1, 2004, and July 31, 2005. Eighty patients completed the study.\n\nINTERVENTION: Patients were randomized by a computer-generated code to receive pads consisting of either moleskin with transparent duct tape (treatment group) or moleskin alone (control group). Patients were instructed to wear the pads for 7 consecutive days and leave the pad off on the seventh evening. This process was repeated for 2 months or until the wart resolved, whichever occurred first. Follow-up visits occurred at 1 and 2 months.\n\nMAIN OUTCOME MEASURE: Complete resolution of the target wart. Secondary outcomes included change in size of the target wart and recurrence rates at 6 months for warts with complete resolution.\n\nRESULTS: There were no statistically significant differences in the proportions of patients with resolution of the target wart (8 [21%] of 39 patients in the treatment group vs 9 [22%] of 41 in the control group). Of patients with complete resolution, 6 (75%) in the treatment group and 3 (33%) in the control group had recurrence of the target wart by the sixth month.\n\nCONCLUSION: We found no statistically significant difference between duct tape and moleskin for the treatment of warts in an adult population."
+          ]
+        },
+        {
+          "id": 1,
+          "text": "One early, small trial in children found duct tape beat cryotherapy (freezing), but that study had significant limitations and has not been reliably replicated [PMID: 12361440].",
+          "sources": [
+            "[PMID 12361440] The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart). (Archives of pediatrics & adolescent medicine, 2002)\nOBJECTIVE: To determine if application of duct tape is as effective as cryotherapy in the treatment of common warts.\n\nDESIGN: A prospective, randomized controlled trial with 2 treatment arms for warts in children.\n\nSETTING: The general pediatric and adolescent clinics at a military medical center.\n\nPATIENTS: A total of 61 patients (age range, 3-22 years) were enrolled in the study from October 31, 2000, to July 25, 2001; 51 patients completed the study and were available for analysis.\n\nINTERVENTION: Patients were randomized using computer-generated codes to receive either cryotherapy (liquid nitrogen applied to each wart for 10 seconds every 2-3 weeks) for a maximum of 6 treatments or duct tape occlusion (applied directly to the wart) for a maximum of 2 months. Patients had their warts measured at baseline and with return visits.\n\nMAIN OUTCOME MEASURE: Complete resolution of the wart being studied.\n\nRESULTS: Of the 51 patients completing the study, 26 (51%) were treated with duct tape, and 25 (49%) were treated with cryotherapy. Twenty-two patients (85%) in the duct tape arm vs 15 patients (60%) enrolled in the cryotherapy arm had complete resolution of their warts (P =.05 by chi(2) analysis). The majority of warts that responded to either therapy did so within the first month of treatment.\n\nCONCLUSION: Duct tape occlusion therapy was significantly more effective than cryotherapy for treatment of the common wart."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "**The landmark positive study:** A 2002 trial of 51 patients (age range 3–22 years) found 85% of warts resolved with duct tape vs. 60% with cryotherapy [PMID: 12361440]. This generated widespread enthusiasm but was small and unblinded.",
+          "sources": [
+            "[PMID 12361440] The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart). (Archives of pediatrics & adolescent medicine, 2002)\nOBJECTIVE: To determine if application of duct tape is as effective as cryotherapy in the treatment of common warts.\n\nDESIGN: A prospective, randomized controlled trial with 2 treatment arms for warts in children.\n\nSETTING: The general pediatric and adolescent clinics at a military medical center.\n\nPATIENTS: A total of 61 patients (age range, 3-22 years) were enrolled in the study from October 31, 2000, to July 25, 2001; 51 patients completed the study and were available for analysis.\n\nINTERVENTION: Patients were randomized using computer-generated codes to receive either cryotherapy (liquid nitrogen applied to each wart for 10 seconds every 2-3 weeks) for a maximum of 6 treatments or duct tape occlusion (applied directly to the wart) for a maximum of 2 months. Patients had their warts measured at baseline and with return visits.\n\nMAIN OUTCOME MEASURE: Complete resolution of the wart being studied.\n\nRESULTS: Of the 51 patients completing the study, 26 (51%) were treated with duct tape, and 25 (49%) were treated with cryotherapy. Twenty-two patients (85%) in the duct tape arm vs 15 patients (60%) enrolled in the cryotherapy arm had complete resolution of their warts (P =.05 by chi(2) analysis). The majority of warts that responded to either therapy did so within the first month of treatment.\n\nCONCLUSION: Duct tape occlusion therapy was significantly more effective than cryotherapy for treatment of the common wart."
+          ]
+        },
+        {
+          "id": 3,
+          "text": "**The key negative study:** A 2007 double-blind trial in adults (90 enrolled, 80 completed) found **no difference** between transparent duct tape and a moleskin placebo — 21% vs. 22% resolution. Of patients with complete resolution, 75% in the duct tape group vs. 33% in the control group had recurrence by six months [PMID: 17372095].",
+          "sources": [
+            "[PMID 17372095] Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial. (Archives of dermatology, 2007)\nOBJECTIVE: To evaluate the efficacy of duct tape occlusion therapy for the treatment of common warts in adults.\n\nDESIGN: Double-blind controlled clinical intervention trial.\n\nSETTING: Veterans Affairs medical center.\n\nPARTICIPANTS: A total of 90 immunocompetent adult volunteers with at least 1 wart measuring 2 to 15 mm were enrolled between October 1, 2004, and July 31, 2005. Eighty patients completed the study.\n\nINTERVENTION: Patients were randomized by a computer-generated code to receive pads consisting of either moleskin with transparent duct tape (treatment group) or moleskin alone (control group). Patients were instructed to wear the pads for 7 consecutive days and leave the pad off on the seventh evening. This process was repeated for 2 months or until the wart resolved, whichever occurred first. Follow-up visits occurred at 1 and 2 months.\n\nMAIN OUTCOME MEASURE: Complete resolution of the target wart. Secondary outcomes included change in size of the target wart and recurrence rates at 6 months for warts with complete resolution.\n\nRESULTS: There were no statistically significant differences in the proportions of patients with resolution of the target wart (8 [21%] of 39 patients in the treatment group vs 9 [22%] of 41 in the control group). Of patients with complete resolution, 6 (75%) in the treatment group and 3 (33%) in the control group had recurrence of the target wart by the sixth month.\n\nCONCLUSION: We found no statistically significant difference between duct tape and moleskin for the treatment of warts in an adult population."
+          ]
+        },
+        {
+          "id": 4,
+          "text": "**Cochrane review conclusion:** Two trials using **clear** duct tape (193 participants total) showed no advantage over placebo (RR 1.43, 95% CI 0.51–4.05) [PMID: 22972052].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts."
+          ]
+        },
+        {
+          "id": 5,
+          "text": "**Plantar warts specifically:** A 2020 trial found silver duct tape inferior to cryotherapy for plantar warts in adults — 20% vs. 58% complete resolution [PMID: 32223010].",
+          "sources": [
+            "[PMID 32223010] Silver duct tape occlusion in treatment of plantar warts in adults: Is it effective? (Dermatologic therapy, 2020)\nDuct tape occlusive therapy may represent a convenient alternative to the standard wart therapies. The objective of the current study is to assess the therapeutic effect of duct tape occlusion in comparison to cryotherapy in treatment of plantar warts in adults, in a prospective comparative randomized non-inferiority design. A total of 100 patients presenting with plantar warts were divided into two equal groups. First group was treated with silver duct tape occlusion for up to 8 weeks or disappearance of warts, whichever occurred first. Second group was treated with cryotherapy every 2 to 3 weeks for a maximum of four sessions or disappearance of warts. There was a statistically significant lower rate of complete resolution in duct tape than cryotherapy group (20% vs 58%, P = .0001, respectively). Degree of response to treatment in the duct tape and cryotherapy groups was not correlated to patients' age (P = .361 and .334, respectively) or disease duration (P = .266 and .285, respectively), while there was a statistically significant inverse relationship between the number (P = .0032 and .001, respectively) and diameter of warts (P = .013 and .003, respectively) and the degree of response in the two studied groups. Cryotherapy has higher efficacy than duct tape in the treatment of plantar warts in adults; however, duct tape may represent a practical and convenient alternative to cryotherapy in certain circumstances."
+          ]
+        },
+        {
+          "id": 6,
+          "text": "**A large French trial withdrew its duct tape arm** during the study, though reasons weren't detailed [PMID: 40743833].",
+          "sources": [
+            "[PMID 40743833] A multicentre pragmatic randomized controlled trial comparing 50% salicylic acid, liquid nitrogen, 5% 5-fluorouracil cream, and 5% imiquimod cream in previously treated plantar warts. The VRAIE (VeRrues plAntaIres en villE) study. (Annales de dermatologie et de venereologie, 2025)\nBACKGROUND: Plantar warts are common among the general population. After failure of first-line treatment, they are challenging to treat.\n\nOBJECTIVES: To compare 4 second-line treatments - 50 % salicylic acid ointment (SA) under occlusion, liquid nitrogen, 5 % 5-fluorouracil (5-FU) cream under occlusion, and 5 % imiquimod cream - in terms of complete remission after 90 days.\n\nMETHODS: A multicentre, pragmatic, randomized, controlled trial. Screened patients with plantar warts were initially treated with a 5-week regimen of SA, followed by a 1-week washout period. Patients exhibiting treatment failure were randomly assigned to one of five treatments, with the allocation ratio fixed at 1:1:1:1:1. The fifth arm, treated with duct tape, was withdrawn during the study. We aimed to enrol 436 patients (109 in each treatment), but based on an anticipated response rate of 33 % in the pre-inclusion period, the target enrolment figure was increased to 660. An ancillary study (BIOVRAIE) was planned to analyse wart genotypes. The trial was registered on ClinicalTrials.gov (NCT01059110).\n\nRESULTS: A total of 358 patients (54 % of the target) were enrolled in the pre-inclusion period; 140 patients achieved complete remission during this period and 174 were included. Myrmecia warts constituted the most prevalent form of plantar warts (83.9 %), followed by mosaic warts (13.2 %) and a combination of both (2.8 %). Human papilloma virus (HPV) 27 and HPV1 infection were predominant (90 % and 84 %, respectively). At inclusion, 22 patients were assigned to the duct tape arm before its withdrawal, 41 to SA, 36 to cryotherapy, 33 to 5-FU, and 42 to imiquimod. On Day 90, 6 (20 %) patients in the SA group were in complete remission, as well as 3 (11 %) in the cryotherapy group, 1 (3.5 %) in the 5-FU group, 2 (6.6 %) in the imiquimod group.\n\nCONCLUSIONS: While the trial failed to enrol the planned number of patients, the study showed that no treatment had a substantial positive effect as second-line treatment of plantar warts."
+          ]
+        },
+        {
+          "id": 7,
+          "text": "**Salicylic acid (the drugstore wart remover) has the most consistent evidence** of actually working, and it's cheap and safe [PMID: 22972052, PMID: 16855978].",
+          "sources": [
+            "[PMID 22972052] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2012)\nBACKGROUND: Viral warts are a common skin condition, which can range in severity from a minor nuisance that resolve spontaneously to a troublesome, chronic condition. Many different topical treatments are available.\n\nOBJECTIVES: To evaluate the efficacy of local treatments for cutaneous non-genital warts in healthy, immunocompetent adults and children.\n\nSEARCH METHODS: We updated our searches of the following databases to May 2011: the Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 2005), EMBASE (from 2010), AMED (from 1985), LILACS (from 1982), and CINAHL (from 1981). We searched reference lists of articles and online trials registries for ongoing trials.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) of topical treatments for cutaneous non-genital warts.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently selected trials and extracted data; a third author resolved any disagreements.\n\nMAIN RESULTS: We included 85 trials involving a total of 8815 randomised participants (26 new studies were included in this update). There was a wide range of different treatments and a variety of trial designs. Many of the studies were judged to be at high risk of bias in one or more areas of trial design.Trials of salicylic acid (SA) versus placebo showed that the former significantly increased the chance of clearance of warts at all sites (RR (risk ratio) 1.56, 95% CI (confidence interval) 1.20 to 2.03). Subgroup analysis for different sites, hands (RR 2.67, 95% CI 1.43 to 5.01) and feet (RR 1.29, 95% CI 1.07 to 1.55), suggested it might be more effective for hands than feet.A meta-analysis of cryotherapy versus placebo for warts at all sites favoured neither intervention nor control (RR 1.45, 95% CI 0.65 to 3.23). Subgroup analysis for different sites, hands (RR 2.63, 95% CI 0.43 to 15.94) and feet (RR 0.90, 95% CI 0.26 to 3.07), again suggested better outcomes for hands than feet. One trial showed cryotherapy to be better than both placebo and SA, but only for hand warts.There was no significant difference in cure rates between cryotherapy at 2-, 3-, and 4-weekly intervals.Aggressive cryotherapy appeared more effective than gentle cryotherapy (RR 1.90, 95% CI 1.15 to 3.15), but with increased adverse effects.Meta-analysis did not demonstrate a significant difference in effectiveness between cryotherapy and SA at all sites (RR 1.23, 95% CI 0.88 to 1.71) or in subgroup analyses for hands and feet.Two trials with 328 participants showed that SA and cryotherapy combined appeared more effective than SA alone (RR 1.24, 95% CI 1.07 to 1.43).The benefit of intralesional bleomycin remains uncertain as the evidence was inconsistent. The most informative trial with 31 participants showed no significant difference in cure rate between bleomycin and saline injections (RR 1.28, 95% CI 0.92 to 1.78).Dinitrochlorobenzene was more than twice as effective as placebo in 2 trials with 80 participants (RR 2.12, 95% CI 1.38 to 3.26).Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05).We could not combine data from trials of the following treatments: intralesional 5-fluorouracil, topical zinc, silver nitrate (which demonstrated possible beneficial effects), topical 5-fluorouracil, pulsed dye laser, photodynamic therapy, 80% phenol, 5% imiquimod cream, intralesional antigen, and topical alpha-lactalbumin-oleic acid (which showed no advantage over placebo).We did not identify any RCTs that evaluated surgery (curettage, excision), formaldehyde, podophyllotoxin, cantharidin, diphencyprone, or squaric acid dibutylester.\n\nAUTHORS' CONCLUSIONS: Data from two new trials comparing SA and cryotherapy have allowed a better appraisal of their effectiveness. The evidence remains more consistent for SA, but only shows a modest therapeutic effect. Overall, trials comparing cryotherapy with placebo showed no significant difference in effectiveness, but the same was also true for trials comparing cryotherapy with SA. Only one trial showed cryotherapy to be better than both SA and placebo, and this was only for hand warts. Adverse effects, such as pain, blistering, and scarring, were not consistently reported but are probably more common with cryotherapy.None of the other reviewed treatments appeared safer or more effective than SA and cryotherapy. Two trials of clear duct tape demonstrated no advantage over placebo. Dinitrochlorobenzene (and possibly other similar contact sensitisers) may be useful for the treatment of refractory warts.",
+            "[PMID 16855978] Topical treatments for cutaneous warts. (The Cochrane database of systematic reviews, 2006)\nBACKGROUND: Viral warts are common and usually harmless but very troublesome. A very wide range of local treatments are used.\n\nOBJECTIVES: To assess the effects of different local treatments for cutaneous, non-genital warts in healthy people.\n\nSEARCH STRATEGY: We searched the Cochrane Skin Group Specialised Register (March 2005), the Cochrane Central Register of Controlled Trials (The Cochrane Library Issue 1, 2005), MEDLINE (1966 to March 2005), EMBASE (1980 to March 2005) and a number of other biomedical databases. The references of all trials and selected review articles were also searched. In addition, we contacted pharmaceutical companies involved in local treatments for warts and experts in the field\n\nSELECTION CRITERIA: Randomised controlled trials of local treatments for cutaneous non-genital viral warts in immunocompetent (healthy) people.\n\nDATA COLLECTION AND ANALYSIS: Data was extracted and two authors independently selected the trials and assessed methodological quality.\n\nMAIN RESULTS: Sixty trials were identified that fulfilled the criteria for inclusion. The evidence provided by these studies was generally weak due to poor methodology and reporting. In 21 trials with placebo groups that used participants as the unit of analysis, the average cure rate of placebo preparations was 27% (range 0 to 73%) after an average period of 15 weeks (range 4 to 24 weeks). The best available evidence was for simple topical treatments containing salicylic acid, which were clearly better than placebo. Data pooled from five placebo-controlled trials showed a cure rate of 117/160 (73%) compared with 78/162 (48%) in controls, which translates to a risk ratio of 1.60 (95% confidence interval 1.16 to 2.23), using a random effects model. Evidence for the absolute efficacy of cryotherapy was surprisingly lacking. Two trials comparing cryotherapy with salicylic acid and one comparing duct tape with cryotherapy showed no significant difference in efficacy. Evidence for the efficacy of the remaining treatments reviewed was limited.\n\nAUTHORS' CONCLUSIONS: There is a considerable lack of evidence on which to base the rational use of topical treatments for common warts. The reviewed trials are highly variable in method and quality. Cure rates with placebo preparations are variable but nevertheless considerable. There is certainly evidence that simple topical treatments containing salicylic acid have a therapeutic effect. There is less evidence for the efficacy of cryotherapy, but reasonable evidence that it is only of equivalent efficacy to simpler and safer treatments. The benefits and risks of topical dinitrochlorobenzene and 5-fluorouracil, intralesional bleomycin and interferons, photodynamic therapy and other miscellaneous treatments remain to be determined."
+          ]
+        },
+        {
+          "id": 8,
+          "text": "**Silver vs. clear duct tape may matter.** The positive trial in children used duct tape applied directly to the wart; the later negative adult trial used transparent duct tape over moleskin. Whether the type of tape or adhesive matters remains untested in a rigorous trial [PMID: 12361440, PMID: 17372095].",
+          "sources": [
+            "[PMID 12361440] The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart). (Archives of pediatrics & adolescent medicine, 2002)\nOBJECTIVE: To determine if application of duct tape is as effective as cryotherapy in the treatment of common warts.\n\nDESIGN: A prospective, randomized controlled trial with 2 treatment arms for warts in children.\n\nSETTING: The general pediatric and adolescent clinics at a military medical center.\n\nPATIENTS: A total of 61 patients (age range, 3-22 years) were enrolled in the study from October 31, 2000, to July 25, 2001; 51 patients completed the study and were available for analysis.\n\nINTERVENTION: Patients were randomized using computer-generated codes to receive either cryotherapy (liquid nitrogen applied to each wart for 10 seconds every 2-3 weeks) for a maximum of 6 treatments or duct tape occlusion (applied directly to the wart) for a maximum of 2 months. Patients had their warts measured at baseline and with return visits.\n\nMAIN OUTCOME MEASURE: Complete resolution of the wart being studied.\n\nRESULTS: Of the 51 patients completing the study, 26 (51%) were treated with duct tape, and 25 (49%) were treated with cryotherapy. Twenty-two patients (85%) in the duct tape arm vs 15 patients (60%) enrolled in the cryotherapy arm had complete resolution of their warts (P =.05 by chi(2) analysis). The majority of warts that responded to either therapy did so within the first month of treatment.\n\nCONCLUSION: Duct tape occlusion therapy was significantly more effective than cryotherapy for treatment of the common wart.",
+            "[PMID 17372095] Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial. (Archives of dermatology, 2007)\nOBJECTIVE: To evaluate the efficacy of duct tape occlusion therapy for the treatment of common warts in adults.\n\nDESIGN: Double-blind controlled clinical intervention trial.\n\nSETTING: Veterans Affairs medical center.\n\nPARTICIPANTS: A total of 90 immunocompetent adult volunteers with at least 1 wart measuring 2 to 15 mm were enrolled between October 1, 2004, and July 31, 2005. Eighty patients completed the study.\n\nINTERVENTION: Patients were randomized by a computer-generated code to receive pads consisting of either moleskin with transparent duct tape (treatment group) or moleskin alone (control group). Patients were instructed to wear the pads for 7 consecutive days and leave the pad off on the seventh evening. This process was repeated for 2 months or until the wart resolved, whichever occurred first. Follow-up visits occurred at 1 and 2 months.\n\nMAIN OUTCOME MEASURE: Complete resolution of the target wart. Secondary outcomes included change in size of the target wart and recurrence rates at 6 months for warts with complete resolution.\n\nRESULTS: There were no statistically significant differences in the proportions of patients with resolution of the target wart (8 [21%] of 39 patients in the treatment group vs 9 [22%] of 41 in the control group). Of patients with complete resolution, 6 (75%) in the treatment group and 3 (33%) in the control group had recurrence of the target wart by the sixth month.\n\nCONCLUSION: We found no statistically significant difference between duct tape and moleskin for the treatment of warts in an adult population."
+          ]
+        },
+        {
+          "id": 9,
+          "text": "**Children vs. adults:** The only positive trial was predominantly in children [PMID: 12361440]. Whether duct tape works differently in kids (perhaps via stronger immune response or different wart types) is unclear.",
+          "sources": [
+            "[PMID 12361440] The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart). (Archives of pediatrics & adolescent medicine, 2002)\nOBJECTIVE: To determine if application of duct tape is as effective as cryotherapy in the treatment of common warts.\n\nDESIGN: A prospective, randomized controlled trial with 2 treatment arms for warts in children.\n\nSETTING: The general pediatric and adolescent clinics at a military medical center.\n\nPATIENTS: A total of 61 patients (age range, 3-22 years) were enrolled in the study from October 31, 2000, to July 25, 2001; 51 patients completed the study and were available for analysis.\n\nINTERVENTION: Patients were randomized using computer-generated codes to receive either cryotherapy (liquid nitrogen applied to each wart for 10 seconds every 2-3 weeks) for a maximum of 6 treatments or duct tape occlusion (applied directly to the wart) for a maximum of 2 months. Patients had their warts measured at baseline and with return visits.\n\nMAIN OUTCOME MEASURE: Complete resolution of the wart being studied.\n\nRESULTS: Of the 51 patients completing the study, 26 (51%) were treated with duct tape, and 25 (49%) were treated with cryotherapy. Twenty-two patients (85%) in the duct tape arm vs 15 patients (60%) enrolled in the cryotherapy arm had complete resolution of their warts (P =.05 by chi(2) analysis). The majority of warts that responded to either therapy did so within the first month of treatment.\n\nCONCLUSION: Duct tape occlusion therapy was significantly more effective than cryotherapy for treatment of the common wart."
+          ]
+        }
+      ]
+    },
+    "n_cited_pmids": 6,
+    "n_resolved": 6,
+    "n_in_set": 6,
+    "retracted_in_set": [],
+    "pubtypes": {
+      "12361440": [
+        "Clinical Trial",
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "16855978": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "17372095": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "22972052": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ],
+      "32223010": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Equivalence Trial"
+      ],
+      "40743833": [
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Pragmatic Clinical Trial",
+        "Randomized Controlled Trial"
+      ]
+    },
+    "years": {
+      "12361440": 2002,
+      "16855978": 2006,
+      "17372095": 2007,
+      "22972052": 2012,
+      "32223010": 2020,
+      "40743833": 2025
+    },
+    "relevance": {
+      "22972052": "directly_relevant",
+      "24921240": "tangential",
+      "32223010": "directly_relevant",
+      "12585986": "directly_relevant",
+      "21726478": "tangential",
+      "16855978": "directly_relevant",
+      "12917913": "directly_relevant",
+      "12361440": "directly_relevant",
+      "40743833": "tangential",
+      "17372095": "directly_relevant",
+      "21836182": "directly_relevant",
+      "16948965": "directly_relevant"
+    },
+    "telemetry": {
+      "timings": {
+        "query_generation_s": 6.04,
+        "retrieval_s": 13.24,
+        "translation_s": 19.85,
+        "synthesis_s": 19.1,
+        "synthesis_first_token_s": 1.54,
+        "total_s": 58.23,
+        "crossexam_s": 9.58,
+        "total_with_crossexam_net_s": 67.85
+      },
+      "usage": {
+        "search": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 315,
+          "output_tokens": 244,
+          "output_tokens_details": null,
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "summary": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 2250,
+          "output_tokens": 980,
+          "output_tokens_details": null,
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "synthesis": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 6886,
+          "output_tokens": 710,
+          "output_tokens_details": null,
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "crossexam": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 7675,
+          "output_tokens": 746,
+          "output_tokens_details": null,
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        }
+      },
+      "per_query": [
+        {
+          "query": "duct tape wart removal",
+          "strategy": "Broad search for any studies on duct tape for wart removal",
+          "total_hits": 3,
+          "returned": [
+            "12585986",
+            "31088871",
+            "17994002"
+          ],
+          "querytranslation": "\"duct\"[All Fields] AND \"tape\"[All Fields] AND (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"wart\"[All Fields]) AND (\"removability\"[All Fields] OR \"removal\"[All Fields] OR \"removals\"[All Fields] OR \"remove\"[All Fields] OR \"removed\"[All Fields] OR \"removement\"[All Fields] OR \"remover\"[All Fields] OR \"removers\"[All Fields] OR \"removes\"[All Fields] OR \"removing\"[All Fields])"
+        },
+        {
+          "query": "(duct tape occlusion therapy OR duct tape) AND (wart OR verruca OR verrucae OR common wart) AND (treatment OR removal OR therapy)",
+          "strategy": "Expanded search using synonyms for warts and duct tape occlusion therapy",
+          "total_hits": 35,
+          "returned": [
+            "22972052",
+            "24921240",
+            "21726478",
+            "19454080",
+            "16855978",
+            "42007752",
+            "12917913",
+            "12585986",
+            "32223010",
+            "12361440",
+            "31088871",
+            "40743833",
+            "12742893",
+            "17326748",
+            "17372095",
+            "12742888",
+            "14655800",
+            "21836182",
+            "17663074",
+            "16948965",
+            "21410664",
+            "17088514",
+            "12742889",
+            "22212061",
+            "12742892"
+          ],
+          "querytranslation": "((\"duct\"[All Fields] AND \"tape\"[All Fields] AND (\"dental occlusion\"[MeSH Terms] OR (\"dental\"[All Fields] AND \"occlusion\"[All Fields]) OR \"dental occlusion\"[All Fields] OR \"occlusion\"[All Fields] OR \"occlused\"[All Fields] OR \"occlusions\"[All Fields] OR \"occlusive\"[All Fields] OR \"occlusives\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields])) OR (\"duct\"[All Fields] AND \"tape\"[All Fields])) AND (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"wart\"[All Fields] OR (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"verruca\"[All Fields] OR \"verrucae\"[All Fields] OR \"verrucas\"[All Fields]) OR (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"verruca\"[All Fields] OR \"verrucae\"[All Fields] OR \"verrucas\"[All Fields]) OR (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR (\"common\"[All Fields] AND \"wart\"[All Fields]) OR \"common wart\"[All Fields])) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields] OR (\"removability\"[All Fields] OR \"removal\"[All Fields] OR \"removals\"[All Fields] OR \"remove\"[All Fields] OR \"removed\"[All Fields] OR \"removement\"[All Fields] OR \"remover\"[All Fields] OR \"removers\"[All Fields] OR \"removes\"[All Fields] OR \"removing\"[All Fields]) OR (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields]))"
+        },
+        {
+          "query": "(duct tape) AND (wart OR verruca OR verrucae vulgaris) AND (randomized controlled trial OR clinical trial OR meta-analysis OR systematic review)",
+          "strategy": "Targeted search for high-quality evidence (RCTs, systematic reviews) on duct tape for warts",
+          "total_hits": 16,
+          "returned": [
+            "22972052",
+            "24921240",
+            "21726478",
+            "19454080",
+            "16855978",
+            "12917913",
+            "40743833",
+            "17326748",
+            "21836182",
+            "32223010",
+            "16948965",
+            "17372095",
+            "17088514",
+            "12361440",
+            "12523279",
+            "16849001"
+          ],
+          "querytranslation": "\"duct\"[All Fields] AND \"tape\"[All Fields] AND (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"wart\"[All Fields] OR (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"verruca\"[All Fields] OR \"verrucae\"[All Fields] OR \"verrucas\"[All Fields]) OR (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR (\"verrucae\"[All Fields] AND \"vulgaris\"[All Fields]) OR \"verrucae vulgaris\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields]) OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]))"
+        },
+        {
+          "query": "(occlusion therapy OR adhesive tape OR duct tape) AND (cutaneous wart OR verruca OR papillomavirus) AND (efficacy OR effectiveness OR cryotherapy) AND (comparative study OR randomized controlled trial)",
+          "strategy": "Comparative studies of occlusion/adhesive tape therapy versus standard treatments like cryotherapy for warts",
+          "total_hits": 24,
+          "returned": [
+            "22972052",
+            "12757252",
+            "32223010",
+            "16849001",
+            "12361440",
+            "17088514",
+            "36377148",
+            "16855978",
+            "34515985",
+            "17372095",
+            "12917913",
+            "29687566",
+            "16948965",
+            "31175696",
+            "19706088",
+            "17300242",
+            "25434622",
+            "9572698",
+            "40743833",
+            "16703777",
+            "11485845",
+            "21836182",
+            "12523279",
+            "12829372"
+          ],
+          "querytranslation": "(((\"dental occlusion\"[MeSH Terms] OR (\"dental\"[All Fields] AND \"occlusion\"[All Fields]) OR \"dental occlusion\"[All Fields] OR \"occlusion\"[All Fields] OR \"occlused\"[All Fields] OR \"occlusions\"[All Fields] OR \"occlusive\"[All Fields] OR \"occlusives\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields])) OR ((\"adhese\"[All Fields] OR \"adhesion\"[All Fields] OR \"adhesions\"[All Fields] OR \"adhesive s\"[All Fields] OR \"adhesively\"[All Fields] OR \"adhesiveness\"[MeSH Terms] OR \"adhesiveness\"[All Fields] OR \"adhesivenesses\"[All Fields] OR \"adhesives\"[Pharmacological Action] OR \"adhesives\"[Supplementary Concept] OR \"adhesives\"[All Fields] OR \"adhesive\"[All Fields] OR \"adhesives\"[MeSH Terms] OR \"adhesivities\"[All Fields] OR \"adhesivity\"[All Fields]) AND \"tape\"[All Fields]) OR (\"duct\"[All Fields] AND \"tape\"[All Fields])) AND (((\"cutaneous\"[All Fields] OR \"cutaneously\"[All Fields] OR \"cutanous\"[All Fields]) AND (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"wart\"[All Fields])) OR (\"warts\"[MeSH Terms] OR \"warts\"[All Fields] OR \"verruca\"[All Fields] OR \"verrucae\"[All Fields] OR \"verrucas\"[All Fields]) OR \"papillomavirus\"[All Fields]) AND (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields] OR (\"effect\"[All Fields] OR \"effecting\"[All Fields] OR \"effective\"[All Fields] OR \"effectively\"[All Fields] OR \"effectiveness\"[All Fields] OR \"effectivenesses\"[All Fields] OR \"effectives\"[All Fields] OR \"effectivities\"[All Fields] OR \"effectivity\"[All Fields] OR \"effects\"[All Fields]) OR (\"cryotherapy\"[MeSH Terms] OR \"cryotherapy\"[All Fields] OR \"cryotherapies\"[All Fields])) AND (\"comparative study\"[Publication Type] OR \"comparative study\"[All Fields] OR (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields]))"
+        }
+      ],
+      "throttle_wait_s": 0.0
+    },
+    "papers_shown": [
+      {
+        "pmid": "22972052",
+        "overlap": 3,
+        "score": 24,
+        "pubtypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "year": 2012
+      },
+      {
+        "pmid": "24921240",
+        "overlap": 2,
+        "score": 14,
+        "pubtypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "year": 2014
+      },
+      {
+        "pmid": "32223010",
+        "overlap": 3,
+        "score": 14,
+        "pubtypes": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Equivalence Trial"
+        ],
+        "year": 2020
+      },
+      {
+        "pmid": "12585986",
+        "overlap": 2,
+        "score": 12,
+        "pubtypes": [
+          "Comment",
+          "Journal Article"
+        ],
+        "year": 2003
+      },
+      {
+        "pmid": "21726478",
+        "overlap": 2,
+        "score": 12,
+        "pubtypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "year": 2009
+      },
+      {
+        "pmid": "16855978",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "year": 2006
+      },
+      {
+        "pmid": "12917913",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "year": 2003
+      },
+      {
+        "pmid": "12361440",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "year": 2002
+      },
+      {
+        "pmid": "40743833",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Pragmatic Clinical Trial",
+          "Randomized Controlled Trial"
+        ],
+        "year": 2025
+      },
+      {
+        "pmid": "17372095",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "year": 2007
+      },
+      {
+        "pmid": "21836182",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "year": 2011
+      },
+      {
+        "pmid": "16948965",
+        "overlap": 3,
+        "score": 12,
+        "pubtypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "year": 2006
+      }
+    ]
+  }
+]

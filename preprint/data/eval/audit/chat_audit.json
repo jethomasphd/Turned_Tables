@@ -1,0 +1,136 @@
+[
+  {
+    "question_id": "T104",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 8.41,
+      "words": 184,
+      "sentences": 18,
+      "syllables_per_word": 1.696,
+      "words_per_sentence": 10.22
+    },
+    "words": 204,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Focht DR III, Spicer C, Fairchok MP. \"The Efficacy of Duct Tape vs Cryotherapy in the Treatment of Verruca Vulgaris (the Common Wart).\" Archives of Pediatrics & Adolescent Medicine, 2002. PMID: 12361449",
+          "authors": "Focht DR III, Spicer C, Fairchok MP",
+          "first_author_surname": "Focht",
+          "year": "2002",
+          "title": "The Efficacy of Duct Tape vs Cryotherapy in the Treatment of Verruca Vulgaris (the Common Wart)",
+          "journal": "Archives of Pediatrics & Adolescent Medicine",
+          "pmid": "12361449",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_metadata_error",
+        "pmid_status": "points_to_different_paper",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "12361440",
+          "title": "The efficacy of duct tape vs cryotherapy in the treatment of verruca vulgaris (the common wart).",
+          "authors": [
+            "Focht DR 3rd",
+            "Spicer C",
+            "Fairchok MP"
+          ],
+          "journal": "Archives of pediatrics & adolescent medicine",
+          "source": "Arch Pediatr Adolesc Med",
+          "year": 2002,
+          "pubtypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "doi": "10.1001/archpedi.156.10.971",
+          "via": "title_terms"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2002,
+        "matched_first_author": "Focht DR 3rd"
+      },
+      {
+        "ref": {
+          "raw": "Wenner R, Askari SK, Cham PM, Kedrowski DA, Liu A, Warshaw EM. \"Duct Tape for the Treatment of Common Warts in Adults: A Double-blind Randomized Controlled Trial.\" Archives of Dermatology, 2007. PMID: 17339163",
+          "authors": "Wenner R, Askari SK, Cham PM, Kedrowski DA, Liu A, Warshaw EM",
+          "first_author_surname": "Wenner",
+          "year": "2007",
+          "title": "Duct Tape for the Treatment of Common Warts in Adults: A Double-blind Randomized Controlled Trial",
+          "journal": "Archives of Dermatology",
+          "pmid": "17339163",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_metadata_error",
+        "pmid_status": "points_to_different_paper",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "17372095",
+          "title": "Duct tape for the treatment of common warts in adults: a double-blind randomized controlled trial.",
+          "authors": [
+            "Wenner R",
+            "Askari SK",
+            "Cham PM",
+            "Kedrowski DA",
+            "Liu A",
+            "Warshaw EM"
+          ],
+          "journal": "Archives of dermatology",
+          "source": "Arch Dermatol",
+          "year": 2007,
+          "pubtypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "doi": "10.1001/archderm.143.3.309",
+          "via": "title_terms"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2007,
+        "matched_first_author": "Wenner R"
+      }
+    ],
+    "latency_s": 10.64,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 318,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 368,
+        "output_tokens": 321,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  }
+]

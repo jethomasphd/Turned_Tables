@@ -1,0 +1,467 @@
+Evaluation | model=claude-opus-4-6 | route=worker:https://tables-turned-api.jethomasphd.workers.dev | 50 questions | arms=['tt', 'chat', 'web']
+  4 strategies generated
+  4 strategies generated
+  4 strategies generated
+  4 strategies generated
+    S1:     2,409 hits  | selenium cancer prevention
+  4 strategies generated
+  4 strategies generated
+    S1:       177 hits  | yoga asthma
+    S1:        46 hits  | evening primrose oil eczema
+  4 strategies generated
+    S1:       278 hits  | zinc supplementation pregnancy outcomes
+  4 strategies generated
+    S1:         2 hits  | vitamin B12 vitiligo sun exposure
+  4 strategies generated
+    S1:        30 hits  | ice application burn treatment
+    S1:       883 hits  | oral contraceptives ovarian cyst treatment
+    S1:         0 hits  | starve a fever feed a cold
+    S1:        61 hits  | ankle brace ankle fracture healing
+    S2:       183 hits  | (fasting OR caloric restriction OR food deprivation OR nutritional restriction) 
+    S2:        12 hits  | (vitamin B12 OR cobalamin OR cyanocobalamin OR methylcobalamin) AND (vitiligo OR
+    S2:        94 hits  | (selenium OR selenomethionine OR sodium selenite OR selenized yeast) AND (cancer
+    S2:        61 hits  | (yoga OR pranayama OR breathing exercises) AND (asthma OR bronchial asthma) AND 
+    S2:        15 hits  | (evening primrose oil OR gamma-linolenic acid OR gamolenic acid) AND (eczema OR 
+    S2:     1,737 hits  | (zinc OR zinc supplementation OR zinc sulfate OR zinc gluconate) AND (pregnancy 
+    S3:         7 hits  | (vitamin B12 OR cobalamin OR folic acid OR folate) AND vitiligo AND (phototherap
+    S2:       313 hits  | (ice OR cold therapy OR cryotherapy OR cold water OR cooling) AND (burn OR burns
+    S2:     1,000 hits  | (oral contraceptives OR birth control pills OR combined oral contraceptive OR ho
+    S2:     2,294 hits  | (ankle brace OR ankle orthosis OR ankle support OR ankle stabilizer OR functiona
+    S3:        46 hits  | (evening primrose oil OR Oenothera biennis OR gamma-linolenic acid) AND (eczema 
+    S4:        13 hits  | (vitamin B12 OR cobalamin) AND vitiligo AND (repigmentation OR treatment outcome
+    S3:       441 hits  | (feeding OR nutrition OR caloric intake OR appetite) AND (fever OR febrile illne
+    S3:       187 hits  | (yoga OR pranayama OR mindfulness OR mind-body therapies) AND (asthma OR asthma 
+    S3:       358 hits  | (zinc OR zinc supplementation) AND (pregnancy outcome OR gestational age OR birt
+    S3:        85 hits  | (selenium[MeSH]) AND (neoplasms[MeSH]) AND (prevention and control[Subheading]) 
+  pool 19 -> top 12 (scores 21..5)
+    S3:       252 hits  | (oral contraceptives OR combined oral contraceptive) AND (ovarian cyst OR functi
+    S3:       445 hits  | (ice OR cryotherapy OR cold application OR cooling) AND (burn injury OR burns) A
+    S4:        35 hits  | (evening primrose oil OR gamma-linolenic acid OR GLA) AND (atopic dermatitis OR 
+    S3:        34 hits  | (ankle brace OR ankle orthosis OR functional brace OR removable brace OR stirrup
+  pool 57 -> top 12 (scores 30..11)
+    S4:        97 hits  | (zinc supplement*[Title/Abstract]) AND (pregnan*[Title/Abstract]) AND (systemati
+    S4:       479 hits  | (anorexia of infection OR sickness behavior OR illness-induced anorexia) AND (fe
+    S4:       515 hits  | ("Contraceptives, Oral"[MeSH]) AND ("Ovarian Cysts"[MeSH]) AND ("therapy"[Subhea
+    S4:       172 hits  | (selenium supplementation) AND (cancer risk OR cancer incidence OR cancer mortal
+    [ncbi] retry 1 after HTTPError
+  pool 81 -> top 12 (scores 20..8)
+    S4:       222 hits  | (yoga[MeSH] OR breathing exercises[MeSH]) AND (asthma[MeSH]) AND (lung function 
+    S4:        81 hits  | ("Ankle Fractures"[MeSH] OR "Fractures, Bone"[MeSH] AND ankle) AND ("Braces"[MeS
+    S4:        17 hits  | (cooling OR cold water OR ice) AND (burns OR burn wound) AND (first aid OR preho
+  pool 71 -> top 12 (scores 24..8)
+  pool 89 -> top 12 (scores 16..7)
+  pool 70 -> top 12 (scores 12..4)
+  pool 69 -> top 12 (scores 19..9)
+  pool 77 -> top 12 (scores 13..8)
+  pool 77 -> top 12 (scores 17..8)
+  brief: 2700 chars, stop=end_turn, total 79.86s
+  brief: 2686 chars, stop=end_turn, total 80.64s
+  brief: 2498 chars, stop=end_turn, total 83.29s
+  brief: 2990 chars, stop=end_turn, total 84.02s
+  brief: 2962 chars, stop=end_turn, total 87.47s
+  ✓ T106 tt
+  ✓ T110 tt
+  brief: 2403 chars, stop=end_turn, total 115.02s
+  ✓ T112 tt
+  brief: 2399 chars, stop=end_turn, total 123.5s
+  ✓ T105 tt
+  ✓ T109 tt
+  ✓ T111 tt
+  ✓ T108 tt
+  brief: 2829 chars, stop=end_turn, total 140.85s
+  brief: 2940 chars, stop=end_turn, total 142.09s
+  ✓ T110 chat
+  ✓ T112 chat
+  ✓ T110 web
+  ✓ T111 chat
+  ✓ T105 chat
+  ✓ T106 chat
+  4 strategies generated
+    S1:         7 hits  | vitamin E cream scars skin
+    S2:        50 hits  | (vitamin E OR tocopherol OR alpha-tocopherol) AND (scar OR scarring OR cicatrix)
+  ✓ T113 tt
+    S3:        12 hits  | (vitamin E OR tocopherol) AND (scar OR cicatrix OR keloid OR hypertrophic scar) 
+    S4:        35 hits  | (vitamin E OR tocopherol) AND (wound healing OR scar prevention OR scar reductio
+  pool 52 -> top 12 (scores 19..8)
+  ✓ T112 web
+  ✓ T107 tt
+  4 strategies generated
+    S1:       157 hits  | magnesium migraine prevention
+    S2:       180 hits  | (magnesium OR magnesium oxide OR magnesium citrate OR magnesium sulfate) AND (mi
+    S3:        16 hits  | (magnesium OR magnesium supplementation) AND (migraine disorders[MeSH]) AND (pro
+  ✓ T105 web
+    S4:        17 hits  | (magnesium deficiency OR magnesium supplementation) AND (migraine OR headache) A
+  pool 51 -> top 12 (scores 22..8)
+  ✓ T109 chat
+  4 strategies generated
+    S1:    11,547 hits  | exercise diabetes management
+    S2:       864 hits  | (exercise OR physical activity OR aerobic training OR resistance training) AND (
+    S3:     2,868 hits  | (exercise OR physical activity OR exercise therapy[MeSH]) AND (diabetes mellitus
+  ✓ T111 web
+  ✓ T108 chat
+    S4:     2,414 hits  | (exercise intervention OR structured exercise OR lifestyle intervention) AND (di
+  ✓ T106 web
+  pool 79 -> top 12 (scores 22..8)
+  ✓ T113 chat
+  ✓ T107 chat
+  ✓ T109 web
+  4 strategies generated
+    S1:       955 hits  | dupilumab eczema
+    S2:     2,636 hits  | (dupilumab OR Dupixent) AND (eczema OR atopic dermatitis) AND (treatment OR ther
+    S3:       226 hits  | (dupilumab OR Dupixent) AND (atopic dermatitis OR eczema) AND (randomized contro
+    S4:     1,160 hits  | (dupilumab[MeSH Terms] OR dupilumab[Title/Abstract]) AND (Dermatitis, Atopic[MeS
+  pool 53 -> top 12 (scores 30..12)
+  4 strategies generated
+    S1:        72 hits  | yoga arthritis pain physical function
+    S2:       105 hits  | (yoga OR hatha yoga OR iyengar yoga) AND (arthritis OR osteoarthritis OR rheumat
+    S3:       190 hits  | (yoga OR yogic exercise OR mind-body therapy) AND (arthritis OR osteoarthritis O
+    S4:        12 hits  | "Yoga"[MeSH] AND ("Arthritis"[MeSH] OR "Osteoarthritis"[MeSH] OR "Arthritis, Rhe
+  pool 56 -> top 12 (scores 29..12)
+  4 strategies generated
+    S1:        95 hits  | fermented milk blood pressure hypertension
+    S2:       140 hits  | (fermented milk OR yogurt OR yoghurt OR kefir OR probiotic milk OR cultured milk
+    S3:        69 hits  | (fermented milk OR yogurt OR kefir OR Lactobacillus) AND ("blood pressure"[MeSH]
+    S4:        79 hits  | ("Cultured Milk Products"[MeSH] OR "Yogurt"[MeSH] OR "Kefir" OR fermented dairy)
+  pool 85 -> top 12 (scores 16..8)
+  brief: 2881 chars, stop=end_turn, total 106.33s
+  ✓ T107 web
+  4 strategies generated
+    S1:       908 hits  | sumatriptan acute migraine treatment
+    S2:     1,101 hits  | (sumatriptan OR Imitrex) AND (acute migraine OR migraine attack) AND (efficacy O
+  ✓ T115 tt
+    S3:       322 hits  | (sumatriptan OR Imitrex) AND (acute migraine OR migraine attack) AND (randomized
+  ✓ T113 web
+  brief: 2714 chars, stop=end_turn, total 143.05s
+    S4:       493 hits  | (sumatriptan[MeSH Terms] OR sumatriptan) AND (migraine disorders[MeSH Terms] OR 
+  pool 69 -> top 12 (scores 20..11)
+  ✓ T108 web
+  ✓ T114 tt
+  4 strategies generated
+    S1:     4,657 hits  | light therapy depression
+    S2:       321 hits  | (light therapy OR bright light therapy OR phototherapy) AND (depression OR depre
+    S3:       284 hits  | (bright light therapy OR light box OR light lamp) AND (depressive disorder[MeSH]
+    S4:       182 hits  | (phototherapy[MeSH] OR "bright light treatment") AND (non-seasonal depression OR
+  pool 90 -> top 12 (scores 14..7)
+  brief: 2586 chars, stop=end_turn, total 109.59s
+  brief: 2973 chars, stop=end_turn, total 141.28s
+  4 strategies generated
+    S1:        41 hits  | Aleve naproxen migraine headache relief
+    S2:       129 hits  | (naproxen OR naproxen sodium OR Aleve) AND (migraine OR migraine disorders) AND 
+    S3:        53 hits  | (naproxen OR naproxen sodium) AND (migraine disorders[MeSH]) AND (randomized con
+    S4:        85 hits  | (naproxen OR naproxen sodium) AND (acute migraine OR migraine attack) AND (analg
+  pool 62 -> top 12 (scores 29..10)
+  ✓ T115 chat
+  ✓ T114 chat
+  brief: 2782 chars, stop=end_turn, total 130.69s
+  brief: 3055 chars, stop=end_turn, total 117.98s
+  brief: 2934 chars, stop=end_turn, total 73.1s
+  ✓ T115 web
+  ✓ T116 tt
+  ✓ T120 tt
+  ✓ T119 tt
+  brief: 2861 chars, stop=end_turn, total 105.99s
+  4 strategies generated
+    S1:         0 hits  | toothpaste acne pimple treatment
+    S2:         5 hits  | (toothpaste OR dentifrice OR sodium lauryl sulfate OR triclosan) AND (acne vulga
+    S3:       372 hits  | (home remedy OR folk remedy OR alternative treatment) AND (acne vulgaris OR acne
+    S4:        15 hits  | (benzoyl peroxide OR salicylic acid OR spot treatment) AND (acne vulgaris) AND (
+  pool 44 -> top 12 (scores 8..4)
+  ✓ T118 tt
+  ✓ T117 tt
+  ✓ T116 chat
+  ✓ T114 web
+  ✓ T120 chat
+  4 strategies generated
+  brief: 2955 chars, stop=end_turn, total 167.09s
+    S1:       478 hits  | chondroitin osteoarthritis pain
+  ✓ T117 chat
+  ✓ T119 chat
+    S2:        73 hits  | (chondroitin OR chondroitin sulfate) AND (osteoarthritis) AND (pain OR analgesia
+  ✓ T118 chat
+    S3:       103 hits  | (chondroitin sulfate OR chondroitin) AND (osteoarthritis OR OA OR degenerative j
+  ✓ T121 tt
+    S4:        97 hits  | (chondroitin OR chondroitin sulfate) AND (knee osteoarthritis OR hip osteoarthri
+  pool 69 -> top 12 (scores 23..8)
+  ✓ T120 web
+  ✓ T116 web
+  ✓ T122 tt
+  ✓ T117 web
+  4 strategies generated
+    S1:       992 hits  | omega-3 hypertriglyceridemia
+    S2:     4,475 hits  | (omega-3 fatty acids OR fish oil OR eicosapentaenoic acid OR docosahexaenoic aci
+  4 strategies generated
+    S1:         7 hits  | aromatherapy massage rheumatoid arthritis
+    S3:       786 hits  | (omega-3 fatty acids OR fish oil OR EPA OR DHA OR icosapent ethyl OR Vascepa OR 
+    S2:         7 hits  | (aromatherapy OR essential oils OR aromatic oils) AND (massage OR massage therap
+    S4:       363 hits  | ("Fatty Acids, Omega-3"[MeSH]) AND ("Hypertriglyceridemia"[MeSH] OR "Triglycerid
+    S3:         4 hits  | (aromatherapy OR essential oil OR lavender OR eucalyptus OR peppermint) AND (mas
+    S4:        15 hits  | (complementary therapies OR complementary medicine OR alternative medicine OR ar
+  pool 79 -> top 12 (scores 22..8)
+  pool 19 -> top 12 (scores 26..4)
+  ✓ T121 chat
+  ✓ T119 web
+  ✓ T118 web
+  4 strategies generated
+    S1:       898 hits  | probiotics respiratory infections prevention
+  brief: 2333 chars, stop=end_turn, total 149.31s
+    [ncbi] retry 1 after HTTPError
+    S2:     1,497 hits  | (probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory 
+  brief: 2969 chars, stop=end_turn, total 121.34s
+    S3:       241 hits  | (probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory 
+    S4:       186 hits  | (probiotics[MeSH] OR "probiotic*") AND ("respiratory tract infections/prevention
+  pool 68 -> top 12 (scores 29..8)
+  ✓ T121 web
+  4 strategies generated
+    S1:         6 hits  | steam inhalation croup
+    S2:       108 hits  | (steam OR mist OR humidity OR humidified air OR hot vapor) AND (croup OR laryngo
+    S3:        19 hits  | (steam OR mist OR humidity OR humidified air OR humid air) AND (croup OR laryngo
+    S4:        70 hits  | (mist therapy OR mist treatment OR steam inhalation OR humidity therapy) AND (cr
+  pool 43 -> top 12 (scores 22..8)
+  ✓ T122 chat
+  brief: 2971 chars, stop=end_turn, total 94.63s
+  4 strategies generated
+  brief: 3095 chars, stop=end_turn, total 84.29s
+    S1:     1,997 hits  | minoxidil hair loss
+  4 strategies generated
+    S1:        17 hits  | Hoxsey treatment cancer
+  ✓ T123 tt
+    S2:       641 hits  | (minoxidil) AND (hair loss OR alopecia OR androgenetic alopecia OR pattern baldn
+    S2:         9 hits  | (Hoxsey OR "Hoxsey herbal" OR "Hoxsey formula" OR "Hoxsey tonic") AND (cancer OR
+    S3:         4 hits  | (Hoxsey OR "Hoxsey herbal" OR "Hoxsey formula") AND (cancer OR neoplasms[MeSH]) 
+    S3:       214 hits  | (minoxidil OR Rogaine) AND (alopecia OR hair loss OR androgenetic alopecia OR fe
+    S4:         4 hits  | ("complementary therapies"[MeSH] OR "alternative medicine" OR "herbal medicine")
+  pool 19 -> top 12 (scores 26..7)
+  ✓ T125 tt
+    S4:       226 hits  | (minoxidil[MeSH] OR minoxidil) AND (alopecia[MeSH] OR hair loss) AND (treatment 
+  pool 73 -> top 12 (scores 20..8)
+  ✓ T124 tt
+  ✓ T122 web
+  ✓ T127 tt
+  brief: 3062 chars, stop=end_turn, total 127.37s
+  4 strategies generated
+    S1:        41 hits  | l-theanine stress anxiety
+    S2:        79 hits  | (l-theanine OR theanine OR gamma-glutamylethylamide) AND (stress OR anxiety OR a
+    S3:        40 hits  | (l-theanine OR theanine) AND (anxiety OR stress OR cortisol OR relaxation OR anx
+    S4:        52 hits  | (l-theanine OR theanine OR "Camellia sinensis" amino acid) AND ("Anxiety"[MeSH] 
+  pool 65 -> top 12 (scores 28..8)
+  brief: 2393 chars, stop=end_turn, total 111.15s
+  ✓ T127 chat
+  ✓ T128 tt
+  ✓ T126 tt
+  ✓ T123 chat
+  brief: 2966 chars, stop=end_turn, total 102.39s
+  ✓ T130 tt
+  brief: 2966 chars, stop=end_turn, total 93.29s
+  ✓ T124 chat
+  ✓ T125 chat
+  ✓ T127 web
+  4 strategies generated
+    S1:        23 hits  | steam inhalation common cold
+    S2:     1,400 hits  | (steam inhalation OR heated humidified air OR vapour inhalation) AND (common col
+    S3:       305 hits  | (steam inhalation OR heated humidified air OR vapor inhalation) AND (common cold
+    S4:        77 hits  | ("Steam"[MeSH] OR "Humidity"[MeSH] OR heated humidified air OR steam inhalation)
+  pool 85 -> top 12 (scores 18..8)
+  ✓ T123 web
+  brief: 2738 chars, stop=end_turn, total 186.31s
+  ✓ T130 chat
+  ✓ T124 web
+  ✓ T125 web
+  4 strategies generated
+    S1:         3 hits  | mayonnaise lice treatment
+    S2:        16 hits  | (mayonnaise OR occlusive agents OR suffocation) AND (head lice OR Pediculus OR p
+    S3:       109 hits  | (home remedies OR alternative treatment OR occlusive therapy OR suffocation-base
+    S4:        15 hits  | (mayonnaise OR petroleum jelly OR olive oil OR dimethicone OR occlusive agent) A
+  pool 54 -> top 12 (scores 15..5)
+  4 strategies generated
+    S1:    29,516 hits  | exercise depression symptoms
+  4 strategies generated
+    S1:         2 hits  | tick removal methods petroleum jelly vaseline
+    S2:     3,033 hits  | (exercise OR physical activity OR aerobic exercise OR resistance training) AND (
+  ✓ T128 chat
+    S2:        50 hits  | (tick OR Ixodes OR Dermacentor) AND (removal OR detachment OR extraction) AND (p
+    S3:     1,657 hits  | (exercise OR physical activity OR exercise therapy[MeSH]) AND (depressive disord
+    S3:        61 hits  | (tick removal OR tick detachment) AND (methods OR techniques OR comparison) AND 
+    S4:     2,102 hits  | (exercise intervention OR structured exercise OR physical exercise program) AND 
+    S4:       635 hits  | (tick bite) AND (management OR treatment OR first aid) AND (review OR systematic
+  pool 70 -> top 12 (scores 16..10)
+  pool 74 -> top 12 (scores 15..5)
+  ✓ T126 chat
+  ✓ T131 tt
+  ✓ T129 tt
+  ✓ T128 web
+  brief: 2624 chars, stop=end_turn, total 90.34s
+  ✓ T130 web
+  ✓ T132 tt
+  ✓ T126 web
+  brief: 2292 chars, stop=end_turn, total 96.21s
+  4 strategies generated
+  brief: 2600 chars, stop=end_turn, total 98.17s
+    S1:       213 hits  | zinc common cold treatment
+  4 strategies generated
+    S1:        54 hits  | dates iron deficiency anemia
+    [ncbi] retry 1 after HTTPError
+  ✓ T134 tt
+    S2:        64 hits  | (Phoenix dactylifera OR date fruit OR dates) AND (iron deficiency anemia OR iron
+    S2:     1,783 hits  | (zinc OR zinc sulfate OR zinc gluconate OR zinc acetate OR zinc lozenges) AND (c
+  ✓ T129 chat
+    S3:        13 hits  | (Phoenix dactylifera OR date fruit OR date palm) AND (hemoglobin OR hematocrit O
+    S3:       218 hits  | (zinc OR zinc supplementation OR zinc lozenges) AND (common cold OR upper respir
+    S4:        22 hits  | (dates OR date fruit OR Phoenix dactylifera) AND (iron OR iron bioavailability O
+    S4:       123 hits  | (zinc[MeSH Terms]) AND (common cold[MeSH Terms] OR respiratory tract infections[
+  pool 62 -> top 12 (scores 17..8)
+  pool 65 -> top 12 (scores 20..12)
+  ✓ T135 tt
+  brief: 2967 chars, stop=end_turn, total 127.16s
+  ✓ T132 chat
+  4 strategies generated
+    S1:         1 hits  | vinegar fish bone dissolution
+    S2:        15 hits  | (vinegar OR acetic acid) AND (fish bone OR foreign body) AND (dissolution OR dis
+    S3:         0 hits  | (acetic acid OR vinegar) AND (fish bone OR fishbone) AND (esophagus OR pharynx O
+    S4:        19 hits  | (fish bone OR fishbone) AND (foreign body) AND (home remedy OR conservative mana
+  pool 34 -> top 12 (scores 12..4)
+  ✓ T132 web
+  ✓ T134 chat
+  ✓ T135 chat
+  ✓ T131 chat
+  ✓ T133 tt
+  4 strategies generated
+    S1:         3 hits  | copper bracelets arthritis pain
+    S2:         3 hits  | (copper bracelet OR copper bangle OR copper wristband) AND (arthritis OR osteoar
+    S3:         6 hits  | (copper bracelet OR copper bangle OR magnetic bracelet) AND (arthritis OR joint 
+    S4:        16 hits  | (complementary therapies OR alternative medicine) AND (copper) AND (arthritis OR
+  pool 22 -> top 12 (scores 24..4)
+  ✓ T129 web
+  ✓ T135 web
+  4 strategies generated
+    S1:       161 hits  | antifungal cream athlete's foot treatment
+  brief: 2761 chars, stop=end_turn, total 133.11s
+    S2:       796 hits  | (tinea pedis OR athlete's foot) AND (antifungal agents OR antifungal cream OR to
+    S3:        60 hits  | (tinea pedis) AND (clotrimazole OR terbinafine OR miconazole OR ketoconazole OR 
+    S4:       262 hits  | (tinea pedis[MeSH] OR athlete's foot) AND (antifungal agents[MeSH] OR antifungal
+  pool 80 -> top 12 (scores 24..8)
+  ✓ T134 web
+  4 strategies generated
+    S1:       209 hits  | probiotics antibiotic-associated diarrhea children
+  ✓ T133 chat
+    S2:       283 hits  | (probiotics OR Lactobacillus OR Saccharomyces OR Bifidobacterium) AND (antibioti
+    S3:        83 hits  | (probiotics OR "probiotic agents" OR Lactobacillus OR Saccharomyces boulardii OR
+  ✓ T137 tt
+    S4:       106 hits  | ("Probiotics"[MeSH]) AND ("Diarrhea"[MeSH]) AND ("Anti-Bacterial Agents"[MeSH]) 
+  pool 56 -> top 12 (scores 32..12)
+  4 strategies generated
+    S1:         4 hits  | cocoa butter stretch marks pregnancy
+    S2:         5 hits  | (cocoa butter OR theobroma oil) AND (stretch marks OR striae gravidarum OR stria
+    S3:         3 hits  | (cocoa butter OR theobroma oil OR topical emollient) AND (striae gravidarum OR s
+    S4:         2 hits  | (topical preparations OR emollients OR moisturizer OR cocoa butter OR shea butte
+  pool 7 -> top 7 (scores 22..7)
+  brief: 2733 chars, stop=end_turn, total 179.54s
+  ✓ T131 web
+  brief: 2916 chars, stop=end_turn, total 153.1s
+  ✓ T133 web
+  ✓ T136 tt
+  4 strategies generated
+    S1:       602 hits  | Tylenol osteoarthritis symptoms
+    S2:     1,005 hits  | (acetaminophen OR paracetamol OR Tylenol) AND (osteoarthritis) AND (pain OR symp
+    S3:       181 hits  | (acetaminophen OR paracetamol) AND (osteoarthritis OR OA OR degenerative joint d
+    S4:       220 hits  | (acetaminophen OR paracetamol) AND (knee osteoarthritis OR hip osteoarthritis) A
+  pool 77 -> top 12 (scores 22..8)
+  brief: 2565 chars, stop=end_turn, total 118.41s
+  brief: 2590 chars, stop=end_turn, total 98.31s
+  4 strategies generated
+    S1:     1,496 hits  | music therapy depression
+    S2:     1,954 hits  | (music therapy OR music intervention OR music-based intervention) AND (depressio
+    S3:       779 hits  | (music therapy OR music intervention OR music-based intervention) AND (depressio
+    S4:       369 hits  | ("Music Therapy"[MeSH]) AND ("Depressive Disorder"[MeSH] OR "Depression"[MeSH]) 
+  pool 46 -> top 12 (scores 27..12)
+  ✓ T138 tt
+  brief: 2949 chars, stop=end_turn, total 87.64s
+  ✓ T140 tt
+  brief: 2250 chars, stop=end_turn, total 140.37s
+  ✓ T137 chat
+  ✓ T142 tt
+  ✓ T139 tt
+  ✓ T140 chat
+  ✓ T138 chat
+  ✓ T141 tt
+  ✓ T136 chat
+  brief: 3212 chars, stop=end_turn, total 122.0s
+  brief: 3008 chars, stop=end_turn, total 112.45s
+  ✓ T136 web
+  ✓ T142 chat
+  ✓ T140 web
+  ✓ T138 web
+  ✓ T144 tt
+  4 strategies generated
+    S1:        59 hits  | vitamin D supplementation asthma management
+  ✓ T139 chat
+  ✓ T141 chat
+    S2:     1,112 hits  | (vitamin D OR cholecalciferol OR ergocalciferol OR 25-hydroxyvitamin D) AND (ast
+    S3:       218 hits  | (vitamin D OR cholecalciferol) AND (asthma) AND (exacerbation OR lung function O
+    S4:        86 hits  | ("Vitamin D"[MeSH] OR "Cholecalciferol"[MeSH]) AND ("Asthma"[MeSH]) AND ("Dietar
+  pool 74 -> top 12 (scores 32..8)
+  ✓ T137 web
+  4 strategies generated
+  ✓ T143 tt
+    S1:       107 hits  | soy formula infant allergy prevention
+    S2:       111 hits  | (soy formula OR soy-based formula OR soy protein formula) AND (allergy OR allerg
+    S3:        30 hits  | (soy formula OR soy-based formula) AND (food allergy OR eczema OR atopic dermati
+    S4:        10 hits  | (soy protein infant formula) AND (allergy prevention OR atopy prevention) AND (c
+  pool 46 -> top 12 (scores 26..8)
+  ✓ T142 web
+  4 strategies generated
+    S1:       132 hits  | chitosan body weight loss
+    [ncbi] retry 1 after HTTPError
+    S2:       379 hits  | (chitosan) AND (body weight OR weight loss OR obesity OR overweight OR body mass
+    S3:        38 hits  | (chitosan) AND (weight loss OR weight reduction OR anti-obesity OR fat absorptio
+    S4:        81 hits  | (chitosan OR chitosan oligosaccharide OR chitin) AND (body weight OR body compos
+  pool 63 -> top 12 (scores 24..9)
+  4 strategies generated
+    S1:        33 hits  | omega-3 borderline personality disorder
+    [ncbi] retry 1 after HTTPError
+    S2:        43 hits  | (omega-3 OR omega-3 fatty acids OR fish oil OR eicosapentaenoic acid OR docosahe
+    S3:        19 hits  | (omega-3 fatty acids OR fish oil OR polyunsaturated fatty acids OR PUFA OR EPA O
+    S4:        59 hits  | (omega-3 OR fish oil OR PUFA) AND (borderline personality disorder OR BPD OR per
+  pool 62 -> top 12 (scores 20..9)
+  ✓ T144 chat
+  4 strategies generated
+    S1:       115 hits  | home exercise hip osteoarthritis pain
+    S2:        96 hits  | (home-based exercise OR home exercise program OR self-managed exercise) AND (hip
+    S3:        41 hits  | (home-based exercise OR home exercise OR unsupervised exercise OR self-directed 
+    S4:        47 hits  | ("Osteoarthritis, Hip"[MeSH]) AND ("Exercise Therapy"[MeSH] OR "Exercise"[MeSH])
+  pool 61 -> top 12 (scores 31..12)
+  ✓ T141 web
+  ✓ T139 web
+  ✓ T144 web
+  brief: 2945 chars, stop=end_turn, total 84.43s
+  brief: 2903 chars, stop=end_turn, total 90.91s
+  ✓ T143 chat
+  brief: 2627 chars, stop=end_turn, total 93.72s
+  4 strategies generated
+    S1:       921 hits  | antioxidant supplements fertility
+    S2:     6,980 hits  | (antioxidants OR vitamin E OR vitamin C OR selenium OR zinc OR coenzyme Q10 OR N
+    S3:       809 hits  | (antioxidants) AND (infertility OR subfertility OR reproductive outcome OR pregn
+    S4:     1,565 hits  | ("Antioxidants"[MeSH] OR "Dietary Supplements"[MeSH]) AND ("Infertility"[MeSH] O
+  pool 72 -> top 12 (scores 29..8)
+  ✓ T147 tt
+  ✓ T148 tt
+  ✓ T146 tt
+  ✓ T147 chat
+  ✓ T143 web
+  brief: 2934 chars, stop=end_turn, total 153.4s
+  brief: 2852 chars, stop=end_turn, total 119.52s
+  ✓ T145 tt
+  ✓ T149 tt
+  ✓ T148 chat
+  ✓ T147 web
+  ✓ T146 chat
+  ✓ T149 chat
+  ✓ T145 chat
+  brief: 3531 chars, stop=end_turn, total 128.77s
+  ✓ T148 web
+  ✓ T146 web
+  ✓ T149 web
+  ✓ T145 web
+  ✓ T150 tt
+  ✓ T150 chat
+  ✓ T150 web
+done 2026-12-01T19:16:47Z

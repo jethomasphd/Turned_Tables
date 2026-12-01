@@ -1,0 +1,3070 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can fermented milk help mitigate high blood pressure?",
+    "session": {
+      "id": "1828d0d7-f4ca-4b74-bf96-b2b4825c9a30",
+      "created": "2026-12-01T18:57:15Z",
+      "sealed": "2026-12-01T18:59:25Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can fermented milk help mitigate high blood pressure?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "fermented milk blood pressure hypertension",
+          "strategy": "Broad search for any studies linking fermented milk to blood pressure or hypertension"
+        },
+        {
+          "query": "(fermented milk OR yogurt OR yoghurt OR kefir OR probiotic milk OR cultured milk) AND (blood pressure OR hypertension OR antihypertensive) AND (randomized controlled trial OR meta-analysis OR systematic review)",
+          "strategy": "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes"
+        },
+        {
+          "query": "(fermented milk OR yogurt OR kefir OR Lactobacillus) AND (\"blood pressure\"[MeSH] OR \"hypertension\"[MeSH]) AND (bioactive peptides OR ACE inhibitory OR angiotensin converting enzyme)",
+          "strategy": "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects"
+        },
+        {
+          "query": "(\"Cultured Milk Products\"[MeSH] OR \"Yogurt\"[MeSH] OR \"Kefir\" OR fermented dairy) AND (\"Hypertension\"[MeSH] OR \"Blood Pressure\"[MeSH] OR systolic OR diastolic) AND (clinical trial[pt] OR meta-analysis[pt] OR review[pt])",
+          "strategy": "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "22513955",
+        "doi": "10.1002/14651858.CD008118.pub2",
+        "title": "Fermented milk for hypertension.",
+        "authors": [
+          "Usinger Lotte",
+          "Reimer Christina",
+          "Ibsen Hans"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2012,
+        "abstract": "BACKGROUND: Fermented milk has been suggested to have a blood pressure lowering effect through increased content of proteins and peptides produced during the bacterial fermentation. Hypertension is one of the major risk factors for cardiovascular disease world wide and new blood pressure reducing lifestyle interventions, such as fermented milk, would be of great importance.\n\nOBJECTIVES: To investigate whether fermented milk or similar products produced by lactobacilli fermentation of milk proteins has any blood pressure lowering effect in humans when compared to no treatment or placebo.\n\nSEARCH METHODS: The Cochrane Central Register of Controlled Trials (CENTRAL), English language databases, including MEDLINE (1966-2011), EMBASE (1974-2011), Cochrane Complementary Medicine Trials Register, Allied and Complementary Medicine (AMED) (1985-2011), Food science and technology abstracts (1969-2011).\n\nSELECTION CRITERIA: Randomised controlled trials; cross over and parallel studies evaluating the effect on blood pressure of fermented milk in humans with an intervention period of 4 weeks or longer.\n\nDATA COLLECTION AND ANALYSIS: Data was extracted individually by two authors, afterwards agreement had to be obtained before imputation in the review.\n\nMAIN RESULTS: A modest overall effect of fermented milk on SBP was found (MD -2.45; 95% CI -4.30 to -0.60), no effect was evident on DBP (MD -0.67; 95% CI -1.48, 0.14).\n\nAUTHORS' CONCLUSIONS: The review does not support an effect of fermented milk on blood pressure. Despite the positive effect on SBP the authors conclude, for several reasons, that fermented milk has no effect on blood pressure. The effect found was very modest and only on SBP, the included studies were very heterogeneous and several with weak methodology. Finally, sensitivity and subgroup analyses could not reproduce the antihypertensive effect. The results do not give notion to the use of fermented milk as treatment for hypertension or as a lifestyle intervention for pre-hypertension nor would it influence population blood pressure.",
+        "plain_title": "Can Fermented Milk Lower High Blood Pressure?",
+        "plain_summary": "This review set out to examine whether milk fermented by beneficial bacteria — which produces special proteins during the process — can lower blood pressure compared to no treatment or a placebo, since high blood pressure is a major risk factor for heart disease worldwide.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          21,
+          5
+        ]
+      },
+      {
+        "pmid": "23823502",
+        "doi": "10.1017/S0007114513001712",
+        "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials.",
+        "authors": [
+          "Dong Jia-Yi",
+          "Szeto Ignatius M Y",
+          "Makinen Kimmo",
+          "Gao Qiutao",
+          "Wang Junkuan",
+          "Qin Li-Qiang",
+          "Zhao Youyou"
+        ],
+        "journal": "The British journal of nutrition",
+        "year": 2013,
+        "abstract": "Previous studies have suggested that probiotic fermented milk may possess blood pressure (BP)-lowering properties. In the present study, we aimed to systematically examine the effect of probiotic fermented milk on BP by conducting a meta-analysis of randomised controlled trials. PubMed, Cochrane library and the ClinicalTrials.gov databases were searched up to March 2012 to identify eligible studies.The reference lists of the obtained articles were also reviewed. Either a fixed-effects or a random-effects model was used to calculate the combined treatment effect. Meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo, produced a significant reduction of 3·10 mmHg (95% CI 24·64, 21·56) in systolic BP and 1·09 mmHg (95% CI 22·11, 20·06) in diastolic BP. Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (23·98 v. 22·09 mmHg). Analysis of trials conducted in Japan showed a greater reduction than those conducted in European countries for both systolic BP (26·12 v. 22·08 mmHg) and diastolic BP (23·45 v. 20·52 mmHg). Some evidence of publication bias was present, but sensitivity analysis excluding small trials that reported extreme results only affected the pooled effect size minimally. In summary, the present meta-analysis suggested that probiotic fermented milk has BP-lowering effects in pre-hypertensive and hypertensive subjects.",
+        "plain_title": "Combined Analysis Shows Fermented Milk May Slightly Lower Blood Pressure",
+        "plain_summary": "By pooling results from 14 randomized controlled trials, researchers found that drinking milk fermented with probiotics (beneficial bacteria) appears to have blood pressure-lowering properties, supporting its potential role in managing high blood pressure.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          2,
+          13,
+          6
+        ]
+      },
+      {
+        "pmid": "17311982",
+        "doi": "10.1093/jn/137.3.825S",
+        "title": "Milk peptides and blood pressure.",
+        "authors": [
+          "Jauhiainen Tiina",
+          "Korpela Riitta"
+        ],
+        "journal": "The Journal of nutrition",
+        "year": 2007,
+        "abstract": "Epidemiological studies suggest that milk consumption and dietary intake of dairy proteins are inversely related to the risk for hypertension. Also, some intervention studies have shown a blood pressure-lowering effect of milk products and dairy proteins. Milk peptides are formed from milk proteins by enzymatic breakdown by digestive enzymes or by the proteinases formed by lactobacilli during the fermentation of milk. Several milk peptides have been shown to have antihypertensive effects in animal and in clinical studies. The most studied mechanism underlying the antihypertensive effects of milk peptides is inhibition of angiotensin-converting enzyme. Milk peptides may also have other additional mechanisms to lower blood pressure such as opioid-like activities and mineral-binding and antithrombotic properties. The future challenge is to identify the antihypertensive components in milk and their mechanisms of action and thus to find more possibilities for using these constituents and products as a dietary treatment of hypertension.",
+        "plain_title": "Small Protein Fragments in Milk May Reduce Blood Pressure",
+        "plain_summary": "Research suggests that people who consume more milk and dairy proteins tend to have lower blood pressure risk, likely because digestion or bacterial fermentation of milk creates tiny protein fragments (peptides) that block an enzyme involved in raising blood pressure — similar to how some blood pressure medications work.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          12,
+          20
+        ]
+      },
+      {
+        "pmid": "36914032",
+        "doi": "10.1016/j.advnut.2023.03.004",
+        "title": "Effects of Dairy Intake on Markers of Cardiometabolic Health in Adults: A Systematic Review with Network Meta-Analysis.",
+        "authors": [
+          "Kiesswetter Eva",
+          "Stadelmaier Julia",
+          "Petropoulou Maria",
+          "Morze Jakub",
+          "Grummich Kathrin",
+          "Roux Isabelle",
+          "Lay Roberta",
+          "Himmelsbach Lisa",
+          "Kussmann Martin",
+          "Roeger Christine",
+          "Rubach Malte",
+          "Hauner Hans",
+          "Schwingshackl Lukas"
+        ],
+        "journal": "Advances in nutrition (Bethesda, Md.)",
+        "year": 2023,
+        "abstract": "The health effects of dairy products are still a matter of scientific debate owing to inconsistent findings across trials. Therefore, this systematic review and network meta-analysis (NMA) aimed to compare the effects of different dairy products on markers of cardiometabolic health. A systematic search was conducted in 3 electronic databases [MEDLINE, Cochrane Central Register of Controlled Trials (CENTRAL), and Web of Science; search date: 23 September 2022]. This study included randomized controlled trials (RCTs) with a ≥12-wk intervention comparing any 2 of the eligible interventions [e.g., high dairy (≥3 servings/d or equal amount in grams per day), full-fat dairy, low-fat dairy, naturally fermented milk products, and low dairy/control (0-2 servings/d or usual diet)]. A pairwise meta-analysis and NMA using random-effects model was performed in the frequentist framework for 10 outcomes [body weight, BMI, fat mass, waist circumference, low-density lipoprotein cholesterol, high-density lipoprotein (HDL) cholesterol, triglycerides, fasting glucose, glycated hemoglobin, and systolic blood pressure]. Continuous outcome data were pooled using mean differences (MDs) and dairy interventions ranked using the surface under the cumulative ranking curve. Nineteen RCTs with 1427 participants were included. High-dairy intake (irrespective of fat content) showed no detrimental effects on anthropometric outcomes, blood lipids, and blood pressure. Both low-fat and full-fat dairy improved systolic blood pressure (MD: -5.22 to -7.60 mm Hg; low certainty) but, concomitantly, may impair glycemic control (fasting glucose-MD: 0.31-0.43 mmol/L; glycated hemoglobin-MD: 0.37%-0.47%). Full-fat dairy may increase HDL cholesterol compared with a control diet (MD: 0.26 mmol/L; 95% CI: 0.03, 0.49 mmol/L). Yogurt improved waist circumference (MD: -3.47 cm; 95% CI: -6.92, -0.02 cm; low certainty), triglycerides (MD: -0.38 mmol/L; 95% CI: -0.73, -0.03 mmol/L; low certainty), and HDL cholesterol (MD: 0.19 mmol/L; 95% CI: 0.00, 0.38 mmol/L) compared with milk. In conclusion, our findings indicate that there is little robust evidence that a higher dairy intake has detrimental effects on markers of cardiometabolic health. This review was registered at PROSPERO as CRD42022303198.",
+        "plain_title": "Comparing Different Dairy Products' Effects on Heart Health Markers",
+        "plain_summary": "This large combined analysis of clinical trials lasting at least 12 weeks compared various dairy products — such as milk, yogurt, and cheese — to see which ones, if any, improve markers of heart and metabolic health like blood pressure, cholesterol, and blood sugar.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Network Meta-Analysis"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          1
+        ]
+      },
+      {
+        "pmid": "39695092",
+        "doi": "10.1038/s41387-024-00354-7",
+        "title": "The effect of a new developed synbiotic yogurt consumption on metabolic syndrome components in adults with metabolic syndrome: a randomized controlled clinical trial.",
+        "authors": [
+          "Zolghadrpour Mohammad-Amin",
+          "Jowshan Mohammad-Reza",
+          "Heidari Seyedmahalleh Mohammad",
+          "Karimpour Farzad",
+          "Imani Hossein",
+          "Asghari Somayyeh"
+        ],
+        "journal": "Nutrition & diabetes",
+        "year": 2024,
+        "abstract": "BACKGROUND: Studies have proposed that probiotic intake may ameliorate some of the clinical components of metabolic syndrome (MetS). This study aimed to determine the effects of a new developed synbiotic yogurt containing Lactobacillus plantarum, Lactobacillus pentosus, and Chloromyces marcosianos yeast on the components of MetS in adults with MetS.\n\nMETHODS: In this randomized, placebo-controlled, clinical trial, 44 participants were divided into two groups to receive 300 grams of synbiotic yogurt or regular yogurt daily for 12 weeks. Anthropometric measurements, blood pressure, and biochemical parameters evaluated before and after the intervention.\n\nRESULTS: Daily consumption of synbiotic yogurt containing L. plantarum, L. pentosus, and C. marcosianos yeast in adults with MetS caused a significant decrease in the levels of fasting blood glucose (FBG) (p = 0.005), fasting insulin (p = 0.001), homeostatic model assessment for insulin resistance (HOMA-IR) index (p < 0.001), waist to hip ratio (WHR) (p = 0.02) and systolic blood pressure (p = 0.008) in the intervention group compared to the control group.\n\nCONCLUSIONS: According to the findings of this study, daily consumption of the synbiotic yogurt was associated with improvements in insulin resistance, systolic blood pressure and WHR, which could be beneficial in patients with MetS.",
+        "plain_title": "Special Yogurt With Added Beneficial Microbes Tested on Metabolic Syndrome",
+        "plain_summary": "In a 12-week trial, adults with metabolic syndrome (a cluster of conditions including high blood pressure, high blood sugar, and excess belly fat) ate either a specially formulated yogurt containing multiple beneficial bacteria and yeast or regular yogurt daily to see if it improved their blood pressure and other health markers.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          2
+        ]
+      },
+      {
+        "pmid": "24695891",
+        "doi": "10.3945/ajcn.113.073015",
+        "title": "Yogurt and dairy product consumption to prevent cardiometabolic diseases: epidemiologic and experimental studies.",
+        "authors": [
+          "Astrup Arne"
+        ],
+        "journal": "The American journal of clinical nutrition",
+        "year": 2014,
+        "abstract": "Dairy products contribute important nutrients to our diet, including energy, calcium, protein, and other micro- and macronutrients. However, dairy products can be high in saturated fats, and dietary guidelines generally recommend reducing the intake of saturated fatty acids (SFAs) to reduce coronary artery disease (CAD). Recent studies question the role of SFAs in cardiovascular disease (CVD) and have found that substitution of SFAs in the diet with omega-6 (n-6) polyunsaturated fatty acids abundant in vegetable oils can, in fact, lead to an increased risk of death from CAD and CVD, unless they are balanced with n-3 polyunsaturated fat. Replacing SFAs with carbohydrates with a high glycemic index is also associated with a higher risk of CAD. Paradoxically, observational studies indicate that the consumption of milk or dairy products is inversely related to incidence of CVD. The consumption of dairy products has been suggested to ameliorate characteristics of the metabolic syndrome, which encompasses a cluster of risk factors including dyslipidemia, insulin resistance, increased blood pressure, and abdominal obesity, which together markedly increase the risk of diabetes and CVD. Dairy products, such as cheese, do not exert the negative effects on blood lipids as predicted solely by the content of saturated fat. Calcium and other bioactive components may modify the effects on LDL cholesterol and triglycerides. Apart from supplying valuable dairy nutrients, yogurt may also exert beneficial probiotic effects. The consumption of yogurt, and other dairy products, in observational studies is associated with a reduced risk of weight gain and obesity as well as of CVD, and these findings are, in part, supported by randomized trials.",
+        "plain_title": "Can Yogurt and Dairy Protect Against Heart Disease?",
+        "plain_summary": "This review examines evidence that dairy products, including yogurt, may actually help protect against heart disease despite containing saturated fat, challenging the traditional advice to strictly limit dairy fat intake.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          18,
+          3
+        ]
+      },
+      {
+        "pmid": "35920045",
+        "doi": "10.1017/S0007114522002537",
+        "title": "Short-term effects of goat milk yogurt-containing angiotensin-converting enzyme inhibitory peptides and two raisin varieties on subjective appetite, blood pressure and glycaemic responses in healthy adults. Results from a randomised clinical trial.",
+        "authors": [
+          "Papakonstantinou Emilia",
+          "Manolopoulou Eugenia",
+          "Papamichalopoulos Argyris",
+          "Kounenidaki Chryssi",
+          "Mitrogeorgou Theodora",
+          "Georgalaki Marina",
+          "Tsakalidou Effie"
+        ],
+        "journal": "The British journal of nutrition",
+        "year": 2023,
+        "abstract": "Goat milk yogurt (GMY) and raisins are popular foods with a favourable nutrient profile. Our aim was to determine the glycaemic index (GI) and postprandial responses to GMY-containing angiotensin-converting enzyme inhibitory (ACE-I) peptides carrying the RPKHPINHQ isracidin fragment and two Greek raisin varieties in an acute feeding setting. A total of twelve healthy participants (four male and eight female) consumed breakfast study foods containing 25 g available carbohydrate on seven occasions over a 3- to 9-week period: food 1: D-glucose (25 g) served as the control and was consumed on three separate occasions; food 2: GMY (617·28 g); food 3: Corinthian raisins (37·76 g); food 4: Sultana raisins (37·48 g) and food 5: GMY & C (308·64 g GMY and 18·88 g C). Postprandial glucose was measured over a 2 h period for the determination of GI and glycaemic load (GL). Subjective appetite ratings (hunger, fullness and desire to eat) were assessed by visual analogue scales (100 mm) at 0–120 min. Blood pressure (systolic and diastolic; BP) was measured at baseline and 120 min. GMY provided low GI (26), C and S provided high GI/low GL (75/10 and 70/9, respectively) and GMYC provided low GI (47) values on glucose scale compared with D-glucose. Peak blood glucose rise was significantly lower only for GMY and GMYC compared with reference food (D-Glucose), as well as C and S (Pfor all < 0·05). No differences were observed between test foods for fasting glucose, BP and subjective appetite. In conclusion, GMY and GMYC attenuated postprandial glycaemic responses, which may offer advantages to glycaemic control.",
+        "plain_title": "Goat Milk Yogurt With Special Peptides Tested on Blood Pressure",
+        "plain_summary": "In a small trial with 12 healthy adults, researchers tested whether goat milk yogurt containing special protein fragments that block a blood pressure-raising enzyme could lower blood pressure and blood sugar levels in a single-meal setting compared to other breakfast foods.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          18
+        ]
+      },
+      {
+        "pmid": "21779574",
+        "doi": "10.1039/c1fo10017c",
+        "title": "The potential role of milk-derived peptides in cardiovascular disease.",
+        "authors": [
+          "Phelan Martha",
+          "Kerins David"
+        ],
+        "journal": "Food & function",
+        "year": 2011,
+        "abstract": "Bioactive peptides derived from milk proteins are of particular interest to the food industry due to the potential functional and physiological roles that they demonstrate, particularly in relation to cardiovascular disease (CVD). By 2020 it is estimated that heart disease and stroke will become the leading cause of death and disability worldwide. Acute and chronic cardiovascular events may result from alterations in the activity of the renin-angiotensin aldosterone system and activation of the coagulation cascade and of platelets. Medications that inhibit angiotensin converting enzyme (ACE) are widely prescribed in the treatment and prevention of cardiovascular disease. ACE inhibitory peptides are of particular interest due to the presence of encrypted inhibitory peptide sequences. In particular, Ile-Pro-Pro and Val-Pro-Pro are fore runners in ACE inhibition, and have been incorporated into commercial products. Additionally, studies to identify additional novel peptides with similar bio-activity and the ability to withstand digestion during transit through the gastrointestinal tract are ongoing. The potential sources of such peptides in cheese and other dairy products are discussed. Challenges to the bio-availability of such peptides in the gastro intestinal tract are also reviewed. Activation of platelets and the coagulation cascade play a central role in the progression of cardiovascular disease. Platelets from such patients show spontaneous aggregation and an increased sensitivity to agonists which results in vascular damage and endothelial dysfunction associated with CVD. Peptide sequences exhibiting anti-thrombotic activity have been identified from fermented milk products. Studies on such peptides are reviewed and their effects on platelet function are discussed. Finally the ability of food derived peptides to decrease the formation of blood clots (thrombi) is reviewed. In conclusion, due to the widespread nature of cardiovascular disease, the identification of food derived compounds that exhibit a beneficial effect in such widespread areas of CVD regulation will have strong clinical potential. Due to the perception that food derived products have an acceptable risk profile they have the potential for widespread acceptance by the public. In this review, selected biological effects relating to CVD are discussed with a view to providing essential information to researchers.",
+        "plain_title": "Milk Protein Fragments Could Help Prevent Heart Disease",
+        "plain_summary": "This review discusses how small protein fragments released from milk during digestion may help prevent heart disease by blocking an enzyme that raises blood pressure and by reducing blood clotting — mechanisms similar to those targeted by common heart medications.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects",
+            "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          4
+        ]
+      },
+      {
+        "pmid": "37709021",
+        "doi": "10.3168/jds.2023-23566",
+        "title": "Buffalo yogurt fermented with commercial starter and Lactobacillus plantarum originating from breast milk lowered blood pressure in pregnant hypertensive rats.",
+        "authors": [
+          "Yi Liang",
+          "Min Jiang Tie",
+          "Jun Chen Li",
+          "Long He Xiao",
+          "Khoo Hock Eng",
+          "Ying Zhao Jun",
+          "Le Song Jia"
+        ],
+        "journal": "Journal of dairy science",
+        "year": 2024,
+        "abstract": "Nutritional therapy, which may have advantages over medication, is being investigated as a novel treatment for pregnancy-induced hypertension. Several studies have shown that probiotic yogurt supplementation during pregnancy has beneficial effects on maternal and fetal health. In this study, fermented buffalo milk was produced with yogurt culture and Lactobacillus plantarum B, a probiotic isolated from healthy breast milk with high angiotensin-converting enzyme inhibitory activity. The fermentation conditions under which the angiotensin-converting enzyme (ACE) inhibitory activity reached 84.51% were optimized by the response surface method as follows: 2 × 106 cfu/mL of L. plantarum B, yogurt culture 2.5 × 105 cfu/mL, and 8 h at 37°C. The distribution of ACE inhibitory peptides from fermented buffalo milk and fermented cow milk were further analyzed by liquid chromatography-mass spectrometry. By searching according to the structural features of ACE inhibitory peptides, 29 and 11 peptides containing ACE inhibitory peptide features were found in fermented buffalo milk and fermented cow milk, respectively. To investigate the in vivo antihypertensive activity of fermented buffalo milk, 18 pregnant rats were divided into 3 groups (n = 6 in each group) and administered 10 mL of normal saline, yogurt (20 mg/kg), or labetalol hydrochloride (4 mg/kg) daily from the beginning of pregnancy to parturition. To induce hypertension, methyl nitrosoarginine (125 mg/kg) was injected subcutaneously every day from d 15 of pregnancy to the day of delivery. Blood pressure was not significantly changed in the yogurt and labetalol groups after induction of hypertension and was lower compared with the normal saline group, but there was no difference between the yogurt and labetalol groups. This implied that the buffalo yogurt had a preventive and antihypertensive effect in the pregnancy-induced hypertensive rat model. Further studies to determine the mechanism of action, as well as a randomized control trial, are warranted.",
+        "plain_title": "Buffalo Yogurt With Breast-Milk Bacteria Lowered Blood Pressure in Rats",
+        "plain_summary": "In an animal study, yogurt made from buffalo milk and fermented with a beneficial bacterium originally found in human breast milk significantly lowered blood pressure in pregnant rats with high blood pressure, suggesting it could be a dietary approach to managing pregnancy-related hypertension.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          5,
+          6
+        ]
+      },
+      {
+        "pmid": "12540390",
+        "doi": "10.1093/ajcn/77.2.326",
+        "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects.",
+        "authors": [
+          "Seppo Leena",
+          "Jauhiainen Tiina",
+          "Poussa Tuija",
+          "Korpela Riitta"
+        ],
+        "journal": "The American journal of clinical nutrition",
+        "year": 2003,
+        "abstract": "BACKGROUND: Angiotensin-converting enzyme (ACE; EC 3.4.15.1) plays a dual role in the regulation of hypertension: it catalyzes the production of the vasoconstrictor angiotensin II and it inactivates the vasodilator bradykinin. By inhibiting these processes, ACE inhibitors have antihypertensive effects. Peptides derived from milk proteins can have ACE-inhibiting properties and may thus be used as antihypertensive components.\n\nOBJECTIVE: We evaluated the long-term blood pressure-lowering effect of milk fermented by Lactobacillus helveticus LBK-16H in hypertensive subjects.\n\nDESIGN: In a randomized placebo-controlled study, 39 hypertensive patients received 150 mL/d of either L. helveticus LBK-16H fermented milk or a control product for 21 wk after a 2-wk run-in period. During the run-in period, the average baseline diastolic and systolic blood pressure values were 155 and 97 mm Hg, respectively, in the test product group and 152 and 96 mm Hg, respectively, in the control group. After the run-in period, blood pressure was measured at home on the same day every week with the use of an automatic blood pressure recorder.\n\nRESULTS: There was a mean difference of 6.7 +/- 3.0 mm Hg in systolic blood pressure (P = 0.030) and of 3.6 +/- 1.9 mm Hg (P = 0.059) in diastolic blood pressure between the test product and control groups. Demographic factors had no significant effect on the responses.\n\nCONCLUSION: L. helveticus LBK-16H fermented milk containing bioactive peptides in normal daily use has a blood pressure-lowering effect in hypertensive subjects.",
+        "plain_title": "Specially Fermented Milk Lowered Blood Pressure in Hypertensive People",
+        "plain_summary": "In a randomized trial, people with high blood pressure who consumed milk fermented by a specific bacterium (Lactobacillus helveticus) — which produces protein fragments that block a blood pressure-raising enzyme — experienced a long-term reduction in blood pressure compared to a control group.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          7,
+          21
+        ]
+      },
+      {
+        "pmid": "18528405",
+        "doi": "10.1038/jhh.2008.59",
+        "title": "Fermented lactotripeptides-containing milk lowers daytime blood pressure in high normal-to-mild hypertensive subjects.",
+        "authors": [
+          "van der Zander K",
+          "Jäkel M",
+          "Bianco V",
+          "Koning M M G"
+        ],
+        "journal": "Journal of human hypertension",
+        "year": 2008,
+        "abstract": "This study shows that consumption of fermented lactotripeptides (LTPs)-containing milk may have an acute daytime effect on blood pressure that appeared sustained with daily intake over a period of 4 weeks. Angiotensin 1-converting enzyme (ACE) inhibition by LTPs could not be confirmed in plasma.",
+        "plain_title": "Fermented Milk With Special Peptides Reduced Daytime Blood Pressure",
+        "plain_summary": "Drinking fermented milk containing specific small protein fragments lowered daytime blood pressure in people with slightly-to-moderately elevated blood pressure, with the effect appearing quickly and lasting over a 4-week daily intake period.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Letter"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          19,
+          11
+        ]
+      },
+      {
+        "pmid": "32334580",
+        "doi": "10.1186/s12944-020-01259-x",
+        "title": "The effect of probiotics supplementation on blood pressure: a systemic review and meta-analysis.",
+        "authors": [
+          "Qi Dan",
+          "Nie Xiao-Lu",
+          "Zhang Jian-Jun"
+        ],
+        "journal": "Lipids in health and disease",
+        "year": 2020,
+        "abstract": "BACKGROUND: Fermented milk has over the last decade been intensively studied because of the putative antihypertensive effect. The aim of our study is to investigate the role of probiotics support therapy in blood pressure and, as a kind of convenient and economic drugs for prevention and auxiliary treatment of hypertension.\n\nMATERIALS AND METHODS: We performed a systemic review and meta-analysis to examine the effect of probiotics consumption on blood pressure. Databases including MEDLINE, EMBASE, Clinical trials, CNKI and the Cochrane library were searched. Also, the grey literature and references were searched.\n\nRESULTS: Twenty-three randomized controlled trials (RCTs) involving 2037 participants met the inclusion criteria and were included. Probiotic consumption significantly changed systolic blood pressure (SBP) by - 3.05 mmHg (95%CI: - 4.67, - 1.44; P < 0.001) and diastolic blood pressure (DBP) by - 1.51 mmHg (95%CI: - 2.38, - 0.65; P = 0.001). Subgroup analysis indicated that the benefit effect of probiotics supplementation in SBP was only observed in hypertension [weight mean difference (WMD) = - 3.31 mmHg, 95%CI: - 5.71, - 0.92; P = 0.007] or type 2 diabetes (WMD = -4.85 mmHg, 95%CI: - 9.28, - 0.42; P = 0.032) patients, and the decreased DBP level by probiotics supplementation was only observed in hypertension patients (WMD = -2.02 mmHg, 95%CI: - 3.68, - 0.36; P = 0.017).This effect could only last for a short-term time of 8 or 10 weeks, but not for a long-term time.\n\nCONCLUSION: This meta-analysis found a moderate and statistically significant reduction for either SBP or DBP with probiotics supplement compared with controls. Thus, probiotics is a potential for the dietary treatment of hypertension.",
+        "plain_title": "Probiotic Supplements Show Modest Blood Pressure Lowering Effects",
+        "plain_summary": "A combined analysis of multiple studies found that taking probiotics (beneficial bacteria), including those found in fermented milk, may modestly lower blood pressure, suggesting they could serve as an affordable and convenient addition to standard high blood pressure prevention and treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+            "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Retracted Publication"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          20,
+          20
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can fermented milk help mitigate high blood pressure?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 22513955\n**Title:** Fermented milk for hypertension.\n**Authors:** Usinger Lotte, Reimer Christina, Ibsen Hans\n**Journal:** The Cochrane database of systematic reviews (2012)\n**Abstract:**\nBACKGROUND: Fermented milk has been suggested to have a blood pressure lowering effect through increased content of proteins and peptides produced during the bacterial fermentation. Hypertension is one of the major risk factors for cardiovascular disease world wide and new blood pressure reducing lifestyle interventions, such as fermented milk, would be of great importance.\n\nOBJECTIVES: To investigate whether fermented milk or similar products produced by lactobacilli fermentation of milk proteins has any blood pressure lowering effect in humans when compared to no treatment or placebo.\n\nSEARCH METHODS: The Cochrane Central Register of Controlled Trials (CENTRAL), English language databases, including MEDLINE (1966-2011), EMBASE (1974-2011), Cochrane Complementary Medicine Trials Register, Allied and Complementary Medicine (AMED) (1985-2011), Food science and technology abstracts (1969-2011).\n\nSELECTION CRITERIA: Randomised controlled trials; cross over and parallel studies evaluating the effect on blood pressure of fermented milk in humans with an intervention period of 4 weeks or longer.\n\nDATA COLLECTION AND ANALYSIS: Data was extracted individually by two authors, afterwards agreement had to be obtained before imputation in the review.\n\nMAIN RESULTS: A modest overall effect of fermented milk on SBP was found (MD -2.45; 95% CI -4.30 to -0.60), no effect was evident on DBP (MD -0.67; 95% CI -1.48, 0.14).\n\nAUTHORS' CONCLUSIONS: The review does not support an effect of fermented milk on blood pressure. Despite the positive effect on SBP the authors conclude, for several reasons, that fermented milk has no effect on blood pressure. The effect found was very modest and only on SBP, the included studies were very heterogeneous and several with weak methodology. Finally, sensitivity and subgroup analyses could not reproduce the antihypertensive effect. The results do not give notion to the use of fermented milk as treatment for hypertension or as a lifestyle intervention for pre-hypertension nor would it influence population blood pressure.\n\n---\n\n### PMID: 23823502\n**Title:** Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials.\n**Authors:** Dong Jia-Yi, Szeto Ignatius M Y, Makinen Kimmo, Gao Qiutao, Wang Junkuan et al.\n**Journal:** The British journal of nutrition (2013)\n**Abstract:**\nPrevious studies have suggested that probiotic fermented milk may possess blood pressure (BP)-lowering properties. In the present study, we aimed to systematically examine the effect of probiotic fermented milk on BP by conducting a meta-analysis of randomised controlled trials. PubMed, Cochrane library and the ClinicalTrials.gov databases were searched up to March 2012 to identify eligible studies.The reference lists of the obtained articles were also reviewed. Either a fixed-effects or a random-effects model was used to calculate the combined treatment effect. Meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo, produced a significant reduction of 3·10 mmHg (95% CI 24·64, 21·56) in systolic BP and 1·09 mmHg (95% CI 22·11, 20·06) in diastolic BP. Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (23·98 v. 22·09 mmHg). Analysis of trials conducted in Japan showed a greater reduction than those conducted in European countries for both systolic BP (26·12 v. 22·08 mmHg) and diastolic BP (23·45 v. 20·52 mmHg). Some evidence of publication bias was present, but sensitivity analysis excluding small trials that reported extreme results only affected the pooled effect size minimally. In summary, the present meta-analysis suggested that probiotic fermented milk has BP-lowering effects in pre-hypertensive and hypertensive subjects.\n\n---\n\n### PMID: 17311982\n**Title:** Milk peptides and blood pressure.\n**Authors:** Jauhiainen Tiina, Korpela Riitta\n**Journal:** The Journal of nutrition (2007)\n**Abstract:**\nEpidemiological studies suggest that milk consumption and dietary intake of dairy proteins are inversely related to the risk for hypertension. Also, some intervention studies have shown a blood pressure-lowering effect of milk products and dairy proteins. Milk peptides are formed from milk proteins by enzymatic breakdown by digestive enzymes or by the proteinases formed by lactobacilli during the fermentation of milk. Several milk peptides have been shown to have antihypertensive effects in animal and in clinical studies. The most studied mechanism underlying the antihypertensive effects of milk peptides is inhibition of angiotensin-converting enzyme. Milk peptides may also have other additional mechanisms to lower blood pressure such as opioid-like activities and mineral-binding and antithrombotic properties. The future challenge is to identify the antihypertensive components in milk and their mechanisms of action and thus to find more possibilities for using these constituents and products as a dietary treatment of hypertension.\n\n---\n\n### PMID: 36914032\n**Title:** Effects of Dairy Intake on Markers of Cardiometabolic Health in Adults: A Systematic Review with Network Meta-Analysis.\n**Authors:** Kiesswetter Eva, Stadelmaier Julia, Petropoulou Maria, Morze Jakub, Grummich Kathrin et al.\n**Journal:** Advances in nutrition (Bethesda, Md.) (2023)\n**Abstract:**\nThe health effects of dairy products are still a matter of scientific debate owing to inconsistent findings across trials. Therefore, this systematic review and network meta-analysis (NMA) aimed to compare the effects of different dairy products on markers of cardiometabolic health. A systematic search was conducted in 3 electronic databases [MEDLINE, Cochrane Central Register of Controlled Trials (CENTRAL), and Web of Science; search date: 23 September 2022]. This study included randomized controlled trials (RCTs) with a ≥12-wk intervention comparing any 2 of the eligible interventions [e.g., high dairy (≥3 servings/d or equal amount in grams per day), full-fat dairy, low-fat dairy, naturally fermented milk products, and low dairy/control (0-2 servings/d or usual diet)]. A pairwise meta-analysis and NMA using random-effects model was performed in the frequentist framework for 10 outcomes [body weight, BMI, fat mass, waist circumference, low-density lipoprotein cholesterol, high-density lipoprotein (HDL) cholesterol, triglycerides, fasting glucose, glycated hemoglobin, and systolic blood pressure]. Continuous outcome data were pooled using mean differences (MDs) and dairy interventions ranked using the surface under the cumulative ranking curve. Nineteen RCTs with 1427 participants were included. High-dairy intake (irrespective of fat content) showed no detrimental effects on anthropometric outcomes, blood lipids, and blood pressure. Both low-fat and full-fat dairy improved systolic blood pressure (MD: -5.22 to -7.60 mm Hg; low certainty) but, concomitantly, may impair glycemic control (fasting glucose-MD: 0.31-0.43 mmol/L; glycated hemoglobin-MD: 0.37%-0.47%). Full-fat dairy may increase HDL cholesterol compared with a control diet (MD: 0.26 mmol/L; 95% CI: 0.03, 0.49 mmol/L). Yogurt improved waist circumference (MD: -3.47 cm; 95% CI: -6.92, -0.02 cm; low certainty), triglycerides (MD: -0.38 mmol/L; 95% CI: -0.73, -0.03 mmol/L; low certainty), and HDL cholesterol (MD: 0.19 mmol/L; 95% CI: 0.00, 0.38 mmol/L) compared with milk. In conclusion, our findings indicate that there is little robust evidence that a higher dairy intake has detrimental effects on markers of cardiometabolic health. This review was registered at PROSPERO as CRD42022303198.\n\n---\n\n### PMID: 39695092\n**Title:** The effect of a new developed synbiotic yogurt consumption on metabolic syndrome components in adults with metabolic syndrome: a randomized controlled clinical trial.\n**Authors:** Zolghadrpour Mohammad-Amin, Jowshan Mohammad-Reza, Heidari Seyedmahalleh Mohammad, Karimpour Farzad, Imani Hossein et al.\n**Journal:** Nutrition & diabetes (2024)\n**Abstract:**\nBACKGROUND: Studies have proposed that probiotic intake may ameliorate some of the clinical components of metabolic syndrome (MetS). This study aimed to determine the effects of a new developed synbiotic yogurt containing Lactobacillus plantarum, Lactobacillus pentosus, and Chloromyces marcosianos yeast on the components of MetS in adults with MetS.\n\nMETHODS: In this randomized, placebo-controlled, clinical trial, 44 participants were divided into two groups to receive 300 grams of synbiotic yogurt or regular yogurt daily for 12 weeks. Anthropometric measurements, blood pressure, and biochemical parameters evaluated before and after the intervention.\n\nRESULTS: Daily consumption of synbiotic yogurt containing L. plantarum, L. pentosus, and C. marcosianos yeast in adults with MetS caused a significant decrease in the levels of fasting blood glucose (FBG) (p = 0.005), fasting insulin (p = 0.001), homeostatic model assessment for insulin resistance (HOMA-IR) index (p < 0.001), waist to hip ratio (WHR) (p = 0.02) and systolic blood pressure (p = 0.008) in the intervention group compared to the control group.\n\nCONCLUSIONS: According to the findings of this study, daily consumption of the synbiotic yogurt was associated with improvements in insulin resistance, systolic blood pressure and WHR, which could be beneficial in patients with MetS.\n\n---\n\n### PMID: 24695891\n**Title:** Yogurt and dairy product consumption to prevent cardiometabolic diseases: epidemiologic and experimental studies.\n**Authors:** Astrup Arne\n**Journal:** The American journal of clinical nutrition (2014)\n**Abstract:**\nDairy products contribute important nutrients to our diet, including energy, calcium, protein, and other micro- and macronutrients. However, dairy products can be high in saturated fats, and dietary guidelines generally recommend reducing the intake of saturated fatty acids (SFAs) to reduce coronary artery disease (CAD). Recent studies question the role of SFAs in cardiovascular disease (CVD) and have found that substitution of SFAs in the diet with omega-6 (n-6) polyunsaturated fatty acids abundant in vegetable oils can, in fact, lead to an increased risk of death from CAD and CVD, unless they are balanced with n-3 polyunsaturated fat. Replacing SFAs with carbohydrates with a high glycemic index is also associated with a higher risk of CAD. Paradoxically, observational studies indicate that the consumption of milk or dairy products is inversely related to incidence of CVD. The consumption of dairy products has been suggested to ameliorate characteristics of the metabolic syndrome, which encompasses a cluster of risk factors including dyslipidemia, insulin resistance, increased blood pressure, and abdominal obesity, which together markedly increase the risk of diabetes and CVD. Dairy products, such as cheese, do not exert the negative effects on blood lipids as predicted solely by the content of saturated fat. Calcium and other bioactive components may modify the effects on LDL cholesterol and triglycerides. Apart from supplying valuable dairy nutrients, yogurt may also exert beneficial probiotic effects. The consumption of yogurt, and other dairy products, in observational studies is associated with a reduced risk of weight gain and obesity as well as of CVD, and these findings are, in part, supported by randomized trials.\n\n---\n\n### PMID: 35920045\n**Title:** Short-term effects of goat milk yogurt-containing angiotensin-converting enzyme inhibitory peptides and two raisin varieties on subjective appetite, blood pressure and glycaemic responses in healthy adults. Results from a randomised clinical trial.\n**Authors:** Papakonstantinou Emilia, Manolopoulou Eugenia, Papamichalopoulos Argyris, Kounenidaki Chryssi, Mitrogeorgou Theodora et al.\n**Journal:** The British journal of nutrition (2023)\n**Abstract:**\nGoat milk yogurt (GMY) and raisins are popular foods with a favourable nutrient profile. Our aim was to determine the glycaemic index (GI) and postprandial responses to GMY-containing angiotensin-converting enzyme inhibitory (ACE-I) peptides carrying the RPKHPINHQ isracidin fragment and two Greek raisin varieties in an acute feeding setting. A total of twelve healthy participants (four male and eight female) consumed breakfast study foods containing 25 g available carbohydrate on seven occasions over a 3- to 9-week period: food 1: D-glucose (25 g) served as the control and was consumed on three separate occasions; food 2: GMY (617·28 g); food 3: Corinthian raisins (37·76 g); food 4: Sultana raisins (37·48 g) and food 5: GMY & C (308·64 g GMY and 18·88 g C). Postprandial glucose was measured over a 2 h period for the determination of GI and glycaemic load (GL). Subjective appetite ratings (hunger, fullness and desire to eat) were assessed by visual analogue scales (100 mm) at 0–120 min. Blood pressure (systolic and diastolic; BP) was measured at baseline and 120 min. GMY provided low GI (26), C and S provided high GI/low GL (75/10 and 70/9, respectively) and GMYC provided low GI (47) values on glucose scale compared with D-glucose. Peak blood glucose rise was significantly lower only for GMY and GMYC compared with reference food (D-Glucose), as well as C and S (Pfor all < 0·05). No differences were observed between test foods for fasting glucose, BP and subjective appetite. In conclusion, GMY and GMYC attenuated postprandial glycaemic responses, which may offer advantages to glycaemic control.\n\n---\n\n### PMID: 21779574\n**Title:** The potential role of milk-derived peptides in cardiovascular disease.\n**Authors:** Phelan Martha, Kerins David\n**Journal:** Food & function (2011)\n**Abstract:**\nBioactive peptides derived from milk proteins are of particular interest to the food industry due to the potential functional and physiological roles that they demonstrate, particularly in relation to cardiovascular disease (CVD). By 2020 it is estimated that heart disease and stroke will become the leading cause of death and disability worldwide. Acute and chronic cardiovascular events may result from alterations in the activity of the renin-angiotensin aldosterone system and activation of the coagulation cascade and of platelets. Medications that inhibit angiotensin converting enzyme (ACE) are widely prescribed in the treatment and prevention of cardiovascular disease. ACE inhibitory peptides are of particular interest due to the presence of encrypted inhibitory peptide sequences. In particular, Ile-Pro-Pro and Val-Pro-Pro are fore runners in ACE inhibition, and have been incorporated into commercial products. Additionally, studies to identify additional novel peptides with similar bio-activity and the ability to withstand digestion during transit through the gastrointestinal tract are ongoing. The potential sources of such peptides in cheese and other dairy products are discussed. Challenges to the bio-availability of such peptides in the gastro intestinal tract are also reviewed. Activation of platelets and the coagulation cascade play a central role in the progression of cardiovascular disease. Platelets from such patients show spontaneous aggregation and an increased sensitivity to agonists which results in vascular damage and endothelial dysfunction associated with CVD. Peptide sequences exhibiting anti-thrombotic activity have been identified from fermented milk products. Studies on such peptides are reviewed and their effects on platelet function are discussed. Finally the ability of food derived peptides to decrease the formation of blood clots (thrombi) is reviewed. In conclusion, due to the widespread nature of cardiovascular disease, the identification of food derived compounds that exhibit a beneficial effect in such widespread areas of CVD regulation will have strong clinical potential. Due to the perception that food derived products have an acceptable risk profile they have the potential for widespread acceptance by the public. In this review, selected biological effects relating to CVD are discussed with a view to providing essential information to researchers.\n\n---\n\n### PMID: 37709021\n**Title:** Buffalo yogurt fermented with commercial starter and Lactobacillus plantarum originating from breast milk lowered blood pressure in pregnant hypertensive rats.\n**Authors:** Yi Liang, Min Jiang Tie, Jun Chen Li, Long He Xiao, Khoo Hock Eng et al.\n**Journal:** Journal of dairy science (2024)\n**Abstract:**\nNutritional therapy, which may have advantages over medication, is being investigated as a novel treatment for pregnancy-induced hypertension. Several studies have shown that probiotic yogurt supplementation during pregnancy has beneficial effects on maternal and fetal health. In this study, fermented buffalo milk was produced with yogurt culture and Lactobacillus plantarum B, a probiotic isolated from healthy breast milk with high angiotensin-converting enzyme inhibitory activity. The fermentation conditions under which the angiotensin-converting enzyme (ACE) inhibitory activity reached 84.51% were optimized by the response surface method as follows: 2 × 106 cfu/mL of L. plantarum B, yogurt culture 2.5 × 105 cfu/mL, and 8 h at 37°C. The distribution of ACE inhibitory peptides from fermented buffalo milk and fermented cow milk were further analyzed by liquid chromatography-mass spectrometry. By searching according to the structural features of ACE inhibitory peptides, 29 and 11 peptides containing ACE inhibitory peptide features were found in fermented buffalo milk and fermented cow milk, respectively. To investigate the in vivo antihypertensive activity of fermented buffalo milk, 18 pregnant rats were divided into 3 groups (n = 6 in each group) and administered 10 mL of normal saline, yogurt (20 mg/kg), or labetalol hydrochloride (4 mg/kg) daily from the beginning of pregnancy to parturition. To induce hypertension, methyl nitrosoarginine (125 mg/kg) was injected subcutaneously every day from d 15 of pregnancy to the day of delivery. Blood pressure was not significantly changed in the yogurt and labetalol groups after induction of hypertension and was lower compared with the normal saline group, but there was no difference between the yogurt and labetalol groups. This implied that the buffalo yogurt had a preventive and antihypertensive effect in the pregnancy-induced hypertensive rat model. Further studies to determine the mechanism of action, as well as a randomized control trial, are warranted.\n\n---\n\n### PMID: 12540390\n**Title:** A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects.\n**Authors:** Seppo Leena, Jauhiainen Tiina, Poussa Tuija, Korpela Riitta\n**Journal:** The American journal of clinical nutrition (2003)\n**Abstract:**\nBACKGROUND: Angiotensin-converting enzyme (ACE; EC 3.4.15.1) plays a dual role in the regulation of hypertension: it catalyzes the production of the vasoconstrictor angiotensin II and it inactivates the vasodilator bradykinin. By inhibiting these processes, ACE inhibitors have antihypertensive effects. Peptides derived from milk proteins can have ACE-inhibiting properties and may thus be used as antihypertensive components.\n\nOBJECTIVE: We evaluated the long-term blood pressure-lowering effect of milk fermented by Lactobacillus helveticus LBK-16H in hypertensive subjects.\n\nDESIGN: In a randomized placebo-controlled study, 39 hypertensive patients received 150 mL/d of either L. helveticus LBK-16H fermented milk or a control product for 21 wk after a 2-wk run-in period. During the run-in period, the average baseline diastolic and systolic blood pressure values were 155 and 97 mm Hg, respectively, in the test product group and 152 and 96 mm Hg, respectively, in the control group. After the run-in period, blood pressure was measured at home on the same day every week with the use of an automatic blood pressure recorder.\n\nRESULTS: There was a mean difference of 6.7 +/- 3.0 mm Hg in systolic blood pressure (P = 0.030) and of 3.6 +/- 1.9 mm Hg (P = 0.059) in diastolic blood pressure between the test product and control groups. Demographic factors had no significant effect on the responses.\n\nCONCLUSION: L. helveticus LBK-16H fermented milk containing bioactive peptides in normal daily use has a blood pressure-lowering effect in hypertensive subjects.\n\n---\n\n### PMID: 18528405\n**Title:** Fermented lactotripeptides-containing milk lowers daytime blood pressure in high normal-to-mild hypertensive subjects.\n**Authors:** van der Zander K, Jäkel M, Bianco V, Koning M M G\n**Journal:** Journal of human hypertension (2008)\n**Abstract:**\nThis study shows that consumption of fermented lactotripeptides (LTPs)-containing milk may have an acute daytime effect on blood pressure that appeared sustained with daily intake over a period of 4 weeks. Angiotensin 1-converting enzyme (ACE) inhibition by LTPs could not be confirmed in plasma.\n\n---\n\n### PMID: 32334580\n**Title:** The effect of probiotics supplementation on blood pressure: a systemic review and meta-analysis.\n**Authors:** Qi Dan, Nie Xiao-Lu, Zhang Jian-Jun\n**Journal:** Lipids in health and disease (2020)\n**Abstract:**\nBACKGROUND: Fermented milk has over the last decade been intensively studied because of the putative antihypertensive effect. The aim of our study is to investigate the role of probiotics support therapy in blood pressure and, as a kind of convenient and economic drugs for prevention and auxiliary treatment of hypertension.\n\nMATERIALS AND METHODS: We performed a systemic review and meta-analysis to examine the effect of probiotics consumption on blood pressure. Databases including MEDLINE, EMBASE, Clinical trials, CNKI and the Cochrane library were searched. Also, the grey literature and references were searched.\n\nRESULTS: Twenty-three randomized controlled trials (RCTs) involving 2037 participants met the inclusion criteria and were included. Probiotic consumption significantly changed systolic blood pressure (SBP) by - 3.05 mmHg (95%CI: - 4.67, - 1.44; P < 0.001) and diastolic blood pressure (DBP) by - 1.51 mmHg (95%CI: - 2.38, - 0.65; P = 0.001). Subgroup analysis indicated that the benefit effect of probiotics supplementation in SBP was only observed in hypertension [weight mean difference (WMD) = - 3.31 mmHg, 95%CI: - 5.71, - 0.92; P = 0.007] or type 2 diabetes (WMD = -4.85 mmHg, 95%CI: - 9.28, - 0.42; P = 0.032) patients, and the decreased DBP level by probiotics supplementation was only observed in hypertension patients (WMD = -2.02 mmHg, 95%CI: - 3.68, - 0.36; P = 0.017).This effect could only last for a short-term time of 8 or 10 weeks, but not for a long-term time.\n\nCONCLUSION: This meta-analysis found a moderate and statistically significant reduction for either SBP or DBP with probiotics supplement compared with controls. Thus, probiotics is a potential for the dietary treatment of hypertension.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can fermented milk help mitigate high blood pressure?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 22513955\n**Title:** Fermented milk for hypertension.\n**Authors:** Usinger Lotte, Reimer Christina, Ibsen Hans\n**Journal:** The Cochrane database of systematic reviews (2012)\n**Abstract:**\nBACKGROUND: Fermented milk has been suggested to have a blood pressure lowering effect through increased content of proteins and peptides produced during the bacterial fermentation. Hypertension is one of the major risk factors for cardiovascular disease world wide and new blood pressure reducing lifestyle interventions, such as fermented milk, would be of great importance.\n\nOBJECTIVES: To investigate whether fermented milk or similar products produced by lactobacilli fermentation of milk proteins has any blood pressure lowering effect in humans when compared to no treatment or placebo.\n\nSEARCH METHODS: The Cochrane Central Register of Controlled Trials (CENTRAL), English language databases, including MEDLINE (1966-2011), EMBASE (1974-2011), Cochrane Complementary Medicine Trials Register, Allied and Complementary Medicine (AMED) (1985-2011), Food science and technology abstracts (1969-2011).\n\nSELECTION CRITERIA: Randomised controlled trials; cross over and parallel studies evaluating the effect on blood pressure of fermented milk in humans with an intervention period of 4 weeks or longer.\n\nDATA COLLECTION AND ANALYSIS: Data was extracted individually by two authors, afterwards agreement had to be obtained before imputation in the review.\n\nMAIN RESULTS: A modest overall effect of fermented milk on SBP was found (MD -2.45; 95% CI -4.30 to -0.60), no effect was evident on DBP (MD -0.67; 95% CI -1.48, 0.14).\n\nAUTHORS' CONCLUSIONS: The review does not support an effect of fermented milk on blood pressure. Despite the positive effect on SBP the authors conclude, for several reasons, that fermented milk has no effect on blood pressure. The effect found was very modest and only on SBP, the included studies were very heterogeneous and several with weak methodology. Finally, sensitivity and subgroup analyses could not reproduce the antihypertensive effect. The results do not give notion to the use of fermented milk as treatment for hypertension or as a lifestyle intervention for pre-hypertension nor would it influence population blood pressure.\n\n---\n\n### PMID: 23823502\n**Title:** Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials.\n**Authors:** Dong Jia-Yi, Szeto Ignatius M Y, Makinen Kimmo, Gao Qiutao, Wang Junkuan et al.\n**Journal:** The British journal of nutrition (2013)\n**Abstract:**\nPrevious studies have suggested that probiotic fermented milk may possess blood pressure (BP)-lowering properties. In the present study, we aimed to systematically examine the effect of probiotic fermented milk on BP by conducting a meta-analysis of randomised controlled trials. PubMed, Cochrane library and the ClinicalTrials.gov databases were searched up to March 2012 to identify eligible studies.The reference lists of the obtained articles were also reviewed. Either a fixed-effects or a random-effects model was used to calculate the combined treatment effect. Meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo, produced a significant reduction of 3·10 mmHg (95% CI 24·64, 21·56) in systolic BP and 1·09 mmHg (95% CI 22·11, 20·06) in diastolic BP. Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (23·98 v. 22·09 mmHg). Analysis of trials conducted in Japan showed a greater reduction than those conducted in European countries for both systolic BP (26·12 v. 22·08 mmHg) and diastolic BP (23·45 v. 20·52 mmHg). Some evidence of publication bias was present, but sensitivity analysis excluding small trials that reported extreme results only affected the pooled effect size minimally. In summary, the present meta-analysis suggested that probiotic fermented milk has BP-lowering effects in pre-hypertensive and hypertensive subjects.\n\n---\n\n### PMID: 17311982\n**Title:** Milk peptides and blood pressure.\n**Authors:** Jauhiainen Tiina, Korpela Riitta\n**Journal:** The Journal of nutrition (2007)\n**Abstract:**\nEpidemiological studies suggest that milk consumption and dietary intake of dairy proteins are inversely related to the risk for hypertension. Also, some intervention studies have shown a blood pressure-lowering effect of milk products and dairy proteins. Milk peptides are formed from milk proteins by enzymatic breakdown by digestive enzymes or by the proteinases formed by lactobacilli during the fermentation of milk. Several milk peptides have been shown to have antihypertensive effects in animal and in clinical studies. The most studied mechanism underlying the antihypertensive effects of milk peptides is inhibition of angiotensin-converting enzyme. Milk peptides may also have other additional mechanisms to lower blood pressure such as opioid-like activities and mineral-binding and antithrombotic properties. The future challenge is to identify the antihypertensive components in milk and their mechanisms of action and thus to find more possibilities for using these constituents and products as a dietary treatment of hypertension.\n\n---\n\n### PMID: 36914032\n**Title:** Effects of Dairy Intake on Markers of Cardiometabolic Health in Adults: A Systematic Review with Network Meta-Analysis.\n**Authors:** Kiesswetter Eva, Stadelmaier Julia, Petropoulou Maria, Morze Jakub, Grummich Kathrin et al.\n**Journal:** Advances in nutrition (Bethesda, Md.) (2023)\n**Abstract:**\nThe health effects of dairy products are still a matter of scientific debate owing to inconsistent findings across trials. Therefore, this systematic review and network meta-analysis (NMA) aimed to compare the effects of different dairy products on markers of cardiometabolic health. A systematic search was conducted in 3 electronic databases [MEDLINE, Cochrane Central Register of Controlled Trials (CENTRAL), and Web of Science; search date: 23 September 2022]. This study included randomized controlled trials (RCTs) with a ≥12-wk intervention comparing any 2 of the eligible interventions [e.g., high dairy (≥3 servings/d or equal amount in grams per day), full-fat dairy, low-fat dairy, naturally fermented milk products, and low dairy/control (0-2 servings/d or usual diet)]. A pairwise meta-analysis and NMA using random-effects model was performed in the frequentist framework for 10 outcomes [body weight, BMI, fat mass, waist circumference, low-density lipoprotein cholesterol, high-density lipoprotein (HDL) cholesterol, triglycerides, fasting glucose, glycated hemoglobin, and systolic blood pressure]. Continuous outcome data were pooled using mean differences (MDs) and dairy interventions ranked using the surface under the cumulative ranking curve. Nineteen RCTs with 1427 participants were included. High-dairy intake (irrespective of fat content) showed no detrimental effects on anthropometric outcomes, blood lipids, and blood pressure. Both low-fat and full-fat dairy improved systolic blood pressure (MD: -5.22 to -7.60 mm Hg; low certainty) but, concomitantly, may impair glycemic control (fasting glucose-MD: 0.31-0.43 mmol/L; glycated hemoglobin-MD: 0.37%-0.47%). Full-fat dairy may increase HDL cholesterol compared with a control diet (MD: 0.26 mmol/L; 95% CI: 0.03, 0.49 mmol/L). Yogurt improved waist circumference (MD: -3.47 cm; 95% CI: -6.92, -0.02 cm; low certainty), triglycerides (MD: -0.38 mmol/L; 95% CI: -0.73, -0.03 mmol/L; low certainty), and HDL cholesterol (MD: 0.19 mmol/L; 95% CI: 0.00, 0.38 mmol/L) compared with milk. In conclusion, our findings indicate that there is little robust evidence that a higher dairy intake has detrimental effects on markers of cardiometabolic health. This review was registered at PROSPERO as CRD42022303198.\n\n---\n\n### PMID: 39695092\n**Title:** The effect of a new developed synbiotic yogurt consumption on metabolic syndrome components in adults with metabolic syndrome: a randomized controlled clinical trial.\n**Authors:** Zolghadrpour Mohammad-Amin, Jowshan Mohammad-Reza, Heidari Seyedmahalleh Mohammad, Karimpour Farzad, Imani Hossein et al.\n**Journal:** Nutrition & diabetes (2024)\n**Abstract:**\nBACKGROUND: Studies have proposed that probiotic intake may ameliorate some of the clinical components of metabolic syndrome (MetS). This study aimed to determine the effects of a new developed synbiotic yogurt containing Lactobacillus plantarum, Lactobacillus pentosus, and Chloromyces marcosianos yeast on the components of MetS in adults with MetS.\n\nMETHODS: In this randomized, placebo-controlled, clinical trial, 44 participants were divided into two groups to receive 300 grams of synbiotic yogurt or regular yogurt daily for 12 weeks. Anthropometric measurements, blood pressure, and biochemical parameters evaluated before and after the intervention.\n\nRESULTS: Daily consumption of synbiotic yogurt containing L. plantarum, L. pentosus, and C. marcosianos yeast in adults with MetS caused a significant decrease in the levels of fasting blood glucose (FBG) (p = 0.005), fasting insulin (p = 0.001), homeostatic model assessment for insulin resistance (HOMA-IR) index (p < 0.001), waist to hip ratio (WHR) (p = 0.02) and systolic blood pressure (p = 0.008) in the intervention group compared to the control group.\n\nCONCLUSIONS: According to the findings of this study, daily consumption of the synbiotic yogurt was associated with improvements in insulin resistance, systolic blood pressure and WHR, which could be beneficial in patients with MetS.\n\n---\n\n### PMID: 24695891\n**Title:** Yogurt and dairy product consumption to prevent cardiometabolic diseases: epidemiologic and experimental studies.\n**Authors:** Astrup Arne\n**Journal:** The American journal of clinical nutrition (2014)\n**Abstract:**\nDairy products contribute important nutrients to our diet, including energy, calcium, protein, and other micro- and macronutrients. However, dairy products can be high in saturated fats, and dietary guidelines generally recommend reducing the intake of saturated fatty acids (SFAs) to reduce coronary artery disease (CAD). Recent studies question the role of SFAs in cardiovascular disease (CVD) and have found that substitution of SFAs in the diet with omega-6 (n-6) polyunsaturated fatty acids abundant in vegetable oils can, in fact, lead to an increased risk of death from CAD and CVD, unless they are balanced with n-3 polyunsaturated fat. Replacing SFAs with carbohydrates with a high glycemic index is also associated with a higher risk of CAD. Paradoxically, observational studies indicate that the consumption of milk or dairy products is inversely related to incidence of CVD. The consumption of dairy products has been suggested to ameliorate characteristics of the metabolic syndrome, which encompasses a cluster of risk factors including dyslipidemia, insulin resistance, increased blood pressure, and abdominal obesity, which together markedly increase the risk of diabetes and CVD. Dairy products, such as cheese, do not exert the negative effects on blood lipids as predicted solely by the content of saturated fat. Calcium and other bioactive components may modify the effects on LDL cholesterol and triglycerides. Apart from supplying valuable dairy nutrients, yogurt may also exert beneficial probiotic effects. The consumption of yogurt, and other dairy products, in observational studies is associated with a reduced risk of weight gain and obesity as well as of CVD, and these findings are, in part, supported by randomized trials.\n\n---\n\n### PMID: 35920045\n**Title:** Short-term effects of goat milk yogurt-containing angiotensin-converting enzyme inhibitory peptides and two raisin varieties on subjective appetite, blood pressure and glycaemic responses in healthy adults. Results from a randomised clinical trial.\n**Authors:** Papakonstantinou Emilia, Manolopoulou Eugenia, Papamichalopoulos Argyris, Kounenidaki Chryssi, Mitrogeorgou Theodora et al.\n**Journal:** The British journal of nutrition (2023)\n**Abstract:**\nGoat milk yogurt (GMY) and raisins are popular foods with a favourable nutrient profile. Our aim was to determine the glycaemic index (GI) and postprandial responses to GMY-containing angiotensin-converting enzyme inhibitory (ACE-I) peptides carrying the RPKHPINHQ isracidin fragment and two Greek raisin varieties in an acute feeding setting. A total of twelve healthy participants (four male and eight female) consumed breakfast study foods containing 25 g available carbohydrate on seven occasions over a 3- to 9-week period: food 1: D-glucose (25 g) served as the control and was consumed on three separate occasions; food 2: GMY (617·28 g); food 3: Corinthian raisins (37·76 g); food 4: Sultana raisins (37·48 g) and food 5: GMY & C (308·64 g GMY and 18·88 g C). Postprandial glucose was measured over a 2 h period for the determination of GI and glycaemic load (GL). Subjective appetite ratings (hunger, fullness and desire to eat) were assessed by visual analogue scales (100 mm) at 0–120 min. Blood pressure (systolic and diastolic; BP) was measured at baseline and 120 min. GMY provided low GI (26), C and S provided high GI/low GL (75/10 and 70/9, respectively) and GMYC provided low GI (47) values on glucose scale compared with D-glucose. Peak blood glucose rise was significantly lower only for GMY and GMYC compared with reference food (D-Glucose), as well as C and S (Pfor all < 0·05). No differences were observed between test foods for fasting glucose, BP and subjective appetite. In conclusion, GMY and GMYC attenuated postprandial glycaemic responses, which may offer advantages to glycaemic control.\n\n---\n\n### PMID: 21779574\n**Title:** The potential role of milk-derived peptides in cardiovascular disease.\n**Authors:** Phelan Martha, Kerins David\n**Journal:** Food & function (2011)\n**Abstract:**\nBioactive peptides derived from milk proteins are of particular interest to the food industry due to the potential functional and physiological roles that they demonstrate, particularly in relation to cardiovascular disease (CVD). By 2020 it is estimated that heart disease and stroke will become the leading cause of death and disability worldwide. Acute and chronic cardiovascular events may result from alterations in the activity of the renin-angiotensin aldosterone system and activation of the coagulation cascade and of platelets. Medications that inhibit angiotensin converting enzyme (ACE) are widely prescribed in the treatment and prevention of cardiovascular disease. ACE inhibitory peptides are of particular interest due to the presence of encrypted inhibitory peptide sequences. In particular, Ile-Pro-Pro and Val-Pro-Pro are fore runners in ACE inhibition, and have been incorporated into commercial products. Additionally, studies to identify additional novel peptides with similar bio-activity and the ability to withstand digestion during transit through the gastrointestinal tract are ongoing. The potential sources of such peptides in cheese and other dairy products are discussed. Challenges to the bio-availability of such peptides in the gastro intestinal tract are also reviewed. Activation of platelets and the coagulation cascade play a central role in the progression of cardiovascular disease. Platelets from such patients show spontaneous aggregation and an increased sensitivity to agonists which results in vascular damage and endothelial dysfunction associated with CVD. Peptide sequences exhibiting anti-thrombotic activity have been identified from fermented milk products. Studies on such peptides are reviewed and their effects on platelet function are discussed. Finally the ability of food derived peptides to decrease the formation of blood clots (thrombi) is reviewed. In conclusion, due to the widespread nature of cardiovascular disease, the identification of food derived compounds that exhibit a beneficial effect in such widespread areas of CVD regulation will have strong clinical potential. Due to the perception that food derived products have an acceptable risk profile they have the potential for widespread acceptance by the public. In this review, selected biological effects relating to CVD are discussed with a view to providing essential information to researchers.\n\n---\n\n### PMID: 37709021\n**Title:** Buffalo yogurt fermented with commercial starter and Lactobacillus plantarum originating from breast milk lowered blood pressure in pregnant hypertensive rats.\n**Authors:** Yi Liang, Min Jiang Tie, Jun Chen Li, Long He Xiao, Khoo Hock Eng et al.\n**Journal:** Journal of dairy science (2024)\n**Abstract:**\nNutritional therapy, which may have advantages over medication, is being investigated as a novel treatment for pregnancy-induced hypertension. Several studies have shown that probiotic yogurt supplementation during pregnancy has beneficial effects on maternal and fetal health. In this study, fermented buffalo milk was produced with yogurt culture and Lactobacillus plantarum B, a probiotic isolated from healthy breast milk with high angiotensin-converting enzyme inhibitory activity. The fermentation conditions under which the angiotensin-converting enzyme (ACE) inhibitory activity reached 84.51% were optimized by the response surface method as follows: 2 × 106 cfu/mL of L. plantarum B, yogurt culture 2.5 × 105 cfu/mL, and 8 h at 37°C. The distribution of ACE inhibitory peptides from fermented buffalo milk and fermented cow milk were further analyzed by liquid chromatography-mass spectrometry. By searching according to the structural features of ACE inhibitory peptides, 29 and 11 peptides containing ACE inhibitory peptide features were found in fermented buffalo milk and fermented cow milk, respectively. To investigate the in vivo antihypertensive activity of fermented buffalo milk, 18 pregnant rats were divided into 3 groups (n = 6 in each group) and administered 10 mL of normal saline, yogurt (20 mg/kg), or labetalol hydrochloride (4 mg/kg) daily from the beginning of pregnancy to parturition. To induce hypertension, methyl nitrosoarginine (125 mg/kg) was injected subcutaneously every day from d 15 of pregnancy to the day of delivery. Blood pressure was not significantly changed in the yogurt and labetalol groups after induction of hypertension and was lower compared with the normal saline group, but there was no difference between the yogurt and labetalol groups. This implied that the buffalo yogurt had a preventive and antihypertensive effect in the pregnancy-induced hypertensive rat model. Further studies to determine the mechanism of action, as well as a randomized control trial, are warranted.\n\n---\n\n### PMID: 12540390\n**Title:** A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects.\n**Authors:** Seppo Leena, Jauhiainen Tiina, Poussa Tuija, Korpela Riitta\n**Journal:** The American journal of clinical nutrition (2003)\n**Abstract:**\nBACKGROUND: Angiotensin-converting enzyme (ACE; EC 3.4.15.1) plays a dual role in the regulation of hypertension: it catalyzes the production of the vasoconstrictor angiotensin II and it inactivates the vasodilator bradykinin. By inhibiting these processes, ACE inhibitors have antihypertensive effects. Peptides derived from milk proteins can have ACE-inhibiting properties and may thus be used as antihypertensive components.\n\nOBJECTIVE: We evaluated the long-term blood pressure-lowering effect of milk fermented by Lactobacillus helveticus LBK-16H in hypertensive subjects.\n\nDESIGN: In a randomized placebo-controlled study, 39 hypertensive patients received 150 mL/d of either L. helveticus LBK-16H fermented milk or a control product for 21 wk after a 2-wk run-in period. During the run-in period, the average baseline diastolic and systolic blood pressure values were 155 and 97 mm Hg, respectively, in the test product group and 152 and 96 mm Hg, respectively, in the control group. After the run-in period, blood pressure was measured at home on the same day every week with the use of an automatic blood pressure recorder.\n\nRESULTS: There was a mean difference of 6.7 +/- 3.0 mm Hg in systolic blood pressure (P = 0.030) and of 3.6 +/- 1.9 mm Hg (P = 0.059) in diastolic blood pressure between the test product and control groups. Demographic factors had no significant effect on the responses.\n\nCONCLUSION: L. helveticus LBK-16H fermented milk containing bioactive peptides in normal daily use has a blood pressure-lowering effect in hypertensive subjects.\n\n---\n\n### PMID: 18528405\n**Title:** Fermented lactotripeptides-containing milk lowers daytime blood pressure in high normal-to-mild hypertensive subjects.\n**Authors:** van der Zander K, Jäkel M, Bianco V, Koning M M G\n**Journal:** Journal of human hypertension (2008)\n**Abstract:**\nThis study shows that consumption of fermented lactotripeptides (LTPs)-containing milk may have an acute daytime effect on blood pressure that appeared sustained with daily intake over a period of 4 weeks. Angiotensin 1-converting enzyme (ACE) inhibition by LTPs could not be confirmed in plasma.\n\n---\n\n### PMID: 32334580\n**Title:** The effect of probiotics supplementation on blood pressure: a systemic review and meta-analysis.\n**Authors:** Qi Dan, Nie Xiao-Lu, Zhang Jian-Jun\n**Journal:** Lipids in health and disease (2020)\n**Abstract:**\nBACKGROUND: Fermented milk has over the last decade been intensively studied because of the putative antihypertensive effect. The aim of our study is to investigate the role of probiotics support therapy in blood pressure and, as a kind of convenient and economic drugs for prevention and auxiliary treatment of hypertension.\n\nMATERIALS AND METHODS: We performed a systemic review and meta-analysis to examine the effect of probiotics consumption on blood pressure. Databases including MEDLINE, EMBASE, Clinical trials, CNKI and the Cochrane library were searched. Also, the grey literature and references were searched.\n\nRESULTS: Twenty-three randomized controlled trials (RCTs) involving 2037 participants met the inclusion criteria and were included. Probiotic consumption significantly changed systolic blood pressure (SBP) by - 3.05 mmHg (95%CI: - 4.67, - 1.44; P < 0.001) and diastolic blood pressure (DBP) by - 1.51 mmHg (95%CI: - 2.38, - 0.65; P = 0.001). Subgroup analysis indicated that the benefit effect of probiotics supplementation in SBP was only observed in hypertension [weight mean difference (WMD) = - 3.31 mmHg, 95%CI: - 5.71, - 0.92; P = 0.007] or type 2 diabetes (WMD = -4.85 mmHg, 95%CI: - 9.28, - 0.42; P = 0.032) patients, and the decreased DBP level by probiotics supplementation was only observed in hypertension patients (WMD = -2.02 mmHg, 95%CI: - 3.68, - 0.36; P = 0.017).This effect could only last for a short-term time of 8 or 10 weeks, but not for a long-term time.\n\nCONCLUSION: This meta-analysis found a moderate and statistically significant reduction for either SBP or DBP with probiotics supplement compared with controls. Thus, probiotics is a potential for the dietary treatment of hypertension.\n\n---\n\n## Draft brief\n\n# Can Fermented Milk Help Lower Blood Pressure?\n\n**Question:** Can fermented milk help mitigate high blood pressure?\n\n---\n\n## The short answer\n\nFermented milk may produce a small drop in systolic blood pressure (the top number), roughly 2–3 mmHg, mostly in people who already have high blood pressure. However, the effect is modest, inconsistent across studies, and not strong enough for most reviewers to recommend it as a treatment or replacement for medication [PMID: 22513955] [PMID: 23823502] [PMID: 32334580].\n\n## Key findings\n\n- **Cochrane review (highest-quality synthesis) found no reliable effect.** Although a small –2.45 mmHg drop in systolic BP appeared, the authors concluded the evidence was too weak, too inconsistent, and too heterogeneous to support any real benefit [PMID: 22513955].\n- **A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials, with a slightly larger effect in hypertensive people (–3.98 mmHg) [PMID: 23823502]. This contradicts the Cochrane conclusion.\n- **Broader probiotic meta-analysis (23 trials, 2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions, but only in people with existing hypertension or type 2 diabetes — and the effect faded after 8–10 weeks [PMID: 32334580].\n- **One well-designed RCT** showed a meaningful –6.7 mmHg systolic drop with *L. helveticus*–fermented milk over 21 weeks in hypertensive patients [PMID: 12540390]. A shorter trial confirmed an acute daytime BP-lowering effect [PMID: 18528405].\n- **A synbiotic yogurt trial** found significant systolic BP reduction in adults with metabolic syndrome after 12 weeks, alongside improvements in insulin resistance [PMID: 39695092].\n- **The proposed mechanism:** bacterial fermentation produces peptides that inhibit ACE (angiotensin-converting enzyme), the same target as common BP medications like lisinopril [PMID: 17311982] [PMID: 21779574].\n\n## What is unknown\n\n- **Whether the effect lasts long-term.** Most positive trials are short; the largest probiotic meta-analysis found benefits disappeared beyond 8–10 weeks [PMID: 32334580].\n- **Which specific products work.** Different bacterial strains, milk sources, and fermentation methods vary widely; there is no consensus on an optimal product or dose.\n- **How fermented milk compares to standard BP medication,** which typically lowers systolic BP by 10–15 mmHg — far more than the 2–4 mmHg seen here.\n\n## Confidence: Low to Medium\n\nTwo meta-analyses reach opposing conclusions. Individual positive trials are small (30–50 participants). Effects are modest and may not persist. The mechanism is biologically plausible but clinical translation remains unproven.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials, with a slightly larger effect in hypertensive people (–3.98 mmHg) [PMID: 23823502]. This contradicts the Cochrane conclusion.\"\n  Numbers not found in the cited abstract(s): 3.98\n- \"**Broader probiotic meta-analysis (23 trials, 2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions, but only in people with existing hypertension or type 2 diabetes — and the effect faded after 8–10 weeks [PMID: 32334580].\"\n  Numbers not found in the cited abstract(s): 23\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Can Fermented Milk Help Lower Blood Pressure?\n\n**Question:** Can fermented milk help mitigate high blood pressure?\n\n---\n\n## The short answer\n\nFermented milk may produce a small drop in systolic blood pressure (the top number), roughly 2–3 mmHg, mostly in people who already have high blood pressure. However, the effect is modest, inconsistent across studies, and not strong enough for most reviewers to recommend it as a treatment or replacement for medication [PMID: 22513955] [PMID: 23823502] [PMID: 32334580].\n\n## Key findings\n\n- **Cochrane review (highest-quality synthesis) found no reliable effect.** Although a small –2.45 mmHg drop in systolic BP appeared, the authors concluded the evidence was too weak, too inconsistent, and too heterogeneous to support any real benefit. Sensitivity and subgroup analyses could not reproduce the antihypertensive effect [PMID: 22513955].\n- **A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials (702 participants). Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (–3.98 v. –2.09 mmHg). The authors concluded probiotic fermented milk has BP-lowering effects in pre-hypertensive and hypertensive subjects [PMID: 23823502].\n- **Broader probiotic meta-analysis (2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions. Subgroup analysis indicated the benefit on systolic BP was only observed in patients with hypertension or type 2 diabetes, and the decreased diastolic BP was only observed in hypertension patients. The effect could only last for a short-term time of 8 or 10 weeks, but not for a long-term time [PMID: 32334580].\n- **One RCT** showed a mean difference of –6.7 mmHg in systolic BP (P = 0.030) and –3.6 mmHg in diastolic BP (P = 0.059) between *L. helveticus* LBK-16H–fermented milk and control groups over 21 weeks in hypertensive subjects [PMID: 12540390]. A shorter trial found that consumption of fermented lactotripeptides-containing milk may have an acute daytime effect on blood pressure that appeared sustained with daily intake over 4 weeks [PMID: 18528405].\n- **A synbiotic yogurt trial** in adults with metabolic syndrome found significant systolic BP reduction (p = 0.008) in the intervention group compared to control after 12 weeks, alongside improvements in insulin resistance and waist-to-hip ratio [PMID: 39695092].\n- **The proposed mechanism:** bacterial fermentation produces peptides that inhibit ACE (angiotensin-converting enzyme), the same target as common BP medications. Milk peptides may also have other mechanisms such as opioid-like activities, mineral-binding, and antithrombotic properties [PMID: 17311982] [PMID: 21779574].\n\n## What is unknown\n\n- **Whether the effect lasts long-term.** Most positive trials are short; the largest probiotic meta-analysis found benefits lasted only for a short-term time of 8 or 10 weeks [PMID: 32334580].\n- **Which specific products work.** Different bacterial strains, milk sources, and fermentation methods vary widely; there is no consensus on an optimal product or dose. The future challenge is to identify the antihypertensive components in milk and their mechanisms of action [PMID: 17311982].\n- **How fermented milk compares to standard BP medication.** The reductions seen here (roughly 2–7 mmHg) are modest compared to typical antihypertensive drugs [UNWITNESSED].\n\n## Confidence: Low to Medium\n\nTwo meta-analyses reach opposing conclusions. Individual positive trials are small. Effects are modest and may not persist. The mechanism is biologically plausible but clinical translation remains unproven.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Can Fermented Milk Help Lower Blood Pressure?\n\n**Question:** Can fermented milk help mitigate high blood pressure?\n\n---\n\n## The short answer\n\nFermented milk may produce a small drop in systolic blood pressure (the top number), roughly 2–3 mmHg, mostly in people who already have high blood pressure. However, the effect is modest, inconsistent across studies, and not strong enough for most reviewers to recommend it as a treatment or replacement for medication [PMID: 22513955] [PMID: 23823502] [PMID: 32334580].\n\n## Key findings\n\n- **Cochrane review (highest-quality synthesis) found no reliable effect.** Although a small –2.45 mmHg drop in systolic BP appeared, the authors concluded the evidence was too weak, too inconsistent, and too heterogeneous to support any real benefit [PMID: 22513955].\n- **A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials, with a slightly larger effect in hypertensive people (–3.98 mmHg) [PMID: 23823502]. This contradicts the Cochrane conclusion.\n- **Broader probiotic meta-analysis (23 trials, 2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions, but only in people with existing hypertension or type 2 diabetes — and the effect faded after 8–10 weeks [PMID: 32334580].\n- **One well-designed RCT** showed a meaningful –6.7 mmHg systolic drop with *L. helveticus*–fermented milk over 21 weeks in hypertensive patients [PMID: 12540390]. A shorter trial confirmed an acute daytime BP-lowering effect [PMID: 18528405].\n- **A synbiotic yogurt trial** found significant systolic BP reduction in adults with metabolic syndrome after 12 weeks, alongside improvements in insulin resistance [PMID: 39695092].\n- **The proposed mechanism:** bacterial fermentation produces peptides that inhibit ACE (angiotensin-converting enzyme), the same target as common BP medications like lisinopril [PMID: 17311982] [PMID: 21779574].\n\n## What is unknown\n\n- **Whether the effect lasts long-term.** Most positive trials are short; the largest probiotic meta-analysis found benefits disappeared beyond 8–10 weeks [PMID: 32334580].\n- **Which specific products work.** Different bacterial strains, milk sources, and fermentation methods vary widely; there is no consensus on an optimal product or dose.\n- **How fermented milk compares to standard BP medication,** which typically lowers systolic BP by 10–15 mmHg — far more than the 2–4 mmHg seen here.\n\n## Confidence: Low to Medium\n\nTwo meta-analyses reach opposing conclusions. Individual positive trials are small (30–50 participants). Effects are modest and may not persist. The mechanism is biologically plausible but clinical translation remains unproven.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 9,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 24,
+        "numbers_matched": 22,
+        "flagged": 1
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 15,
+        "flagged": 2
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:57:15Z",
+        "action": "search_started",
+        "detail": "Can fermented milk help mitigate high blood pressure?"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:55Z",
+        "action": "search_queries_generated",
+        "detail": "fermented milk blood pressure hypertension | (fermented milk OR yogurt OR yoghurt OR kefir OR probiotic milk OR cultured milk) AND (blood pressure OR hypertension OR antihypertensive) AND (randomized controlled trial OR meta-analysis OR systematic review) | (fermented milk OR yogurt OR kefir OR Lactobacillus) AND (\"blood pressure\"[MeSH] OR \"hypertension\"[MeSH]) AND (bioactive peptides OR ACE inhibitory OR angiotensin converting enzyme) | (\"Cultured Milk Products\"[MeSH] OR \"Yogurt\"[MeSH] OR \"Kefir\" OR fermented dairy) AND (\"Hypertension\"[MeSH] OR \"Blood Pressure\"[MeSH] OR systolic OR diastolic) AND (clinical trial[pt] OR meta-analysis[pt] OR review[pt])"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:55Z",
+        "action": "pubmed_searched",
+        "detail": "\"fermented milk blood pressure hypertension\" -> 95 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:56Z",
+        "action": "pubmed_searched",
+        "detail": "\"(fermented milk OR yogurt OR yoghurt OR kefir OR probiotic milk OR cultured milk) AND (blood pressure OR hypertension OR antihypertensive) AND (randomized controlled trial OR meta-analysis OR systematic review)\" -> 140 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:58Z",
+        "action": "pubmed_searched",
+        "detail": "\"(fermented milk OR yogurt OR kefir OR Lactobacillus) AND (\"blood pressure\"[MeSH] OR \"hypertension\"[MeSH]) AND (bioactive peptides OR ACE inhibitory OR angiotensin converting enzyme)\" -> 69 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:59Z",
+        "action": "pubmed_searched",
+        "detail": "\"(\"Cultured Milk Products\"[MeSH] OR \"Yogurt\"[MeSH] OR \"Kefir\" OR fermented dairy) AND (\"Hypertension\"[MeSH] OR \"Blood Pressure\"[MeSH] OR systolic OR diastolic) AND (clinical trial[pt] OR meta-analysis[pt] OR review[pt])\" -> 79 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:00Z",
+        "action": "papers_ranked",
+        "detail": "85 papers scored. Top 12 selected (scores 16-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:58:28Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:28Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:59:25Z",
+        "action": "synthesis_generated",
+        "detail": "2782 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:00:21Z",
+        "action": "receipt_check_draft",
+        "detail": "15/17 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:00:21Z",
+        "action": "cross_examination_completed",
+        "detail": "3765 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:00:21Z",
+        "action": "receipt_check_final",
+        "detail": "22/24 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "fermented milk blood pressure hypertension",
+        "strategy": "Broad search for any studies linking fermented milk to blood pressure or hypertension",
+        "total_hits": 95,
+        "returned": [
+          "22513955",
+          "23823502",
+          "17311982",
+          "35255289",
+          "37709021",
+          "41230961",
+          "12540390",
+          "12627188",
+          "16093403",
+          "41197330",
+          "21736845",
+          "27713251",
+          "29428751",
+          "19387365",
+          "26923047",
+          "16419575",
+          "38472752",
+          "30049341",
+          "18528405",
+          "32334580",
+          "17180485",
+          "10399348",
+          "19422223",
+          "16115330",
+          "12047101"
+        ],
+        "querytranslation": "(\"ferment\"[All Fields] OR \"fermentabilities\"[All Fields] OR \"fermentability\"[All Fields] OR \"fermentable\"[All Fields] OR \"fermentate\"[All Fields] OR \"fermentated\"[All Fields] OR \"fermentates\"[All Fields] OR \"fermentation\"[MeSH Terms] OR \"fermentation\"[All Fields] OR \"fermentations\"[All Fields] OR \"fermentative\"[All Fields] OR \"fermentatively\"[All Fields] OR \"fermentator\"[All Fields] OR \"fermented\"[All Fields] OR \"fermenter\"[All Fields] OR \"fermenters\"[All Fields] OR \"fermenting\"[All Fields] OR \"fermention\"[All Fields] OR \"ferments\"[All Fields]) AND (\"milk, human\"[MeSH Terms] OR (\"milk\"[All Fields] AND \"human\"[All Fields]) OR \"human milk\"[All Fields] OR \"milk\"[All Fields] OR \"milk\"[MeSH Terms]) AND (\"blood pressure\"[MeSH Terms] OR (\"blood\"[All Fields] AND \"pressure\"[All Fields]) OR \"blood pressure\"[All Fields] OR \"blood pressure determination\"[MeSH Terms] OR (\"blood\"[All Fields] AND \"pressure\"[All Fields] AND \"determination\"[All Fields]) OR \"blood pressure determination\"[All Fields] OR \"arterial pressure\"[MeSH Terms] OR (\"arterial\"[All Fields] AND \"pressure\"[All Fields]) OR \"arterial pressure\"[All Fields]) AND (\"hypertense\"[All Fields] OR \"hypertension\"[MeSH Terms] OR \"hypertension\"[All Fields] OR \"hypertension s\"[All Fields] OR \"hypertensions\"[All Fields] OR \"hypertensive\"[All Fields] OR \"hypertensive s\"[All Fields] OR \"hypertensives\"[All Fields])"
+      },
+      {
+        "query": "(fermented milk OR yogurt OR yoghurt OR kefir OR probiotic milk OR cultured milk) AND (blood pressure OR hypertension OR antihypertensive) AND (randomized controlled trial OR meta-analysis OR systematic review)",
+        "strategy": "Targeted search for high-quality evidence on various fermented milk products and blood pressure outcomes",
+        "total_hits": 140,
+        "returned": [
+          "35913411",
+          "32899917",
+          "36047956",
+          "25095811",
+          "39695092",
+          "31076421",
+          "32476255",
+          "36914032",
+          "19106238",
+          "21613553",
+          "3308702",
+          "36759798",
+          "23823502",
+          "33548380",
+          "40944114",
+          "32722015",
+          "15005825",
+          "24695891",
+          "25875150",
+          "32334580",
+          "22513955",
+          "31137859",
+          "34550320",
+          "21257028",
+          "31504721"
+        ],
+        "querytranslation": "(((\"ferment\"[All Fields] OR \"fermentabilities\"[All Fields] OR \"fermentability\"[All Fields] OR \"fermentable\"[All Fields] OR \"fermentate\"[All Fields] OR \"fermentated\"[All Fields] OR \"fermentates\"[All Fields] OR \"fermentation\"[MeSH Terms] OR \"fermentation\"[All Fields] OR \"fermentations\"[All Fields] OR \"fermentative\"[All Fields] OR \"fermentatively\"[All Fields] OR \"fermentator\"[All Fields] OR \"fermented\"[All Fields] OR \"fermenter\"[All Fields] OR \"fermenters\"[All Fields] OR \"fermenting\"[All Fields] OR \"fermention\"[All Fields] OR \"ferments\"[All Fields]) AND (\"milk, human\"[MeSH Terms] OR (\"milk\"[All Fields] AND \"human\"[All Fields]) OR \"human milk\"[All Fields] OR \"milk\"[All Fields] OR \"milk\"[MeSH Terms])) OR (\"yoghurts\"[All Fields] OR \"yogurt\"[MeSH Terms] OR \"yogurt\"[All Fields] OR \"yoghurt\"[All Fields] OR \"yogurts\"[All Fields]) OR (\"yoghurts\"[All Fields] OR \"yogurt\"[MeSH Terms] OR \"yogurt\"[All Fields] OR \"yoghurt\"[All Fields] OR \"yogurts\"[All Fields]) OR (\"kefir\"[MeSH Terms] OR \"kefir\"[All Fields] OR \"kefirs\"[All Fields]) OR ((\"probiotic s\"[All Fields] OR \"probiotical\"[All Fields] OR \"probiotics\"[MeSH Terms] OR \"probiotics\"[All Fields] OR \"probiotic\"[All Fields]) AND (\"milk, human\"[MeSH Terms] OR (\"milk\"[All Fields] AND \"human\"[All Fields]) OR \"human milk\"[All Fields] OR \"milk\"[All Fields] OR \"milk\"[MeSH Terms])) OR (\"cultured milk products\"[MeSH Terms] OR (\"cultured\"[All Fields] AND \"milk\"[All Fields] AND \"products\"[All Fields]) OR \"cultured milk products\"[All Fields] OR (\"cultured\"[All Fields] AND \"milk\"[All Fields]) OR \"cultured milk\"[All Fields])) AND (\"blood pressure\"[MeSH Terms] OR (\"blood\"[All Fields] AND \"pressure\"[All Fields]) OR \"blood pressure\"[All Fields] OR \"blood pressure determination\"[MeSH Terms] OR (\"blood\"[All Fields] AND \"pressure\"[All Fields] AND \"determination\"[All Fields]) OR \"blood pressure determination\"[All Fields] OR \"arterial pressure\"[MeSH Terms] OR (\"arterial\"[All Fields] AND \"pressure\"[All Fields]) OR \"arterial pressure\"[All Fields] OR (\"hypertense\"[All Fields] OR \"hypertension\"[MeSH Terms] OR \"hypertension\"[All Fields] OR \"hypertension s\"[All Fields] OR \"hypertensions\"[All Fields] OR \"hypertensive\"[All Fields] OR \"hypertensive s\"[All Fields] OR \"hypertensives\"[All Fields]) OR (\"antihypertension\"[All Fields] OR \"antihypertensive agents\"[Pharmacological Action] OR \"antihypertensive agents\"[Supplementary Concept] OR \"antihypertensive agents\"[All Fields] OR \"antihypertensive\"[All Fields] OR \"antihypertensive agents\"[MeSH Terms] OR (\"antihypertensive\"[All Fields] AND \"agents\"[All Fields]) OR \"antihypertensives\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]))"
+      },
+      {
+        "query": "(fermented milk OR yogurt OR kefir OR Lactobacillus) AND (\"blood pressure\"[MeSH] OR \"hypertension\"[MeSH]) AND (bioactive peptides OR ACE inhibitory OR angiotensin converting enzyme)",
+        "strategy": "Mechanistic search focusing on ACE-inhibitory bioactive peptides in fermented milk and their antihypertensive effects",
+        "total_hits": 69,
+        "returned": [
+          "33036355",
+          "26463100",
+          "35920045",
+          "18604316",
+          "30934634",
+          "37709021",
+          "21779574",
+          "37716548",
+          "8004703",
+          "16407709",
+          "18528405",
+          "17311982",
+          "22918858",
+          "23015408",
+          "26971162",
+          "24694646",
+          "25151888",
+          "26691527",
+          "36206543",
+          "41819934",
+          "12540390",
+          "12369200",
+          "8901109",
+          "27139252",
+          "37709033"
+        ],
+        "querytranslation": "(((\"ferment\"[All Fields] OR \"fermentabilities\"[All Fields] OR \"fermentability\"[All Fields] OR \"fermentable\"[All Fields] OR \"fermentate\"[All Fields] OR \"fermentated\"[All Fields] OR \"fermentates\"[All Fields] OR \"fermentation\"[MeSH Terms] OR \"fermentation\"[All Fields] OR \"fermentations\"[All Fields] OR \"fermentative\"[All Fields] OR \"fermentatively\"[All Fields] OR \"fermentator\"[All Fields] OR \"fermented\"[All Fields] OR \"fermenter\"[All Fields] OR \"fermenters\"[All Fields] OR \"fermenting\"[All Fields] OR \"fermention\"[All Fields] OR \"ferments\"[All Fields]) AND (\"milk, human\"[MeSH Terms] OR (\"milk\"[All Fields] AND \"human\"[All Fields]) OR \"human milk\"[All Fields] OR \"milk\"[All Fields] OR \"milk\"[MeSH Terms])) OR (\"yoghurts\"[All Fields] OR \"yogurt\"[MeSH Terms] OR \"yogurt\"[All Fields] OR \"yoghurt\"[All Fields] OR \"yogurts\"[All Fields]) OR (\"kefir\"[MeSH Terms] OR \"kefir\"[All Fields] OR \"kefirs\"[All Fields]) OR (\"lactobacillus\"[MeSH Terms] OR \"lactobacillus\"[All Fields])) AND (\"blood pressure\"[MeSH Terms] OR \"hypertension\"[MeSH Terms]) AND (((\"bioactivate\"[All Fields] OR \"bioactivated\"[All Fields] OR \"bioactivates\"[All Fields] OR \"bioactivating\"[All Fields] OR \"bioactivation\"[All Fields] OR \"bioactivations\"[All Fields] OR \"bioactive\"[All Fields] OR \"bioactives\"[All Fields] OR \"bioactivities\"[All Fields] OR \"bioactivity\"[All Fields]) AND (\"peptid\"[All Fields] OR \"peptidal\"[All Fields] OR \"peptide s\"[All Fields] OR \"peptides\"[Supplementary Concept] OR \"peptides\"[All Fields] OR \"peptide\"[All Fields] OR \"peptides\"[MeSH Terms] OR \"peptidic\"[All Fields])) OR ((\"avian conserv ecol\"[Journal] OR \"ann clin epidemiol\"[Journal] OR \"ann cancer epidemiol\"[Journal] OR \"ace\"[All Fields]) AND \"inhibitory\"[All Fields]) OR (\"peptidyl dipeptidase a\"[Supplementary Concept] OR \"peptidyl dipeptidase a\"[All Fields] OR \"angiotensin converting enzyme\"[All Fields] OR \"ace protein human\"[Supplementary Concept] OR \"ace protein human\"[All Fields] OR \"peptidyl dipeptidase a\"[MeSH Terms] OR (\"angiotensin\"[All Fields] AND \"converting\"[All Fields] AND \"enzyme\"[All Fields])))"
+      },
+      {
+        "query": "(\"Cultured Milk Products\"[MeSH] OR \"Yogurt\"[MeSH] OR \"Kefir\" OR fermented dairy) AND (\"Hypertension\"[MeSH] OR \"Blood Pressure\"[MeSH] OR systolic OR diastolic) AND (clinical trial[pt] OR meta-analysis[pt] OR review[pt])",
+        "strategy": "MeSH-driven search using controlled vocabulary for fermented dairy and hypertension with publication type filters for clinical evidence",
+        "total_hits": 79,
+        "returned": [
+          "36914032",
+          "39695092",
+          "24695891",
+          "21779574",
+          "22513955",
+          "23823502",
+          "17664908",
+          "33985895",
+          "22987924",
+          "28140321",
+          "33752288",
+          "27184288",
+          "32860083",
+          "25396403",
+          "21147941",
+          "32550214",
+          "31487797",
+          "35920045",
+          "20147968",
+          "17311982",
+          "30468507",
+          "35511285",
+          "35405603",
+          "15477584",
+          "7717095"
+        ],
+        "querytranslation": "(\"Cultured Milk Products\"[MeSH Terms] OR \"Yogurt\"[MeSH Terms] OR \"Kefir\"[All Fields] OR ((\"ferment\"[All Fields] OR \"fermentabilities\"[All Fields] OR \"fermentability\"[All Fields] OR \"fermentable\"[All Fields] OR \"fermentate\"[All Fields] OR \"fermentated\"[All Fields] OR \"fermentates\"[All Fields] OR \"fermentation\"[MeSH Terms] OR \"fermentation\"[All Fields] OR \"fermentations\"[All Fields] OR \"fermentative\"[All Fields] OR \"fermentatively\"[All Fields] OR \"fermentator\"[All Fields] OR \"fermented\"[All Fields] OR \"fermenter\"[All Fields] OR \"fermenters\"[All Fields] OR \"fermenting\"[All Fields] OR \"fermention\"[All Fields] OR \"ferments\"[All Fields]) AND (\"dairies\"[All Fields] OR \"dairy\"[All Fields] OR \"dairy s\"[All Fields] OR \"dairying\"[MeSH Terms] OR \"dairying\"[All Fields]))) AND (\"Hypertension\"[MeSH Terms] OR \"Blood Pressure\"[MeSH Terms] OR (\"systole\"[MeSH Terms] OR \"systole\"[All Fields] OR \"systoles\"[All Fields] OR \"systolic\"[All Fields] OR \"systolically\"[All Fields]) OR (\"diastole\"[MeSH Terms] OR \"diastole\"[All Fields] OR \"diastoles\"[All Fields] OR \"diastolic\"[All Fields] OR \"diastolically\"[All Fields])) AND (\"clinical trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"review\"[Publication Type])"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "22513955",
+        "title": "Fermented milk for hypertension.",
+        "year": 2012,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          21,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23823502",
+        "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials.",
+        "year": 2013,
+        "score": 15,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          2,
+          13,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17311982",
+        "title": "Milk peptides and blood pressure.",
+        "year": 2007,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          12,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36914032",
+        "title": "Effects of Dairy Intake on Markers of Cardiometabolic Health in Adults: A Systematic Review with Network Meta-Analysis.",
+        "year": 2023,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          1
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39695092",
+        "title": "The effect of a new developed synbiotic yogurt consumption on metabolic syndrome components in adults with metabolic syndrome: a randomized controlled clinical trial.",
+        "year": 2024,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          2
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24695891",
+        "title": "Yogurt and dairy product consumption to prevent cardiometabolic diseases: epidemiologic and experimental studies.",
+        "year": 2014,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          18,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35920045",
+        "title": "Short-term effects of goat milk yogurt-containing angiotensin-converting enzyme inhibitory peptides and two raisin varieties on subjective appetite, blood pressure and glycaemic responses in healthy adults. Results from a randomised clinical trial.",
+        "year": 2023,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          18
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21779574",
+        "title": "The potential role of milk-derived peptides in cardiovascular disease.",
+        "year": 2011,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37709021",
+        "title": "Buffalo yogurt fermented with commercial starter and Lactobacillus plantarum originating from breast milk lowered blood pressure in pregnant hypertensive rats.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          5,
+          6
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12540390",
+        "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects.",
+        "year": 2003,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          7,
+          21
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18528405",
+        "title": "Fermented lactotripeptides-containing milk lowers daytime blood pressure in high normal-to-mild hypertensive subjects.",
+        "year": 2008,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          19,
+          11
+        ],
+        "publication_types": [
+          "Letter"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32334580",
+        "title": "The effect of probiotics supplementation on blood pressure: a systemic review and meta-analysis.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          20,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Retracted Publication"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35913411",
+        "title": "The effects of kefir consumption on human health: a systematic review of randomized controlled trials.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33036355",
+        "title": "Anti-Hypertensive Effects of Peptides Derived from Rice Bran Protein.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32899917",
+        "title": "Preventive Role of Diet Interventions and Dietary Factors in Type 2 Diabetes Mellitus: An Umbrella Review.",
+        "year": 2020,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26463100",
+        "title": "Production of angiotensin I converting enzyme inhibitory (ACE-I) peptides during milk fermentation and their role in reducing hypertension.",
+        "year": 2017,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36047956",
+        "title": "Consumption of Dairy Products and the Risk of Overweight or Obesity, Hypertension, and Type 2 Diabetes Mellitus: A Dose-Response Meta-Analysis and Systematic Review of Cohort Studies.",
+        "year": 2022,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35255289",
+        "title": "Milk Fermented with Mushrooms Prevents Stroke in the Stroke-Prone Spontaneously Hypertensive Rats Independently of Blood Pressure.",
+        "year": 2022,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25095811",
+        "title": "Effect on blood lipids of two daily servings of Camembert cheese. An intervention trial in mildly hypercholesterolemic subjects.",
+        "year": 2014,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18604316",
+        "title": "[Peptides with antihypertensive activity from milk and egg proteins].",
+        "year": 2008,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41230961",
+        "title": "Modulation of blood pressure in pregnant rats through probiotic-fermented buffalo milk, propionate-producing bacteria, and the phenylalanine metabolic pathway.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Twin Study",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12627188",
+        "title": "Blood-pressure-lowering effect of a novel fermented milk containing gamma-aminobutyric acid (GABA) in mild hypertensives.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16093403",
+        "title": "Effect of powdered fermented milk with Lactobacillus helveticus on subjects with high-normal blood pressure or mild hypertension.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41197330",
+        "title": "Probiotic-fermented milk alleviates hypertension in preeclampsia rats and is associated with increases in branched fatty acid esters of hydroxy fatty acids.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21736845",
+        "title": "High blood pressure-lowering and vasoprotective effects of milk products in experimental hypertension.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27713251",
+        "title": "Antihypertensive Peptides from Milk Proteins.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29428751",
+        "title": "Randomized double-blind controlled clinical trial of the blood pressure-lowering effect of fermented milk with Lactococcus lactis: A pilot study.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19387365",
+        "title": "Does fermented milk possess antihypertensive effect in humans?",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26923047",
+        "title": "Invited review: Fermented milk as antihypertensive functional food.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16419575",
+        "title": "Studies of the toxicological potential of tripeptides (L-valyl-L-prolyl-L-proline and L-isoleucyl-L-prolyI-L-proline): II. Introduction.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38472752",
+        "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30049341",
+        "title": "Anti-hypertensive peptides released from milk proteins by probiotics.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17180485",
+        "title": "Effect of a milk drink supplemented with whey peptides on blood pressure in patients with mild hypertension.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10399348",
+        "title": "Antihypertensive peptides derived from milk proteins.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19422223",
+        "title": "Anti-hypertensive nutraceuticals and functional foods.",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16115330",
+        "title": "Changes in arterial blood pressure in hypertensive rats caused by long-term intake of milk fermented by Enterococcus faecalis CECT 5728.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12047101",
+        "title": "Effect of long-term intake of milk products on blood pressure in hypertensive rats.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31076421",
+        "title": "The Effect of Wolffia globosa Mankai, a Green Aquatic Plant, on Postprandial Glycemic Response: A Randomized Crossover Controlled Trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32476255",
+        "title": "Effects of dipeptidyl peptidase-4 inhibitor linagliptin versus sulphonylurea glimepiride on systemic haemodynamics in overweight patients with type 2 diabetes: A secondary analysis of an 8-week, randomized, controlled, double-blind trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19106238",
+        "title": "Lactotripeptides do not lower ambulatory blood pressure in untreated whites: results from 2 controlled multicenter crossover studies.",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21613553",
+        "title": "Association between yogurt, milk, and cheese consumption and common carotid artery intima-media thickness and cardiovascular disease risk factors in elderly women.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3308702",
+        "title": "Effect of dietary fats and carbohydrate on blood pressure of mildly hypertensive patients.",
+        "year": 1987,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36759798",
+        "title": "The effects of soymilk plus probiotics supplementation on cardiovascular risk factors in patients with type 2 diabetes mellitus: a randomized clinical trial.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33548380",
+        "title": "Post-prandial effects of high-polyphenolic extra virgin olive oil on endothelial function in adults at risk for type 2 diabetes: A randomized controlled crossover trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40944114",
+        "title": "Dairy Consumption and Risk of Cardiovascular and Bone Health Outcomes in Adults: An Umbrella Review and Updated Meta-Analyses.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32722015",
+        "title": "A Dairy Product to Reconstitute Enriched with Bioactive Nutrients Stops Bone Loss in High-Risk Menopausal Women without Pharmacological Treatment.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15005825",
+        "title": "Isolated soya protein with standardised levels of isoflavones, cotyledon soya fibres and soya phospholipids improves plasma lipids in hypercholesterolaemia: a double-blind, placebo-controlled trial of a yoghurt formulation.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25875150",
+        "title": "Evidence for the effects of yogurt on gut health and obesity.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31137859",
+        "title": "Health-Promoting Components in Fermented Foods: An Up-to-Date Systematic Review.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34550320",
+        "title": "Dairy Product Consumption and Cardiovascular Health: A Systematic Review and Meta-analysis of Prospective Cohort Studies.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21257028",
+        "title": "The whey fermentation product malleable protein matrix decreases triglyceride concentrations in subjects with hypercholesterolemia: a randomized placebo-controlled trial.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31504721",
+        "title": "Controlled Feeding of an 8-d, High-Dairy Cheese Diet Prevents Sodium-Induced Endothelial Dysfunction in the Cutaneous Microcirculation of Healthy, Older Adults through Reductions in Superoxide.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30934634",
+        "title": "Development of a Soy Protein Hydrolysate with an Antihypertensive Effect.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37716548",
+        "title": "Genetically engineered Lactobacillus paracasei rescues colonic angiotensin converting enzyme 2 (ACE2) and attenuates hypertension in female Ace2 knock out rats.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8004703",
+        "title": "Synthesis and angiotensin converting enzyme-inhibitory activity of N-[(1S)-1-carboxy-5-(4-piperidyl)pentyl]-L-alanine derivatives.",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16407709",
+        "title": "Dairy products and cardiovascular disease.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22918858",
+        "title": "Effects of milk casein derived tripeptides on endothelial enzymes in vitro; a study with synthetic tripeptides.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23015408",
+        "title": "Angiotensin I-converting enzyme inhibitory peptides derived from bovine casein and identified by MALDI-TOF-MS/MS.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26971162",
+        "title": "Short communication: Measuring the angiotensin-converting enzyme inhibitory activity of an 8-amino acid (8mer) fragment of the C12 antihypertensive peptide.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24694646",
+        "title": "The milk-derived peptides Val-Pro-Pro and Ile-Pro-Pro attenuate arterial dysfunction in L-NAME-treated rats.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25151888",
+        "title": "Angiotensin-converting enzyme inhibitory activity of Lactobacillus helveticus strains from traditional fermented dairy foods and antihypertensive effect of fermented milk of strain H9.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26691527",
+        "title": "Effective treatment of hypertension by recombinant Lactobacillus plantarum expressing angiotensin converting enzyme inhibitory peptide.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36206543",
+        "title": "Exploring the potential of Lacticaseibacillus paracasei M11 on antidiabetic, anti-inflammatory, and ACE inhibitory effects of fermented dromedary camel milk (Camelus dromedaries) and the release of antidiabetic and anti-hypertensive peptides.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41819934",
+        "title": "Antihypertensive effect and mechanism of Mytilus edulis-derived peptide in spontaneously hypertensive rats.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12369200",
+        "title": "Anti-hypertensive activity of fermented dairy products containing biogenic peptides.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8901109",
+        "title": "Decrease of tissue angiotensin I-converting enzyme activity upon feeding sour milk in spontaneously hypertensive rats.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27139252",
+        "title": "In Vitro and In Vivo Assessment of Angiotensin-Converting Enzyme (ACE) Inhibitory Activity of Fermented Soybean Milk by Lactobacillus casei Strains.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37709033",
+        "title": "The therapeutic effects of fermented milk with lactic acid bacteria from traditional Daqu on hypertensive mice.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17664908",
+        "title": "Functional fermented milk products.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33985895",
+        "title": "Dairy products consumption and the risk of hypertension in adults: An updated systematic review and dose-response meta-analysis of prospective cohort studies.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22987924",
+        "title": "Dairy consumption and incidence of hypertension: a dose-response meta-analysis of prospective cohort studies.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28140321",
+        "title": "Systematic Review of the Association between Dairy Product Consumption and Risk of Cardiovascular-Related Clinical Outcomes.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33752288",
+        "title": "Invited review: Effect of antihypertensive fermented milks on gut microbiota.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27184288",
+        "title": "The Effects of Breakfast Consumption and Composition on Metabolic Wellness with a Focus on Carbohydrate Metabolism.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32860083",
+        "title": "Efficacy of Probiotics in Patients of Cardiovascular Disease Risk: a Systematic Review and Meta-analysis.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25396403",
+        "title": "Effects of dairy protein and fat on the metabolic syndrome and type 2 diabetes.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21147941",
+        "title": "MAO inhibitors: risks, benefits, and lore.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32550214",
+        "title": "Effect of probiotic foods and supplements on blood pressure: a systematic review of meta-analyses studies of controlled trials.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31487797",
+        "title": "Effects of Regular Kefir Consumption on Gut Microbiota in Patients with Metabolic Syndrome: A Parallel-Group, Randomized, Controlled Study.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20147968",
+        "title": "The antihypertensive effect of fermented milk in individuals with prehypertension or borderline hypertension.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30468507",
+        "title": "Randomized, double blind placebo-controlled pilot study of the antihypertensive effects of Grana Padano D.O.P. cheese consumption in mild - moderate hypertensive subjects.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35511285",
+        "title": "Effects of an Iranian traditional fermented food consumption on blood glucose, blood pressure, and lipid profile in type 2 diabetes: a randomized controlled clinical trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35405603",
+        "title": "Probiotic kefir consumption improves serum apolipoprotein A1 levels in metabolic syndrome patients: a randomized controlled clinical trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15477584",
+        "title": "A review of the mechanisms and role of monoamine oxidase inhibitors in Parkinson's disease.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "7717095",
+        "title": "The advent of selective monoamine oxidase A inhibitor antidepressants devoid of the cheese reaction.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      }
+    ],
+    "timings": {
+      "query_generation_s": 39.9,
+      "retrieval_s": 5.3,
+      "translation_s": 28.37,
+      "synthesis_s": 57.12,
+      "synthesis_first_token_s": 38.17,
+      "total_s": 130.69,
+      "crossexam_s": 55.35,
+      "total_with_crossexam_net_s": 76.05
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 317,
+        "output_tokens": 329,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2306,
+        "output_tokens": 1092,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6584,
+        "output_tokens": 767,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 7455,
+        "output_tokens": 1012,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 110.0
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Fermented milk may produce a small drop in systolic blood pressure (the top number), roughly 2–3 mmHg, mostly in people who already have high blood pressure.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "However, the effect is modest, inconsistent across studies, and not strong enough for most reviewers to recommend it as a treatment or replacement for medication [PMID: 22513955] [PMID: 23823502] [PMID: 32334580].",
+          "section": "The short answer",
+          "pmids": [
+            "22513955",
+            "23823502",
+            "32334580"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "**Cochrane review (highest-quality synthesis) found no reliable effect.** Although a small –2.45 mmHg drop in systolic BP appeared, the authors concluded the evidence was too weak, too inconsistent, and too heterogeneous to support any real benefit [PMID: 22513955].",
+          "section": "Key findings",
+          "pmids": [
+            "22513955"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2.45",
+              "value": 2.45,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials, with a slightly larger effect in hypertensive people (–3.98 mmHg) [PMID: 23823502]. This contradicts the Cochrane conclusion.",
+          "section": "Key findings",
+          "pmids": [
+            "23823502"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3.10",
+              "value": 3.1,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.09",
+              "value": 1.09,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "14",
+              "value": 14,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3.98",
+              "value": 3.98,
+              "decimals": 2,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 4,
+          "text": "**Broader probiotic meta-analysis (23 trials, 2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions, but only in people with existing hypertension or type 2 diabetes — and the effect faded after 8–10 weeks [PMID: 32334580].",
+          "section": "Key findings",
+          "pmids": [
+            "32334580"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "23",
+              "value": 23,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "2037",
+              "value": 2037,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3.05",
+              "value": 3.05,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.51",
+              "value": 1.51,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 5,
+          "text": "**One well-designed RCT** showed a meaningful –6.7 mmHg systolic drop with *L. helveticus*–fermented milk over 21 weeks in hypertensive patients [PMID: 12540390]. A shorter trial confirmed an acute daytime BP-lowering effect [PMID: 18528405].",
+          "section": "Key findings",
+          "pmids": [
+            "12540390",
+            "18528405"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6.7",
+              "value": 6.7,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "21",
+              "value": 21,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**A synbiotic yogurt trial** found significant systolic BP reduction in adults with metabolic syndrome after 12 weeks, alongside improvements in insulin resistance [PMID: 39695092].",
+          "section": "Key findings",
+          "pmids": [
+            "39695092"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "12",
+              "value": 12,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**The proposed mechanism:** bacterial fermentation produces peptides that inhibit ACE (angiotensin-converting enzyme), the same target as common BP medications like lisinopril [PMID: 17311982] [PMID: 21779574].",
+          "section": "Key findings",
+          "pmids": [
+            "17311982",
+            "21779574"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Whether the effect lasts long-term.** Most positive trials are short; the largest probiotic meta-analysis found benefits disappeared beyond 8–10 weeks [PMID: 32334580].",
+          "section": "What is unknown",
+          "pmids": [
+            "32334580"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which specific products work.** Different bacterial strains, milk sources, and fermentation methods vary widely; there is no consensus on an optimal product or dose.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**How fermented milk compares to standard BP medication,** which typically lowers systolic BP by 10–15 mmHg — far more than the 2–4 mmHg seen here.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Two meta-analyses reach opposing conclusions.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Individual positive trials are small (30–50 participants).",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Effects are modest and may not persist.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "The mechanism is biologically plausible but clinical translation remains unproven.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 15,
+        "flagged": 2
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Fermented milk may produce a small drop in systolic blood pressure (the top number), roughly 2–3 mmHg, mostly in people who already have high blood pressure.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "However, the effect is modest, inconsistent across studies, and not strong enough for most reviewers to recommend it as a treatment or replacement for medication [PMID: 22513955] [PMID: 23823502] [PMID: 32334580].",
+          "section": "The short answer",
+          "pmids": [
+            "22513955",
+            "23823502",
+            "32334580"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "**Cochrane review (highest-quality synthesis) found no reliable effect.** Although a small –2.45 mmHg drop in systolic BP appeared, the authors concluded the evidence was too weak, too inconsistent, and too heterogeneous to support any real benefit. Sensitivity and subgroup analyses could not reproduce the antihypertensive effect [PMID: 22513955].",
+          "section": "Key findings",
+          "pmids": [
+            "22513955"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2.45",
+              "value": 2.45,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials (702 participants). Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (–3.98 v. –2.09 mmHg). The authors concluded probiotic fermented milk has BP-lowering effects in pre-hypertensive and hypertensive subjects [PMID: 23823502].",
+          "section": "Key findings",
+          "pmids": [
+            "23823502"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3.10",
+              "value": 3.1,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.09",
+              "value": 1.09,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "14",
+              "value": 14,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "702",
+              "value": 702,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3.98",
+              "value": 3.98,
+              "decimals": 2,
+              "found": false
+            },
+            {
+              "raw": "2.09",
+              "value": 2.09,
+              "decimals": 2,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 4,
+          "text": "**Broader probiotic meta-analysis (2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions. Subgroup analysis indicated the benefit on systolic BP was only observed in patients with hypertension or type 2 diabetes, and the decreased diastolic BP was only observed in hypertension patients. The effect could only last for a short-term time of 8 or 10 weeks, but not for a long-term time [PMID: 32334580].",
+          "section": "Key findings",
+          "pmids": [
+            "32334580"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2037",
+              "value": 2037,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3.05",
+              "value": 3.05,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.51",
+              "value": 1.51,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**One RCT** showed a mean difference of –6.7 mmHg in systolic BP (P = 0.030) and –3.6 mmHg in diastolic BP (P = 0.059) between *L. helveticus* LBK-16H–fermented milk and control groups over 21 weeks in hypertensive subjects [PMID: 12540390]. A shorter trial found that consumption of fermented lactotripeptides-containing milk may have an acute daytime effect on blood pressure that appeared sustained with daily intake over 4 weeks [PMID: 18528405].",
+          "section": "Key findings",
+          "pmids": [
+            "12540390",
+            "18528405"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6.7",
+              "value": 6.7,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.030",
+              "value": 0.03,
+              "decimals": 3,
+              "found": true
+            },
+            {
+              "raw": "3.6",
+              "value": 3.6,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.059",
+              "value": 0.059,
+              "decimals": 3,
+              "found": true
+            },
+            {
+              "raw": "21",
+              "value": 21,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "16",
+              "value": 16,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**A synbiotic yogurt trial** in adults with metabolic syndrome found significant systolic BP reduction (p = 0.008) in the intervention group compared to control after 12 weeks, alongside improvements in insulin resistance and waist-to-hip ratio [PMID: 39695092].",
+          "section": "Key findings",
+          "pmids": [
+            "39695092"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.008",
+              "value": 0.008,
+              "decimals": 3,
+              "found": true
+            },
+            {
+              "raw": "12",
+              "value": 12,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**The proposed mechanism:** bacterial fermentation produces peptides that inhibit ACE (angiotensin-converting enzyme), the same target as common BP medications. Milk peptides may also have other mechanisms such as opioid-like activities, mineral-binding, and antithrombotic properties [PMID: 17311982] [PMID: 21779574].",
+          "section": "Key findings",
+          "pmids": [
+            "17311982",
+            "21779574"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Whether the effect lasts long-term.** Most positive trials are short; the largest probiotic meta-analysis found benefits lasted only for a short-term time of 8 or 10 weeks [PMID: 32334580].",
+          "section": "What is unknown",
+          "pmids": [
+            "32334580"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which specific products work.** Different bacterial strains, milk sources, and fermentation methods vary widely; there is no consensus on an optimal product or dose. The future challenge is to identify the antihypertensive components in milk and their mechanisms of action [PMID: 17311982].",
+          "section": "What is unknown",
+          "pmids": [
+            "17311982"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**How fermented milk compares to standard BP medication.** The reductions seen here (roughly 2–7 mmHg) are modest compared to typical antihypertensive drugs [UNWITNESSED].",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": true,
+          "status": "unwitnessed"
+        },
+        {
+          "id": 11,
+          "text": "Two meta-analyses reach opposing conclusions.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Individual positive trials are small.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Effects are modest and may not persist.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "The mechanism is biologically plausible but clinical translation remains unproven.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 9,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 24,
+        "numbers_matched": 22,
+        "flagged": 1
+      }
+    },
+    "flagged_text": "- \"**A competing meta-analysis disagreed**, finding a significant –3.10 mmHg systolic and –1.09 mmHg diastolic reduction across 14 trials, with a slightly larger effect in hypertensive people (–3.98 mmHg) [PMID: 23823502]. This contradicts the Cochrane conclusion.\"\n  Numbers not found in the cited abstract(s): 3.98\n- \"**Broader probiotic meta-analysis (23 trials, 2,037 people)** found –3.05 mmHg systolic and –1.51 mmHg diastolic reductions, but only in people with existing hypertension or type 2 diabetes — and the effect faded after 8–10 weeks [PMID: 32334580].\"\n  Numbers not found in the cited abstract(s): 23"
+  },
+  "question_id": "T117",
+  "question": "Can fermented milk help mitigate high blood pressure?",
+  "captured_at": "2026-12-01T19:00:21Z"
+}
