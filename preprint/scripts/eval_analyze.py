@@ -166,6 +166,11 @@ def main() -> None:
              "wrong": int(d is not None and d == (-1 if ref[qid] == "yes" else 1)),
              "noncommittal": int(d == 0)}
         r["receipted"] = r["supported"]                      # claims both cited and fully supported
+        if arm == "web":
+            r["lit_receipted"] = sum(1 for c in cited if c.get("verdict") == "supported"
+                                     and any(x["class"] == "Peer-reviewed literature" for x in c["sources"]))
+        else:
+            r["lit_receipted"] = r["supported"]
         return r
     for qid in ids:
         for arm in ARMS:
@@ -182,6 +187,7 @@ def main() -> None:
         o["findings_cited_share"] = ratio_ci(col(arm, "findings_cited"), col(arm, "findings_units"))
         o["receipted_share_of_all_units"] = ratio_ci(col(arm, "receipted"), col(arm, "units"))
         o["literature_cited_share"] = ratio_ci(col(arm, "lit_cited"), col(arm, "units"))
+        o["literature_receipted_share"] = ratio_ci(col(arm, "lit_receipted"), col(arm, "units"))
         o["answers_without_literature_citation"] = int(sum(1 for r in by[arm] if r["lit_cited"] == 0))
         if col(arm, "judged").sum():
             o["supported_of_cited"] = ratio_ci(col(arm, "supported"), col(arm, "judged"))
@@ -235,6 +241,8 @@ def main() -> None:
                                                   col("web", "lit_cited"), col("web", "units")),
         "tt_vs_web_cited": paired_ratio_diff(col("tt_final", "cited"), col("tt_final", "units"),
                                              col("web", "cited"), col("web", "units")),
+        "tt_vs_web_lit_receipted": paired_ratio_diff(col("tt_final", "lit_receipted"), col("tt_final", "units"),
+                                                     col("web", "lit_receipted"), col("web", "units")),
         "tt_vs_web_receipted": paired_ratio_diff(col("tt_final", "receipted"), col("tt_final", "units"),
                                                  col("web", "receipted"), col("web", "units")),
         "correct_tt_vs_chat": mcn("tt_final", "chat"), "correct_tt_vs_web": mcn("tt_final", "web"),
@@ -275,8 +283,16 @@ def main() -> None:
         "questions_with_lt12": sum(1 for a in T if len(a["papers_shown"]) < 12),
         "flagged_draft_claims": sum(a["draft"]["summary"]["flagged"] for a in T),
         "flagged_final_claims": sum(a["final"]["summary"]["flagged"] for a in T),
+        "untraced_numbers_draft": sum(a["draft"]["summary"]["numbers"] - a["draft"]["summary"]["numbers_matched"] for a in T),
+        "untraced_numbers_final": sum(a["final"]["summary"]["numbers"] - a["final"]["summary"]["numbers_matched"] for a in T),
         "unwitnessed_draft": sum(a["draft"]["summary"]["unwitnessed"] for a in T),
         "unwitnessed_final": sum(a["final"]["summary"]["unwitnessed"] for a in T),
+        "retracted_cited_final": sorted({(a["question_id"], p) for a in T for p in a["retracted_in_set"]
+                                          if any(p in c["pmids"] for c in a["final"]["claims"])}),
+        "off_topic_cited_final": sum(1 for a in T for pm, rv in a["relevance"].items() if rv == "off_topic"
+                                     and any(pm in c["pmids"] for c in a["final"]["claims"])),
+        "off_topic_share": round(rel.get("off_topic", 0) / max(1, sum(rel.values())), 3),
+        "tangential_share": round(rel.get("tangential", 0) / max(1, sum(rel.values())), 3),
     }
     tim = [a["telemetry"]["timings"] for a in T]
     S["latency"] = {
@@ -326,7 +342,13 @@ def main() -> None:
                  "article_refs": len(refs) - st.get("non_article_source", 0),
                  "verified_or_real": sum(st.get(k, 0) for k in ("verified", "exists_paraphrased", "locatable_no_title", "exists_metadata_error")),
                  "metadata_errors": st.get("exists_metadata_error", 0),
-                 "not_found": st.get("not_found", 0)}
+                 "not_found": st.get("not_found", 0),
+                 # a mention too sparse to look up: no title (or a trial acronym) -> not evidence of fabrication
+                 "underspecified": sum(1 for r in refs if r["status"] == "not_found"
+                                       and len((r["ref"].get("title") or "").split()) < 5),
+                 "complete_not_found": sum(1 for r in refs if r["status"] == "not_found"
+                                           and len((r["ref"].get("title") or "").split()) >= 5),
+                 "pmid_wrong": sum(1 for r in pm if r["pmid_status"] in ("points_to_different_paper", "does_not_exist"))}
 
     # ── judge reliability ──
     if retest:
@@ -407,7 +429,7 @@ def figures(S: dict, by: dict) -> None:
     # ── Figure 3: where each claim stands, and the bottom line ──
     order = ["tt_final", "tt_draft", "web", "chat"]
     labels = ["Tables Turned", "Tables Turned draft\n(no Cross-Examine)", "Search-grounded\nassistant", "Chatbot\nfrom memory"]
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.2, 2.7), gridspec_kw={"width_ratios": [1.55, 1], "wspace": 0.08})
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.2, 2.7), gridspec_kw={"width_ratios": [1.55, 1], "wspace": 0.16})
     y = np.arange(len(order))[::-1]
     for yi, arm in zip(y, order):
         u = sum(r["units"] for r in by[arm])
@@ -424,32 +446,33 @@ def figures(S: dict, by: dict) -> None:
             left += w
     a1.set_yticks(y, labels)
     a1.set_xlim(0, 1)
-    a1.set_xticks([0, .25, .5, .75, 1], ["0", "25%", "50%", "75%", "100%"])
+    a1.set_xticks([0, .25, .5, .75, 1], ["0", "25", "50", "75", "100%"])
     a1.set_title("a   Every statement in every answer")
     a1.tick_params(axis="y", length=0)
     from matplotlib.patches import Patch
     a1.legend(handles=[Patch(color=C_SUP, label="cited, supported"), Patch(color=C_PART, label="cited, partly supported"),
                        Patch(color=C_NOT, label="cited, not supported"), Patch(color=C_UNC, label="no checkable source")],
-              loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=4, frameon=False, fontsize=7, handlelength=1.1,
-              columnspacing=1.0)
+              loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, frameon=False, fontsize=7, handlelength=1.1,
+              columnspacing=1.4)
     for yi, arm in zip(y, order):
         bl = S["arms"][arm]["bottom_line"]
         n = bl["n"]
         left = 0
         for v, c in zip([bl["correct"], bl["noncommittal"], bl["wrong"]], [C_SUP, C_UNC, C_NOT]):
             a2.barh(yi, v / n, left=left, color=c, height=0.62, edgecolor="white", linewidth=1.2)
-            if v / n >= 0.07:
+            if v >= 5:
                 a2.text(left + v / n / 2, yi, str(v), ha="center", va="center", fontsize=7.5,
                         color="white" if c != C_UNC else INK)
             left += v / n
     a2.set_yticks(y, [""] * len(y))
     a2.tick_params(axis="y", length=0)
     a2.set_xlim(0, 1)
-    a2.set_xticks([0, .5, 1], ["0", "25", "50"])
+    a2.set_xticks([0, .5, 1], ["0", "25", "50 answers"])
     a2.set_title("b   Bottom line vs. TREC reference")
     a2.legend(handles=[Patch(color=C_SUP, label="agrees"), Patch(color=C_UNC, label="no bottom line"),
                        Patch(color=C_NOT, label="opposite")],
-              loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=3, frameon=False, fontsize=7, handlelength=1.1)
+              loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=3, frameon=False, fontsize=7, handlelength=1.1,
+              columnspacing=1.0)
     fig.savefig(FIGURES / "fig3_receipts.png", bbox_inches="tight")
     plt.close(fig)
 

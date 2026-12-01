@@ -401,7 +401,10 @@ const App = (() => {
       // Store and move to curate
       state.allFoundPapers = cappedPapers;
       state.plainSummaries = summaries;
-      state.selectedPMIDs = new Set(cappedPapers.map(p => p.pmid));
+      // Retracted papers are shown, flagged, and start deselected; the reader can still choose them.
+      state.selectedPMIDs = new Set(cappedPapers.filter(p => !p.retracted).map(p => p.pmid));
+      const nRetracted = cappedPapers.filter(p => p.retracted).length;
+      if (nRetracted) logProv('retracted_papers_flagged', nRetracted + ' retracted paper(s) shown but deselected');
 
       // Populate search prompt display
       const searchPromptEl = $('search-prompt-display');
@@ -488,7 +491,7 @@ const App = (() => {
 
       state.allFoundPapers = result.papers;
       state.plainSummaries = summaries;
-      state.selectedPMIDs = new Set(result.papers.map(p => p.pmid));
+      state.selectedPMIDs = new Set(result.papers.filter(p => !p.retracted).map(p => p.pmid));
       state.searchQueries = [{ query: '(user-provided links)', strategy: 'Direct entry' }];
 
       const evoQ = $('evolution-question');
@@ -557,11 +560,14 @@ const App = (() => {
       const overlapBadge = p._overlap > 1
         ? `<span class="curate-overlap" title="Found in ${p._overlap} of ${state.searchQueries.length} search strategies">${p._overlap}/${state.searchQueries.length} strategies</span>`
         : '';
+      const retractedBadge = p.retracted
+        ? `<span class="curate-retracted" title="PubMed marks this paper as retracted. It starts deselected.">Retracted</span>`
+        : '';
       const topHtml = `
         <div class="curate-card-top" data-action="toggle">
           <div class="curate-check">${selected ? '\u2713' : ''}</div>
           <div class="curate-info">
-            <div class="curate-plain-title">${escapeHtml(displayTitle)}${overlapBadge}</div>
+            <div class="curate-plain-title">${escapeHtml(displayTitle)}${retractedBadge}${overlapBadge}</div>
             ${plainSummary ? `<div class="curate-plain-summary">${escapeHtml(plainSummary)}</div>` : ''}
             ${plainTitle ? `<div class="curate-technical-title">${escapeHtml(p.title)}</div>` : ''}
             <div class="curate-meta">${escapeHtml(meta)}</div>
@@ -761,6 +767,9 @@ const App = (() => {
       (s.unwitnessed ? ' &middot; <span class="receipt-num">' + s.unwitnessed + '</span> marked unwitnessed' : '') + '</div>';
     html += '<div class="receipt-row"><span class="receipt-num">' + s.numbers_matched + '/' + s.numbers + '</span> numbers found in the abstracts they cite' +
       (unmatched ? ' &middot; <span class="num-unverified">underlined</span> numbers were not found: check them yourself' : '') + '</div>';
+    if (s.retracted_cited) {
+      html += '<div class="receipt-row receipt-warn">' + s.retracted_cited + ' statement(s) cite a paper PubMed marks as retracted</div>';
+    }
     if (draftSummary && state.draftMarkdown !== state.briefMarkdown) {
       html += '<div class="receipt-row receipt-dim">First draft: ' + draftSummary.numbers_matched + '/' + draftSummary.numbers +
         ' numbers traced, ' + draftSummary.flagged + ' claims flagged, then cross-examined. ' +

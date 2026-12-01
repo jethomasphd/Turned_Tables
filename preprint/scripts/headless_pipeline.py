@@ -11,7 +11,7 @@ What it does (mirrors commons-table/js/app.js handleSearch() + handleSynthesize(
   3. RETRIEVE   each strategy -> NCBI esearch (retmax 25, relevance) -> efetch abstracts
   4. RANK       score = 3 x overlap + sum(position points); keep top 12
   5. TRANSLATE  Claude writes a plain title + one-line summary per paper (SUMMARY_SYSTEM)
-  6. CURATE     default UI state: every shown paper selected (zero-effort user)
+  6. CURATE     default UI state: every shown paper selected except retracted ones (zero-effort user)
   7. SYNTHESIZE Claude streams a receipted one-page brief            (SYNTH_SYSTEM)
   8. SEAL       a Tablet v2.0 JSON (the same bundle the site exports) + telemetry
 
@@ -31,6 +31,7 @@ Outputs: data/pilot/tables_turned/<QID>_<slug>/run_<k>.json and brief_<k>.md
 from __future__ import annotations
 
 import argparse
+import os
 import time
 import uuid
 
@@ -185,8 +186,11 @@ def run_session(client, prompts: dict, q: dict, depth: int, sort: str) -> dict:
     usage["summary"] = usage_dict(msg.usage)
     log("plain_summaries_generated", f"{len(summaries)} papers translated")
 
-    # ── Stage 4: curation (default = all selected) ──
-    selected = list(capped)
+    # ── Stage 4: curation (interface default) ──
+    # Since the December 2026 release, retracted papers are shown but start deselected.
+    # The evaluation runs predate that change and kept all 12 (see the paper's Results).
+    keep_retracted = os.environ.get("TT_KEEP_RETRACTED") == "1"
+    selected = [p for p in capped if keep_retracted or "Retracted Publication" not in p.get("publication_types", [])]
     log("papers_selected_for_synthesis", f"{len(selected)} papers")
 
     # ── Stage 5: streamed synthesis ──

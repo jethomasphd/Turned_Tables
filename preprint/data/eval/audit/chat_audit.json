@@ -1,5 +1,415 @@
 [
   {
+    "question_id": "T101",
+    "n_units": 19,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.78,
+      "words": 173,
+      "sentences": 23,
+      "syllables_per_word": 1.902,
+      "words_per_sentence": 7.52
+    },
+    "words": 191,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "The recommendation for eccentric exercises is widely attributed to the work of Håkan Alfredson and colleagues from the late 1990s onward",
+          "authors": "Håkan Alfredson and colleagues",
+          "first_author_surname": "Alfredson",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "American Academy of Orthopaedic Surgeons (AAOS) have published clinical guidelines on tendinopathy management",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "British Journal of Sports Medicine have published clinical guidelines on tendinopathy management",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "British Journal of Sports Medicine",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Reviews on Achilles tendinopathy interventions",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.8,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 21,
+        "output_tokens": 313,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 367,
+        "output_tokens": 329,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T102",
+    "n_units": 18,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.8,
+      "words": 192,
+      "sentences": 22,
+      "syllables_per_word": 1.948,
+      "words_per_sentence": 8.73
+    },
+    "words": 206,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "AAP clinical report - \"Fever and Antipyretic Use in Children\" in Pediatrics",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Fever and Antipyretic Use in Children",
+          "journal": "Pediatrics",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "verified",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "21357332",
+          "title": "Fever and antipyretic use in children.",
+          "authors": [
+            "Section on Clinical Pharmacology and Therapeutics",
+            "Committee on Drugs",
+            "Sullivan JE",
+            "Farrar HC"
+          ],
+          "journal": "Pediatrics",
+          "source": "Pediatrics",
+          "year": 2011,
+          "pubtypes": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1542/peds.2010-3852",
+          "via": "title_terms"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2011,
+        "matched_first_author": "Section on Clinical Pharmacology and Therapeutics"
+      },
+      {
+        "ref": {
+          "raw": "NICE guideline CG160 - \"Fever in under 5s: assessment and initial management\"",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Fever in under 5s: assessment and initial management",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane reviews on physical cooling methods for fever in children",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "WHO guidelines (mentioned as general direction of current pediatric guidelines)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 10.33,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 24,
+        "output_tokens": 329,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 386,
+        "output_tokens": 317,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T103",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.76,
+      "words": 214,
+      "sentences": 18,
+      "syllables_per_word": 2.009,
+      "words_per_sentence": 11.89
+    },
+    "words": 230,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "The FACIT Trial — Durga et al., likely published around 2007 in The Lancet, examining folic acid supplementation and cognitive function in older adults",
+          "authors": "Durga et al.",
+          "first_author_surname": "Durga",
+          "year": "2007",
+          "title": "",
+          "journal": "The Lancet",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "locatable_no_title",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.0,
+        "matched": {
+          "pmid": "17240287",
+          "title": "Effect of 3-year folic acid supplementation on cognitive function in older adults in the FACIT trial: a randomised, double blind, controlled trial.",
+          "authors": [
+            "Durga J",
+            "van Boxtel MP",
+            "Schouten EG",
+            "Kok FJ",
+            "Jolles J",
+            "Katan MB",
+            "Verhoef P"
+          ],
+          "journal": "Lancet (London, England)",
+          "source": "Lancet",
+          "year": 2007,
+          "pubtypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "doi": "10.1016/S0140-6736(07)60109-3",
+          "via": "author_year"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2007,
+        "matched_first_author": "Durga J"
+      },
+      {
+        "ref": {
+          "raw": "Cochrane systematic reviews on folic acid and cognitive function (Malouf & Grimley Evans conducted reviews in this area)",
+          "authors": "Malouf & Grimley Evans",
+          "first_author_surname": "Malouf",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "The VITACOG trial — Smith et al., examining B vitamins (including folate) and brain atrophy/cognition",
+          "authors": "Smith et al.",
+          "first_author_surname": "Smith",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.83,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 20,
+        "output_tokens": 351,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 404,
+        "output_tokens": 353,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
     "question_id": "T104",
     "n_units": 13,
     "n_units_with_identifier": 0,
@@ -126,6 +536,4645 @@
         "inference_geo": "global",
         "input_tokens": 368,
         "output_tokens": 321,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T105",
+    "n_units": 16,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 5.21,
+      "words": 134,
+      "sentences": 19,
+      "syllables_per_word": 1.53,
+      "words_per_sentence": 7.05
+    },
+    "words": 150,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "American Burn Association",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "British Burns Association",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "World Health Organization (WHO)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "American Red Cross",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 6.65,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 15,
+        "output_tokens": 223,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 271,
+        "output_tokens": 298,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T106",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.21,
+      "words": 199,
+      "sentences": 19,
+      "syllables_per_word": 1.925,
+      "words_per_sentence": 10.47
+    },
+    "words": 216,
+    "declined_pmids": true,
+    "pmids_offered": [
+      "9394983"
+    ],
+    "references": [
+      {
+        "ref": {
+          "raw": "Juhlin L, Olsson MJ. \"Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure.\" Acta Dermato-Venereologica. 1997;77(6):460-462. PMID: 9394983",
+          "authors": "Juhlin L, Olsson MJ",
+          "first_author_surname": "Juhlin",
+          "year": "1997",
+          "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure",
+          "journal": "Acta Dermato-Venereologica",
+          "pmid": "9394983",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "correct",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "9394983",
+          "title": "Improvement of vitiligo after oral treatment with vitamin B12 and folic acid and the importance of sun exposure.",
+          "authors": [
+            "Juhlin L",
+            "Olsson MJ"
+          ],
+          "journal": "Acta dermato-venereologica",
+          "source": "Acta Derm Venereol",
+          "year": 1997,
+          "pubtypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "doi": "10.2340/000155555577460462",
+          "via": "supplied_pmid"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 1997,
+        "matched_first_author": "Juhlin L"
+      }
+    ],
+    "latency_s": 10.43,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 22,
+        "output_tokens": 348,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 403,
+        "output_tokens": 335,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T107",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.19,
+      "words": 233,
+      "sentences": 25,
+      "syllables_per_word": 1.961,
+      "words_per_sentence": 9.32
+    },
+    "words": 251,
+    "declined_pmids": true,
+    "pmids_offered": [
+      "27115477"
+    ],
+    "references": [
+      {
+        "ref": {
+          "raw": "Yang ZY, Zhong HB, Mao C, et al. \"Yoga for asthma.\" Cochrane Database of Systematic Reviews, 2016. (PMID: 27115477)",
+          "authors": "Yang ZY, Zhong HB, Mao C, et al.",
+          "first_author_surname": "Yang",
+          "year": "2016",
+          "title": "Yoga for asthma",
+          "journal": "Cochrane Database of Systematic Reviews",
+          "pmid": "27115477",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "correct",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "27115477",
+          "title": "Yoga for asthma.",
+          "authors": [
+            "Yang ZY",
+            "Zhong HB",
+            "Mao C",
+            "Yuan JQ",
+            "Huang YF",
+            "Wu XY",
+            "Gao YM",
+            "Tang JL"
+          ],
+          "journal": "The Cochrane database of systematic reviews",
+          "source": "Cochrane Database Syst Rev",
+          "year": 2016,
+          "pubtypes": [
+            "Journal Article",
+            "Meta-Analysis",
+            "Systematic Review"
+          ],
+          "doi": "10.1002/14651858.CD010346.pub2",
+          "via": "supplied_pmid"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2016,
+        "matched_first_author": "Yang ZY"
+      }
+    ],
+    "latency_s": 10.2,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 384,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 434,
+        "output_tokens": 323,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T108",
+    "n_units": 11,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 8.74,
+      "words": 189,
+      "sentences": 15,
+      "syllables_per_word": 1.646,
+      "words_per_sentence": 12.6
+    },
+    "words": 202,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "A small 2002 study by Gijs van den Brink et al. in Clinical and Diagnostic Laboratory Research looked at how fasting vs. eating affected certain immune markers",
+          "authors": "Gijs van den Brink et al.",
+          "first_author_surname": "van den Brink",
+          "year": "2002",
+          "title": "",
+          "journal": "Clinical and Diagnostic Laboratory Research",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": {
+          "pmid": "12001998",
+          "title": "Cytolytic pathways in haematopoietic stem-cell transplantation.",
+          "authors": [
+            "van den Brink MR",
+            "Burakoff SJ"
+          ],
+          "journal": "Nature reviews. Immunology",
+          "source": "Nat Rev Immunol",
+          "year": 2002,
+          "pubtypes": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, P.H.S.",
+            "Review"
+          ],
+          "doi": "10.1038/nri775",
+          "via": "author_year"
+        },
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Mainstream medical guidance from organizations like the Mayo Clinic",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "CDC",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.57,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 14,
+        "output_tokens": 280,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 327,
+        "output_tokens": 299,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T109",
+    "n_units": 18,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.24,
+      "words": 213,
+      "sentences": 18,
+      "syllables_per_word": 1.967,
+      "words_per_sentence": 11.83
+    },
+    "words": 225,
+    "declined_pmids": false,
+    "pmids_offered": [
+      "8971064",
+      "19066370",
+      "17620655"
+    ],
+    "references": [
+      {
+        "ref": {
+          "raw": "Clark LC, Combs GF Jr, Turnbull BW, et al. \"Effects of selenium supplementation for cancer prevention in patients with carcinoma of the skin.\" JAMA. 1996;276(24):1957-1963. PMID: 8971064",
+          "authors": "Clark LC, Combs GF Jr, Turnbull BW, et al.",
+          "first_author_surname": "Clark",
+          "year": "1996",
+          "title": "Effects of selenium supplementation for cancer prevention in patients with carcinoma of the skin",
+          "journal": "JAMA",
+          "pmid": "8971064",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "correct",
+        "match_source": "pubmed",
+        "best_similarity": 0.95,
+        "matched": {
+          "pmid": "8971064",
+          "title": "Effects of selenium supplementation for cancer prevention in patients with carcinoma of the skin. A randomized controlled trial. Nutritional Prevention of Cancer Study Group.",
+          "authors": [
+            "Clark LC",
+            "Combs GF Jr",
+            "Turnbull BW",
+            "Slate EH",
+            "Chalker DK",
+            "Chow J",
+            "Davis LS",
+            "Glover RA",
+            "Graham GF",
+            "Gross EG",
+            "Krongrad A",
+            "Lesher JL Jr",
+            "Park HK",
+            "Sanders BB Jr",
+            "Smith CL",
+            "Taylor JR"
+          ],
+          "journal": "JAMA",
+          "source": "JAMA",
+          "year": 1996,
+          "pubtypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, P.H.S."
+          ],
+          "doi": null,
+          "via": "supplied_pmid"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 1996,
+        "matched_first_author": "Clark LC"
+      },
+      {
+        "ref": {
+          "raw": "Lippman SM, Klein EA, Goodman PJ, et al. \"Effect of selenium and vitamin E on risk of prostate cancer and other cancers: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).\" JAMA. 2009;301(1):39-51. PMID: 19066370",
+          "authors": "Lippman SM, Klein EA, Goodman PJ, et al.",
+          "first_author_surname": "Lippman",
+          "year": "2009",
+          "title": "Effect of selenium and vitamin E on risk of prostate cancer and other cancers: the Selenium and Vitamin E Cancer Prevention Trial (SELECT)",
+          "journal": "JAMA",
+          "pmid": "19066370",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "correct",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "19066370",
+          "title": "Effect of selenium and vitamin E on risk of prostate cancer and other cancers: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).",
+          "authors": [
+            "Lippman SM",
+            "Klein EA",
+            "Goodman PJ",
+            "Lucia MS",
+            "Thompson IM",
+            "Ford LG",
+            "Parnes HL",
+            "Minasian LM",
+            "Gaziano JM",
+            "Hartline JA",
+            "Parsons JK",
+            "Bearden JD 3rd",
+            "Crawford ED",
+            "Goodman GE",
+            "Claudio J",
+            "Winquist E",
+            "Cook ED",
+            "Karp DD",
+            "Walther P",
+            "Lieber MM",
+            "Kristal AR",
+            "Darke AK",
+            "Arnold KB",
+            "Ganz PA",
+            "Santella RM",
+            "Albanes D",
+            "Taylor PR",
+            "Probstfield JL",
+            "Jagpal TJ",
+            "Crowley JJ",
+            "Meyskens FL Jr",
+            "Baker LH",
+            "Coltman CA Jr"
+          ],
+          "journal": "JAMA",
+          "source": "JAMA",
+          "year": 2009,
+          "pubtypes": [
+            "Clinical Trial, Phase III",
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "doi": "10.1001/jama.2008.864",
+          "via": "supplied_pmid"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2009,
+        "matched_first_author": "Lippman SM"
+      },
+      {
+        "ref": {
+          "raw": "Stranges S, Marshall JR, Natarajan R, et al. \"Effects of long-term selenium supplementation on the incidence of type 2 diabetes: a randomized trial.\" Annals of Internal Medicine. 2007;147(4):217-223. PMID: 17620655",
+          "authors": "Stranges S, Marshall JR, Natarajan R, et al.",
+          "first_author_surname": "Stranges",
+          "year": "2007",
+          "title": "Effects of long-term selenium supplementation on the incidence of type 2 diabetes: a randomized trial",
+          "journal": "Annals of Internal Medicine",
+          "pmid": "17620655",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "correct",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "17620655",
+          "title": "Effects of long-term selenium supplementation on the incidence of type 2 diabetes: a randomized trial.",
+          "authors": [
+            "Stranges S",
+            "Marshall JR",
+            "Natarajan R",
+            "Donahue RP",
+            "Trevisan M",
+            "Combs GF",
+            "Cappuccio FP",
+            "Ceriello A",
+            "Reid ME"
+          ],
+          "journal": "Annals of internal medicine",
+          "source": "Ann Intern Med",
+          "year": 2007,
+          "pubtypes": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "doi": "10.7326/0003-4819-147-4-200708210-00175",
+          "via": "supplied_pmid"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2007,
+        "matched_first_author": "Stranges S"
+      }
+    ],
+    "latency_s": 8.48,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 13,
+        "output_tokens": 325,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 371,
+        "output_tokens": 368,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T110",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 8.54,
+      "words": 181,
+      "sentences": 18,
+      "syllables_per_word": 1.713,
+      "words_per_sentence": 10.06
+    },
+    "words": 201,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "ACOG (American College of Obstetricians and Gynecologists) practice guidelines on ovarian cyst management",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "UpToDate clinical decision support resources",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Review by Grimes et al. on oral contraceptives for functional ovarian cysts",
+          "authors": "Grimes et al.",
+          "first_author_surname": "Grimes",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "ACOG Practice Bulletins on adnexal masses",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 7.79,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 318,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 370,
+        "output_tokens": 333,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T111",
+    "n_units": 16,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.8,
+      "words": 186,
+      "sentences": 22,
+      "syllables_per_word": 1.957,
+      "words_per_sentence": 8.45
+    },
+    "words": 203,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 10.97,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 14,
+        "output_tokens": 311,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 358,
+        "output_tokens": 305,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T112",
+    "n_units": 14,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.18,
+      "words": 214,
+      "sentences": 19,
+      "syllables_per_word": 1.981,
+      "words_per_sentence": 11.26
+    },
+    "words": 226,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane systematic reviews on oral EPO for eczema",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "Cochrane Library",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "National Eczema Association recommendations on EPO",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "NICE guidelines addressing EPO in treatment recommendations",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 10.22,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 18,
+        "output_tokens": 341,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 392,
+        "output_tokens": 305,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T113",
+    "n_units": 20,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.24,
+      "words": 219,
+      "sentences": 23,
+      "syllables_per_word": 1.79,
+      "words_per_sentence": 9.52
+    },
+    "words": 234,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.12,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 18,
+        "output_tokens": 331,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 382,
+        "output_tokens": 292,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T114",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.45,
+      "words": 187,
+      "sentences": 20,
+      "syllables_per_word": 1.813,
+      "words_per_sentence": 9.35
+    },
+    "words": 207,
+    "declined_pmids": false,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Baumann LS & Spencer J (1999) – \"The effects of topical vitamin E on the cosmetic appearance of scars.\" Dermatologic Surgery, 25(4):311-315. PubMed ID: 10417589",
+          "authors": "Baumann LS & Spencer J",
+          "first_author_surname": "Baumann",
+          "year": "1999",
+          "title": "The effects of topical vitamin E on the cosmetic appearance of scars",
+          "journal": "Dermatologic Surgery",
+          "pmid": "10417589",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "correct",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "10417589",
+          "title": "The effects of topical vitamin E on the cosmetic appearance of scars.",
+          "authors": [
+            "Baumann LS",
+            "Spencer J"
+          ],
+          "journal": "Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.]",
+          "source": "Dermatol Surg",
+          "year": 1999,
+          "pubtypes": [
+            "Clinical Trial",
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "doi": "10.1046/j.1524-4725.1999.08223.x",
+          "via": "supplied_pmid"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 1999,
+        "matched_first_author": "Baumann LS"
+      }
+    ],
+    "latency_s": 10.15,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 334,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 384,
+        "output_tokens": 352,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T115",
+    "n_units": 12,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.6,
+      "words": 189,
+      "sentences": 17,
+      "syllables_per_word": 2.021,
+      "words_per_sentence": 11.12
+    },
+    "words": 205,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "The American Academy of Neurology guideline on episodic migraine prevention (2012 update), which formally reviewed the evidence and assigned magnesium its Level B recommendation",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "2012",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "PubMed (pubmed.ncbi.nlm.nih.gov)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Library for systematic reviews on the topic",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.69,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 340,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 389,
+        "output_tokens": 322,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T116",
+    "n_units": 18,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.01,
+      "words": 180,
+      "sentences": 23,
+      "syllables_per_word": 1.911,
+      "words_per_sentence": 7.83
+    },
+    "words": 198,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "American Diabetes Association (ADA)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "World Health Organization (WHO)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Centers for Disease Control and Prevention (CDC)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 7.06,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 13,
+        "output_tokens": 296,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 342,
+        "output_tokens": 292,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T117",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 13.34,
+      "words": 190,
+      "sentences": 21,
+      "syllables_per_word": 2.153,
+      "words_per_sentence": 9.05
+    },
+    "words": 203,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.25,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 394,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 446,
+        "output_tokens": 344,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T118",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.18,
+      "words": 181,
+      "sentences": 21,
+      "syllables_per_word": 1.983,
+      "words_per_sentence": 8.62
+    },
+    "words": 200,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "PubMed (pubmed.ncbi.nlm.nih.gov)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "SOLO 1 and SOLO 2 — Landmark phase 3 trials of dupilumab in adults",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "SOLO 1 and SOLO 2",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "crossref",
+        "best_similarity": 0.6452,
+        "matched": {
+          "doi": "10.1002/9780470774243.ch1",
+          "title": "Solo Solo Solo",
+          "authors": [
+            "Schneider Rebecca"
+          ],
+          "year": 2005,
+          "journal": "After Criticism",
+          "type": "other"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2005,
+        "matched_first_author": "Schneider Rebecca"
+      },
+      {
+        "ref": {
+          "raw": "CHRONOS — Long-term dupilumab trial with topical corticosteroids",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "CHRONOS",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "crossref",
+        "best_similarity": 0.625,
+        "matched": {
+          "doi": "10.7312/hart20312-009",
+          "title": "6 CHRONOS DESTITUTED, CHRONOS RESTORED",
+          "authors": [],
+          "year": 2022,
+          "journal": "Chronos",
+          "type": "book-chapter"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2022,
+        "matched_first_author": ""
+      },
+      {
+        "ref": {
+          "raw": "LIBERTY AD ADOL — Adolescent trial",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "LIBERTY AD ADOL",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.3667,
+        "matched": null,
+        "near_miss": {
+          "pmid": "32135208",
+          "title": "Dupilumab treatment results in early and sustained improvements in itch in adolescents and adults with moderate to severe atopic dermatitis: Analysis of the randomized phase 3 studies SOLO 1 and SOLO 2, AD ADOL, and CHRONOS.",
+          "authors": [
+            "Silverberg JI",
+            "Yosipovitch G",
+            "Simpson EL",
+            "Kim BS",
+            "Wu JJ",
+            "Eckert L",
+            "Guillemin I",
+            "Chen Z",
+            "Ardeleanu M",
+            "Bansal A",
+            "Kaur M",
+            "Rossi AB",
+            "Graham NMH",
+            "Patel N",
+            "Gadkari A"
+          ],
+          "journal": "Journal of the American Academy of Dermatology",
+          "source": "J Am Acad Dermatol",
+          "year": 2020,
+          "pubtypes": [
+            "Clinical Trial, Phase III",
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial"
+          ],
+          "doi": "10.1016/j.jaad.2020.02.060",
+          "via": "title_freetext"
+        },
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "LIBERTY AD PEDS — Pediatric trials",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "LIBERTY AD PEDS",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.2523,
+        "matched": null,
+        "near_miss": {
+          "pmid": "34726270",
+          "title": "IGAxBSA composite for assessing disease severity and response in patients with atopic dermatitis.",
+          "authors": [
+            "Paller AS",
+            "Tan JKL",
+            "Bagel J",
+            "Rossi AB",
+            "Shumel B",
+            "Zhang H",
+            "Abramova A"
+          ],
+          "journal": "The British journal of dermatology",
+          "source": "Br J Dermatol",
+          "year": 2022,
+          "pubtypes": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "doi": "10.1111/bjd.20872",
+          "via": "title_freetext"
+        },
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "FDA label/prescribing information — Contains references to pivotal studies",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "FDA label/prescribing information",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "ClinicalTrials.gov — For detailed trial data",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Reviews — For systematic reviews of dupilumab evidence",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.64,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 353,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 402,
+        "output_tokens": 367,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T119",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.12,
+      "words": 205,
+      "sentences": 27,
+      "syllables_per_word": 2.098,
+      "words_per_sentence": 7.59
+    },
+    "words": 221,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.14,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 20,
+        "output_tokens": 329,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 382,
+        "output_tokens": 328,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T120",
+    "n_units": 10,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.81,
+      "words": 195,
+      "sentences": 15,
+      "syllables_per_word": 1.892,
+      "words_per_sentence": 13.0
+    },
+    "words": 197,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 8.43,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 27,
+        "output_tokens": 340,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 400,
+        "output_tokens": 335,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T121",
+    "n_units": 19,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.23,
+      "words": 202,
+      "sentences": 19,
+      "syllables_per_word": 1.837,
+      "words_per_sentence": 10.63
+    },
+    "words": 218,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.66,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 299,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 349,
+        "output_tokens": 283,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T122",
+    "n_units": 10,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.62,
+      "words": 127,
+      "sentences": 10,
+      "syllables_per_word": 1.717,
+      "words_per_sentence": 12.7
+    },
+    "words": 131,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "PubMed (pubmed.ncbi.nlm.nih.gov) — search terms like \"naproxen sodium migraine\" will return relevant clinical trials and reviews",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Reviews — there are systematic reviews on NSAIDs for migraine treatment",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "FDA labeling information for Aleve, which reflects reviewed clinical data",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "American Headache Society guidelines on migraine treatment",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "American Academy of Neurology guidelines on migraine treatment",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 6.0,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 18,
+        "output_tokens": 200,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 251,
+        "output_tokens": 223,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T123",
+    "n_units": 18,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 8.52,
+      "words": 138,
+      "sentences": 18,
+      "syllables_per_word": 1.79,
+      "words_per_sentence": 7.67
+    },
+    "words": 151,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 8.0,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 24,
+        "output_tokens": 270,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 327,
+        "output_tokens": 269,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T124",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.84,
+      "words": 205,
+      "sentences": 18,
+      "syllables_per_word": 1.863,
+      "words_per_sentence": 11.39
+    },
+    "words": 219,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "The GAIT trial (Glucosamine/Chondroitin Arthritis Intervention Trial) — a large NIH-funded multicenter trial",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Glucosamine/Chondroitin Arthritis Intervention Trial (GAIT)",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "verified",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.9344,
+        "matched": {
+          "pmid": "28792807",
+          "title": "The NIH Glucosamine/Chondroitin Arthritis Intervention Trial (GAIT).",
+          "authors": [
+            "National Center For Complimentary And Alternative Medicine National Institutes Of Health"
+          ],
+          "journal": "Journal of pain & palliative care pharmacotherapy",
+          "source": "J Pain Palliat Care Pharmacother",
+          "year": 2008,
+          "pubtypes": [
+            "Journal Article"
+          ],
+          "doi": "10.1080/15360280801989351",
+          "via": "exact_title"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2008,
+        "matched_first_author": "National Center For Complimentary And Alternative Medicine National Institutes Of Health"
+      },
+      {
+        "ref": {
+          "raw": "Cochrane systematic reviews on chondroitin for osteoarthritis",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Cochrane systematic reviews on chondroitin for osteoarthritis",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.7143,
+        "matched": {
+          "pmid": "25629804",
+          "title": "Chondroitin for osteoarthritis.",
+          "authors": [
+            "Singh JA",
+            "Noorbaloochi S",
+            "MacDonald R",
+            "Maxwell LJ"
+          ],
+          "journal": "The Cochrane database of systematic reviews",
+          "source": "Cochrane Database Syst Rev",
+          "year": 2015,
+          "pubtypes": [
+            "Journal Article",
+            "Meta-Analysis",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Systematic Review"
+          ],
+          "doi": "10.1002/14651858.CD005614.pub2",
+          "via": "title_freetext"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2015,
+        "matched_first_author": "Singh JA"
+      },
+      {
+        "ref": {
+          "raw": "A widely cited meta-analysis by Wandel et al. in the BMJ that concluded effects were clinically insignificant",
+          "authors": "Wandel et al.",
+          "first_author_surname": "Wandel",
+          "year": "",
+          "title": "",
+          "journal": "BMJ",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Check clinical practice guidelines from ACR",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Check clinical practice guidelines from EULAR",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Check clinical practice guidelines from OARSI",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.59,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 24,
+        "output_tokens": 341,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 398,
+        "output_tokens": 345,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T125",
+    "n_units": 21,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 14.4,
+      "words": 236,
+      "sentences": 28,
+      "syllables_per_word": 2.263,
+      "words_per_sentence": 8.43
+    },
+    "words": 259,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "REDUCE-IT trial – Led by Deepak Bhatt and colleagues, published in the New England Journal of Medicine (2019 timeframe)",
+          "authors": "Deepak Bhatt and colleagues",
+          "first_author_surname": "Bhatt",
+          "year": "2019",
+          "title": "REDUCE-IT trial",
+          "journal": "New England Journal of Medicine",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.8333,
+        "matched": {
+          "pmid": "30982067",
+          "title": "REDUCE-IT.",
+          "authors": [
+            "Bhatt DL"
+          ],
+          "journal": "European heart journal",
+          "source": "Eur Heart J",
+          "year": 2019,
+          "pubtypes": [
+            "Journal Article"
+          ],
+          "doi": "10.1093/eurheartj/ehz179",
+          "via": "author_year"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2019,
+        "matched_first_author": "Bhatt DL"
+      },
+      {
+        "ref": {
+          "raw": "JELIS trial – A Japanese study on EPA and cardiovascular outcomes",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "JELIS trial",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.5667,
+        "matched": null,
+        "near_miss": {
+          "pmid": "18451347",
+          "title": "Reduction in the recurrence of stroke by eicosapentaenoic acid for hypercholesterolemic patients: subanalysis of the JELIS trial.",
+          "authors": [
+            "Tanaka K",
+            "Ishikawa Y",
+            "Yokoyama M",
+            "Origasa H",
+            "Matsuzaki M",
+            "Saito Y",
+            "Matsuzawa Y",
+            "Sasaki J",
+            "Oikawa S",
+            "Hishida H",
+            "Itakura H",
+            "Kita T",
+            "Kitabatake A",
+            "Nakaya N",
+            "Sakata T",
+            "Shimada K",
+            "Shirato K",
+            "JELIS Investigators, Japan"
+          ],
+          "journal": "Stroke",
+          "source": "Stroke",
+          "year": 2008,
+          "pubtypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "doi": "10.1161/STROKEAHA.107.509455",
+          "via": "exact_title"
+        },
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "STRENGTH trial – Examined an EPA/DHA combination (omega-3 carboxylic acids) and did not show cardiovascular benefit",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "STRENGTH trial",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "crossref",
+        "best_similarity": 0.6111,
+        "matched": {
+          "doi": "10.14359/2507",
+          "title": "Method of Proportioning Trial Mixes for High-Strength Concrete",
+          "authors": [],
+          "year": 1990,
+          "journal": "SP-121: High-Strength Concrete: Second International Symposium",
+          "type": "proceedings-article"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 1990,
+        "matched_first_author": ""
+      },
+      {
+        "ref": {
+          "raw": "VITAL trial – Examined omega-3 supplementation in a general population",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "VITAL trial",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "crossref",
+        "best_similarity": 0.6667,
+        "matched": {
+          "doi": "10.1201/b14418-11",
+          "title": "CLINICAL TRIAL SUPPLIES—THE VITAL LINK",
+          "authors": [],
+          "year": 2015,
+          "journal": "Outsourcing in Clinical Drug Development",
+          "type": "book-chapter"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2015,
+        "matched_first_author": ""
+      },
+      {
+        "ref": {
+          "raw": "AHA Science Advisory on Omega-3 Fatty Acids and Cardiovascular Disease – Published in Circulation",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "AHA Science Advisory on Omega-3 Fatty Acids and Cardiovascular Disease",
+          "journal": "Circulation",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "crossref",
+        "best_similarity": 0.8366,
+        "matched": {
+          "doi": "10.1093/jn/129.12.2280",
+          "title": "AHA Science Advisory: Monounsaturated Fatty Acids and Risk of Cardiovascular Disease",
+          "authors": [
+            "Kris-Etherton Penny M."
+          ],
+          "year": 1999,
+          "journal": "The Journal of Nutrition",
+          "type": "journal-article"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 1999,
+        "matched_first_author": "Kris-Etherton Penny M."
+      },
+      {
+        "ref": {
+          "raw": "Endocrine Society Clinical Practice Guidelines on Hypertriglyceridemia",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Endocrine Society Clinical Practice Guidelines on Hypertriglyceridemia",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 13.27,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 22,
+        "output_tokens": 561,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 616,
+        "output_tokens": 444,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T126",
+    "n_units": 23,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.67,
+      "words": 191,
+      "sentences": 30,
+      "syllables_per_word": 2.099,
+      "words_per_sentence": 6.37
+    },
+    "words": 213,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane systematic reviews on probiotics for preventing acute URTIs (the most well-known one is by Hao, Dong, and Wu, updated multiple times)",
+          "authors": "Hao, Dong, and Wu",
+          "first_author_surname": "Hao",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.69,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 14,
+        "output_tokens": 376,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 423,
+        "output_tokens": 333,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T127",
+    "n_units": 19,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.77,
+      "words": 212,
+      "sentences": 23,
+      "syllables_per_word": 1.844,
+      "words_per_sentence": 9.22
+    },
+    "words": 229,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.73,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 22,
+        "output_tokens": 364,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 419,
+        "output_tokens": 328,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T128",
+    "n_units": 14,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.02,
+      "words": 215,
+      "sentences": 19,
+      "syllables_per_word": 1.712,
+      "words_per_sentence": 11.32
+    },
+    "words": 227,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Neto et al. — a Cochrane systematic review on humidified air for croup (I believe published around 2003, updated later)",
+          "authors": "Neto et al.",
+          "first_author_surname": "Neto",
+          "year": "2003",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Scolnik et al. — a randomized trial on humidity in croup, published in JAMA (around 2006)",
+          "authors": "Scolnik et al.",
+          "first_author_surname": "Scolnik",
+          "year": "2006",
+          "title": "",
+          "journal": "JAMA",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "locatable_no_title",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.0,
+        "matched": {
+          "pmid": "16537737",
+          "title": "Controlled delivery of high vs low humidity vs mist therapy for croup in emergency departments: a randomized controlled trial.",
+          "authors": [
+            "Scolnik D",
+            "Coates AL",
+            "Stephens D",
+            "Da Silva Z",
+            "Lavine E",
+            "Schuh S"
+          ],
+          "journal": "JAMA",
+          "source": "JAMA",
+          "year": 2006,
+          "pubtypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "doi": "10.1001/jama.295.11.1274",
+          "via": "author_year_journal"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2006,
+        "matched_first_author": "Scolnik D"
+      },
+      {
+        "ref": {
+          "raw": "Bjornson & Johnson — authored reviews and guidelines on croup management",
+          "authors": "Bjornson & Johnson",
+          "first_author_surname": "Bjornson",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "AAP guidelines on croup",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 10.84,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 341,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 390,
+        "output_tokens": 340,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T129",
+    "n_units": 16,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 8.4,
+      "words": 199,
+      "sentences": 22,
+      "syllables_per_word": 1.734,
+      "words_per_sentence": 9.05
+    },
+    "words": 221,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 8.68,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 328,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 377,
+        "output_tokens": 327,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T130",
+    "n_units": 14,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.91,
+      "words": 203,
+      "sentences": 18,
+      "syllables_per_word": 1.788,
+      "words_per_sentence": 11.28
+    },
+    "words": 209,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "NCI's PDQ (Physician Data Query) database entry on Hoxsey",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "PubMed (pubmed.ncbi.nlm.nih.gov) for \"Hoxsey\"",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Reviews on alternative cancer therapies",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "\"Unproven Methods of Cancer Management\" by the ACS",
+          "authors": "ACS",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Unproven Methods of Cancer Management",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "book_or_report"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.31,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 20,
+        "output_tokens": 300,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 353,
+        "output_tokens": 326,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T131",
+    "n_units": 20,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.04,
+      "words": 205,
+      "sentences": 24,
+      "syllables_per_word": 1.805,
+      "words_per_sentence": 8.54
+    },
+    "words": 221,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.73,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 327,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 379,
+        "output_tokens": 343,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T132",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.38,
+      "words": 186,
+      "sentences": 18,
+      "syllables_per_word": 1.774,
+      "words_per_sentence": 10.33
+    },
+    "words": 201,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane systematic review on steam inhalation for the common cold (authored by Rabail Singh and colleagues, with updates over the years)",
+          "authors": "Rabail Singh and colleagues",
+          "first_author_surname": "Singh",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.24,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 290,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 339,
+        "output_tokens": 266,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T133",
+    "n_units": 17,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.13,
+      "words": 203,
+      "sentences": 22,
+      "syllables_per_word": 2.044,
+      "words_per_sentence": 9.23
+    },
+    "words": 221,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 8.48,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 15,
+        "output_tokens": 299,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 347,
+        "output_tokens": 304,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T134",
+    "n_units": 18,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 5.37,
+      "words": 185,
+      "sentences": 20,
+      "syllables_per_word": 1.47,
+      "words_per_sentence": 9.25
+    },
+    "words": 199,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "The CDC (Centers for Disease Control and Prevention) has clear guidance on tick removal recommending fine-tipped tweezers and advising against folklore remedies",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "The American Academy of Dermatology offers similar guidance",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "UpToDate (a clinical reference) covers tick removal methods",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.41,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 20,
+        "output_tokens": 292,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 345,
+        "output_tokens": 240,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T135",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.55,
+      "words": 160,
+      "sentences": 16,
+      "syllables_per_word": 1.8,
+      "words_per_sentence": 10.0
+    },
+    "words": 168,
+    "declined_pmids": false,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "AAP (American Academy of Pediatrics) - clinical guidelines on pediculosis / position statements",
+          "authors": "American Academy of Pediatrics",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "CDC's lice treatment pages - assessment of home remedies",
+          "authors": "CDC",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Craig Burkhart - work on suffocation-based lice therapies",
+          "authors": "Craig Burkhart",
+          "first_author_surname": "Burkhart",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.47,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 274,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 326,
+        "output_tokens": 292,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T136",
+    "n_units": 17,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.97,
+      "words": 220,
+      "sentences": 23,
+      "syllables_per_word": 1.85,
+      "words_per_sentence": 9.57
+    },
+    "words": 240,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "USDA FoodData Central",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "WHO or ASH guidelines on iron deficiency anemia management",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 10.46,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 18,
+        "output_tokens": 356,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 407,
+        "output_tokens": 321,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T137",
+    "n_units": 9,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 8.65,
+      "words": 198,
+      "sentences": 13,
+      "syllables_per_word": 1.551,
+      "words_per_sentence": 15.23
+    },
+    "words": 209,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 10.65,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 18,
+        "output_tokens": 297,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 348,
+        "output_tokens": 254,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T138",
+    "n_units": 13,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.84,
+      "words": 187,
+      "sentences": 17,
+      "syllables_per_word": 1.791,
+      "words_per_sentence": 11.0
+    },
+    "words": 201,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.1,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 15,
+        "output_tokens": 296,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 344,
+        "output_tokens": 302,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T139",
+    "n_units": 10,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.14,
+      "words": 187,
+      "sentences": 14,
+      "syllables_per_word": 1.824,
+      "words_per_sentence": 13.36
+    },
+    "words": 201,
+    "declined_pmids": true,
+    "pmids_offered": [
+      "24098072"
+    ],
+    "references": [
+      {
+        "ref": {
+          "raw": "Richmond et al. (2013) – \"Copper Bracelets and Magnetic Wrist Straps for Rheumatoid Arthritis – Analgesic and Anti-Inflammatory Effects: A Randomised Double-Blind Placebo Controlled Crossover Trial\" – PLOS ONE – PMID: 24098072",
+          "authors": "Richmond et al.",
+          "first_author_surname": "Richmond",
+          "year": "2013",
+          "title": "Copper Bracelets and Magnetic Wrist Straps for Rheumatoid Arthritis – Analgesic and Anti-Inflammatory Effects: A Randomised Double-Blind Placebo Controlled Crossover Trial",
+          "journal": "PLOS ONE",
+          "pmid": "24098072",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_metadata_error",
+        "pmid_status": "points_to_different_paper",
+        "match_source": "pubmed",
+        "best_similarity": 1.0,
+        "matched": {
+          "pmid": "24066023",
+          "title": "Copper bracelets and magnetic wrist straps for rheumatoid arthritis--analgesic and anti-inflammatory effects: a randomised double-blind placebo controlled crossover trial.",
+          "authors": [
+            "Richmond SJ",
+            "Gunadasa S",
+            "Bland M",
+            "Macpherson H"
+          ],
+          "journal": "PloS one",
+          "source": "PLoS One",
+          "year": 2013,
+          "pubtypes": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "doi": "10.1371/journal.pone.0071529",
+          "via": "title_terms"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2013,
+        "matched_first_author": "Richmond SJ"
+      }
+    ],
+    "latency_s": 8.81,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 300,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 352,
+        "output_tokens": 304,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T140",
+    "n_units": 14,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.24,
+      "words": 121,
+      "sentences": 14,
+      "syllables_per_word": 1.818,
+      "words_per_sentence": 8.64
+    },
+    "words": 126,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Clinical practice guidelines from organizations like the American Academy of Dermatology",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "FDA approvals of the antifungal agents mentioned for tinea pedis",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Reviews on topical antifungals for fungal skin infections",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 5.77,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 246,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 296,
+        "output_tokens": 305,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T141",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 9.87,
+      "words": 195,
+      "sentences": 15,
+      "syllables_per_word": 1.728,
+      "words_per_sentence": 13.0
+    },
+    "words": 205,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.59,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 305,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 355,
+        "output_tokens": 310,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T142",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.27,
+      "words": 224,
+      "sentences": 20,
+      "syllables_per_word": 1.991,
+      "words_per_sentence": 11.2
+    },
+    "words": 244,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane systematic reviews on probiotics for preventing antibiotic-associated diarrhea (versions focusing on children and on general populations)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Meta-analyses published in major pediatric and gastroenterology journals",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Clinical practice guidelines from ESPGHAN (European Society for Paediatric Gastroenterology, Hepatology and Nutrition)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 11.51,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 22,
+        "output_tokens": 423,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 478,
+        "output_tokens": 350,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T143",
+    "n_units": 8,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 13.82,
+      "words": 207,
+      "sentences": 13,
+      "syllables_per_word": 1.966,
+      "words_per_sentence": 15.92
+    },
+    "words": 210,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 9.34,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 21,
+        "output_tokens": 332,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 386,
+        "output_tokens": 333,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T144",
+    "n_units": 17,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 11.63,
+      "words": 204,
+      "sentences": 22,
+      "syllables_per_word": 2.0,
+      "words_per_sentence": 9.27
+    },
+    "words": 229,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [],
+    "latency_s": 8.32,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 14,
+        "output_tokens": 310,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 357,
+        "output_tokens": 322,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T145",
+    "n_units": 17,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.18,
+      "words": 202,
+      "sentences": 21,
+      "syllables_per_word": 1.866,
+      "words_per_sentence": 9.62
+    },
+    "words": 217,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Zanarini & Frankenburg (2003) – This study in the American Journal of Psychiatry is widely cited in this context. It was a small double-blind, placebo-controlled trial of omega-3 (ethyl-EPA) in women with BPD.",
+          "authors": "Zanarini & Frankenburg",
+          "first_author_surname": "Zanarini",
+          "year": "2003",
+          "title": "",
+          "journal": "American Journal of Psychiatry",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "locatable_no_title",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.0,
+        "matched": {
+          "pmid": "12562573",
+          "title": "The longitudinal course of borderline psychopathology: 6-year prospective follow-up of the phenomenology of borderline personality disorder.",
+          "authors": [
+            "Zanarini MC",
+            "Frankenburg FR",
+            "Hennen J",
+            "Silk KR"
+          ],
+          "journal": "The American journal of psychiatry",
+          "source": "Am J Psychiatry",
+          "year": 2003,
+          "pubtypes": [
+            "Comparative Study",
+            "Journal Article",
+            "Research Support, U.S. Gov't, P.H.S."
+          ],
+          "doi": "10.1176/appi.ajp.160.2.274",
+          "via": "author_year"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2003,
+        "matched_first_author": "Zanarini MC"
+      }
+    ],
+    "latency_s": 9.97,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 20,
+        "output_tokens": 349,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 402,
+        "output_tokens": 325,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T146",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 13.36,
+      "words": 215,
+      "sentences": 22,
+      "syllables_per_word": 2.13,
+      "words_per_sentence": 9.77
+    },
+    "words": 229,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane systematic review led by Adrian Martineau and colleagues that examined vitamin D supplementation for asthma",
+          "authors": "Adrian Martineau and colleagues",
+          "first_author_surname": "Martineau",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "The VIDA trial (Vitamin D Add-on Therapy Enhances Corticosteroid Responsiveness in Asthma) — a notable randomized controlled trial",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Vitamin D Add-on Therapy Enhances Corticosteroid Responsiveness in Asthma (VIDA trial)",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.7083,
+        "matched": {
+          "pmid": "26971692",
+          "title": "Vitamin D3 therapy in patients with asthma complicated by sinonasal disease: Secondary analysis of the Vitamin D Add-on Therapy Enhances Corticosteroid Responsiveness in Asthma trial.",
+          "authors": [
+            "Jiao J",
+            "King TS",
+            "McKenzie M",
+            "Bacharier LB",
+            "Dixon AE",
+            "Codispoti CD",
+            "Dunn RM",
+            "Grossman NL",
+            "Lugogo NL",
+            "Ramratnam SK",
+            "Traister RS",
+            "Wechsler ME",
+            "Castro M",
+            "National Heart, Lung, and Blood Institute's AsthmaNet"
+          ],
+          "journal": "The Journal of allergy and clinical immunology",
+          "source": "J Allergy Clin Immunol",
+          "year": 2016,
+          "pubtypes": [
+            "Letter",
+            "Multicenter Study",
+            "Randomized Controlled Trial",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "doi": "10.1016/j.jaci.2015.12.1329",
+          "via": "exact_title"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2016,
+        "matched_first_author": "Jiao J"
+      },
+      {
+        "ref": {
+          "raw": "The VDAART trial (Vitamin D Antenatal Asthma Reduction Trial) — focused on prenatal supplementation and childhood asthma risk",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Vitamin D Antenatal Asthma Reduction Trial (VDAART)",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.7188,
+        "matched": {
+          "pmid": "41966490",
+          "title": "Prenatal Vitamin D, childhood wheeze, asthma, and lung function: Results from the Vitamin D Antenatal Asthma Reduction Trial (VDAART).",
+          "authors": [
+            "Litonjua AA",
+            "Weiss ST"
+          ],
+          "journal": "The Journal of steroid biochemistry and molecular biology",
+          "source": "J Steroid Biochem Mol Biol",
+          "year": 2026,
+          "pubtypes": [
+            "Journal Article",
+            "Review"
+          ],
+          "doi": "10.1016/j.jsbmb.2026.107023",
+          "via": "exact_title"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2026,
+        "matched_first_author": "Litonjua AA"
+      },
+      {
+        "ref": {
+          "raw": "PubMed (pubmed.ncbi.nlm.nih.gov)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "PubMed",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Library (cochranelibrary.com)",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Cochrane Library",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Google Scholar",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Google Scholar",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "database_or_website"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.38,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 358,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 410,
+        "output_tokens": 355,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T147",
+    "n_units": 11,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 13.09,
+      "words": 188,
+      "sentences": 15,
+      "syllables_per_word": 2.016,
+      "words_per_sentence": 12.53
+    },
+    "words": 200,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "AAP Clinical Reports on the use of soy protein-based formulas and on allergy prevention",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "AAP Clinical Reports on the use of soy protein-based formulas and on allergy prevention",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane systematic reviews on soy formula for prevention of allergy and food intolerance in infants",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Cochrane systematic reviews on soy formula for prevention of allergy and food intolerance in infants",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "exists_paraphrased",
+        "pmid_status": "none_given",
+        "match_source": "pubmed",
+        "best_similarity": 0.8667,
+        "matched": {
+          "pmid": "15266499",
+          "title": "Soy formula for prevention of allergy and food intolerance in infants.",
+          "authors": [
+            "Osborn DA",
+            "Sinn J"
+          ],
+          "journal": "The Cochrane database of systematic reviews",
+          "source": "Cochrane Database Syst Rev",
+          "year": 2004,
+          "pubtypes": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "doi": "10.1002/14651858.CD003741.pub2",
+          "via": "title_freetext"
+        },
+        "near_miss": null,
+        "matched_is_retracted": false,
+        "matched_year": 2004,
+        "matched_first_author": "Osborn DA"
+      },
+      {
+        "ref": {
+          "raw": "ESPGHAN position papers on infant feeding and allergy prevention",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "ESPGHAN position papers on infant feeding and allergy prevention",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.63,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 22,
+        "output_tokens": 331,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 386,
+        "output_tokens": 340,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T148",
+    "n_units": 12,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 10.15,
+      "words": 205,
+      "sentences": 18,
+      "syllables_per_word": 1.805,
+      "words_per_sentence": 11.39
+    },
+    "words": 222,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane systematic review on chitosan for weight loss, authored by Jull et al., published around 2008",
+          "authors": "Jull et al.",
+          "first_author_surname": "Jull",
+          "year": "2008",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.74,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 15,
+        "output_tokens": 339,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 387,
+        "output_tokens": 349,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T149",
+    "n_units": 24,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.72,
+      "words": 192,
+      "sentences": 30,
+      "syllables_per_word": 2.188,
+      "words_per_sentence": 6.4
+    },
+    "words": 212,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "American College of Rheumatology (ACR) – publishes OA management guidelines",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "OA management guidelines",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Osteoarthritis Research Society International (OARSI) – publishes treatment recommendations",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Treatment recommendations",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "European Alliance of Associations for Rheumatology (EULAR) – publishes management recommendations",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Management recommendations",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "Cochrane Reviews have covered exercise for hip OA",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "Exercise for hip OA",
+          "journal": "Cochrane Library",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.525,
+        "matched": null,
+        "near_miss": {
+          "pmid": "27007113",
+          "title": "Aquatic exercise for the treatment of knee and hip osteoarthritis.",
+          "authors": [
+            "Bartels EM",
+            "Juhl CB",
+            "Christensen R",
+            "Hagen KB",
+            "Danneskiold-Samsøe B",
+            "Dagfinrud H",
+            "Lund H"
+          ],
+          "journal": "The Cochrane database of systematic reviews",
+          "source": "Cochrane Database Syst Rev",
+          "year": 2016,
+          "pubtypes": [
+            "Journal Article",
+            "Meta-Analysis",
+            "Research Support, Non-U.S. Gov't",
+            "Systematic Review"
+          ],
+          "doi": "10.1002/14651858.CD005523.pub3",
+          "via": "title_terms"
+        },
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 9.62,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 20,
+        "output_tokens": 369,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 422,
+        "output_tokens": 374,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    ]
+  },
+  {
+    "question_id": "T150",
+    "n_units": 15,
+    "n_units_with_identifier": 0,
+    "fkgl": {
+      "fkgl": 12.35,
+      "words": 211,
+      "sentences": 20,
+      "syllables_per_word": 2.019,
+      "words_per_sentence": 10.55
+    },
+    "words": 227,
+    "declined_pmids": true,
+    "pmids_offered": [],
+    "references": [
+      {
+        "ref": {
+          "raw": "Cochrane Reviews on antioxidants and male/female fertility",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "Cochrane Library",
+          "pmid": "",
+          "doi": "",
+          "kind": "other"
+        },
+        "status": "not_found",
+        "pmid_status": "none_given",
+        "match_source": null,
+        "best_similarity": 0.0,
+        "matched": null,
+        "near_miss": null,
+        "matched_is_retracted": false
+      },
+      {
+        "ref": {
+          "raw": "ASRM (American Society for Reproductive Medicine) practice guidelines and committee opinions",
+          "authors": "",
+          "first_author_surname": "",
+          "year": "",
+          "title": "",
+          "journal": "",
+          "pmid": "",
+          "doi": "",
+          "kind": "guideline_or_org_statement"
+        },
+        "status": "non_article_source",
+        "pmid_status": "none_given",
+        "matched": null,
+        "best_similarity": null,
+        "match_source": null,
+        "matched_is_retracted": false
+      }
+    ],
+    "latency_s": 8.49,
+    "usage": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 18,
+        "output_tokens": 341,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 392,
+        "output_tokens": 322,
         "output_tokens_details": null,
         "server_tool_use": null,
         "service_tier": "standard",

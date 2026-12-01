@@ -1,0 +1,10 @@
+Audit | judge=claude-opus-4-6 | route=worker:https://tables-turned-api.jethomasphd.workers.dev | 50 complete questions
+    [ncbi] retry 1 after HTTPError
+  tt done
+  web done
+    [ncbi] retry 1 after HTTPError
+    [ncbi] retry 1 after HTTPError
+  chat done
+  stance done
+  retest done (302 claims)
+audit written to /home/user/Turned_Tables/preprint/data/eval/audit

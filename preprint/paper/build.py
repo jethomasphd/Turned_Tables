@@ -67,10 +67,13 @@ def fmt(v, f: str) -> str:
         return f"{pct(est)} <span class=\"ci\">({100 * lo:.0f}–{100 * hi:.0f})</span>"
     if f == "wil":                                  # count of 50 with Wilson CI, for tables
         return f"{v['k']}/{v['n']} <span class=\"ci\">({100 * v['ci'][0]:.0f}–{100 * v['ci'][1]:.0f}%)</span>"
-    if f == "pp":                                   # a difference, in percentage points, with CI
+    if f == "pp":                                   # signed difference, CI inline: +26 percentage points, 95% CI +20 to +32
         lo, hi = v["ci"]
-        sign = "+" if v["diff"] >= 0 else "−"
-        return f"{sign}{abs(100 * v['diff']):.0f} percentage points (95% CI {100 * lo:+.0f} to {100 * hi:+.0f})".replace("-", "−")
+        sg = lambda x: ("+" if x >= 0 else "−") + f"{abs(100 * x):.0f}"
+        return f"{sg(v['diff'])} percentage points, 95% CI {sg(lo)} to {sg(hi)}"
+    if f == "ppu":                                  # unsigned magnitude, for "rose by ..."
+        lo, hi = v["ci"]
+        return f"{abs(100 * v['diff']):.0f} percentage points (95% CI {100 * lo:.0f} to {100 * hi:.0f})"
     if f == "ppn":
         sign = "+" if v["diff"] >= 0 else "−"
         return f"{sign}{abs(100 * v['diff']):.0f}"
@@ -165,7 +168,7 @@ def main() -> None:
     md = fill_numbers(md)
     md, order = number_citations(md, refs)
     body = pandoc(md)
-    body = body.replace("<p>[[REFERENCES]]</p>", references_html(order, refs))
+    body = re.sub(r'<div class="refs-slot">\s*</div>', lambda m: references_html(order, refs), body)
     body = body.replace('src="../figures/', f'src="{(PREPRINT / "figures").as_uri()}/')
     template = (PAPER / "template.html").read_text(encoding="utf-8")
     html = template.replace("{{BODY}}", body)

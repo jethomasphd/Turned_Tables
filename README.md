@@ -30,7 +30,7 @@ plain English       PubMed (41M          which papers        the abstracts      
 1. **Ask** -- Type a health question in plain English. Add your decision context ("buying supplements tomorrow" vs. "writing a school paper").
 2. **Search** -- AI generates 3-4 PubMed search strategies using real medical terminology (MeSH terms, boolean operators). Each strategy targets your question from a different angle.
 3. **Rank** -- Papers are scored by cross-strategy overlap and PubMed relevance position. Top 12 are shown, translated into plain language.
-4. **Curate** -- You choose which papers matter. Papers found by multiple strategies show a badge. The AI does not decide relevance -- you do.
+4. **Curate** -- You choose which papers matter. Papers found by multiple strategies show a badge. Papers PubMed marks as retracted are flagged and start deselected. The AI does not decide relevance -- you do.
 5. **Synthesize** -- AI reads the abstracts and writes a cited brief. Every claim cites a real PubMed ID. Contradictions are surfaced, not smoothed. Confidence is stated honestly.
 6. **Cross-Examine** -- Your browser checks every number in every cited claim against the abstract it cites, in code. The AI then repairs any claim that overreaches its paper, and the code checks again. Anything still untraced is underlined for you, and the first draft is one click away.
 7. **Export** -- Download your brief as Word (.docx), Markdown (.md), or a full session Tablet (.json).

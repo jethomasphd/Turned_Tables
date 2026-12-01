@@ -191,7 +191,8 @@ const Receipts = (() => {
         out_of_set: claims.filter(c => c.status === 'out_of_set').length,
         numbers: allNums.length,
         numbers_matched: allNums.filter(n => n.found).length,
-        flagged: claims.filter(c => c.status === 'number_unmatched' || c.status === 'out_of_set').length
+        flagged: claims.filter(c => c.status === 'number_unmatched' || c.status === 'out_of_set').length,
+        retracted_cited: claims.filter(c => c.pmids.some(id => byId[id] && byId[id].retracted)).length
       }
     };
   }

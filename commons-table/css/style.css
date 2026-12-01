@@ -1842,3 +1842,10 @@ select { font-family: var(--mono); font-size: 0.82rem; cursor: pointer; }
   text-underline-offset: 3px;
   cursor: help;
 }
+
+.curate-retracted {
+  display: inline-block; margin-left: 0.5rem; padding: 1px 6px;
+  font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #e8b4b4; background: rgba(122, 74, 74, 0.35); border: 1px solid var(--red); vertical-align: middle;
+}
+.receipt-warn { color: #e8b4b4; }

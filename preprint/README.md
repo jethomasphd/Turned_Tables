@@ -13,17 +13,21 @@ This directory holds the preprint and everything behind it: every question, ever
 
 ## The finding
 
-One model (claude-opus-4-6) answered all 50 questions of the TREC 2021 Health Misinformation track in three ways. The only thing that varied was the architecture around it.
+One model (claude-opus-4-6) answered all 50 questions of the TREC 2021 Health Misinformation track in three ways. Only the architecture around it changed. **The conclusions came out the same. The receipts did not.**
 
 | | Tables Turned | Search-grounded assistant | Chatbot from memory |
 |---|---|---|---|
-| Statements with a checkable citation | ⟦E.arms.tt_final.cited_share⟧ | ⟦E.arms.web.cited_share⟧ | ⟦E.arms.chat.cited_share⟧ |
-| Statements cited **and** fully supported by what they cite | **⟦E.arms.tt_final.receipted_share_of_all_units⟧** | ⟦E.arms.web.receipted_share_of_all_units⟧ | ⟦E.arms.chat.receipted_share_of_all_units⟧ |
-| What the citations point to | PubMed abstracts the reader kept | web pages (⟦E.web.cited_literature_share⟧ research literature) | nothing in the answer |
-| Bottom line agrees with the TREC reference | ⟦E.arms.tt_final.bottom_line.correct⟧/50 | ⟦E.arms.web.bottom_line.correct⟧/50 | ⟦E.arms.chat.bottom_line.correct⟧/50 |
-| Median time · cost per answer | ⟦E.latency.tt_total_median_s⟧ s · ⟦E.cost.tt_mean_usd⟧ | ⟦E.latency.web_median_s⟧ s · ⟦E.cost.web_mean_usd⟧ | ⟦E.latency.chat_median_s⟧ s · ⟦E.cost.chat_mean_usd⟧ |
+| Bottom line agrees with the TREC reference | 43/50 | 42/50 | 43/50 |
+| Statements with a checkable citation | 65% | 72% | 0% |
+| … citing research literature | **65%** | 28% | 0% |
+| What a citation points to | the full abstract of a paper the reader kept | a ~150-character excerpt of a web page | nothing in the answer |
+| Cited statements the blinded judge found fully supported | 76% | 83% | — |
+| Numbers found in the cited text (code, no judge) | **98.6%** | 34% | — |
+| Median time · model cost per answer | 69.9 s · USD 0.17 | 22.5 s · USD 0.11 | 9.3 s · USD 0.01 |
 
-**Cross-Examine**, the receipt check shipped with this release, works in three steps. Code checks every number in every cited claim against the abstract it cites. The model repairs what fails. Code checks again. It raised the share of numbers traceable to their cited abstract from ⟦E.arms.tt_draft.numbers_traced⟧ to ⟦E.arms.tt_final.numbers_traced⟧, and the share of cited claims the blinded judge found fully supported from ⟦E.arms.tt_draft.supported_of_cited⟧ to ⟦E.arms.tt_final.supported_of_cited⟧. The draft and the final brief come from the same session, so this is a paired comparison.
+The model decides what an answer says. The architecture decides whether anyone can check it.
+
+**Cross-Examine**, the receipt check shipped with this release, works in three steps. Code checks every number in every cited claim against the abstract it cites. The model repairs what fails. Code checks again. It cut untraced numbers from 40 to 11 (traced share 92.4% → 98.6%). It raised the share of cited claims the blinded judge found fully supported from 68% to 76%, and it changed no conclusion. The draft and the final brief come from the same session, so this is a paired comparison. The same audit caught a brief citing a retracted meta-analysis; retracted papers are now flagged and deselected by default.
 
 ## How the study runs
 
@@ -71,9 +75,10 @@ Requirements: Python ≥ 3.10 (`requirements.txt`), Node ≥ 18, pandoc ≥ 3, a
 ## Integrity notes
 
 - **Pilot, then evaluation.** The six pilot questions were used to build the audit and to design and tune the receipt check. The 50 evaluation questions were taken whole from TREC, and the study ran once with the code fixed.
-- **One model throughout.** The production Worker serves only claude-opus-4-6, so the generator, both comparators and the judge are the same model. Judgments are blinded: the judge sees a statement and its cited text, or anonymous answers under shuffled letters. Citation coverage and numeric traceability need no judge. Test–retest agreement of the judge was ⟦E.judge_retest.agreement⟧ (κ = ⟦E.judge_retest.kappa⟧).
+- **One model throughout.** The production Worker serves only claude-opus-4-6, so the generator, both comparators and the judge are the same model. Judgments are blinded: the judge sees a statement and its cited text, or anonymous answers under shuffled letters. Citation coverage and numeric traceability need no judge. Test–retest agreement of the judge was 86% (κ = 0.52).
 - **A zero-effort reader.** The Tables Turned arm kept all 12 suggested papers, the interface default. That is the least favourable case for a design whose point is the reader's choice.
 - **What the receipt check does not do.** It checks numbers, not meaning. Population, direction and certainty are left to the repair pass and to the judge.
+- **Where Tables Turned lost.** On the judged outcome "cited and fully supported", the search assistant led (60% vs 49%). Its citations are short excerpts it picked for its own sentences. All three arms read at about grade 11, and Cross-Examine makes briefs slightly harder to read. The paper reports all of it.
 
 ## Cite
 
