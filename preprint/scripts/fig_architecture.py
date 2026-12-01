@@ -24,14 +24,16 @@ plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 8})
 
 STAGES = [
     # (n, title, line1, line2, role)
-    (1, "Ask", "plain-English question", "+ why you are asking", PERSON),
-    (2, "Expand", "3–4 PubMed strategies", "MeSH · Boolean · synonyms", AI),
-    (3, "Retrieve", "esearch → ≤25 PMIDs each", "efetch → titles, abstracts", RECORD),
-    (4, "Rank", "3 × overlap + rank points", "keep top 12 · no LLM", CODE),
+    (1, "Ask", "plain-English question", "+ why (optional)", PERSON),
+    (2, "Expand", "3–4 PubMed strategies", "MeSH · Boolean", AI),
+    (3, "Retrieve", "≤25 PMIDs / strategy", "abstracts via efetch", RECORD),
+    (4, "Rank", "3×overlap + rank pts", "top 12 · no LLM", CODE),
     (5, "Translate", "plain title + one-line", "summary per paper", AI),
-    (6, "Curate", "keep or drop each paper", "full abstract on demand", PERSON),
-    (7, "Synthesize", "one-page brief, streamed", "every claim → [PMID]", AI),
-    (8, "Seal", "Tablet JSON · .docx · .md", "prompts + provenance log", CODE),
+    (6, "Curate", "keep or drop papers;", "dropped ones stay out", PERSON),
+    (7, "Synthesize", "one-page draft brief", "claim → [PMID]", AI),
+    (8, "Check", "every number vs. the", "abstract it cites", CODE),
+    (9, "Cross-Examine", "repair flagged and", "overreaching claims", AI),
+    (10, "Seal", "re-check · underline", "Tablet · .docx · .md", CODE),
 ]
 
 
@@ -41,10 +43,10 @@ def box(ax, x, y, w, h, stage):
                                 fc=WASH[role], ec=role, lw=1.1, zorder=2))
     ax.add_patch(FancyBboxPatch((x + 0.004, y + h - 0.06), w - 0.008, 0.056, boxstyle="square,pad=0",
                                 fc=role, ec="none", zorder=3))
-    ax.text(x + 0.08, y + h - 0.21, f"{n}", fontsize=10, fontweight="bold", color=role, va="center", zorder=4)
-    ax.text(x + 0.26, y + h - 0.21, title, fontsize=9, fontweight="bold", color=INK, va="center", zorder=4)
-    ax.text(x + 0.08, y + h - 0.44, l1, fontsize=6.3, color=INK2, va="center", zorder=4)
-    ax.text(x + 0.08, y + h - 0.59, l2, fontsize=6.3, color=INK2, va="center", zorder=4)
+    ax.text(x + 0.07, y + h - 0.21, f"{n}", fontsize=9.5, fontweight="bold", color=role, va="center", zorder=4)
+    ax.text(x + 0.07 + (0.24 if n >= 10 else 0.16), y + h - 0.21, title, fontsize=8.4 if len(title) < 11 else 7.3, fontweight="bold", color=INK, va="center", zorder=4)
+    ax.text(x + 0.07, y + h - 0.44, l1, fontsize=6.1, color=INK2, va="center", zorder=4)
+    ax.text(x + 0.07, y + h - 0.59, l2, fontsize=6.1, color=INK2, va="center", zorder=4)
 
 
 def arrow(ax, p, q, color=INK2, lw=1.0):
@@ -69,7 +71,7 @@ def main() -> None:
     ax.set_ylim(0, H)
     ax.axis("off")
 
-    w, h, gap, x0 = 1.56, 0.74, 0.20, 0.13
+    w, h, gap, x0 = 1.226, 0.74, 0.18, 0.13
     ys = (2.86, 1.45)
     zone_y = 1.28
     ax.add_patch(FancyBboxPatch((0.03, zone_y), W - 0.06, H - zone_y - 0.02,
@@ -81,33 +83,33 @@ def main() -> None:
 
     pos = {}
     for i, st in enumerate(STAGES):
-        row, col = divmod(i, 4)
+        row, col = divmod(i, 5)
         x, y = x0 + col * (w + gap), ys[row]
         box(ax, x, y, w, h, st)
         pos[st[0]] = (x, y)
-    for a in (1, 2, 3, 5, 6, 7):
+    for a in (1, 2, 3, 4, 6, 7, 8, 9):
         (xa, ya), (xb, _) = pos[a], pos[a + 1]
         arrow(ax, (xa + w + 0.015, ya + h / 2), (xb - 0.015, ya + h / 2))
 
-    # 4 -> 5 return sweep with its caption beneath the line
-    (x4, y4), (x5, y5) = pos[4], pos[5]
+    # 5 -> 6 return sweep with its caption beneath the line
+    (x5, y5), (x6, y6) = pos[5], pos[6]
     yl = 2.55
-    ax.plot([x4 + w / 2] * 2, [y4 - 0.01, yl], color=INK2, lw=1.0, zorder=1)
-    ax.plot([x4 + w / 2, x5 + w / 2], [yl, yl], color=INK2, lw=1.0, zorder=1)
-    arrow(ax, (x5 + w / 2, yl), (x5 + w / 2, y5 + h + 0.015))
-    ax.text((x5 + x4 + w) / 2, yl - 0.07, "top 12 papers · plain-language card · overlap badge · clickable PMID",
+    ax.plot([x5 + w / 2] * 2, [y5 - 0.01, yl], color=INK2, lw=1.0, zorder=1)
+    ax.plot([x5 + w / 2, x6 + w / 2], [yl, yl], color=INK2, lw=1.0, zorder=1)
+    arrow(ax, (x6 + w / 2, yl), (x6 + w / 2, y6 + h + 0.015))
+    ax.text((x6 + x5 + w) / 2, yl - 0.07, "12 plain-language cards · original title · clickable PMID · strategy-agreement badge",
             fontsize=6.5, color=MUTED, ha="center", va="top", style="italic")
-    x6, y6 = pos[6]
-    ax.text(x6 + w / 2, y6 - 0.05, "deselected papers never reach the model", fontsize=6.2, color=PERSON,
-            ha="center", va="top", style="italic")
+    (x8, y8), (x9, _) = pos[8], pos[9]
+    ax.text((x8 + x9 + w) / 2, y8 - 0.05, "Cross-Examine: code finds the drift, the model repairs it, code checks again",
+            fontsize=6.0, color=MUTED, ha="center", va="top", style="italic")
 
     # External services (colour-keyed, no crossing connectors)
     sy, sh = 0.36, 0.72
     service(ax, 0.13, sy, 3.30, sh, AI, "Blue steps → Cloudflare Worker → Anthropic API",
             "API key kept server-side (Worker secret) · CORS allow-list",
-            "claude-opus-4-6 · synthesis streamed as server-sent events")
+            "claude-opus-4-6 · synthesis + repair streamed")
     service(ax, 3.57, sy, 3.30, sh, RECORD, "Green step → NCBI E-utilities (PubMed)",
-            "39M+ citations · free · public · CORS-enabled",
+            "41M+ records · free · public · CORS-enabled",
             "esearch + efetch · 350 ms spacing (≤3 requests/s)")
 
     # Legend
