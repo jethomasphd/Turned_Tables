@@ -2340,5 +2340,2981 @@
       "speed": "standard"
     },
     "model": "claude-opus-4-6"
+  },
+  "3ffdcda0f74844672e8b612b9de7787fe9adabdde92652176c37be12787c3efd": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "Both cited Cochrane reviews examined all available RCTs of oral contraceptives for treating functional ovarian cysts and found no benefit over watchful waiting, consistent with the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states eight RCTs from four countries with 686 women were identified, combined oral contraceptives did not hasten resolution in any trial, and this held for spontaneous cysts and those after ovulation induction."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "The source confirms 7 trials with 500 women reached the same conclusion as the later review, but it alone does not demonstrate consistency across 'multiple updates' — only one version is cited."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source states most cysts resolved without treatment within a few cycles and persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst), with surgical management often indicated."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "Both sources describe how early oral contraceptives were associated with reduced incidence of functional ovarian cysts, clinicians inferred they could treat existing cysts, this became common practice in the early 1970s, and the evidence shows no benefit for treatment."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source explicitly states that endometriomas do not respond to medical treatment, surgery is the preferred choice in most cases, and medical treatment may only treat associated pain."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4907,
+      "output_tokens": 356,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "62f6aa09711cab5225200c6d9b12cde69a1b769e24ea69835bf16c16575f573c": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source explicitly states that higher body levels of selenium were associated with RR 0.61 for bladder cancer, and the source is a systematic review of meta-analyses based on observational data, not trials, consistent with the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The source confirms 38 studies, RR 0.86, and a protective association for advanced disease (RR 0.67). However, the claim's explanation that the discrepancy with SELECT is 'likely because observational studies captured people with low baseline selenium' is an interpretation not explicitly stated in this source; the source does not discuss SELECT or baseline selenium as an explanation for conflicting results."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "The source discusses that potential explanations for SELECT's null findings include 'the agent formulation and dose,' and SELECT used selenomethionine while earlier trials (like NPC) used selenium-enriched yeast, which is consistent with the claim that the form of selenium may partly explain conflicting results."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "Both sources mention selenoprotein genotype as a factor that may influence cancer risk and that future studies should consider it, supporting the gist. However, the claim that this 'hasn't been tested in large trials' is not explicitly stated in the sources; the sources say future studies 'should consider' genotype but don't explicitly confirm it hasn't been tested in large trials."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2837,
+      "output_tokens": 348,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "992b97b83d57059fd441a9e4cde3135d6b0b9691bf036e3bf808cc121dea6a11": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source does state 90% of cases showed no effect or worsening and 33% developed contact dermatitis, but the claim characterizes this as 'the most rigorous study,' which is an editorial judgment not stated in the source itself."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The systematic review's conclusion explicitly states 'there is not yet sufficient evidence that monotherapy with topical vitamin E has a significant beneficial effect on scar appearance,' which matches the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source confirms the study was double-blinded, found no cosmetic benefit from topical vitamin E on surgical scars, and reported 33% contact dermatitis rate."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source confirms six prospective studies were reviewed, three showed no improvement with vitamin E monotherapy, and of the three showing benefit, one used monotherapy in children and two used combination therapy, which matches the claim's description."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source confirms 159 procedures, burn patients with postburn contractures, randomized and blinded design, no benefit for scar thickness/cosmetic appearance/range of motion, and higher adverse reactions (16.4% vs 5.9%) in active drug groups compared to placebo."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source confirms that silicone gel sheets with added vitamin E performed significantly better than silicone sheets alone for hypertrophic scars and keloids, and the claim's inference about a supporting but not solo role is consistent with the study's findings."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3674,
+      "output_tokens": 384,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "a854ba7f9bc679d9e8a9e7a6ee65b3eb0adca1011038e3d2c496a97798c6bac8": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "39477355",
+          "relevance": "tangential",
+          "reason": "Systematic review of breathing techniques (including yogic breathing) for serious respiratory illness including asthma. Broadly related but not specifically focused on yoga for asthma."
+        },
+        {
+          "pmid": "32212422",
+          "relevance": "tangential",
+          "reason": "Cochrane review of breathing exercises for asthma, which includes yogic breathing as one modality, but covers breathing exercises broadly rather than yoga specifically."
+        },
+        {
+          "pmid": "27115477",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane systematic review specifically assessing the effects of yoga in people with asthma — directly addresses the question."
+        },
+        {
+          "pmid": "24726198",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis specifically evaluating the efficacy and safety of yoga for asthma management."
+        },
+        {
+          "pmid": "35843501",
+          "relevance": "tangential",
+          "reason": "Systematic review of respiratory muscle training in asthma. Related non-pharmacological intervention but focuses on RMT, not yoga specifically."
+        },
+        {
+          "pmid": "34812995",
+          "relevance": "directly_relevant",
+          "reason": "Directly discusses the role of yoga and pranayama in asthma management, including mechanisms and evidence."
+        },
+        {
+          "pmid": "21627405",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of randomized clinical trials specifically assessing yoga as a treatment for asthma."
+        },
+        {
+          "pmid": "33625666",
+          "relevance": "directly_relevant",
+          "reason": "RCT evaluating yoga therapy as adjuvant treatment for asthma in children, measuring lung function and quality of life outcomes."
+        },
+        {
+          "pmid": "30663571",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review evaluating breathing exercises and yoga/pranayama as add-on therapy for childhood asthma."
+        },
+        {
+          "pmid": "27502816",
+          "relevance": "tangential",
+          "reason": "Broad yoga research review covering many conditions including asthma, but not focused specifically on yoga for asthma."
+        },
+        {
+          "pmid": "40487067",
+          "relevance": "tangential",
+          "reason": "Studies Buteyko breathing technique for pediatric asthma — a specific breathing exercise, not yoga per se, though related as a non-pharmacological approach."
+        },
+        {
+          "pmid": "39216805",
+          "relevance": "tangential",
+          "reason": "RCT of combined aerobic and Buteyko breathing exercises for asthma control. Related non-pharmacological intervention but does not study yoga specifically."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3162,
+      "output_tokens": 546,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "421c6052db826fdd688996bf2079de187714ec37bcc9d399cf2a18ab839d6bf3": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The cited sources support that combined oral contraceptive pills are used for managing PCOS symptoms like irregular periods, excess hair growth, and acne. However, neither source discusses or makes the distinction that this is 'a different situation from treating a cyst,' so that part of the claim is not supported by the cited sources."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1717,
+      "output_tokens": 93,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "69cce370bbb2f1a0724e0c639d0f302579e8658663605c9c3910a4ca3d5115e2": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "Both cited Cochrane reviews (2015 and 2021) report that zinc supplementation makes little or no difference to birthweight, stillbirth, and most other pregnancy complications, and the authors' conclusions state there is not enough evidence for improvements in maternal or neonatal outcomes."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The 2015 Cochrane review reported a 14% relative reduction in preterm birth primarily from trials involving women of low income, and the 2021 update shows RR 0.87 (95% CI 0.74–1.03), which crosses 1.0 and is thus no longer statistically significant, with low-certainty evidence."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The 2012 and 2015 reviews both report a significant 14% reduction (RR 0.86, 95% CI 0.76–0.97), and the 2021 review with 25 trials and 18,000+ women states zinc 'may result in little or no difference' in preterm births (RR 0.87, CI 0.74–1.03; low-certainty evidence), consistent with the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The 2021 Cochrane review reports little or no difference in mean birthweight, low birthweight, and SGA, and the 2018 Nutrients meta-analysis similarly found maternal zinc supplementation did not significantly increase birth weight or decrease the risk of low birth weight."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The 2021 Cochrane review reports that zinc supplementation may make little or no difference in reducing stillbirth (RR 1.22, CI 0.80–1.88) or perinatal deaths (RR 1.10, CI 0.81–1.51), and that evidence for neonatal death is very low certainty, all consistent with no evidence of benefit."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The 2025 review (PMID 40836314) indeed found benefits for fetal intrauterine retardation, birth length, head circumference, and 1-min Apgar scores with zinc monotherapy, while finding no additional benefits when zinc was combined with iron-folate versus iron-folate alone, and the claim appropriately notes this partially contradicts the Cochrane findings and may reflect different study selection criteria."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8583,
+      "output_tokens": 578,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "096dd834a2d1b740c31fdd545cf2d121a68c81da7905eb813aa2e18227301c4a": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "PMID 26752497 reports oral magnesium significantly alleviated frequency and intensity of migraine (ORs = 0.20 and 0.27), and PMID 39404918 reports magnesium supplementation reduced migraine attacks (MD = -2.51) and severity (MD = -0.88); both are meta-analyses of RCTs, supporting the claim."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 26252585 states the CHS gave magnesium citrate a strong recommendation, and PMID 29131326 provides Grade C (possibly effective) evidence, noting limited high-quality trials; both elements of the claim are directly supported."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 26752497 explicitly states 10 studies examined oral magnesium on migraine prophylaxis (789 participants) and reports ORs of 0.20 for frequency and 0.27 for intensity, matching the claim exactly."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "PMID 39404918 reports MD = -2.51 for attacks and MD = -1.66 for monthly migraine days, supporting those figures; however, the claim says magnesium 'cut attacks by about 2.5 per month' which assumes the MD unit is attacks per month, and the source does not explicitly state the unit is per month. The severity reduction is mentioned but the source gives MD = -0.88, which the claim only vaguely refers to as 'reduced severity' without the number, so the gist is correct but the per-month framing is an assumption."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 29131326 found five trials, one of two Class I trials showed significant benefit, and the overall evidence grade was C (possibly effective), all matching the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 29131326 concludes that magnesium dicitrate 600 mg is safe and cost-efficient, and PMID 22895810 tested magnesium oxide 500 mg/day and found significant reduction in migraine indicators, supporting both parts of the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4842,
+      "output_tokens": 533,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "b842e558ae83250ea4c21d48432e3dd8806b33c6274ecef23cc496b9caddb4fc": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "All three cited sources support the claim: the Cochrane review found EPO lacked effect on eczema, the herbal medicine meta-analysis found no significant difference between EPO and placebo, and the EFA meta-analysis concluded supplementation has no clinically relevant effect on AD severity."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The Cochrane review states 27 studies with 1596 participants were included, EPO failed to significantly improve global eczema symptoms as reported by participants or doctors, and the authors concluded 'further studies on EPO or BO for eczema would be hard to justify.'"
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states a meta-analysis on systemically used EPO involving 13 RCTs found no significant difference in atopic dermatitis severity compared with placebo (SMD: 0.14; 95% CI [-0.45; 0.73]), matching the claim exactly."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "The source confirms the pooled effect size of 0.15 from 11 GLA trials, that it showed no benefit for itch, scaling, and lichenification, and that the confidence interval crosses zero (−0.02 to 0.32); however, the claim says the effect was 'not statistically significant' while the source describes it as having 'no clinically relevant effect' — the CI barely crosses zero, so the characterization is close but the source emphasizes clinical rather than statistical non-significance. Also, 'thickened skin' is a reasonable lay translation of lichenification but not exact terminology used."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source confirms it is an analysis of Efamol EPO trials showing beneficial effects on itch/pruritus, crusting, oedema, and redness appearing between 4 and 8 weeks, with the effect reduced by potent steroid use. The claim's characterization of it as industry-sponsored and conflicting with independent reviews is consistent with the source being a branded product analysis whose conclusions differ from the independent meta-analyses cited elsewhere."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source confirms a randomized, double-blinded, placebo-controlled study of 50 Korean patients with mild AD (EASI ≤10) over 4 months that found EPO significantly improved EASI scores compared to placebo, matching all elements of the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5959,
+      "output_tokens": 577,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "c4df9568421e97e16870f9499678f99276a2a57bba5069f03d2a8fcd92ab61fa": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 32932267 states 'Only a limited number of studies supported the effectiveness of... vitamin E,' confirming limited support, and PMID 16893147 states 'Current evidence from the literature, however, does not support that proposition,' confirming the family physician review's conclusion. The description of PMID 16893147 as a 'family physician review' aligns with its publication in Canadian Family Physician."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 32932267 concludes silicone gel products are effective with numerous high-quality RCTs, while only limited studies supported vitamin E, and PMID 19621835 supports silicone sheeting as a first-line treatment while noting 'there is little evidence that vitamin E is helpful,' together confirming silicone has much stronger evidence than vitamin E."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2048,
+      "output_tokens": 215,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "fc2f003c3d61742eaf4d319ba5313268cfab2026c87f505d098abfff1efbd7f3": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 40069691 supports better outcomes with braces in adults, and PMID 41622914 supports better outcomes in children. However, PMID 39312389 (the Cochrane review) found that for non-surgical management there was little or no difference between removable and non-removable supports, and for post-surgical management the difference may not always be clinically important. The claim of 'equal or better outcomes' is a reasonable summary, but it overgeneralizes the Cochrane review's nuanced findings. Also, 'stable ankle fractures' is stated broadly but PMID 40069691 included various fracture types (not only stable), and PMID 39312389 included surgical cases."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 41950582 found that early functional treatment (braces/removable supports) after surgery had a significantly higher risk of wound complications compared to longer cast immobilization (RR 2.14; 95% CI 1.38-3.34), directly supporting the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "partially_supported",
+          "reason": "PMID 40069691 supports better early and mid-term functional outcomes with braces. However, PMID 36383226 found no statistically significant differences at 6 and 12 weeks, with only a small but significant difference at 26 weeks favoring the orthosis. The claim states 'similar or better long-term outcomes,' which is consistent with PMID 36383226's 26-week finding, but the characterization of better outcomes in the 'early' period is not supported by PMID 36383226 (which found non-significant differences at 6 and 12 weeks)."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 41622914 reports that removable boots/braces shortened return to normal activities by MD -6.83 days (~7 days), improved functional scores (SMD -0.79, p < 0.00001), and reduced unscheduled healthcare visits (RR 0.26, p = 0.0001) compared to casts, all directly supporting the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 29903578 reports significantly better VAS comfort (5.74 vs 7.21, p=0.02) and total range of motion (40° vs 49°, p=0.00) at 6 weeks favoring the brace, with no significant differences at week 52, directly supporting the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 40279173 found no clinically important difference in OMAS at 12 weeks (MD 8, below MCID of 15) or at 2 years (MD 3, below MCID of 9.5), and no difference in adverse events between early bracing and 6-week casting after ankle fracture surgery, directly supporting the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 7582,
+      "output_tokens": 711,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "c3410c0e2dc161de86fcc31d09ac0d4d521ee49380535c3b61cf645d26ef1ba4": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The sources are indeed Cochrane systematic reviews of RCTs and found oral contraceptives offered no benefit for treating functional ovarian cysts. However, the claim says they found 'no benefit over simply waiting,' whereas the sources describe the comparator more precisely and recommend 'watchful waiting for two or three cycles' only in the conclusions. Also, characterizing these as 'two Cochrane systematic reviews' is slightly misleading since the 2014 paper is an update of the 2009 paper, not a separate independent review."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states 'We identified eight randomized controlled trials from four countries; the studies included a total of 686 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction.'"
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The 2009 source confirms 7 trials with 500 women and reached the same conclusion that oral contraceptives appear to be of no benefit, consistent with the claim that the earlier version reached an identical conclusion."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source states 'Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological' and the conclusions state 'Should cysts persist, surgical management is often indicated.'"
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "Both sources state in the background that 'early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s,' and the main results show the evidence does not support that inference."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The cited source states 'In most cases, surgery is the preferred choice, since endometriomas do not respond to medical treatment, which may only treat associated pain,' which directly supports the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4927,
+      "output_tokens": 507,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "1186bf69a0ce4cd415b5e192b282821834a86c626d697bea5396282e70daa2ae": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source states 35,533 men were randomized in total, with 34,887 in the primary analysis; the claim says '34,887 randomized men' which conflates the primary analysis number with total randomization. The claim also says the trial was about selenium supplements specifically, but the trial equally studied vitamin E. The findings about selenium (no reduction, non-significant increase) are accurately stated."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "Both sources support that selenium may benefit those with low baseline selenium levels, and PMID 22073154 suggests it could increase lung cancer risk in those with higher selenium. However, the claim broadly says supplements could be 'harmful if you're not' deficient, which is a generalization; the sources discuss specific cancers and specific thresholds rather than a blanket statement about harm from supplementation in selenium-replete individuals."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source confirms SELECT found no reduction in prostate cancer risk with selenium, and reports the selenium group HR of 1.09 (99% CI 0.93–1.27, P = .18), matching the claim exactly."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source states the Mendelian randomization analysis found no association with overall prostate cancer (OR 1.01, 95% CI 0.89–1.13) and weak associations with advanced prostate cancer (OR 1.21, 95% CI 0.98–1.49) and type 2 diabetes (OR 1.18, 95% CI 0.97–1.43), all matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source confirms all numbers: 9 RCTs, 152,538 participants, overall RR 0.76 (95% CI 0.58–0.99), low baseline selenium subgroup RR 0.64 (95% CI 0.53–0.78), and high-risk population RR 0.68 (95% CI 0.58–0.80)."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source states selenium may reduce lung cancer risk in populations with lower baseline selenium (<106 ng/mL) but increase risk in those with higher selenium (≥121.6 ng/mL), and reports pooled OR 0.93 (95% CI 0.61–1.43), all matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4735,
+      "output_tokens": 585,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "c732ebc497831767a1b5b1e4f7df1a94837e8d1471efd246c2b33d2a06b63af2": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "PMID 40836314 confirms zinc supplementation raises maternal serum zinc and cord blood zinc levels. However, the claim that 'higher blood levels don't consistently translate to better outcomes' is an interpretive leap not explicitly stated in either source; PMID 40836314 actually reports several improved outcomes (birth length, head circumference, Apgar score, IUGR) alongside the raised levels, and PMID 32075071 notes improvements mainly in maternal serum zinc concentration with limited other outcome improvements, so the gist is partially present but overstated."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 31910279 directly reports that folic acid and zinc supplementation by male partners did not significantly improve semen quality or live birth rates among couples undergoing infertility treatment."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "PMID 33724446 states 'We did not conduct subgroup analyses, as very few studies used normal zinc populations,' implying insufficient studies in zinc-deficient populations to draw conclusions, and PMID 19472602 states 'the number of relevant studies is limited, and more information is needed to confirm these observations' regarding zinc-deficient/underweight women."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "PMID 40836314 addresses combination therapies (finding no additional benefits) and notes the need for further research, but does not explicitly discuss lack of consensus on when to start supplementation or how much to take; the claim about dose and timing is not directly addressed in the source."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "PMID 40836314 states 'Qualitative synthesis of limited evidence suggested potential benefits for high-risk groups (anemia, gestational diabetes, zinc deficiency or impaired intravenous glucose tolerance test)' and the conclusions call for further research to confirm findings, matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5113,
+      "output_tokens": 455,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "19ebef3284754a766c430c205b0273260a848074c9dfc7c51c20048b48e8e6e4": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "All three sources collectively support that aerobic exercise, resistance training, and their combination significantly lower blood sugar (HbA1c, fasting glucose), reduce insulin resistance, improve cholesterol, and boost quality of life in T2DM patients, with PMID 30045740 showing combined exercise produces greater HbA1c improvement than either alone."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "partially_supported",
+          "reason": "PMID 30045740 supports that combined exercise lowered HbA1c more than either type alone, and PMID 38887616 and 37875170 support improvements in blood pressure, inflammation, fitness, lipid profile, and quality of life; however, PMID 30045740 notes that combined exercise showed 'less marked improvement in some cardiovascular risk factors' compared to individual modalities, so calling it broadly 'the most effective approach' across all outcomes slightly overstates the evidence."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 35273011 reports RT reduced HbA1c by -0.39 percentage points vs controls and that greater muscular strength gains moderated greater HbA1c reductions; PMID 39773835 confirms improvements in waist circumference, fasting blood glucose, fasting insulin, HDL cholesterol, and triglycerides from resistance training alone."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 37493759 directly states that in normal-weight T2DM, strength training was superior to aerobic training for HbA1c reduction, and that increased appendicular lean mass relative to fat mass was an independent predictor of HbA1c change."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "partially_supported",
+          "reason": "PMID 38771888 fully supports the claim about a 12-week structured exercise program reducing insulin resistance, improving functional capacity, and enhancing quality of life; however, PMID 30553010 is a meta-analysis that found non-significant results for Homa-IR and fasting insulin, with only moderate evidence for effectiveness, so this second source provides weaker support than the claim implies."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 40336033 reports that 86.67% of newly diagnosed T2D patients in the intensive treatment group (hypoglycemic agents with weight loss effect + high protein diet + moderate exercise) achieved diabetes remission vs 16.67% in the standard treatment group, which aligns with the claim's figures of 87% vs 17%."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8358,
+      "output_tokens": 594,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "a45929285502cbd1cd8b83ba229a7a68270d35a181ec2d0adbd7e37b970a25bc": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source states that 'Half of the studies showed benefit in glycaemic control with additional exercise,' that results were mixed, and that 'none directly compared aerobic exercise with strength training,' all matching the claim."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source calls for more studies to examine the 'dose-response relationship' and 'training parameters configuration,' which supports the idea that optimal dose and frequency are unclear, but it does not explicitly state that exact minutes, days per week, and intensity are unknown—those specific details are an extrapolation from the source's general call for more research."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1497,
+      "output_tokens": 156,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "4478dbc8893820fe85ec6676fbdbc74651f93dcb7dad58dfcd411fcc9a49292a": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 37554096 shows COCPs are used to manage PCOS symptoms including hyperandrogenism (reducing FAI, testosterone, increasing SHBG), and PMID 27244814 similarly discusses OCPs for PCOS treatment in adolescents. Both sources address birth control pills for PCOS management, which is distinct from treating ovarian cysts."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "The source explicitly states 'Watchful waiting for two or three cycles is appropriate' and that 'Should cysts persist, surgical management is often indicated,' but the claim characterizes guidance on when to escalate to surgery as 'less standardized,' which is not stated in the source—the source simply says surgical management is 'often indicated' for persistent cysts without commenting on standardization of that guidance."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2325,
+      "output_tokens": 209,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "d352ec00e51bcfea30b1418989f0a409e0eb4253450fb463ebb67021208a0b2e": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source confirms that higher body levels of selenium were associated with RR 0.61 for bladder cancer, and the study is a systematic review of meta-analyses examining modifiable risk factors (observational data), not trials."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source confirms 38 studies, 36,419 cases, 105,293 controls, pooled RR 0.86 (95% CI 0.78–0.94), advanced prostate cancer RR 0.67 (95% CI 0.52–0.87), and RCT sub-group RR 0.90 (95% CI 0.74–1.09), all matching the claim."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "The source confirms SELECT used selenomethionine (L-selenomethionine), that strong preclinical and clinical evidence had supported selenium's potential, and that agent formulation and dose are listed as potential explanations for the null findings."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "PMID 23552052 states future studies should consider selenoprotein genotype and baseline selenium status, and PMID 16313696 explicitly mentions 'an association between selenoprotein genotype and cancer risk,' supporting both parts of the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2951,
+      "output_tokens": 321,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8264883bdb9788c7e82b8b8f016a0188562857fc7174569f2cfe36942264842f": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source confirms migraine pain intensity was significantly reduced (p=0.03), HIT-6 (disability) scores were significantly reduced (p=0.01), and migraine days reduction showed a trend but did not reach statistical significance (p=0.23), which matches 'narrowly missed statistical significance.'"
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source explicitly states that the CHS gave a strong recommendation for topiramate, propranolol, and magnesium citrate (among others) for migraine prevention."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source does discuss different magnesium forms used across trials (mentioning magnesium dicitrate specifically) and the difficulty of drawing firm conclusions, but it does not explicitly list oxide and citrate as forms used in the included trials, nor does it explicitly state that optimal dose, form, and duration are not firmly established in those exact terms, though the overall gist is consistent."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "The source confirms it is a Cochrane review protocol (not yet completed) with a secondary objective to evaluate outcomes by age, sex, and economic status, but it does not specifically discuss whether baseline magnesium levels predict response or mention migraine subtype as a variable."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2114,
+      "output_tokens": 308,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "32f45fa5565c820257f5673aa9e99269cf218bc714f959ed166f66c19e11da66": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 40069691 reports braces caused significantly more wound breakdown (OR 0.39) and wound infections (OR 0.32) compared to casts, and PMID 41950582 reports wound complications of 14% in the early functional treatment group vs 6% in the cast group (RR 2.14), which is roughly double; both elements of the claim are supported by the sources."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The conclusion of PMID 40069691 explicitly states that removable braces 'were less likely to result in deep vein thrombosis (DVT)' compared to cast immobilization, directly supporting the claim."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "PMID 36383226 specifically focuses on stable type B ankle fractures, supporting the claim that most evidence covers stable fractures; however, neither source explicitly states that optimal brace use for more complex or unstable fractures is 'unclear'—PMID 39312389 discusses various fracture types but does not directly address a gap regarding unstable fractures and brace use specifically."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "PMID 30855167 states 'There was no clear advantage to any device in...total costs' and PMID 41622914 calls for 'cost-effective analyses,' but both sources address pediatric populations, while the claim does not specify this is about children, potentially misleading readers into thinking this applies to the general/adult population discussed elsewhere in the summary."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5618,
+      "output_tokens": 376,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "193f0787d7b0411b3cd4a4d6b8dedc07802c502df215107c0d9c2a33fbe6478e": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 3908514 confirms a crossover design with 123 patients and no significant effect on any eczema measure, and PMID 9014601 confirms 58 children completed the study with significant improvements in both groups but no significant difference between EPO and placebo."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "PMID 38963342 covers both topical and systemic herbal interventions and its meta-analysis of EPO focused on systemic (oral) use (13 RCTs), while topical EPO was mentioned as part of a broader herbal review with some evidence of efficacy; however, the source does not explicitly state that topical EPO 'has not been studied as thoroughly' — this is an inference rather than a direct statement."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "PMID 23633319 states that 'short-term studies included here do not examine possible adverse effects of long-term use of EPO or BO' and describes a case report warning that EPO taken for more than one year poses a potential risk of inflammation, thrombosis, and immunosuppression, which matches the claim about long-term safety being poorly studied and a case report flagging inflammation and blood clotting issues."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "PMID 1318129 discusses the delta-6-desaturase enzyme deficiency as a rationale for EPO treatment, and PMID 17168667 mentions identification of a 'subcategory of non-responders' and confounding variables, but neither source explicitly states that such subgroups were 'never convincingly identified in trials' — PMID 17168667 actually claims beneficial effects were established for certain responders, which partially conflicts with the claim's characterization."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3497,
+      "output_tokens": 431,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8f5968eb602462c83e7352eb7bc200ee0701ed5f61c173da8ff37ee72686488c": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "The source's conclusions explicitly state that 'In 90% of the cases in this study, topical vitamin E either had no effect on, or actually worsened, the cosmetic appearance of scars' and '33% developed a contact dermatitis to the vitamin E.' The claim's characterization of this as 'the most rigorous study' is an editorial judgment but the factual elements match the source."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source's conclusion states 'there is not yet sufficient evidence that monotherapy with topical vitamin E has a significant beneficial effect on scar appearance to justify its widespread use,' which directly supports the claim that the systematic review found insufficient evidence for vitamin E alone on scars."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source describes a double-blinded study showing no cosmetic benefit of topical vitamin E, with 33% of patients developing contact dermatitis, matching all factual elements of the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source states six prospective studies were included, three showed no significant improvement with vitamin E monotherapy, and three showed improvement (one using monotherapy in white children, two using combination therapy in adults), which matches the claim exactly."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source describes a randomized trial in postburn reconstructive surgery patients, finding no beneficial effect of vitamin E on scar thickness, cosmetic appearance, or range of motion, with adverse reactions in 16.4% receiving active drug vs. 5.9% with base cream, matching all elements of the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source describes 80 patients randomized to silicone gel sheets with vitamin E (Group A) versus silicone sheets alone (Group B), with Group A showing significantly better results for hypertrophic scars and keloids, supporting the claim that vitamin E combined with silicone sheets performed better than silicone sheets alone."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3705,
+      "output_tokens": 462,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "fdc77de44d3587369f58c45e794d5df1c5009f4ca34522f202e442ec6b364d27": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "Both cited Cochrane reviews (2015 and 2021) conclude that zinc supplementation during pregnancy does not clearly improve birthweight, reduce stillbirth, or prevent most complications, consistent with the claim."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The 2015 Cochrane review reported a 14% relative reduction in preterm birth primarily from trials involving women of low income, and the 2021 Cochrane review found RR 0.87 with CI 0.74–1.03 (crossing 1, hence not statistically significant), described as 'may result in little or no difference.'"
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The 2012 and 2015 Cochrane reviews both reported a significant 14% reduction (RR 0.86, 95% CI 0.76–0.97), and the 2021 update (25 trials, over 18,000 women) found RR 0.87 (95% CI 0.74–1.03) described as 'may result in little or no difference' with low-certainty evidence, matching all elements of the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The 2021 Cochrane review states zinc supplementation 'probably makes little or no difference in reducing the risk of low birthweight' and small-for-gestational-age babies, and PMID 29558383 found maternal zinc supplementation did not significantly increase birth weight (WMD = 0.08 kg, 95% CI: -0.05, 0.22)."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The 2021 Cochrane review states zinc supplementation 'may make little or no difference in reducing the risk of stillbirth' (low-certainty) and perinatal deaths (low-certainty), and that it is unclear whether it reduces neonatal death due to very low certainty evidence, exactly matching the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 40836314 reports that among 77 RCTs, zinc monotherapy in healthy pregnant women was associated with lower fetal intrauterine retardation rate, longer neonatal birth length, bigger birth head circumference, and higher 1-min Apgar scores, while zinc-iron-folate combinations showed no additional benefits versus iron-folate alone, matching all elements of the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8646,
+      "output_tokens": 578,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "bce7dde63bb6f73bf3be3552a10ac0b47a615f302f47a06e33f413c92d080f9d": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "All three sources collectively support the claim: PMID 30045740 shows aerobic and resistance exercise each lower HbA1c and improve cholesterol, with combined exercise showing greater HbA1c reduction; PMID 38771888 shows structured exercise (aerobic, resistance, combined) reduces insulin resistance and improves quality of life; PMID 38887616 confirms CART improves glycemic control, QoL, and other outcomes."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 30045740 confirms combined exercise lowered HbA1c more than supervised aerobic or resistance alone; PMID 38887616 confirms CART improved BMI, blood pressure, inflammation markers, CRF, and QoL compared to standard treatment; PMID 37875170 confirms combined exercise improved cognition, lipid profiles, physical function, and HRQoL in middle-aged and older adults with T2DM."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 35273011 confirms RT reduced HbA1c by WMD of -0.39 vs controls and that larger muscular strength improvements moderated greater HbA1c reductions; PMID 39773835 confirms RT improved waist circumference, waist-to-hip ratio, fasting blood glucose, fasting insulin, glycated hemoglobin, HDL cholesterol, and triglycerides compared to standard treatment in T2DM with overweight/obesity."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 37493759 confirms that in normal-weight T2DM (BMI <25), the ST group showed a significant HbA1c decrease of -0.44 percentage points while the AER group did not show significant change, ST was superior to AER, and increased appendicular lean mass relative to fat mass was an independent predictor of HbA1c reduction."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 38771888 confirms the 12-week structured exercise program significantly reduced insulin resistance, improved glycemic control, functional capacity, and quality of life; PMID 30553010 concludes with moderate level 2 evidence for effectiveness of structured exercise on insulin resistance in T2DM."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 40336033 confirms that in adults with obesity and newly diagnosed T2D, the intensive treatment group (hypoglycemic agents with weight loss effect plus high protein diet and moderate exercise) achieved an 86.67% diabetes remission rate vs 16.67% in the standard treatment group."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8621,
+      "output_tokens": 623,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "7d865eea77abbc886ce657c8684f775da1b07b70930a4f22aa20ea1959d37b3f": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "34919250",
+          "relevance": "tangential",
+          "reason": "Addresses oral contraceptive treatment in PCOS teenagers but focuses on metabolic/hormonal outcomes, not on treating ovarian cysts."
+        },
+        {
+          "pmid": "37554096",
+          "relevance": "tangential",
+          "reason": "Compares OCPs and metformin for PCOS management (hormonal/metabolic outcomes), not specifically about treating ovarian cysts."
+        },
+        {
+          "pmid": "18064932",
+          "relevance": "off_topic",
+          "reason": "Focuses on hirsutism diagnosis and treatment, not on ovarian cyst treatment."
+        },
+        {
+          "pmid": "27406348",
+          "relevance": "tangential",
+          "reason": "Clinical practice review of PCOS management; mentions OCPs but focuses on hormonal symptoms, not specifically on cyst treatment."
+        },
+        {
+          "pmid": "31361105",
+          "relevance": "off_topic",
+          "reason": "Focuses on hirsutism evaluation and treatment, not ovarian cyst management."
+        },
+        {
+          "pmid": "35040896",
+          "relevance": "tangential",
+          "reason": "Discusses PCOS diagnosis and treatment broadly, which may touch on ovarian cysts but no abstract details available."
+        },
+        {
+          "pmid": "27926971",
+          "relevance": "tangential",
+          "reason": "Discusses endometriomas (a type of ovarian cyst) and notes they don't respond to medical treatment, indirectly relevant but focuses on endometriosis-specific cysts."
+        },
+        {
+          "pmid": "27244814",
+          "relevance": "tangential",
+          "reason": "Compares metformin vs OCPs in adolescent PCOS but focuses on hormonal/metabolic outcomes, not cyst resolution."
+        },
+        {
+          "pmid": "38355887",
+          "relevance": "off_topic",
+          "reason": "Evaluates anti-obesity agents for PCOS; not related to ovarian cyst treatment."
+        },
+        {
+          "pmid": "41016921",
+          "relevance": "off_topic",
+          "reason": "Studies cognitive function improvements with OCPs in PCOS, unrelated to ovarian cyst treatment."
+        },
+        {
+          "pmid": "24782304",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane systematic review of RCTs specifically examining oral contraceptives as therapy for functional ovarian cysts — directly addresses the question."
+        },
+        {
+          "pmid": "19370628",
+          "relevance": "directly_relevant",
+          "reason": "Earlier version of the Cochrane review specifically examining oral contraceptives for treatment of functional ovarian cysts — directly addresses the question."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3192,
+      "output_tokens": 536,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "373e76e7aac307d0af16e1d772ff2905bcd0399774babf27d7f42784f08e3632": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "36480969",
+          "relevance": "off_topic",
+          "reason": "Focuses on micronutrient supplementation for cardiovascular disease risk, not cancer prevention."
+        },
+        {
+          "pmid": "22004275",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of RCTs directly examining selenium supplementation for cancer prevention, reporting overall reduced cancer incidence."
+        },
+        {
+          "pmid": "21990298",
+          "relevance": "directly_relevant",
+          "reason": "Reports long-term results of SELECT trial examining selenium and vitamin E for prostate cancer prevention."
+        },
+        {
+          "pmid": "23552052",
+          "relevance": "directly_relevant",
+          "reason": "Discusses SELECT trial findings on selenium for prostate cancer prevention, including explanations for null results."
+        },
+        {
+          "pmid": "16313696",
+          "relevance": "directly_relevant",
+          "reason": "Comprehensive review of evidence and mechanisms for selenium in cancer prevention across multiple cancer types."
+        },
+        {
+          "pmid": "16184479",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis of selenium intake and prostate cancer risk."
+        },
+        {
+          "pmid": "27000312",
+          "relevance": "tangential",
+          "reason": "Reviews modifiable risk factors for bladder cancer; selenium may be mentioned but is not the primary focus."
+        },
+        {
+          "pmid": "22073154",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis specifically examining selenium for lung cancer prevention and treatment."
+        },
+        {
+          "pmid": "29936712",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis of the association between selenium and prostate cancer."
+        },
+        {
+          "pmid": "29788239",
+          "relevance": "directly_relevant",
+          "reason": "Mendelian randomization analysis of circulating selenium and prostate cancer risk, providing causal inference evidence."
+        },
+        {
+          "pmid": "29268101",
+          "relevance": "tangential",
+          "reason": "Reviews selenium content in foods and general health consequences; mentions antiviral and health effects but cancer prevention is not the primary focus."
+        },
+        {
+          "pmid": "12756490",
+          "relevance": "directly_relevant",
+          "reason": "Describes the design and rationale of SELECT, a major trial testing selenium for prostate cancer prevention."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3256,
+      "output_tokens": 461,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "9efeb13addfe5ebe466a6c25b25f60922d4a975b1d9f21383ccb3cafe02623c3": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "PMID 26752497 reports oral magnesium significantly alleviated frequency and intensity of migraine (ORs = 0.20 and 0.27), and PMID 39404918 reports magnesium supplementation reduced migraine attacks (MD = -2.51) and severity (MD = -0.88); both are meta-analyses of RCTs, supporting the claim."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 26252585 states the Canadian Headache Society gave magnesium citrate a strong recommendation, and PMID 29131326 provides Grade C (possibly effective) evidence due to limited high-quality trials, matching all elements of the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 26752497 explicitly states 10 studies examined oral magnesium on migraine prophylaxis (789 participants) and found significant reductions in frequency (OR = 0.20) and intensity (OR = 0.27), exactly matching the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 39404918 reports magnesium supplementation reduced migraine attacks (MD = -2.51), severity (MD = -0.88), and monthly migraine days (MD = -1.66), and the study used dose-response meta-analysis, all matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 29131326 reports five clinical trials were found, one of two Class I evidence trials showed significant reduction in migraine attacks, and the overall grade was C (possibly effective), matching all elements of the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "partially_supported",
+          "reason": "PMID 29131326 supports 600 mg magnesium dicitrate as safe and cost-effective, and PMID 22895810 supports magnesium oxide 500 mg/day showing significant effects in 133 migraineurs. However, the claim that 600 mg dicitrate is 'the best-studied dose' is an interpretive extrapolation not explicitly stated in the source, which only mentions it in the conclusion as a strategy without calling it the best-studied dose."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4868,
+      "output_tokens": 525,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "851d687b0b05026bea1a6a47dea97ac169889f0878ac092b32dfc2855eccc3c0": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 40069691 supports better outcomes for braces in adults, and PMID 41622914 supports better outcomes for braces in children with low-risk fractures. However, PMID 39312389 (Cochrane review) found that for non-surgical management there was 'little or no difference' between removable and non-removable supports, and for post-surgical management the difference 'may not always be clinically important,' so characterizing all three as showing 'equal or better outcomes' oversimplifies the nuanced findings of the Cochrane review."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 41950582 found that early functional treatment (≤2 weeks cast) had a significantly higher risk of wound complications compared to longer cast immobilization (>2 weeks) after surgical fixation of ankle fractures (RR 2.14; 95% CI 1.38–3.34), which directly supports the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 40069691 confirms better early and mid-term functional outcomes with removable braces versus casts in adults, and PMID 36383226 confirms that for stable type B ankle fractures, OMAS at 26 weeks or longer was significantly better with removable orthosis, with no significant difference at 6 or 12 weeks."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 41622914 reports that removable boots/braces shortened return to normal activities by MD -6.83 days (approximately 7 days), improved functional scores, reduced unscheduled healthcare visits, and increased patient and parent satisfaction compared to casts in children with low-risk ankle fractures."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 29903578 reports VAS comfort scores of 7.21 vs 5.74 (p=0.02) and total range of motion of 49° vs 40° (p=0.00) at 6 weeks favoring the brace, with no significant differences found at week 52, all matching the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 40279173 reports OMAS at 12 weeks of 58 vs 50 and at 2 years of 91 vs 88, with neither difference being clinically important (based on MCID thresholds), and adverse events including wound complications did not differ between groups (26% vs 23%, p=0.68), all matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 7723,
+      "output_tokens": 613,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "7dc902bb93083ee3c599af8a94e4e10589c315b63dab69360b712a9409bccecc": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "All three cited sources consistently find that oral EPO does not meaningfully improve eczema symptoms compared to placebo: the Cochrane review (PMID 23633319) concludes EPO is not effective, the herbal medicine meta-analysis (PMID 38963342) found no significant difference, and the EFA meta-analysis (PMID 15099370) concluded no clinically relevant effect."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "All stated statistics (MD −2.22, 95% CI −10.48 to 6.04 for 7 trials of participant-reported outcomes; MD −3.26, 95% CI −6.96 to 0.45 for 8 trials of doctor-reported outcomes), the total of 27 studies and 1,596 participants, the conclusion that EPO is not effective, and the quote about further studies being 'hard to justify' are all directly stated in the Cochrane review abstract."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The claim accurately reproduces the meta-analysis finding from PMID 38963342: 13 RCTs of systemic EPO found no significant difference in atopic dermatitis severity compared with placebo (SMD: 0.14; 95% CI [-0.45; 0.73])."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "The pooled effect size of 0.15 (95% CL −0.02 to 0.32) and the lack of benefit for itch, scaling, and lichenification subscales are accurately reported from the source. However, the claim attributes the subscale finding specifically to GLA trials, whereas the source states it was for 'EFA supplementation' more broadly. Also, calling the effect size 'tiny' is an editorial characterization not in the source, though the source does say 'no clinically relevant effect.'"
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The claim accurately describes the findings of PMID 17168667: a meta-analysis of 26 clinical studies (1,207 patients) of Efamol EPO claimed simultaneous beneficial effects on itch/pruritus, crusting, oedema, and redness between 4 and 8 weeks, with magnitude reduced by potent steroid use. The characterization that this conflicts with independent reviews is a reasonable editorial observation given the other sources provided."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The claim accurately reflects the source: 50 patients with mild AD (EASI ≤10), EPO significantly improved EASI scores after 4 months compared to placebo (p=0.010). The note about small size limiting weight is a reasonable editorial observation."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 6118,
+      "output_tokens": 648,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "1d8d0b134a5f88c509274e45465dba300943626277cd2356a9bd695dbaf6bc23": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source states that half of the studies showed benefit in glycaemic control, that studies showed mixed effects, and that none directly compared aerobic exercise with strength training, all matching the claim."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "The source's conclusion explicitly states that 'More studies with robust methodological design are warranted to examine the dose-response relationship, training parameters configuration, and mechanisms behind these positive adaptations,' directly supporting the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1501,
+      "output_tokens": 120,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "7899b73eed535e123596e9a52022c3d19ff5016d9ede0d488dbc4e90a928f908": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 32932267 states 'Only a limited number of studies supported the effectiveness of... vitamin E,' confirming limited support, and PMID 16893147 states 'Current evidence from the literature, however, does not support that proposition,' confirming the family physician review concluded evidence does not support the practice."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 32932267 concludes silicone gel products are effective with numerous high-quality RCTs, while vitamin E had only limited support, and PMID 19621835 states 'Evidence supports silicone sheeting... as first-line treatments' while noting 'there is little evidence that vitamin E is helpful,' together supporting the claim that silicone has much stronger evidence than vitamin E."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2048,
+      "output_tokens": 197,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "3e938db0cee65f2790c287fb6eeaeae6e4dc39e11f2fe239158a3012229e14b5": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source confirms 130 adult migraineurs, significant reduction in pain intensity and HIT-6 scores vs placebo, and migraine days reduction not reaching significance (p = 0.23), all matching the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source states that the Canadian Headache Society gave a strong recommendation for topiramate, propranolol, and magnesium citrate (among others) for migraine prevention, consistent with the claim."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source does discuss different magnesium salts (oxide, citrate, dicitrate) across trials and provides Grade C evidence, implying the evidence base is not firmly established, but it does not explicitly state that 'optimal dose, form, and duration are not firmly established' in those terms, nor does it emphasize that direct comparisons are difficult due to different salts; the gist is present but the framing is somewhat extrapolated."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "The source is a Cochrane review protocol (not yet completed) with a secondary objective to evaluate outcomes by equity-related characteristics such as age and sex, but it does not mention baseline magnesium levels predicting response or migraine subtype, so some elements of the claim are not in the source."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2143,
+      "output_tokens": 320,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "881e509f37f4c05f2e3da9b1b214a3384661fa097a2d1ff8aa3651e26456df73": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 3908514 confirms a crossover design with 123 patients and no significant effect on the listed symptoms. PMID 9014601 confirms 58 children completed the study, significant improvements in eczema symptoms in both groups, but no significant difference between EPO and placebo."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "PMID 38963342 does confirm that EPO was among herbs with evidence of efficacy in local treatment and that the meta-analysis of systemic EPO showed no benefit, but the claim that topical EPO 'has not been studied as thoroughly' and that 'most evidence is about oral use' is an editorial statement not directly stated in the cited source."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "PMID 23633319 explicitly states that short-term studies do not examine long-term adverse effects, mentions the case report warning about prolonged EPO use (more than one year) carrying potential risk of inflammation, thrombosis, and immunosuppression, and notes that EPO may increase bleeding for people on warfarin."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "PMID 1318129 discusses the delta-6-desaturase enzyme deficiency as a rationale, and PMID 17168667 mentions identification of a subcategory of non-responders and those who can derive benefit, but neither source explicitly states that such subgroups were 'never convincingly identified in trials' — the claim's negative conclusion is not directly stated in the sources, though the sources' language about needing further research is consistent with this gist."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3621,
+      "output_tokens": 390,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "acde85a531d25788ffe278011231bc6a28a33e6ede3ca33ff786be161fcd488d": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 40069691 states removable braces caused significantly more wound breakdown (OR 0.39) and wound infections (OR 0.32) than casts. PMID 41950582 confirms early functional treatment roughly doubled overall wound complication risk compared to cast immobilization (14% vs 6%; RR 2.14). Both sources support all factual elements of the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The conclusion of PMID 40069691 explicitly states that removable braces 'were less likely to result in deep vein thrombosis (DVT)' compared to cast immobilization, which directly supports the claim."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "PMID 36383226 specifically focuses on stable type B ankle fractures (supporting the 'most evidence covers stable, low-risk fractures' part). However, neither source explicitly states that optimal brace use for more complex or unstable fractures is unclear; PMID 39312389 discusses various fracture types but does not directly address this gap. The claim's second half is an inference rather than a directly stated finding."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "PMID 30855167 states 'there was no clear advantage to any device in... total costs,' and PMID 41622914 calls for 'cost-effective analyses' to inform recommendations, both suggesting cost-effectiveness is not well established. However, both sources address pediatric populations, while the claim does not specify this limitation."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5667,
+      "output_tokens": 375,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "f835d5eb9dc9c152847486019df5dbacb11bf45579563018428ab5cbee96aaac": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "PMID 40836314 confirms zinc supplementation raises maternal serum zinc levels and cord blood zinc levels. However, the claim that 'higher blood levels don't consistently translate to better outcomes' is an editorial interpretation not explicitly stated in either source; PMID 40836314 actually reports several improved outcomes (birth length, head circumference, Apgar score, IUGR) alongside the raised zinc levels, while PMID 32075071 notes improvements mainly in maternal serum zinc concentration with limited other outcome improvements. The disconnect is partially inferable but overstated as a general conclusion."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 31910279 directly states that folic acid and zinc supplementation by male partners did not significantly improve semen quality or couples' live birth rates among couples undergoing infertility treatment."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "PMID 33724446 explicitly states 'We did not conduct subgroup analyses, as very few studies used normal zinc populations,' and PMID 19472602 states 'a subset of studies conducted in underweight or zinc-deficient women suggests that there may be a positive effect of zinc supplementation in such women. However, the number of relevant studies is limited.' Both elements of the claim are directly supported."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "PMID 40836314 addresses combination therapies (finding no additional benefits) and calls for further research, but the abstract does not explicitly discuss lack of consensus on optimal dose or timing of zinc supplementation. The claim about dose and timing lacking consensus goes beyond what is stated in the provided source text."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "PMID 40836314 states 'Qualitative synthesis of limited evidence suggested potential benefits for high-risk groups (anemia, gestational diabetes, zinc deficiency or impaired intravenous glucose tolerance test)' and the conclusions call for further research to confirm findings, matching the claim that these effects are suggested but unconfirmed."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5173,
+      "output_tokens": 482,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "7b3295260e55e873f3e5062b8ad0b17847c97409e57a9a9b2a677c708ab97350": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 12917936 reports 25 trials with 16,200 participants (not 'dozens of trials' or 'tens of thousands') and shows sumatriptan is significantly better than placebo, but the NNTs of ~3-5 indicate moderate rather than 'wide margin' superiority. PMID 39293828 covers 137 trials with 89,445 participants across all acute migraine drugs, not specifically sumatriptan trials. The 'wide margin' characterization overstates the effect sizes reported."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 28942578 supports intranasal efficacy, PMID 31413171 supports efficacy in adolescents (and mentions oral sumatriptan/naproxen), and PMID 39227797 supports efficacy for menstrual migraine; together with the oral form being well-established, all three formulations and populations mentioned are covered by the sources."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states NNT of 5.1 for 100 mg pain-free response at 2 hours (1 in ~5 extra patients pain-free), from 25 trials with 16,200 participants, which matches the claim precisely."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source confirms 16 RCTs with 5,925 patients, significant superiority over placebo for pain relief and headache relief at 2 hours, and that higher doses worked faster but caused more adverse events, all matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source states sumatriptan SC was 'highly likely to be effective' and received a 'level B - should offer' recommendation, matching the claim's characterization."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source confirms 137 trials, eletriptan ranked first followed by rizatriptan then sumatriptan for 2-hour pain freedom, and that eletriptan, rizatriptan, sumatriptan, and zolmitriptan were more efficacious than lasmiditan, rimegepant, and ubrogepant."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 7660,
+      "output_tokens": 530,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "a6355f043744c95a715a199832150e0f5f645bdcaf1c31cbc553bc1e00786f99": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source states NNT of 11 (17% vs 8%), meaning roughly 1 in 11 benefit, not 1 in 6. The source says 'not a clinically useful treatment' rather than 'not clinically useful as a standalone treatment' in that specific sentence, though the conclusions do say 'not clinically useful as a stand-alone analgesic.' The '1 in 6' figure is incorrect."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "The source confirms the combination of sumatriptan plus naproxen was superior to either monotherapy and that adverse events were less frequent with naproxen than with sumatriptan, but it does not say naproxen has fewer side effects than 'most alternatives' broadly — only that naproxen had fewer adverse events than sumatriptan specifically."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states 17% pain-free response with naproxen vs 8% with placebo at 2 hours, NNT of 11, and 45% headache relief vs 29% with placebo, all matching the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The meta-analysis (PMID 20236345) confirms efficacy for headache relief, pain-free at 2 hours, and relief of migraine-associated symptoms, and notes more adverse events including nausea, dizziness, dyspepsia, and abdominal pain compared with placebo."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "partially_supported",
+          "reason": "The Cochrane review does call naproxen 'not a clinically useful treatment' citing better NNTs for other analgesics, and the meta-analysis frames naproxen more favorably. However, the claim that they analyzed the 'same data' is not accurate — the Cochrane review included 6 studies while the meta-analysis included 4 different trials, so they did not necessarily analyze the same data."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source confirms NNT of 3.1 (50% response) for mild baseline pain and NNT of 4.9 (28% response) for moderate/severe baseline pain, matching the claim's 28-50% range and NNT of 3-5."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8372,
+      "output_tokens": 555,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "9da92d3b9e8cd52f51fb46e0329abb8c1a663fa409397c7cfcd75e851cec3740": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "Both sources support that BLT modestly reduces depression symptoms in non-seasonal depression, and PMID 39356500 reports an OR of 2.42 for remission (roughly doubling odds). However, the claim says 'two meta-analyses pooling dozens of trials' — PMID 39356500 had 11 trials and PMID 32622169 had 23 trials, totaling 34 trials across both, but describing them as individually pooling 'dozens' is a stretch since only the second one has 23. Also, the comparison group in PMID 39356500 included both dim red light and antidepressant monotherapy alone, not just 'placebo light.' These nuances make the claim partially supported."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states 11 unique trials with 858 patients, remission rates of 40.7% vs 23.5%, and response rates of 60.4% vs 38.6%, which match the claim's rounded figures of 41% vs 24% and 60% vs 39%."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source states 23 RCTs with 1120 participants, describes a 'mild to moderate treatment effect,' and notes 'the quality of evidence is still low,' all matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source reports 6 trials with 359 patients, an SMD of 0.45 (95% CI 0.14–0.75), and concludes light therapy has a positive effect on geriatric non-seasonal depression, matching the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 38477894 describes a trial of 224 adolescent inpatients (227 randomized, 224 in ITT) finding no superiority of bright light over placebo red light when added to inpatient care. PMID 37490215 confirms a 'marked lack of well-powered studies to support BLT' in adolescents. Both match the claim."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source concludes 'The efficacy of blue-light therapy in the treatment of seasonal and non-seasonal MDD remains unproven,' with no significant differences found between blue-light and control conditions, matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4831,
+      "output_tokens": 566,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "b8119569195ac480e311923a563f3180b10d7b0799f1b7c7ecc670fc896126c9": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "PMID 22513955 describes the effect as 'very modest' and concludes fermented milk should not be used as treatment; PMID 23823502 found a significant but small effect, contradicting the Cochrane review; PMID 32334580 found a 'moderate' reduction but only in certain subgroups and short-term. Together these sources support the characterization of the effect as modest, inconsistent across studies, and not strong enough for most reviewers to recommend it as treatment or medication replacement."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source states a modest −2.45 mmHg SBP drop was found, but the authors concluded fermented milk has no effect on blood pressure due to heterogeneity, weak methodology, and inability to reproduce the effect in sensitivity/subgroup analyses, matching all elements of the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source reports a significant −3.10 mmHg systolic and −1.09 mmHg diastolic reduction across 14 trials with 702 participants, and a slightly greater effect in hypertensive participants (−3.98 mmHg systolic), which contradicts the Cochrane conclusion of no reliable effect."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "The source confirms −3.05 mmHg systolic and −1.51 mmHg diastolic reductions across 23 RCTs with 2,037 participants, and that the SBP benefit was only observed in hypertension or type 2 diabetes patients. However, the claim says the effect 'faded after 8–10 weeks,' while the source says it 'could only last for a short-term time of 8 or 10 weeks,' meaning the effect was present during that period but not sustained longer — a subtle but important distinction from 'fading after' that time."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 12540390 reports a mean difference of 6.7 mmHg in SBP with L. helveticus-fermented milk over 21 weeks in 39 hypertensive patients, and PMID 18528405 confirms an acute daytime BP-lowering effect of fermented lactotripeptides-containing milk, matching all elements of the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source reports a randomized controlled trial of synbiotic yogurt in adults with metabolic syndrome over 12 weeks, finding a significant decrease in systolic blood pressure (p=0.008) and improvements in insulin resistance (HOMA-IR, p<0.001), matching all claim elements."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4913,
+      "output_tokens": 635,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "01b1fcb2cdf98a886b9be68736174138e45f3ed25f40ae7bbd6aae0144d441e0": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 25629804) reports an 8-point improvement on a 0-100 pain scale (small to moderate benefit), and short-term studies showed 10% absolute risk difference; PMID 30859538 describes 'small to moderate effectiveness' with SMD -0.41. The claim's characterization of roughly 8-10 points on a 100-point scale is consistent with both sources."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The MOVES trial (PMID 25589511) enrolled 606 patients with moderate-to-severe knee pain and found CS+GH was non-inferior to celecoxib, with both groups showing ~50% pain reduction over 6 months, which supports the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 25629804) included 43 RCTs with 4,962 + 4,148 ≈ ~9,110 participants, reported an 8-point pain improvement on a 0-100 scale described as clinically meaningful, noted fewer serious adverse events (Peto OR 0.40), and stated the trials were 'mostly low quality.' The 10-point figure corresponds to the absolute risk difference in short-term studies. All elements are supported."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 30859538 reports 18 trials for pain with SMD -0.41, described as 'small to moderate effectiveness,' and notes that larger dosages (1200 mg/d) had greater efficacy than lower dosages (≤1000 mg/d), matching all elements of the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 38581640 is a 2024 meta-analysis that included 13 RCTs for chondroitin sulfate, found CS significantly reduced pain intensity and improved physical function compared to placebo, while the combination of GS and CS did not significantly improve symptoms, consistent with the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 25589511 reports 606 patients with moderate-to-severe pain, CS+GH achieved a 50.1% decrease in WOMAC pain versus 50.2% for celecoxib over 6 months, with a good safety profile, matching all elements of the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 7297,
+      "output_tokens": 576,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "b9dae9b56d9d729b9c31a564084a5dd42d5971b896ccfb3ad882c0e11b0910d6": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source confirms 13 trials, 1,557 patients, knee OA and RA, and significant improvements in pain and functional disability. However, the source reports improvements in 'SF-36 general health' rather than 'overall well-being' per se, and also reports mental health and HAQ separately; 'overall well-being' is a reasonable but slightly imprecise summary."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 40198073 shows yoga was noninferior to strengthening exercise for pain and had modestly greater improvements in stiffness, depression, and quality of life at certain timepoints. PMID 27913870 shows both yoga and aerobic/strengthening exercise improved symptoms and function, with yoga showing additional benefits for anxiety and fear of falling. Together they support the claim that yoga performs about as well as conventional exercise with possible added benefits for mood, stiffness, and quality of life."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source confirms 117 participants randomized, knee OA, noninferiority of yoga to strengthening exercise for pain at 12 weeks, and modestly greater improvements in WOMAC pain, function, and stiffness by 24 weeks."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 30075589 reports SMD = -1.83 for functional disability, and PMID 33330545 confirms a statistically significant improvement in physical function (HAQ-DI) for RA patients with yoga."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 33330545 confirms 10 RCTs, 840 patients, improved physical function, disease activity, and grip strength, with no significant effect on pain. PMID 42661382 confirms yoga was superior to combined exercise for pain reduction at 20-week follow-up in female RA patients."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 27913870 reports improvements in anxiety and fear of falling with yoga; PMID 40198073 reports improvements in depression and quality of life; PMID 42661382 reports improvements in depression and quality of life. Together they support the claim of mental health benefits across multiple studies."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8337,
+      "output_tokens": 534,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8c19d30f07b4b075fe0b177bcfa81c454b47051ac68e6922122d7bf40e9ddc38": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The 60-70% EASI-75 figure is supported by the CHRONOS trial (64-69%) and the children's trial (67-70%), but the early phase 2 trial (PMID 25006719) reported EASI-50 at 85%, not EASI-75. The adolescent trial showed only ~41.5% EASI-75, well below 60-70%. Additionally, 'significant itch relief and quality-of-life gains' are mentioned across sources, but the claim overgeneralizes 60-70% as a consistent figure across all trials."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 32822798 is a systematic review and meta-analysis of real-world data showing dupilumab efficacy (~59.8% EASI-75, ~85.1% EASI-50) consistent with clinical trial findings, confirming real-world results support trial findings."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 25006719 reports 85% EASI-50 vs. 35% placebo in the 12-week trial and pruritus reduction of 55.7% vs. 15.1%, matching the claim's ~56% vs ~15%. PMID 28478972 (CHRONOS) shows 1-year sustained benefits with topical steroids, with week 52 results described as 'similar' to week 16."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 31693077 reports 41.5% EASI-75 for every-2-weeks dosing vs. 8.2% placebo in adolescents. PMID 32574587 reports 69.7% and 67.2% EASI-75 for q4w and q2w vs. 26.8% placebo in children 6-11, matching the claim's ~67-70% vs ~27%."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 31876900 shows that stopping dupilumab (placebo group) led to worsening (-21.67% EASI change) and only 30.4% maintained EASI-75, while weekly or every-2-weeks dosing best maintained response (71.6% EASI-75, -0.06% change) over 36 weeks."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 32822798 reports 3,303 patients with pooled EASI-75 of 59.8% (~60%) and EASI-50 of 85.1% (~85%) at 16 weeks, matching the claim precisely."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 9572,
+      "output_tokens": 653,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "d423478596a125a63d591363104c22d78f9189f5dd6e96f121155e00d8f51ab5": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "partially_supported",
+          "reason": "The source states ≥30% reduction for very high triglycerides (≥500 mg/dL) and that the AHA recommends prescription omega-3s, but the claim says 'roughly 25–30%' which understates the ≥30% figure given for very high TG; also the source notes the 2002 recommendation was for 2-4 g/d, not exclusively 4 g/d. The gist is correct but the specific magnitude range is slightly off."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "The source explicitly states it included 90 randomized controlled trials with an overall sample size of 72,598 participants and examined the association between omega-3 fatty acid intake and blood lipid changes, supporting the claim."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The STRENGTH trial found that a combined EPA+DHA formulation (omega-3 CA) at 4 g/d showed no significant difference in major adverse cardiovascular events vs. corn oil, supporting the claim that triglyceride lowering does not automatically reduce heart attacks/strokes and that formulation matters."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states that prescription agents containing EPA+DHA or EPA alone are FDA-approved for treating very high triglycerides, and that at 4 g/d, EPA+DHA agents reduce triglycerides by ≥30% in very high triglycerides (≥500 mg/dL)."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source found an approximately linear dose-response relationship for triglyceride lowering, more evident in populations with hyperlipidemia and overweight/obesity given medium to high doses (>2 g/d), directly supporting the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "partially_supported",
+          "reason": "The source reports TG reductions of 26.0% for ω-3-PL/FFA and 15.1% for placebo at 12 weeks, with a treatment difference of -10.9%. While the 26% and 15% figures are correct, characterizing a treatment difference of only ~11 percentage points (with placebo showing a large 15% reduction) as simply '26% vs 15%' may overstate the net drug effect; the baseline TG of 701 mg/dL matches 'baseline ~700 mg/dL' and the description as severe hypertriglyceridemia is accurate."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5339,
+      "output_tokens": 589,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8e7e65335c934968581954dc90167186015276d9a7fb763d3a297ec2cc056c66": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source reports 23 meta-analysed trials with 6,950 participants (not ~7,000), RR 0.76 (a 24% reduction), mean duration reduction of 1.22 days (roughly one day is fair), and reduced antibiotic use. However, the claim calls this 'the best available evidence,' which is an editorial characterization not stated in the source, and the total trial count is 23 individual RCTs plus 1 cluster-RCT (24 included, 23 meta-analysed). These are minor discrepancies, so partially supported."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The Cochrane review rates its evidence as low to moderate certainty, and the JAMA trial of 2,650 critically ill ICU patients found no significant difference in VAP or any secondary outcome with L. rhamnosus GG, fully supporting the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source reports RR 0.76 for at least one URTI, RR 0.59 for at least three events, and MD -1.22 days for episode duration, all matching the claim. The characterization 'generally healthy people' is a reasonable summary of the community/school populations included."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source is a systematic review of 14 RCTs in a pediatric population that found probiotics had a 'modest effect both in diminishing the incidence of URTIs and the severity of the infection symptoms' with a 'good safety profile,' directly matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "partially_supported",
+          "reason": "The ICU trial findings (no VAP benefit, 1.1% vs 0.1% probiotic-related infections) are accurately reported. The meta-analyses cited do report VAP reductions (RR 0.80 and RR 0.72, corresponding to 20% and 28% reductions). However, characterizing this as a direct contradiction is an editorial judgment; the meta-analyses include the JAMA trial among many others, and both sets of authors acknowledge low certainty. Still, the factual elements are largely supported."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "partially_supported",
+          "reason": "The source does report that LCA was the only probiotic with a significant reduction in RTI rate vs placebo in pairwise meta-analysis, but the overall conclusion of the review was 'a lack of evidence to support the effect of probiotic on the incidence rate of respiratory infections in children and adolescents,' which is more negative than the claim implies. The claim says LCA 'significantly reduced' rates, but the review's broader conclusion undermines the certainty of even that finding."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 7637,
+      "output_tokens": 646,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "e7706ccffa5bcaeceaa05d166bd2eb500cccaecbb82a7136724af9a9536dacba": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 24641090 defines TOA as the time to a 25% reduction in inflammatory lesions and compares various topical treatments but does not explicitly state a '2–4 weeks' minimum timeframe in the abstract. PMID 21495995 mentions rapid onset from week 2 for noninflammatory and week 4 for inflammatory lesions, which partially aligns but is for a combination therapy (A/BPO + lymecycline) in moderate-to-severe acne, not for benzoyl peroxide and adapalene alone. The '2–4 weeks' figure is a reasonable inference but not directly stated for those specific monotherapies."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "partially_supported",
+          "reason": "PMID 24641090 defines TOA as time to 25% reduction in inflammatory lesions and discusses relative speeds of these treatments, but the abstract does not explicitly state a '2–4 weeks' timeframe for these fastest treatments, nor does it make the claim that 'no topical treatment clears a pimple overnight.' The gist is consistent with the source, but specific numbers and the overnight claim go beyond what is stated."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "PMID 27529209 discusses retinoids, antibiotics, and other treatments for acne; PMID 25315288 mentions benzoyl peroxide, azelaic acid, salicylic acid, and other cosmetic agents. Together they support listing these as evidence-based options. However, neither source explicitly discusses toothpaste or states it is not an evidence-based option, so the contrast with toothpaste is not directly supported."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 32860489 demonstrates zinc is effective at decreasing inflammatory papule counts. PMID 41007718 describes a human study where twice-daily ZnO nanogel cut inflammatory-lesion counts by 58% at week four, confirming both efficacy and the need for sustained use over weeks. Together they support the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 37522492 describes using sodium dodecyl sulfate to induce erythema on skin as a model, and PMID 41007180 describes a sodium dodecyl sulfate-induced irritation model in zebrafish. Both confirm SDS is used in research to induce skin irritation."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 25315288 explicitly states that 'wrong procedures and/or inadequate cosmetics may worsen acne' and that cleansers and moisturizers should be correctly prescribed, directly supporting the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5614,
+      "output_tokens": 639,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "0ce6a0aaf11e88b956299c00bcd41d6ee83da6dbbe0499bff09fe57327b663dc": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source's conclusions explicitly state that 'Most studies of BWL have considerable methodological problems' and 'the evidence is not unequivocal,' and the paper is titled 'A critical review of the evidence,' all matching the claim's assertions."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 968,
+      "output_tokens": 77,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "35ff048a6b979d260d6060618b42c592781299511d7b3481d6bdbfc735f38d29": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "Both sources discuss milk peptides formed via enzymatic breakdown or fermentation by lactobacilli that inhibit ACE, and PMID 21779574 notes ACE-inhibiting medications are widely prescribed for CVD. However, neither source specifically names lisinopril, so the claim that ACE is 'the same target as common BP medications like lisinopril' is an extrapolation not explicitly stated in the cited texts."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 32334580 states that the blood pressure benefit of probiotics 'could only last for a short-term time of 8 or 10 weeks, but not for a long-term time,' which directly supports the claim that benefits disappeared beyond 8–10 weeks."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1880,
+      "output_tokens": 196,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "7cbcb3fbdc98f0a248abe3b343fd8920f64204fed8c47b23f68b442316ef6169": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 39318200 explicitly states that across 14 clinical trials, sumatriptan-naproxen sodium offered greater efficacy for 2-h pain freedom (14/14) and sustained pain-free response up to 24 h (13/14) compared with monotherapy and/or placebo, which supports the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "PMID 35138658 states 'limited trials suggested that ketorolac offered better pain relief at 1 h compared to sumatriptan' but it was a systematic review/meta-analysis of 13 trials (944 participants), not specifically 'one small ED study.' PMID 37291500 does show metoclopramide significantly decreased headache scores more than sumatriptan, supporting that part of the claim."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "PMID 39293828 explicitly states in its conclusions that 'cost effectiveness analyses are warranted,' directly supporting the claim that this analysis is still needed."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4277,
+      "output_tokens": 261,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "67d3b87e609ffcaa23fa09778674e6f74d3fa83ddb251c2d14258c766e8bdff8": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 37678577 states that high-dose upadacitinib was among the most effective but also among the most harmful, while dupilumab was of intermediate effectiveness and among the safest. PMID 34347860 shows upadacitinib had higher rates of serious infections, eczema herpeticum, herpes zoster, and laboratory-related adverse events compared to dupilumab. PMID 39018058 confirms high-dose upadacitinib had numerically highest relative efficacy. Together these sources support the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 32822798 reports conjunctivitis in a pooled proportion of 26.1% in real-world data (consistent with the ~10-26% range, which spans clinical trial and real-world rates), and injection-site reactions are commonly noted. PMID 33428978 describes patients developing facial or neck erythema that differs from their usual atopic dermatitis symptoms."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "PMID 39018058 is a network meta-analysis of randomized clinical trials, not a study of real-world settings. While it notes that lebrikizumab has been compared to placebo but not directly to other systemic treatments in trials, the claim's characterization of limited comparisons in 'real-world settings' specifically is not addressed by this source, which focuses on RCTs."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4929,
+      "output_tokens": 355,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "b7621afdea87c8088ba37edee680abf124ac2d861b57752cb5167a89638b7d26": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "38887616",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis on combined aerobic and resistance training effects on glycemic control, inflammation, fitness, and quality of life in T2DM patients — directly addresses whether exercise helps manage diabetes."
+        },
+        {
+          "pmid": "38771888",
+          "relevance": "directly_relevant",
+          "reason": "RCT testing structured exercise program effects on insulin resistance, glycemic control, functional capacity, and quality of life in T2DM patients — directly relevant."
+        },
+        {
+          "pmid": "35273011",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis on resistance training effects on HbA1c in adults with T2DM — directly addresses exercise for diabetes management."
+        },
+        {
+          "pmid": "30045740",
+          "relevance": "directly_relevant",
+          "reason": "Network meta-analysis comparing different exercise modalities for glycemic control, cardiovascular risk, and weight loss in T2DM — directly relevant."
+        },
+        {
+          "pmid": "37493759",
+          "relevance": "directly_relevant",
+          "reason": "RCT comparing strength training, aerobic training, and combined training for glycemic control and body composition in normal-weight T2DM — directly relevant."
+        },
+        {
+          "pmid": "30553010",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis on exercise interventions for insulin resistance in T2DM — directly addresses the question."
+        },
+        {
+          "pmid": "36078508",
+          "relevance": "tangential",
+          "reason": "Focuses on exercise for gestational diabetes mellitus, a related but distinct condition from general diabetes management."
+        },
+        {
+          "pmid": "39773835",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of RCTs on resistance training effects on cardiometabolic outcomes in T2DM patients with overweight/obesity — directly relevant."
+        },
+        {
+          "pmid": "40336033",
+          "relevance": "tangential",
+          "reason": "Primarily tests hypoglycemic agents combined with diet and exercise for diabetes remission; exercise is one component but not isolated, making it indirectly relevant."
+        },
+        {
+          "pmid": "39359413",
+          "relevance": "directly_relevant",
+          "reason": "RCT assessing diverse aerobic exercise plans on glycemic control and lipid levels in stroke patients with T2DM — directly studies exercise effects on diabetes markers."
+        },
+        {
+          "pmid": "39228768",
+          "relevance": "directly_relevant",
+          "reason": "RCT comparing resistance vs aerobic training effects on FGF-21, insulin resistance, and metabolic variables in obese men with T2DM — directly relevant."
+        },
+        {
+          "pmid": "37875170",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis on combined aerobic and resistance exercise effects on metabolic health, cognition, and quality of life in middle-aged/older adults with T2DM — directly relevant."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3556,
+      "output_tokens": 620,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "381667583f8f7c9b3814cdf8fc5ecf651a83520a6e82d78ca2c2711e5d3f48aa": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source is a 2009 systematic review that concluded probiotics may have a beneficial effect on severity and duration of symptoms but do not appear to reduce the incidence of RTIs, which matches the claim exactly."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 36001877 states adverse events from probiotics were minor and mostly gastrointestinal symptoms (vomiting, flatulence, diarrhoea, bowel pain), and PMID 34546300 reports that in critically ill patients, 15 (1.1%) in the probiotic group vs 1 (0.1%) in control experienced L. rhamnosus in sterile or nonsterile sites, supporting the claim about probiotic bloodstream/invasive infections in critically ill patients."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source does show that many different probiotic strains were studied and direct comparisons were difficult (network meta-analysis was needed), and it found a lack of evidence to support any one probiotic's effect on RTI incidence. However, the study focused specifically on children and adolescents, while the claim speaks more broadly about respiratory infections without specifying this population limitation."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "The cited source (PMID 34546300) supports that probiotics are potentially risky and ineffective for critically ill/hospitalized patients, but it does not contain evidence about benefits being strongest for healthy children and adults, nor does it address the elderly or immunocompromised populations specifically."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4509,
+      "output_tokens": 372,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "eeac71765b155206b0b5678169c97528d6359a4f796bddd28b9c3d3caa5cf86a": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "32075071",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis of micronutrient supplementation including zinc during pregnancy on maternal, birth, and child outcomes in LMICs."
+        },
+        {
+          "pmid": "33724446",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane systematic review directly comparing zinc supplementation versus placebo/no supplementation in pregnancy on maternal, fetal, neonatal, and infant outcomes."
+        },
+        {
+          "pmid": "40836314",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis specifically evaluating zinc supplementation's efficacy in pregnancy, including outcomes for high-risk subgroups and combination therapies."
+        },
+        {
+          "pmid": "25927101",
+          "relevance": "directly_relevant",
+          "reason": "Earlier version of the Cochrane review directly assessing effects of zinc supplementation in pregnancy on maternal, fetal, neonatal, and infant outcomes."
+        },
+        {
+          "pmid": "35168930",
+          "relevance": "tangential",
+          "reason": "Network meta-analysis of interventions to prevent preterm birth that includes zinc as one of many nutritional supplements, but the focus is specifically on preterm birth prevention rather than overall pregnancy improvement."
+        },
+        {
+          "pmid": "19472602",
+          "relevance": "directly_relevant",
+          "reason": "Review of zinc supplementation during pregnancy and lactation with meta-analysis showing 14% reduction in premature delivery; directly addresses the question."
+        },
+        {
+          "pmid": "31910279",
+          "relevance": "tangential",
+          "reason": "Studies folic acid and zinc supplementation in men for semen quality and live birth among couples undergoing infertility treatment; relates to zinc and pregnancy but focuses on male supplementation, not maternal."
+        },
+        {
+          "pmid": "9701168",
+          "relevance": "directly_relevant",
+          "reason": "Review providing a framework for evaluating maternal zinc supplementation's impact on fetal growth, pregnancy complications, labor, and maternal/infant health outcomes."
+        },
+        {
+          "pmid": "39683462",
+          "relevance": "tangential",
+          "reason": "Systematic review on minerals and female fertility that includes zinc, but focuses on fertility and reproductive disorders rather than pregnancy outcomes after conception."
+        },
+        {
+          "pmid": "22786472",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane review directly assessing zinc supplementation in pregnancy on maternal, fetal, neonatal, and infant outcomes."
+        },
+        {
+          "pmid": "29558383",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of zinc supplementation during pregnancy and in children, evaluating pregnancy outcomes and child growth."
+        },
+        {
+          "pmid": "35406057",
+          "relevance": "tangential",
+          "reason": "Studies magnesium/zinc/calcium supplementation during pregnancy in context of SARS-CoV-2 immune response; tangentially related as it examines zinc in pregnancy but focused on COVID-19 immunity."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3144,
+      "output_tokens": 608,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "e67e506c75d0667c2566207e67016ac09a52a8433ef42a76b84b6bbf1ef81151": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "17097399",
+          "relevance": "directly_relevant",
+          "reason": "Reviews topical treatments for hypertrophic scars including vitamin E, directly addressing whether vitamin E cream can help with scar treatment."
+        },
+        {
+          "pmid": "34181622",
+          "relevance": "tangential",
+          "reason": "Reviews nutritional interventions including vitamins in wound healing broadly, but focuses on wound healing rather than scar removal specifically."
+        },
+        {
+          "pmid": "32932267",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of topical scar treatment products including vitamin E, directly evaluating its effectiveness for scar management."
+        },
+        {
+          "pmid": "16893147",
+          "relevance": "directly_relevant",
+          "reason": "Directly addresses the question of whether vitamin E cream reduces scarring, concluding current evidence does not support the proposition."
+        },
+        {
+          "pmid": "41521693",
+          "relevance": "tangential",
+          "reason": "Studies vitamin E as part of a combination serum (with vitamin C and ferulic acid) used after laser treatment for acne scars, not vitamin E cream alone for scar removal."
+        },
+        {
+          "pmid": "10417589",
+          "relevance": "directly_relevant",
+          "reason": "Directly studies the effects of topical vitamin E on the cosmetic appearance of scars in a clinical trial setting."
+        },
+        {
+          "pmid": "29601619",
+          "relevance": "directly_relevant",
+          "reason": "Reviews topical agents for scar management including their efficacy, covering vitamin E among other agents."
+        },
+        {
+          "pmid": "19621835",
+          "relevance": "tangential",
+          "reason": "Covers management of keloids and hypertrophic scars but focuses primarily on silicone sheeting, corticosteroids, and other treatments rather than vitamin E."
+        },
+        {
+          "pmid": "3312212",
+          "relevance": "directly_relevant",
+          "reason": "Prospective randomized study that directly tested topical vitamin E for postoperative scar formation and found no beneficial effect."
+        },
+        {
+          "pmid": "26977069",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review specifically focused on the role of topical vitamin E in scar management, directly answering the question."
+        },
+        {
+          "pmid": "29596560",
+          "relevance": "tangential",
+          "reason": "Reviews preoperative interventions for wound healing and scar formation broadly, not specifically focused on vitamin E for scar removal."
+        },
+        {
+          "pmid": "7591421",
+          "relevance": "directly_relevant",
+          "reason": "Studies vitamin E added to silicone gel sheets for treatment of hypertrophic scars and keloids, directly relevant to vitamin E's role in scar treatment."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3168,
+      "output_tokens": 552,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "5eaa546aa7956245be157b21ffac350b585740ebab6c42160e406ecb0763eea6": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "38783644",
+          "relevance": "tangential",
+          "reason": "Systematic review of dietary/nutritional interventions for atopic eczema in children, which may include evening primrose oil among many supplements, but the abstract does not specifically mention EPO."
+        },
+        {
+          "pmid": "23633319",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane systematic review specifically assessing oral evening primrose oil (and borage oil) for eczema — directly addresses the question."
+        },
+        {
+          "pmid": "38360611",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of evening primrose oil for inflammatory diseases including atopic eczema, directly relevant to the question."
+        },
+        {
+          "pmid": "17168667",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of randomized placebo-controlled trials of evening primrose oil specifically for atopic eczema, directly addresses efficacy."
+        },
+        {
+          "pmid": "9014601",
+          "relevance": "directly_relevant",
+          "reason": "Double-blind placebo-controlled trial of evening primrose oil (Epogam) in children with atopic dermatitis, directly studies EPO for eczema."
+        },
+        {
+          "pmid": "39275147",
+          "relevance": "tangential",
+          "reason": "Studies omega-3 FA combined with gamma-linolenic acid (from blackcurrant seed oil, not EPO) for atopic dermatitis — related but uses a different GLA source than evening primrose oil."
+        },
+        {
+          "pmid": "1318129",
+          "relevance": "directly_relevant",
+          "reason": "Directly discusses the rationale and clinical trial results for treating atopic eczema with evening primrose oil."
+        },
+        {
+          "pmid": "3908514",
+          "relevance": "directly_relevant",
+          "reason": "Double-blind crossover trial of evening primrose oil for atopic eczema, directly studies the question."
+        },
+        {
+          "pmid": "30065580",
+          "relevance": "directly_relevant",
+          "reason": "Randomized double-blinded placebo-controlled trial evaluating evening primrose oil efficacy for atopic dermatitis, directly relevant."
+        },
+        {
+          "pmid": "38963342",
+          "relevance": "tangential",
+          "reason": "Systematic review of herbal medicine for atopic dermatitis; may include EPO but focuses broadly on herbal interventions rather than EPO specifically."
+        },
+        {
+          "pmid": "15099370",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of essential fatty acid supplementation (including evening primrose oil) for atopic dermatitis, directly relevant."
+        },
+        {
+          "pmid": "1969596",
+          "relevance": "directly_relevant",
+          "reason": "Title directly addresses evening primrose oil in atopic eczema, though no abstract is available."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3021,
+      "output_tokens": 582,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "c2949877c987f2f26cbeeb1ed08d06f0bec39109cdb41bce139038956e76103c": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source confirms 4 g/day fish oil vs corn oil in T2D with hypertriglyceridemia, with TG reductions of -1.51 vs -0.66 mmol/L (p=0.02), and that baseline gut microbial features predicted TG response to fish oil better than phenotypic or lipidomic features."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "The sources support that EPA+DHA showed no cardiovascular benefit vs corn oil in STRENGTH, and that EPA-only (icosapent ethyl) reduced CVD events with similar TG-lowering, suggesting benefits beyond TG reduction. However, the specific '25% reduction' figure for REDUCE-IT is not stated in either cited source."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The meta-analysis reports an overall weighted mean difference of -80.34 mg/dL (95% CI -129.08 to -31.60) for triglyceride reduction with omega-3 fatty acids in HIV-infected subjects on ART, matching the claim of ~80 mg/dL."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "The sources discuss that EPA-only trials showed CVD reductions while EPA+DHA did not despite similar TG-lowering, and mention potential mechanisms (DHA effects on tissue distribution, oxidative stress, inflammation, membrane structure) as well as comparator choice (mineral oil vs corn oil), noting additional mechanistic trials are needed — consistent with the claim that the question remains unresolved."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "The STRENGTH trial source explicitly states gastrointestinal adverse events were 24.7% in the omega-3 CA group vs 14.7% in the corn oil group, matching the claim's figures exactly."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4999,
+      "output_tokens": 436,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "b3015f028ae8515698ca20411b4e236bc7884e6c1ed220a0a02d38d299533c1e": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "26752497",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of RCTs evaluating both IV magnesium for acute migraine and oral magnesium for migraine prophylaxis — directly addresses the question."
+        },
+        {
+          "pmid": "39404918",
+          "relevance": "directly_relevant",
+          "reason": "Dose-response meta-analysis of RCTs including magnesium supplementation for migraine prevention, reporting reductions in frequency, severity, and monthly migraine days."
+        },
+        {
+          "pmid": "25916335",
+          "relevance": "directly_relevant",
+          "reason": "RCT evaluating a supplement containing magnesium (with riboflavin and Q10) for migraine prophylaxis — directly relevant though the combination makes it harder to isolate magnesium's effect."
+        },
+        {
+          "pmid": "29131326",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review specifically evaluating the evidence base for magnesium in migraine prophylaxis."
+        },
+        {
+          "pmid": "40005053",
+          "relevance": "directly_relevant",
+          "reason": "Review article on magnesium and migraine covering evidence from multiple study designs on magnesium's effectiveness in alleviating migraine both acutely and chronically."
+        },
+        {
+          "pmid": "26404370",
+          "relevance": "tangential",
+          "reason": "Broad review of magnesium's role in disease prevention and therapy; mentions migraine among many conditions but is not focused on it."
+        },
+        {
+          "pmid": "23674807",
+          "relevance": "tangential",
+          "reason": "General review of magnesium in disease prevention; mentions migraine headaches among many associated conditions but does not focus on migraine prophylaxis specifically."
+        },
+        {
+          "pmid": "28392498",
+          "relevance": "off_topic",
+          "reason": "Focuses on magnesium in gynecological conditions (PMS, dysmenorrhea, postmenopausal symptoms), not migraine prevention."
+        },
+        {
+          "pmid": "32718032",
+          "relevance": "tangential",
+          "reason": "Reviews magnesium's role in pain conditions including headaches, providing mechanistic background (NMDA antagonism) relevant to understanding migraine but not specifically focused on migraine prevention."
+        },
+        {
+          "pmid": "22895810",
+          "relevance": "directly_relevant",
+          "reason": "Clinical trial directly studying magnesium supplementation (alone and with L-carnitine) for migraine prophylaxis over 12 weeks."
+        },
+        {
+          "pmid": "41216917",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane Review protocol specifically designed to evaluate magnesium supplementation for migraine prophylaxis — directly on topic."
+        },
+        {
+          "pmid": "26252585",
+          "relevance": "directly_relevant",
+          "reason": "Review of preventive migraine treatments that includes magnesium citrate among recommended options based on guideline evidence."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3110,
+      "output_tokens": 600,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "6017efe747dacd589a77727f2d94de03c88ece25627cbc52fd40477f1b82361f": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "The source does say chondroitin showed 'statistically significant, but not clinically important structural improvement' and that the GRADE evidence ranged from 'very low to high.' However, the claim specifically attributes this characterization to chondroitin's overall effects, while the source distinguishes between pain (unclear clinical importance) and structural outcomes (not clinically important). Also, the quality of evidence rating 'very low to low' in the claim is narrower than what the source states ('very low to high')."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source confirms GAIT enrolled 1,583 patients, that chondroitin sulfate alone was not significantly better than placebo overall (P=0.17), and that the combination of glucosamine and chondroitin sulfate was significantly better than placebo in the moderate-to-severe pain subgroup (P=0.002)."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "The source states that supplements (including chondroitin) showed effects only at short term and 'had no clinically important effects on pain and function at medium-term and long-term follow-ups,' and that chondroitin specifically showed no long-term clinically important pain effects, supporting the claim that long-term pain relief beyond 6 months is not well-established."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "The source does describe the moderate-to-severe pain subgroup finding and labels it as 'exploratory analyses,' which implies it is not conclusive. However, the claim that this finding 'has not been conclusively replicated' and that questions about severity, joint affected, and age remain unclear go beyond what this single source states; the source does not discuss replication or the other patient-characteristic questions."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "The source does state 'It is important that clinicians recommend pharmaceutical-grade CS to their patients due to the variability in the amount of CS in dietary supplements purporting to contain CS,' which supports the idea that product quality varies and pharmaceutical-grade may differ. However, the claim's characterization that pharmaceutical-grade chondroitin 'may perform differently' is an inference; the source focuses on variability in CS content rather than explicitly stating performance differences."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3678,
+      "output_tokens": 537,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "522409468e7d509fa4562966ace46096e430dd60a22749ed4281af714920c65d": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "41622914",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review comparing removable boots/braces versus casts for pediatric ankle fractures, directly addressing whether braces help in fracture management."
+        },
+        {
+          "pmid": "40069691",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis directly comparing cast immobilization versus removable braces for adult ankle fractures, assessing functional outcomes, quality of life, and complications."
+        },
+        {
+          "pmid": "30855167",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review comparing devices permitting ankle motion (including braces/splints) versus rigid immobilization for low-risk pediatric ankle fractures."
+        },
+        {
+          "pmid": "7904738",
+          "relevance": "tangential",
+          "reason": "General overview of foot and ankle rehabilitation mentioning bracing and fractures, but not specifically studying braces for ankle fracture healing."
+        },
+        {
+          "pmid": "36383226",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis directly comparing removable orthosis versus cast for stable type B ankle fractures, addressing safety and functional outcomes."
+        },
+        {
+          "pmid": "40279173",
+          "relevance": "directly_relevant",
+          "reason": "RCT comparing functional bracing (2-week cast + 4-week brace) versus 6-week casting after ankle fracture surgery, directly relevant to whether braces help in fracture recovery."
+        },
+        {
+          "pmid": "26190779",
+          "relevance": "directly_relevant",
+          "reason": "Prospective study using functional brace treatment for potentially unstable ankle fractures, directly relevant to whether braces can be used for fracture healing."
+        },
+        {
+          "pmid": "29903578",
+          "relevance": "directly_relevant",
+          "reason": "RCT comparing removable brace versus cast for stable type B ankle fractures, directly studying whether a brace is a safe alternative for fracture management."
+        },
+        {
+          "pmid": "38825307",
+          "relevance": "tangential",
+          "reason": "Compares surgical fixation methods (nailing vs plating) for ankle fractures; braces are mentioned only as part of post-operative protocol, not as the primary intervention studied."
+        },
+        {
+          "pmid": "25281511",
+          "relevance": "tangential",
+          "reason": "Discusses midfoot injuries and mentions bracing/casting, but focuses on midfoot rather than ankle fractures specifically."
+        },
+        {
+          "pmid": "41950582",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review comparing cast immobilization versus early functional treatment (which includes bracing) after surgical ankle fracture fixation, addressing wound complications."
+        },
+        {
+          "pmid": "39312389",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane review on rehabilitation for ankle fractures in adults, addressing immobilization approaches and their effects on healing, function, and recovery."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3043,
+      "output_tokens": 606,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "c022654c87ca97556d3c3b40a7c0a106a116da9c924390c6c84daf585d6f8252": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "PMID 24641090 defines onset of action as the time to a 25% reduction in inflammatory lesions and compares various topical treatments' time-to-onset, implying these treatments take appreciable time (weeks). PMID 21495995 shows significant results appearing at weeks 2 and 4, confirming that even proven treatments take weeks to show meaningful results."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "partially_supported",
+          "reason": "The source defines TOA as a 25% reduction in inflammatory lesion count and discusses various topical treatments including BPO, adapalene, and clindamycin/BPO, but the abstract does not explicitly state these treatments require 'weeks' for this outcome, nor does it make the claim that 'no topical treatment clears a pimple overnight.' The general thrust is supported, but specific time frames and the overnight statement are editorial additions not directly stated in the source."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "partially_supported",
+          "reason": "PMID 27529209 discusses retinoids, antibiotics, and other treatments for acne but does not specifically list salicylic acid or azelaic acid as evidence-based topical options. PMID 25315288 mentions cleansers with benzoyl peroxide, azelaic/salicylic acid, and other agents but frames them as cosmetic adjuncts rather than primary topical treatment options. Neither source mentions toothpaste, so the claim that toothpaste is 'not among them' is not addressed by the sources."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 32860489 confirms zinc is effective at decreasing inflammatory papules. PMID 41007718 describes a human study where twice-daily ZnO nanogel cut inflammatory-lesion counts by 58% at week four, supporting sustained use over weeks rather than hours."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "Both PMID 37522492 (referencing 'sodium dodecyl sulfate-induced erythema') and PMID 41007180 (referencing 'sodium dodecyl sulfate-induced irritation' as a model) confirm that SDS is used in research to induce skin irritation and erythema."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 25315288 explicitly states in its conclusion that 'wrong procedures and/or inadequate cosmetics may worsen acne' and that correctly prescribed cosmetics may improve therapy performance, directly supporting the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5630,
+      "output_tokens": 595,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
   }
 }

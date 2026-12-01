@@ -1,1 +1,56 @@
 Audit | judge=claude-opus-4-6 | route=worker:https://tables-turned-api.jethomasphd.workers.dev | 50 complete questions
+Traceback (most recent call last):
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 312, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 298, in main
+    tt = pmap(audit_tt, ids); print("  tt done", flush=True)
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 296, in pmap
+    return list(ex.map(fn, items))
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 164, in audit_tt
+    final = audit_tt_brief(tab["synthesis"]["brief_markdown"], selected, q, "")
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 150, in audit_tt_brief
+    verdicts = judge_support(to_judge, salt)
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 88, in judge_support
+    r = judge_call(pilot.JUDGE_SYSTEM, "\n\n".join(blocks), pilot.JUDGE_SCHEMA, salt)
+  File "/home/user/Turned_Tables/preprint/scripts/eval_audit.py", line 65, in judge_call
+    msg = CLIENT.messages.create(model=JUDGE, max_tokens=2048, system=system,
+                                 messages=[{"role": "user", "content": user}],
+                                 output_config={"format": {"type": "json_schema", "schema": schema}})
+  File "/home/user/Turned_Tables/preprint/scripts/tt_common.py", line 460, in create
+    return self._client.messages.create(**kw)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/anthropic/resources/messages/messages.py", line 1270, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/v1/messages",
+        ^^^^^^^^^^^^^^^
+    ...<30 lines>...
+        stream_cls=Stream[RawMessageStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/anthropic/_base_client.py", line 1699, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/anthropic/_base_client.py", line 1250, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/anthropic/_base_client.py", line 1353, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbYs3znQGNMMGeGhYHGt'}

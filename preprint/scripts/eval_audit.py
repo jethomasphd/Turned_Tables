@@ -263,16 +263,18 @@ def retest(tt_audits: list[dict], web_audits: list[dict]) -> list[dict]:
     pool = [("tt_final", a["question_id"], a["final"]) for a in tt_audits] + \
            [("web", a["question_id"], a) for a in web_audits]
     sample = rng.sample(pool, k=max(1, len(pool) // 4))
-    rows = []
-    for arm, qid, rec in sample:
+
+    def one(item):
+        arm, qid, rec = item
         inp = rec["_judge_input"]
         if not inp:
-            continue
+            return []
         again = judge_support(inp, salt="retest-1", reverse=True)
         first = {c["id"]: c.get("verdict") for c in rec["claims"] if c.get("verdict")}
-        for cid, v in again.items():
-            if cid in first:
-                rows.append({"arm": arm, "question_id": qid, "claim_id": cid, "first": first[cid], "second": v["verdict"]})
+        return [{"arm": arm, "question_id": qid, "claim_id": cid, "first": first[cid], "second": v["verdict"]}
+                for cid, v in again.items() if cid in first]
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        rows = [r for chunk in ex.map(one, sample) for r in chunk]
     return rows
 
 
