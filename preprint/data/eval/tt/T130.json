@@ -1,0 +1,1537 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Is the Hoxsey treatment a good cure for cancer?",
+    "session": {
+      "id": "1700bf18-1a6a-4e87-a0ad-b06cebabacc9",
+      "created": "2026-12-01T19:02:43Z",
+      "sealed": "2026-12-01T19:04:25Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Is the Hoxsey treatment a good cure for cancer?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "Hoxsey treatment cancer",
+          "strategy": "Broad search for any literature mentioning Hoxsey treatment in the context of cancer"
+        },
+        {
+          "query": "(Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\" OR \"Hoxsey tonic\") AND (cancer OR neoplasm OR tumor OR malignancy) AND (efficacy OR effectiveness OR outcome OR survival OR cure)",
+          "strategy": "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer"
+        },
+        {
+          "query": "(Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\") AND (cancer OR neoplasms[MeSH]) AND (systematic review OR meta-analysis OR clinical trial OR review)",
+          "strategy": "Search for high-quality evidence such as systematic reviews, meta-analyses, or clinical trials evaluating Hoxsey for cancer"
+        },
+        {
+          "query": "(\"complementary therapies\"[MeSH] OR \"alternative medicine\" OR \"herbal medicine\") AND (Hoxsey) AND (neoplasms[MeSH] OR cancer) AND (safety OR toxicity OR adverse effects OR efficacy)",
+          "strategy": "Search within complementary/alternative medicine literature for safety and efficacy data on the Hoxsey treatment"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "8364770",
+        "doi": "10.3322/canjclin.43.5.309",
+        "title": "Questionable methods of cancer management: 'nutritional' therapies.",
+        "authors": [],
+        "journal": "CA: a cancer journal for clinicians",
+        "year": 1993,
+        "abstract": "Although dietary measures may be helpful in preventing certain cancers, there is no scientific evidence that any nutritionally related regimen is appropriate as a primary treatment for cancer. This paper focuses on seven questionable modalities: vitamin C, pau d'arco tea, the Gerson diet, Hoxsey herbal therapy, the macrobiotic diet, Manner metabolic therapy, and Kelley metabolic therapy. Some of these approaches involve a diet that is nutritionally inadequate. Some involve potentially toxic doses of vitamins and/or other substances. Some are quite expensive. All pose the risk that patients who use them will abandon effective treatment. The American Cancer Society therefore recommends that \"nutritional cancer cures\" be avoided.",
+        "plain_title": "Review Finds No Scientific Support for Nutritional Cancer Cures",
+        "plain_summary": "This paper examined seven alternative cancer treatments including the Hoxsey herbal therapy and found no scientific evidence that any of them work as a primary cancer treatment, while noting some can be nutritionally inadequate, potentially toxic, or expensive.",
+        "selected": true,
+        "ranking": {
+          "score": 26,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer",
+            "Search for high-quality evidence such as systematic reviews, meta-analyses, or clinical trials evaluating Hoxsey for cancer",
+            "Search within complementary/alternative medicine literature for safety and efficacy data on the Hoxsey treatment"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          6,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "14528703",
+        "doi": "10.1016/s0738-3991(99)00058-0",
+        "title": "Counseling cancer patients about herbal medicine.",
+        "authors": [
+          "Smith M",
+          "Boon H S"
+        ],
+        "journal": "Patient education and counseling",
+        "year": 1999,
+        "abstract": "More than half of all cancer patients now use some form of complementary/alternative medicine, yet the majority of these patients do not disclose this use to their physicians. Health care practitioners need to educate themselves about the complementary/alternative medicine products their patients are using. Eight herbal products (astragalus, essiac, Asian ginseng, Siberian ginseng, green tea, garlic, Hoxsey formula and iscador) commonly used by cancer patients are reviewed here and a list of recommended reference texts is provided. In addition, health care providers are encouraged to initiate discussions about complementary/alternative products and therapies with their patients so that they may help them make safe and informed decisions about these products. Not knowing what patients are taking is definitely a less desirable option.",
+        "plain_title": "What Doctors Should Know About Herbal Products Cancer Patients Use",
+        "plain_summary": "Since over half of cancer patients use alternative treatments—often without telling their doctors—this paper reviews eight common herbal products including the Hoxsey formula, encouraging healthcare providers to learn about them and talk openly with patients.",
+        "selected": true,
+        "ranking": {
+          "score": 22,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer",
+            "Search for high-quality evidence such as systematic reviews, meta-analyses, or clinical trials evaluating Hoxsey for cancer",
+            "Search within complementary/alternative medicine literature for safety and efficacy data on the Hoxsey treatment"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          5,
+          5,
+          2,
+          2
+        ]
+      },
+      {
+        "pmid": "12126176",
+        "doi": null,
+        "title": "Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.",
+        "authors": [
+          "Standish Leanna J",
+          "Greene Kari",
+          "Greenlee Heather",
+          "Kim Jung G",
+          "Grosshans Cheryl"
+        ],
+        "journal": "Alternative therapies in health and medicine",
+        "year": 2002,
+        "abstract": "CONTEXT: Complementary and alternative medicine (CAM) use is on the rise in the United States, especially for breast cancer patients. Many CAM therapies are delivered by licensed naturopathic physicians using individualized treatment plans.\n\nOBJECTIVE: To describe naturopathic treatment for women with breast cancer.\n\nDESIGN: Cross-sectional mail survey in 2 parts: screening form and 13-page survey.\n\nSETTING: Bastyr University Cancer Research Center, Kenmore, Wash.\n\nPARTICIPANTS: All licensed naturopathic physicians in the United States and Canada (N=1,356) received screening forms; 642 (47%) completed the form. Of the respondents, 333 (52%) were eligible, and 161 completed the survey (48%).\n\nMAIN OUTCOME MEASURES: Demographics of naturopathic physicians, development of treatment plans, CAM therapies used, perceived efficacy of therapeutic interventions.\n\nRESULTS: Of those respondents screened, 497 (77%) had provided naturopathic care to women with breast cancer, and 402 (63%) had treated women with breast cancer in the previous 12 months. Naturopaths who were women were more likely than men to treat breast cancer (P < or = .004). Of the survey respondents, 104 (65%) practiced in the United States, and 57 (35%) practiced in Canada; 107 (66.5%) were women, and 54 (33.5%) were men. To develop naturopathic treatment plans, naturopathic physicians most often considered the stage of cancer, the patient's emotional constitution, and the conventional therapies used. To monitor patients clinically, 64% of the naturopathic physicians used diagnostic imaging, 57% considered the patient's quality of life, and 51% used physical examinations. The most common general CAM therapies used were dietary counseling (94%), botanical medicines (88%), antioxidants (84%), and supplemental nutrition (84%). The most common specific treatments were vitamin C (39%), coenzyme Q-10 (34%), and Hoxsey formula (29%).",
+        "plain_title": "How Naturopathic Doctors Treat Breast Cancer in North America",
+        "plain_summary": "A survey of over 1,300 licensed naturopathic doctors in the U.S. and Canada explored which alternative and complementary treatments they use for breast cancer patients, with a 47% response rate.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer",
+            "Search within complementary/alternative medicine literature for safety and efficacy data on the Hoxsey treatment"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          8,
+          3
+        ]
+      },
+      {
+        "pmid": "12233805",
+        "doi": null,
+        "title": "Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.",
+        "authors": [
+          "Standish Leanna J",
+          "Greene Käri",
+          "Greenlee Heather",
+          "Kim Jung G",
+          "Grosshans Cheryl"
+        ],
+        "journal": "Alternative therapies in health and medicine",
+        "year": 2002,
+        "abstract": "CONTEXT: Complementary and alternative medicine (CAM) use is on the rise in the United States, especially for breast cancer patients. Many CAM therapies are delivered by licensed naturopathic physicians using individualized treatment plans.\n\nOBJECTIVE: To describe naturopathic treatment for women with breast cancer.\n\nDESIGN: Cross-sectional mail survey in 2 parts: screening form and 13-page survey.\n\nSETTING: Bastyr University Cancer Research Center, Kenmore, Wash.\n\nPARTICIPANTS: All licensed naturopathic physicians in the United States and Canada (N=1,356) received screening forms; 642 (47%) completed the form. Of the respondents, 333 (52%) were eligible, and 161 completed the survey (48%).\n\nMAIN OUTCOME MEASURES: Demographics of naturopathic physicians, development of treatment plans, CAM therapies used, perceived efficacy of therapeutic interventions.\n\nRESULTS: Of those respondents screened, 497 (77%) had provided naturopathic care to women with breast cancer, and 402 (63%) had treated women with breast cancer in the previous 12 months. Naturopaths who were women were more likely than men to treat breast cancer (P < or = .004). Of the survey respondents, 104 (65%) practiced in the United States, and 57 (35%) practiced in Canada; 107 (66.5%) were women, and 54 (33.5%) were men. To develop naturopathic treatment plans, naturopathic physicians most often considered the stage of cancer, the patient's emotional constitution, and the conventional therapies used. To monitor patients clinically, 64% of the naturopathic physicians used diagnostic imaging, 57% considered the patient's quality of life, and 51% used physical examinations. The most common general CAM therapies used were dietary counseling (94%), botanical medicines (88%), antioxidants (84%), and supplemental nutrition (84%). The most common specific treatments were vitamin C (39%), coenzyme Q-10 (34%), and Hoxsey formula (29%).",
+        "plain_title": "Survey of Naturopathic Breast Cancer Treatments in North America",
+        "plain_summary": "This is a duplicate of the same survey of naturopathic doctors examining the alternative treatments they provide to women with breast cancer across the U.S. and Canada.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer",
+            "Search within complementary/alternative medicine literature for safety and efficacy data on the Hoxsey treatment"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          9,
+          4
+        ]
+      },
+      {
+        "pmid": "23162945",
+        "doi": null,
+        "title": "A hairy situation.",
+        "authors": [
+          "Stender Sarah R S",
+          "Hoxsey Rodney J"
+        ],
+        "journal": "Adolescent medicine: state of the art reviews",
+        "year": 2012,
+        "abstract": null,
+        "plain_title": "A Case Report Titled 'A Hairy Situation'",
+        "plain_summary": "No abstract was available for this paper, so its specific findings and relevance to the Hoxsey treatment cannot be determined.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Search for high-quality evidence such as systematic reviews, meta-analyses, or clinical trials evaluating Hoxsey for cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Case Reports",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          13,
+          3
+        ]
+      },
+      {
+        "pmid": "13002718",
+        "doi": null,
+        "title": "INJUNCTION now ordered on Hoxsey cancer cure.",
+        "authors": [],
+        "journal": "New York medicine",
+        "year": 1952,
+        "abstract": null,
+        "plain_title": "Court Orders Ban on the Hoxsey Cancer Cure",
+        "plain_summary": "This brief notice reports that a legal injunction (a court order to stop something) was issued against the Hoxsey cancer treatment, indicating regulatory authorities took action to prevent its sale or use.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          8,
+          4
+        ]
+      },
+      {
+        "pmid": "683642",
+        "doi": null,
+        "title": "A spinal cord neurolemmoma in pregnancy.",
+        "authors": [
+          "Divers W A",
+          "Hoxsey R J",
+          "Dunnihoo D R"
+        ],
+        "journal": "Obstetrics and gynecology",
+        "year": 1978,
+        "abstract": "A case of spinal cord neurolemmoma (Schwanoma) in pregnancy is described. A review of the literature fails to reveal any similar tumors in association with pregnancy. Diagnosis, treatment, and pathogenesis of spinal cord tumors in pregnancy are reviewed.",
+        "plain_title": "Nerve Tumor Found on Spinal Cord During Pregnancy",
+        "plain_summary": "This paper describes a rare case of a non-cancerous nerve tumor on the spinal cord discovered during pregnancy, and reviews what is known about diagnosing and treating spinal tumors in pregnant women—it is unrelated to the Hoxsey treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Search for high-quality evidence such as systematic reviews, meta-analyses, or clinical trials evaluating Hoxsey for cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          17,
+          4
+        ]
+      },
+      {
+        "pmid": "20893843",
+        "doi": null,
+        "title": "Statement on Hoxsey Cancer Treatment.",
+        "authors": [
+          "Larrick G P"
+        ],
+        "journal": "Journal of the National Medical Association",
+        "year": 1957,
+        "abstract": null,
+        "plain_title": "Official Statement Regarding the Hoxsey Cancer Treatment",
+        "plain_summary": "This is a formal statement about the Hoxsey cancer treatment, though no detailed abstract is available to describe its specific conclusions.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "15695477",
+        "doi": "10.1177/1534735404273918",
+        "title": "Patient perspectives: Tijuana cancer clinics in the post-NAFTA era.",
+        "authors": [
+          "Moss Ralph W"
+        ],
+        "journal": "Integrative cancer therapies",
+        "year": 2005,
+        "abstract": "This article contains observations and historical considerations on cancer and complementary and alternative medicine (CAM) in the Tijuana, Mexico, area. There are approximately 2 dozen such clinics in Tijuana, some of which have been treating international cancer patients since 1963. Among the first clinics to be established were the Bio-Medical Center (Hoxsey therapy), Oasis of Hope (a Laetrile-oriented clinic), and a series of clinics affiliated with the Gerson diet therapy. These original clinics were established mainly by American citizens in response to increased regulation of nonstandard therapies in the United States, particularly after passage of the Kefauver-Harris Amendments to the Food, Drug and Cosmetics Act in 1962. In the 1970s, the Tijuana clinics proliferated with the upsurge of interest in Laetrile (amygdalin). By 1978, 70,000 US cancer patients had taken Laetrile for cancer treatment, and many of those had gone to Tijuana to receive it. The popularity of the Tijuana clinics peaked in the mid-1980s. Although many new clinics opened after then, a dozen have folded in the past 10 years alone. The turning point for the clinics came with passage of the North American Free Trade Agreement (NAFTA), which facilitated greater cooperation among the antifraud authorities of Canada, the United States, and Mexico. In 1994, the tripartite members of NAFTA formed the Mexico-United States-Canada Health Fraud Work Group, or MUCH, whose brief is to strengthen the 3 countries' ability to prevent cross-border health fraud. Under the auspices of MUCH and its members, regulatory crackdowns began in earnest early in 2001. The clinics were also badly affected by the general downturn in travel after 9/11. If these trends continue, many Tijuana clinics are unlikely to survive. Some suggestions are made for how the Tijuana clinics could be reorganized and reformed to minimize the likelihood of governmental actions and to maximize public support. Such reforms center on 5 main areas: (1) research, (2) physical plant, (3) finances, (4) ethics, and (5) education.",
+        "plain_title": "A Look at Alternative Cancer Clinics in Tijuana Mexico",
+        "plain_summary": "This paper explores the history and patient experiences at roughly two dozen alternative cancer clinics in Tijuana, Mexico—including the Hoxsey therapy clinic—many of which were set up by Americans to avoid U.S. regulations on non-standard treatments.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Historical Article",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          14,
+          7
+        ]
+      },
+      {
+        "pmid": "16565262",
+        "doi": "10.1093/jhmas/jrj048",
+        "title": "Cancer, quackery and the vernacular meanings of hope in 1950s America.",
+        "authors": [
+          "Cantor David"
+        ],
+        "journal": "Journal of the history of medicine and allied sciences",
+        "year": 2006,
+        "abstract": "Hope was central to cancer control in twentieth-century America. Physicians placed great store in its power to persuade people to seek medical help as early as possible in the development of the disease, when it was most amenable to treatment; to maintain patients' loyalty through what could be a long, painful and uncertain course of therapy; and to encourage doubts about alternative healers. Some also argued that hope could have beneficial therapeutic and psychological effects for patients. However, we know very little about its meanings for the public. Focusing on a large collection of letters written to the Food and Drug Administration in the 1950s concerning an anti-quackery campaign, this article explores how men and women responded to the competing messages of hope promoted by orthodox cancer organizations and by alternative healers. It asks: What did hope mean to such men and women? How did they construct this meaning? How did they decide which treatments were hopeful and which were not? And, how did they use hope to imagine the social world of cancer? In short, this article explores the vernacular meanings, epistemologies, and imaginative uses of hope among Americans in the mid-twentieth century.",
+        "plain_title": "How Hope Shaped Cancer Treatment Choices in 1950s America",
+        "plain_summary": "This historical paper examines how the idea of 'hope' influenced both patients' willingness to seek conventional cancer treatment and their attraction to alternative healers like Hoxsey, based on letters from the public during the 1950s.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Biography",
+          "Historical Article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          6
+        ]
+      },
+      {
+        "pmid": "36109499",
+        "doi": "10.1038/s41467-022-33071-9",
+        "title": "Batch effects removal for microbiome data via conditional quantile regression.",
+        "authors": [
+          "Ling Wodan",
+          "Lu Jiuyao",
+          "Zhao Ni",
+          "Lulla Anju",
+          "Plantinga Anna M",
+          "Fu Weijia",
+          "Zhang Angela",
+          "Liu Hongjiao",
+          "Song Hoseung",
+          "Li Zhigang",
+          "Chen Jun",
+          "Randolph Timothy W",
+          "Koay Wei Li A",
+          "White James R",
+          "Launer Lenore J",
+          "Fodor Anthony A",
+          "Meyer Katie A",
+          "Wu Michael C"
+        ],
+        "journal": "Nature communications",
+        "year": 2022,
+        "abstract": "Batch effects in microbiome data arise from differential processing of specimens and can lead to spurious findings and obscure true signals. Strategies designed for genomic data to mitigate batch effects usually fail to address the zero-inflated and over-dispersed microbiome data. Most strategies tailored for microbiome data are restricted to association testing or specialized study designs, failing to allow other analytic goals or general designs. Here, we develop the Conditional Quantile Regression (ConQuR) approach to remove microbiome batch effects using a two-part quantile regression model. ConQuR is a comprehensive method that accommodates the complex distributions of microbial read counts by non-parametric modeling, and it generates batch-removed zero-inflated read counts that can be used in and benefit usual subsequent analyses. We apply ConQuR to simulated and real microbiome datasets and demonstrate its advantages in removing batch effects while preserving the signals of interest.",
+        "plain_title": "New Statistical Method Fixes Data Errors in Gut Bacteria Studies",
+        "plain_summary": "This paper presents a new mathematical tool to correct errors that occur when gut bacteria samples are processed differently in different labs—it is unrelated to cancer treatment or the Hoxsey method.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "20325278",
+        "doi": null,
+        "title": "Public Warning Against Hoxsey Cancer Treatment: Food and Drug Administration Washington 25, D.C.",
+        "authors": [
+          "Larrick G P"
+        ],
+        "journal": "Canadian Medical Association journal",
+        "year": 1956,
+        "abstract": null,
+        "plain_title": "FDA Issues Public Warning Against Hoxsey Cancer Treatment",
+        "plain_summary": "The U.S. Food and Drug Administration issued an official public warning advising people against using the Hoxsey cancer treatment, signaling that the federal government considered it unsafe or unproven.",
+        "selected": true,
+        "ranking": {
+          "score": 7,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any literature mentioning Hoxsey treatment in the context of cancer"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Is the Hoxsey treatment a good cure for cancer?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 8364770\n**Title:** Questionable methods of cancer management: 'nutritional' therapies.\n**Journal:** CA: a cancer journal for clinicians (1993)\n**Abstract:**\nAlthough dietary measures may be helpful in preventing certain cancers, there is no scientific evidence that any nutritionally related regimen is appropriate as a primary treatment for cancer. This paper focuses on seven questionable modalities: vitamin C, pau d'arco tea, the Gerson diet, Hoxsey herbal therapy, the macrobiotic diet, Manner metabolic therapy, and Kelley metabolic therapy. Some of these approaches involve a diet that is nutritionally inadequate. Some involve potentially toxic doses of vitamins and/or other substances. Some are quite expensive. All pose the risk that patients who use them will abandon effective treatment. The American Cancer Society therefore recommends that \"nutritional cancer cures\" be avoided.\n\n---\n\n### PMID: 14528703\n**Title:** Counseling cancer patients about herbal medicine.\n**Authors:** Smith M, Boon H S\n**Journal:** Patient education and counseling (1999)\n**Abstract:**\nMore than half of all cancer patients now use some form of complementary/alternative medicine, yet the majority of these patients do not disclose this use to their physicians. Health care practitioners need to educate themselves about the complementary/alternative medicine products their patients are using. Eight herbal products (astragalus, essiac, Asian ginseng, Siberian ginseng, green tea, garlic, Hoxsey formula and iscador) commonly used by cancer patients are reviewed here and a list of recommended reference texts is provided. In addition, health care providers are encouraged to initiate discussions about complementary/alternative products and therapies with their patients so that they may help them make safe and informed decisions about these products. Not knowing what patients are taking is definitely a less desirable option.\n\n---\n\n### PMID: 12126176\n**Title:** Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.\n**Authors:** Standish Leanna J, Greene Kari, Greenlee Heather, Kim Jung G, Grosshans Cheryl\n**Journal:** Alternative therapies in health and medicine (2002)\n**Abstract:**\nCONTEXT: Complementary and alternative medicine (CAM) use is on the rise in the United States, especially for breast cancer patients. Many CAM therapies are delivered by licensed naturopathic physicians using individualized treatment plans.\n\nOBJECTIVE: To describe naturopathic treatment for women with breast cancer.\n\nDESIGN: Cross-sectional mail survey in 2 parts: screening form and 13-page survey.\n\nSETTING: Bastyr University Cancer Research Center, Kenmore, Wash.\n\nPARTICIPANTS: All licensed naturopathic physicians in the United States and Canada (N=1,356) received screening forms; 642 (47%) completed the form. Of the respondents, 333 (52%) were eligible, and 161 completed the survey (48%).\n\nMAIN OUTCOME MEASURES: Demographics of naturopathic physicians, development of treatment plans, CAM therapies used, perceived efficacy of therapeutic interventions.\n\nRESULTS: Of those respondents screened, 497 (77%) had provided naturopathic care to women with breast cancer, and 402 (63%) had treated women with breast cancer in the previous 12 months. Naturopaths who were women were more likely than men to treat breast cancer (P < or = .004). Of the survey respondents, 104 (65%) practiced in the United States, and 57 (35%) practiced in Canada; 107 (66.5%) were women, and 54 (33.5%) were men. To develop naturopathic treatment plans, naturopathic physicians most often considered the stage of cancer, the patient's emotional constitution, and the conventional therapies used. To monitor patients clinically, 64% of the naturopathic physicians used diagnostic imaging, 57% considered the patient's quality of life, and 51% used physical examinations. The most common general CAM therapies used were dietary counseling (94%), botanical medicines (88%), antioxidants (84%), and supplemental nutrition (84%). The most common specific treatments were vitamin C (39%), coenzyme Q-10 (34%), and Hoxsey formula (29%).\n\n---\n\n### PMID: 12233805\n**Title:** Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.\n**Authors:** Standish Leanna J, Greene Käri, Greenlee Heather, Kim Jung G, Grosshans Cheryl\n**Journal:** Alternative therapies in health and medicine (2002)\n**Abstract:**\nCONTEXT: Complementary and alternative medicine (CAM) use is on the rise in the United States, especially for breast cancer patients. Many CAM therapies are delivered by licensed naturopathic physicians using individualized treatment plans.\n\nOBJECTIVE: To describe naturopathic treatment for women with breast cancer.\n\nDESIGN: Cross-sectional mail survey in 2 parts: screening form and 13-page survey.\n\nSETTING: Bastyr University Cancer Research Center, Kenmore, Wash.\n\nPARTICIPANTS: All licensed naturopathic physicians in the United States and Canada (N=1,356) received screening forms; 642 (47%) completed the form. Of the respondents, 333 (52%) were eligible, and 161 completed the survey (48%).\n\nMAIN OUTCOME MEASURES: Demographics of naturopathic physicians, development of treatment plans, CAM therapies used, perceived efficacy of therapeutic interventions.\n\nRESULTS: Of those respondents screened, 497 (77%) had provided naturopathic care to women with breast cancer, and 402 (63%) had treated women with breast cancer in the previous 12 months. Naturopaths who were women were more likely than men to treat breast cancer (P < or = .004). Of the survey respondents, 104 (65%) practiced in the United States, and 57 (35%) practiced in Canada; 107 (66.5%) were women, and 54 (33.5%) were men. To develop naturopathic treatment plans, naturopathic physicians most often considered the stage of cancer, the patient's emotional constitution, and the conventional therapies used. To monitor patients clinically, 64% of the naturopathic physicians used diagnostic imaging, 57% considered the patient's quality of life, and 51% used physical examinations. The most common general CAM therapies used were dietary counseling (94%), botanical medicines (88%), antioxidants (84%), and supplemental nutrition (84%). The most common specific treatments were vitamin C (39%), coenzyme Q-10 (34%), and Hoxsey formula (29%).\n\n---\n\n### PMID: 23162945\n**Title:** A hairy situation.\n**Authors:** Stender Sarah R S, Hoxsey Rodney J\n**Journal:** Adolescent medicine: state of the art reviews (2012)\n**Abstract:** Not available.\n\n---\n\n### PMID: 13002718\n**Title:** INJUNCTION now ordered on Hoxsey cancer cure.\n**Journal:** New York medicine (1952)\n**Abstract:** Not available.\n\n---\n\n### PMID: 683642\n**Title:** A spinal cord neurolemmoma in pregnancy.\n**Authors:** Divers W A, Hoxsey R J, Dunnihoo D R\n**Journal:** Obstetrics and gynecology (1978)\n**Abstract:**\nA case of spinal cord neurolemmoma (Schwanoma) in pregnancy is described. A review of the literature fails to reveal any similar tumors in association with pregnancy. Diagnosis, treatment, and pathogenesis of spinal cord tumors in pregnancy are reviewed.\n\n---\n\n### PMID: 20893843\n**Title:** Statement on Hoxsey Cancer Treatment.\n**Authors:** Larrick G P\n**Journal:** Journal of the National Medical Association (1957)\n**Abstract:** Not available.\n\n---\n\n### PMID: 15695477\n**Title:** Patient perspectives: Tijuana cancer clinics in the post-NAFTA era.\n**Authors:** Moss Ralph W\n**Journal:** Integrative cancer therapies (2005)\n**Abstract:**\nThis article contains observations and historical considerations on cancer and complementary and alternative medicine (CAM) in the Tijuana, Mexico, area. There are approximately 2 dozen such clinics in Tijuana, some of which have been treating international cancer patients since 1963. Among the first clinics to be established were the Bio-Medical Center (Hoxsey therapy), Oasis of Hope (a Laetrile-oriented clinic), and a series of clinics affiliated with the Gerson diet therapy. These original clinics were established mainly by American citizens in response to increased regulation of nonstandard therapies in the United States, particularly after passage of the Kefauver-Harris Amendments to the Food, Drug and Cosmetics Act in 1962. In the 1970s, the Tijuana clinics proliferated with the upsurge of interest in Laetrile (amygdalin). By 1978, 70,000 US cancer patients had taken Laetrile for cancer treatment, and many of those had gone to Tijuana to receive it. The popularity of the Tijuana clinics peaked in the mid-1980s. Although many new clinics opened after then, a dozen have folded in the past 10 years alone. The turning point for the clinics came with passage of the North American Free Trade Agreement (NAFTA), which facilitated greater cooperation among the antifraud authorities of Canada, the United States, and Mexico. In 1994, the tripartite members of NAFTA formed the Mexico-United States-Canada Health Fraud Work Group, or MUCH, whose brief is to strengthen the 3 countries' ability to prevent cross-border health fraud. Under the auspices of MUCH and its members, regulatory crackdowns began in earnest early in 2001. The clinics were also badly affected by the general downturn in travel after 9/11. If these trends continue, many Tijuana clinics are unlikely to survive. Some suggestions are made for how the Tijuana clinics could be reorganized and reformed to minimize the likelihood of governmental actions and to maximize public support. Such reforms center on 5 main areas: (1) research, (2) physical plant, (3) finances, (4) ethics, and (5) education.\n\n---\n\n### PMID: 16565262\n**Title:** Cancer, quackery and the vernacular meanings of hope in 1950s America.\n**Authors:** Cantor David\n**Journal:** Journal of the history of medicine and allied sciences (2006)\n**Abstract:**\nHope was central to cancer control in twentieth-century America. Physicians placed great store in its power to persuade people to seek medical help as early as possible in the development of the disease, when it was most amenable to treatment; to maintain patients' loyalty through what could be a long, painful and uncertain course of therapy; and to encourage doubts about alternative healers. Some also argued that hope could have beneficial therapeutic and psychological effects for patients. However, we know very little about its meanings for the public. Focusing on a large collection of letters written to the Food and Drug Administration in the 1950s concerning an anti-quackery campaign, this article explores how men and women responded to the competing messages of hope promoted by orthodox cancer organizations and by alternative healers. It asks: What did hope mean to such men and women? How did they construct this meaning? How did they decide which treatments were hopeful and which were not? And, how did they use hope to imagine the social world of cancer? In short, this article explores the vernacular meanings, epistemologies, and imaginative uses of hope among Americans in the mid-twentieth century.\n\n---\n\n### PMID: 36109499\n**Title:** Batch effects removal for microbiome data via conditional quantile regression.\n**Authors:** Ling Wodan, Lu Jiuyao, Zhao Ni, Lulla Anju, Plantinga Anna M et al.\n**Journal:** Nature communications (2022)\n**Abstract:**\nBatch effects in microbiome data arise from differential processing of specimens and can lead to spurious findings and obscure true signals. Strategies designed for genomic data to mitigate batch effects usually fail to address the zero-inflated and over-dispersed microbiome data. Most strategies tailored for microbiome data are restricted to association testing or specialized study designs, failing to allow other analytic goals or general designs. Here, we develop the Conditional Quantile Regression (ConQuR) approach to remove microbiome batch effects using a two-part quantile regression model. ConQuR is a comprehensive method that accommodates the complex distributions of microbial read counts by non-parametric modeling, and it generates batch-removed zero-inflated read counts that can be used in and benefit usual subsequent analyses. We apply ConQuR to simulated and real microbiome datasets and demonstrate its advantages in removing batch effects while preserving the signals of interest.\n\n---\n\n### PMID: 20325278\n**Title:** Public Warning Against Hoxsey Cancer Treatment: Food and Drug Administration Washington 25, D.C.\n**Authors:** Larrick G P\n**Journal:** Canadian Medical Association journal (1956)\n**Abstract:** Not available.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Is the Hoxsey treatment a good cure for cancer?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 8364770\n**Title:** Questionable methods of cancer management: 'nutritional' therapies.\n**Journal:** CA: a cancer journal for clinicians (1993)\n**Abstract:**\nAlthough dietary measures may be helpful in preventing certain cancers, there is no scientific evidence that any nutritionally related regimen is appropriate as a primary treatment for cancer. This paper focuses on seven questionable modalities: vitamin C, pau d'arco tea, the Gerson diet, Hoxsey herbal therapy, the macrobiotic diet, Manner metabolic therapy, and Kelley metabolic therapy. Some of these approaches involve a diet that is nutritionally inadequate. Some involve potentially toxic doses of vitamins and/or other substances. Some are quite expensive. All pose the risk that patients who use them will abandon effective treatment. The American Cancer Society therefore recommends that \"nutritional cancer cures\" be avoided.\n\n---\n\n### PMID: 14528703\n**Title:** Counseling cancer patients about herbal medicine.\n**Authors:** Smith M, Boon H S\n**Journal:** Patient education and counseling (1999)\n**Abstract:**\nMore than half of all cancer patients now use some form of complementary/alternative medicine, yet the majority of these patients do not disclose this use to their physicians. Health care practitioners need to educate themselves about the complementary/alternative medicine products their patients are using. Eight herbal products (astragalus, essiac, Asian ginseng, Siberian ginseng, green tea, garlic, Hoxsey formula and iscador) commonly used by cancer patients are reviewed here and a list of recommended reference texts is provided. In addition, health care providers are encouraged to initiate discussions about complementary/alternative products and therapies with their patients so that they may help them make safe and informed decisions about these products. Not knowing what patients are taking is definitely a less desirable option.\n\n---\n\n### PMID: 12126176\n**Title:** Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.\n**Authors:** Standish Leanna J, Greene Kari, Greenlee Heather, Kim Jung G, Grosshans Cheryl\n**Journal:** Alternative therapies in health and medicine (2002)\n**Abstract:**\nCONTEXT: Complementary and alternative medicine (CAM) use is on the rise in the United States, especially for breast cancer patients. Many CAM therapies are delivered by licensed naturopathic physicians using individualized treatment plans.\n\nOBJECTIVE: To describe naturopathic treatment for women with breast cancer.\n\nDESIGN: Cross-sectional mail survey in 2 parts: screening form and 13-page survey.\n\nSETTING: Bastyr University Cancer Research Center, Kenmore, Wash.\n\nPARTICIPANTS: All licensed naturopathic physicians in the United States and Canada (N=1,356) received screening forms; 642 (47%) completed the form. Of the respondents, 333 (52%) were eligible, and 161 completed the survey (48%).\n\nMAIN OUTCOME MEASURES: Demographics of naturopathic physicians, development of treatment plans, CAM therapies used, perceived efficacy of therapeutic interventions.\n\nRESULTS: Of those respondents screened, 497 (77%) had provided naturopathic care to women with breast cancer, and 402 (63%) had treated women with breast cancer in the previous 12 months. Naturopaths who were women were more likely than men to treat breast cancer (P < or = .004). Of the survey respondents, 104 (65%) practiced in the United States, and 57 (35%) practiced in Canada; 107 (66.5%) were women, and 54 (33.5%) were men. To develop naturopathic treatment plans, naturopathic physicians most often considered the stage of cancer, the patient's emotional constitution, and the conventional therapies used. To monitor patients clinically, 64% of the naturopathic physicians used diagnostic imaging, 57% considered the patient's quality of life, and 51% used physical examinations. The most common general CAM therapies used were dietary counseling (94%), botanical medicines (88%), antioxidants (84%), and supplemental nutrition (84%). The most common specific treatments were vitamin C (39%), coenzyme Q-10 (34%), and Hoxsey formula (29%).\n\n---\n\n### PMID: 12233805\n**Title:** Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.\n**Authors:** Standish Leanna J, Greene Käri, Greenlee Heather, Kim Jung G, Grosshans Cheryl\n**Journal:** Alternative therapies in health and medicine (2002)\n**Abstract:**\nCONTEXT: Complementary and alternative medicine (CAM) use is on the rise in the United States, especially for breast cancer patients. Many CAM therapies are delivered by licensed naturopathic physicians using individualized treatment plans.\n\nOBJECTIVE: To describe naturopathic treatment for women with breast cancer.\n\nDESIGN: Cross-sectional mail survey in 2 parts: screening form and 13-page survey.\n\nSETTING: Bastyr University Cancer Research Center, Kenmore, Wash.\n\nPARTICIPANTS: All licensed naturopathic physicians in the United States and Canada (N=1,356) received screening forms; 642 (47%) completed the form. Of the respondents, 333 (52%) were eligible, and 161 completed the survey (48%).\n\nMAIN OUTCOME MEASURES: Demographics of naturopathic physicians, development of treatment plans, CAM therapies used, perceived efficacy of therapeutic interventions.\n\nRESULTS: Of those respondents screened, 497 (77%) had provided naturopathic care to women with breast cancer, and 402 (63%) had treated women with breast cancer in the previous 12 months. Naturopaths who were women were more likely than men to treat breast cancer (P < or = .004). Of the survey respondents, 104 (65%) practiced in the United States, and 57 (35%) practiced in Canada; 107 (66.5%) were women, and 54 (33.5%) were men. To develop naturopathic treatment plans, naturopathic physicians most often considered the stage of cancer, the patient's emotional constitution, and the conventional therapies used. To monitor patients clinically, 64% of the naturopathic physicians used diagnostic imaging, 57% considered the patient's quality of life, and 51% used physical examinations. The most common general CAM therapies used were dietary counseling (94%), botanical medicines (88%), antioxidants (84%), and supplemental nutrition (84%). The most common specific treatments were vitamin C (39%), coenzyme Q-10 (34%), and Hoxsey formula (29%).\n\n---\n\n### PMID: 23162945\n**Title:** A hairy situation.\n**Authors:** Stender Sarah R S, Hoxsey Rodney J\n**Journal:** Adolescent medicine: state of the art reviews (2012)\n**Abstract:** Not available.\n\n---\n\n### PMID: 13002718\n**Title:** INJUNCTION now ordered on Hoxsey cancer cure.\n**Journal:** New York medicine (1952)\n**Abstract:** Not available.\n\n---\n\n### PMID: 683642\n**Title:** A spinal cord neurolemmoma in pregnancy.\n**Authors:** Divers W A, Hoxsey R J, Dunnihoo D R\n**Journal:** Obstetrics and gynecology (1978)\n**Abstract:**\nA case of spinal cord neurolemmoma (Schwanoma) in pregnancy is described. A review of the literature fails to reveal any similar tumors in association with pregnancy. Diagnosis, treatment, and pathogenesis of spinal cord tumors in pregnancy are reviewed.\n\n---\n\n### PMID: 20893843\n**Title:** Statement on Hoxsey Cancer Treatment.\n**Authors:** Larrick G P\n**Journal:** Journal of the National Medical Association (1957)\n**Abstract:** Not available.\n\n---\n\n### PMID: 15695477\n**Title:** Patient perspectives: Tijuana cancer clinics in the post-NAFTA era.\n**Authors:** Moss Ralph W\n**Journal:** Integrative cancer therapies (2005)\n**Abstract:**\nThis article contains observations and historical considerations on cancer and complementary and alternative medicine (CAM) in the Tijuana, Mexico, area. There are approximately 2 dozen such clinics in Tijuana, some of which have been treating international cancer patients since 1963. Among the first clinics to be established were the Bio-Medical Center (Hoxsey therapy), Oasis of Hope (a Laetrile-oriented clinic), and a series of clinics affiliated with the Gerson diet therapy. These original clinics were established mainly by American citizens in response to increased regulation of nonstandard therapies in the United States, particularly after passage of the Kefauver-Harris Amendments to the Food, Drug and Cosmetics Act in 1962. In the 1970s, the Tijuana clinics proliferated with the upsurge of interest in Laetrile (amygdalin). By 1978, 70,000 US cancer patients had taken Laetrile for cancer treatment, and many of those had gone to Tijuana to receive it. The popularity of the Tijuana clinics peaked in the mid-1980s. Although many new clinics opened after then, a dozen have folded in the past 10 years alone. The turning point for the clinics came with passage of the North American Free Trade Agreement (NAFTA), which facilitated greater cooperation among the antifraud authorities of Canada, the United States, and Mexico. In 1994, the tripartite members of NAFTA formed the Mexico-United States-Canada Health Fraud Work Group, or MUCH, whose brief is to strengthen the 3 countries' ability to prevent cross-border health fraud. Under the auspices of MUCH and its members, regulatory crackdowns began in earnest early in 2001. The clinics were also badly affected by the general downturn in travel after 9/11. If these trends continue, many Tijuana clinics are unlikely to survive. Some suggestions are made for how the Tijuana clinics could be reorganized and reformed to minimize the likelihood of governmental actions and to maximize public support. Such reforms center on 5 main areas: (1) research, (2) physical plant, (3) finances, (4) ethics, and (5) education.\n\n---\n\n### PMID: 16565262\n**Title:** Cancer, quackery and the vernacular meanings of hope in 1950s America.\n**Authors:** Cantor David\n**Journal:** Journal of the history of medicine and allied sciences (2006)\n**Abstract:**\nHope was central to cancer control in twentieth-century America. Physicians placed great store in its power to persuade people to seek medical help as early as possible in the development of the disease, when it was most amenable to treatment; to maintain patients' loyalty through what could be a long, painful and uncertain course of therapy; and to encourage doubts about alternative healers. Some also argued that hope could have beneficial therapeutic and psychological effects for patients. However, we know very little about its meanings for the public. Focusing on a large collection of letters written to the Food and Drug Administration in the 1950s concerning an anti-quackery campaign, this article explores how men and women responded to the competing messages of hope promoted by orthodox cancer organizations and by alternative healers. It asks: What did hope mean to such men and women? How did they construct this meaning? How did they decide which treatments were hopeful and which were not? And, how did they use hope to imagine the social world of cancer? In short, this article explores the vernacular meanings, epistemologies, and imaginative uses of hope among Americans in the mid-twentieth century.\n\n---\n\n### PMID: 36109499\n**Title:** Batch effects removal for microbiome data via conditional quantile regression.\n**Authors:** Ling Wodan, Lu Jiuyao, Zhao Ni, Lulla Anju, Plantinga Anna M et al.\n**Journal:** Nature communications (2022)\n**Abstract:**\nBatch effects in microbiome data arise from differential processing of specimens and can lead to spurious findings and obscure true signals. Strategies designed for genomic data to mitigate batch effects usually fail to address the zero-inflated and over-dispersed microbiome data. Most strategies tailored for microbiome data are restricted to association testing or specialized study designs, failing to allow other analytic goals or general designs. Here, we develop the Conditional Quantile Regression (ConQuR) approach to remove microbiome batch effects using a two-part quantile regression model. ConQuR is a comprehensive method that accommodates the complex distributions of microbial read counts by non-parametric modeling, and it generates batch-removed zero-inflated read counts that can be used in and benefit usual subsequent analyses. We apply ConQuR to simulated and real microbiome datasets and demonstrate its advantages in removing batch effects while preserving the signals of interest.\n\n---\n\n### PMID: 20325278\n**Title:** Public Warning Against Hoxsey Cancer Treatment: Food and Drug Administration Washington 25, D.C.\n**Authors:** Larrick G P\n**Journal:** Canadian Medical Association journal (1956)\n**Abstract:** Not available.\n\n---\n\n## Draft brief\n\n# Is the Hoxsey Treatment a Good Cure for Cancer?\n\n**Question:** Is the Hoxsey treatment a good cure for cancer?\n\n---\n\n## The short answer\n\nNo. There is no scientific evidence that the Hoxsey treatment cures cancer. It has been classified as a questionable cancer therapy by medical authorities [PMID: 8364770], and the U.S. Food and Drug Administration issued public warnings against it as far back as the 1950s, including a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843]. While some naturopathic practitioners use the Hoxsey formula alongside other treatments, no clinical trial has ever demonstrated it works against cancer.\n\n## Key findings\n\n- **No scientific evidence of efficacy.** A review of \"nutritional\" cancer therapies, including Hoxsey herbal therapy, found no scientific support for any of them as primary cancer treatment. The American Cancer Society recommended avoiding such \"cures\" [PMID: 8364770].\n- **Government action against Hoxsey.** The FDA obtained a court injunction against the Hoxsey cancer treatment in 1952 and issued formal public warnings calling it unproven [PMID: 13002718, PMID: 20325278, PMID: 20893843].\n- **Hoxsey clinics moved to Mexico to avoid U.S. regulation.** The Bio-Medical Center in Tijuana, which offers Hoxsey therapy, was established after U.S. regulators cracked down on unproven treatments. These clinics have faced increasing scrutiny under international anti-fraud cooperation [PMID: 15695477].\n- **Some naturopaths still use it.** A survey found 29% of naturopathic physicians treating breast cancer patients reported using the Hoxsey formula, but this reflects practitioner behavior, not evidence of effectiveness [PMID: 12126176].\n- **Patients should discuss any alternative products with their doctors.** A review noted that most cancer patients using alternative remedies don't tell their physicians, which is risky [PMID: 14528703].\n- **Risk of abandoning proven treatment.** A key danger of unproven therapies like Hoxsey is that patients may delay or forego treatments that actually work [PMID: 8364770].\n\n## What is unknown\n\n- **No clinical trials exist.** None of the provided papers include a controlled study testing whether Hoxsey therapy affects tumor growth, survival, or quality of life.\n- **Potential harms are poorly documented.** The safety profile of the Hoxsey formula's herbal ingredients in cancer patients, including drug interactions with chemotherapy, remains largely unstudied.\n- **Individual herbal components are understudied.** Some plants in the formula may have bioactive compounds, but this has not been rigorously investigated for cancer outcomes.\n\n## Confidence: High\n\nMultiple independent sources — medical reviews, government agencies, and historical analyses — consistently agree: Hoxsey therapy has no demonstrated anti-cancer effect. No contradicting evidence exists in the provided literature.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"Food and Drug Administration issued public warnings against it as far back as the 1950s, including a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843].\"\n  Numbers not found in the cited abstract(s): 1950\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Is the Hoxsey Treatment a Good Cure for Cancer?\n\n**Question:** Is the Hoxsey treatment a good cure for cancer?\n\n---\n\n## The short answer\n\nNo. There is no scientific evidence that the Hoxsey treatment cures cancer. It has been classified as a questionable cancer therapy by medical authorities [PMID: 8364770], and the U.S. Food and Drug Administration issued public warnings against it and a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843]. While some naturopathic practitioners use the Hoxsey formula alongside other treatments, no clinical trial has ever demonstrated it works against cancer.\n\n## Key findings\n\n- **No scientific evidence of efficacy.** A review of \"nutritional\" cancer therapies, including Hoxsey herbal therapy, found no scientific support for any of them as primary cancer treatment. The American Cancer Society recommended avoiding such \"cures\" [PMID: 8364770].\n- **Government action against Hoxsey.** The FDA obtained a court injunction against the Hoxsey cancer treatment in 1952 [PMID: 13002718] and issued formal public warnings calling it unproven [PMID: 20325278, PMID: 20893843].\n- **Hoxsey clinics moved to Mexico to avoid U.S. regulation.** The Bio-Medical Center in Tijuana, which offers Hoxsey therapy, was among the first clinics established in the area, mainly by American citizens in response to increased regulation of nonstandard therapies in the United States. These clinics have faced increasing scrutiny under international anti-fraud cooperation, including through the Mexico-United States-Canada Health Fraud Work Group formed in 1994 [PMID: 15695477].\n- **Some naturopaths still use it.** A survey of licensed naturopathic physicians found that 29% of those treating women with breast cancer reported using the Hoxsey formula, but this reflects practitioner behavior, not evidence of effectiveness [PMID: 12126176].\n- **Patients should discuss any alternative products with their doctors.** A review noted that more than half of all cancer patients use some form of complementary/alternative medicine, yet the majority do not disclose this use to their physicians, which is risky [PMID: 14528703].\n- **Risk of abandoning proven treatment.** A key danger of unproven therapies like Hoxsey is that patients may delay or forego treatments that actually work [PMID: 8364770].\n\n## What is unknown\n\n- **No clinical trials exist.** None of the provided papers include a controlled study testing whether Hoxsey therapy affects tumor growth, survival, or quality of life.\n- **Potential harms are poorly documented.** The safety profile of the Hoxsey formula's herbal ingredients in cancer patients, including drug interactions with chemotherapy, remains largely unstudied.\n- **Individual herbal components are understudied.** Some plants in the formula may have bioactive compounds, but this has not been rigorously investigated for cancer outcomes.\n\n## Confidence: High\n\nMultiple independent sources — medical reviews, government agencies, and historical analyses — consistently agree: Hoxsey therapy has no demonstrated anti-cancer effect. No contradicting evidence exists in the provided literature.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Is the Hoxsey Treatment a Good Cure for Cancer?\n\n**Question:** Is the Hoxsey treatment a good cure for cancer?\n\n---\n\n## The short answer\n\nNo. There is no scientific evidence that the Hoxsey treatment cures cancer. It has been classified as a questionable cancer therapy by medical authorities [PMID: 8364770], and the U.S. Food and Drug Administration issued public warnings against it as far back as the 1950s, including a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843]. While some naturopathic practitioners use the Hoxsey formula alongside other treatments, no clinical trial has ever demonstrated it works against cancer.\n\n## Key findings\n\n- **No scientific evidence of efficacy.** A review of \"nutritional\" cancer therapies, including Hoxsey herbal therapy, found no scientific support for any of them as primary cancer treatment. The American Cancer Society recommended avoiding such \"cures\" [PMID: 8364770].\n- **Government action against Hoxsey.** The FDA obtained a court injunction against the Hoxsey cancer treatment in 1952 and issued formal public warnings calling it unproven [PMID: 13002718, PMID: 20325278, PMID: 20893843].\n- **Hoxsey clinics moved to Mexico to avoid U.S. regulation.** The Bio-Medical Center in Tijuana, which offers Hoxsey therapy, was established after U.S. regulators cracked down on unproven treatments. These clinics have faced increasing scrutiny under international anti-fraud cooperation [PMID: 15695477].\n- **Some naturopaths still use it.** A survey found 29% of naturopathic physicians treating breast cancer patients reported using the Hoxsey formula, but this reflects practitioner behavior, not evidence of effectiveness [PMID: 12126176].\n- **Patients should discuss any alternative products with their doctors.** A review noted that most cancer patients using alternative remedies don't tell their physicians, which is risky [PMID: 14528703].\n- **Risk of abandoning proven treatment.** A key danger of unproven therapies like Hoxsey is that patients may delay or forego treatments that actually work [PMID: 8364770].\n\n## What is unknown\n\n- **No clinical trials exist.** None of the provided papers include a controlled study testing whether Hoxsey therapy affects tumor growth, survival, or quality of life.\n- **Potential harms are poorly documented.** The safety profile of the Hoxsey formula's herbal ingredients in cancer patients, including drug interactions with chemotherapy, remains largely unstudied.\n- **Individual herbal components are understudied.** Some plants in the formula may have bioactive compounds, but this has not been rigorously investigated for cancer outcomes.\n\n## Confidence: High\n\nMultiple independent sources — medical reviews, government agencies, and historical analyses — consistently agree: Hoxsey therapy has no demonstrated anti-cancer effect. No contradicting evidence exists in the provided literature.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 3,
+        "numbers_matched": 3,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 3,
+        "numbers_matched": 2,
+        "flagged": 1
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:02:43Z",
+        "action": "search_started",
+        "detail": "Is the Hoxsey treatment a good cure for cancer?"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:11Z",
+        "action": "search_queries_generated",
+        "detail": "Hoxsey treatment cancer | (Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\" OR \"Hoxsey tonic\") AND (cancer OR neoplasm OR tumor OR malignancy) AND (efficacy OR effectiveness OR outcome OR survival OR cure) | (Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\") AND (cancer OR neoplasms[MeSH]) AND (systematic review OR meta-analysis OR clinical trial OR review) | (\"complementary therapies\"[MeSH] OR \"alternative medicine\" OR \"herbal medicine\") AND (Hoxsey) AND (neoplasms[MeSH] OR cancer) AND (safety OR toxicity OR adverse effects OR efficacy)"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:11Z",
+        "action": "pubmed_searched",
+        "detail": "\"Hoxsey treatment cancer\" -> 17 total, fetched 17"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:13Z",
+        "action": "pubmed_searched",
+        "detail": "\"(Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\" OR \"Hoxsey tonic\") AND (cancer OR neoplasm OR tumor OR malignancy) AND (efficacy OR effectiveness OR outcome OR survival OR cure)\" -> 9 total, fetched 9"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:15Z",
+        "action": "pubmed_searched",
+        "detail": "\"(Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\") AND (cancer OR neoplasms[MeSH]) AND (systematic review OR meta-analysis OR clinical trial OR review)\" -> 4 total, fetched 4"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:15Z",
+        "action": "pubmed_searched",
+        "detail": "\"(\"complementary therapies\"[MeSH] OR \"alternative medicine\" OR \"herbal medicine\") AND (Hoxsey) AND (neoplasms[MeSH] OR cancer) AND (safety OR toxicity OR adverse effects OR efficacy)\" -> 4 total, fetched 4"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:15Z",
+        "action": "papers_ranked",
+        "detail": "19 papers scored. Top 12 selected (scores 26-7). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:04:01Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:01Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:25Z",
+        "action": "synthesis_generated",
+        "detail": "2966 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:56Z",
+        "action": "receipt_check_draft",
+        "detail": "2/3 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:56Z",
+        "action": "cross_examination_completed",
+        "detail": "3216 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:56Z",
+        "action": "receipt_check_final",
+        "detail": "3/3 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "Hoxsey treatment cancer",
+        "strategy": "Broad search for any literature mentioning Hoxsey treatment in the context of cancer",
+        "total_hits": 17,
+        "returned": [
+          "20893843",
+          "20325278",
+          "12126176",
+          "2104568",
+          "14528703",
+          "8364770",
+          "16112367",
+          "13002718",
+          "13448249",
+          "12999279",
+          "18916288",
+          "12233805",
+          "23162945",
+          "15695477",
+          "14946027",
+          "16565262",
+          "683642"
+        ],
+        "querytranslation": "\"Hoxsey\"[All Fields] AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields]) AND (\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields])"
+      },
+      {
+        "query": "(Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\" OR \"Hoxsey tonic\") AND (cancer OR neoplasm OR tumor OR malignancy) AND (efficacy OR effectiveness OR outcome OR survival OR cure)",
+        "strategy": "Targeted search for evidence on the effectiveness or outcomes of Hoxsey treatment for cancer",
+        "total_hits": 9,
+        "returned": [
+          "36109499",
+          "34474689",
+          "8364770",
+          "13002718",
+          "14528703",
+          "16565262",
+          "15695477",
+          "12126176",
+          "12233805"
+        ],
+        "querytranslation": "(\"Hoxsey\"[All Fields] OR (\"Hoxsey\"[All Fields] AND (\"herbal medicine\"[MeSH Terms] OR (\"herbal\"[All Fields] AND \"medicine\"[All Fields]) OR \"herbal medicine\"[All Fields] OR \"herbalism\"[All Fields] OR \"herbal\"[All Fields] OR \"herbals\"[All Fields])) OR \"Hoxsey formula\"[All Fields] OR (\"Hoxsey\"[All Fields] AND (\"tonic\"[All Fields] OR \"tonical\"[All Fields] OR \"tonically\"[All Fields] OR \"tonics\"[All Fields]))) AND (\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields] OR (\"neoplasm s\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"neoplasm\"[All Fields]) OR (\"cysts\"[MeSH Terms] OR \"cysts\"[All Fields] OR \"cyst\"[All Fields] OR \"neurofibroma\"[MeSH Terms] OR \"neurofibroma\"[All Fields] OR \"neurofibromas\"[All Fields] OR \"tumor s\"[All Fields] OR \"tumoral\"[All Fields] OR \"tumorous\"[All Fields] OR \"tumour\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"tumor\"[All Fields] OR \"tumour s\"[All Fields] OR \"tumoural\"[All Fields] OR \"tumourous\"[All Fields] OR \"tumours\"[All Fields] OR \"tumors\"[All Fields]) OR (\"malign\"[All Fields] OR \"malignance\"[All Fields] OR \"malignances\"[All Fields] OR \"malignant\"[All Fields] OR \"malignants\"[All Fields] OR \"malignities\"[All Fields] OR \"malignity\"[All Fields] OR \"malignization\"[All Fields] OR \"malignized\"[All Fields] OR \"maligns\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"malignancies\"[All Fields] OR \"malignancy\"[All Fields])) AND (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields] OR (\"effect\"[All Fields] OR \"effecting\"[All Fields] OR \"effective\"[All Fields] OR \"effectively\"[All Fields] OR \"effectiveness\"[All Fields] OR \"effectivenesses\"[All Fields] OR \"effectives\"[All Fields] OR \"effectivities\"[All Fields] OR \"effectivity\"[All Fields] OR \"effects\"[All Fields]) OR (\"outcome\"[All Fields] OR \"outcomes\"[All Fields]) OR (\"mortality\"[MeSH Subheading] OR \"mortality\"[All Fields] OR \"survival\"[All Fields] OR \"survival\"[MeSH Terms] OR \"survivability\"[All Fields] OR \"survivable\"[All Fields] OR \"survivals\"[All Fields] OR \"survive\"[All Fields] OR \"survived\"[All Fields] OR \"survives\"[All Fields] OR \"surviving\"[All Fields]) OR \"cure\"[All Fields])"
+      },
+      {
+        "query": "(Hoxsey OR \"Hoxsey herbal\" OR \"Hoxsey formula\") AND (cancer OR neoplasms[MeSH]) AND (systematic review OR meta-analysis OR clinical trial OR review)",
+        "strategy": "Search for high-quality evidence such as systematic reviews, meta-analyses, or clinical trials evaluating Hoxsey for cancer",
+        "total_hits": 4,
+        "returned": [
+          "8364770",
+          "14528703",
+          "23162945",
+          "683642"
+        ],
+        "querytranslation": "(\"Hoxsey\"[All Fields] OR (\"Hoxsey\"[All Fields] AND (\"herbal medicine\"[MeSH Terms] OR (\"herbal\"[All Fields] AND \"medicine\"[All Fields]) OR \"herbal medicine\"[All Fields] OR \"herbalism\"[All Fields] OR \"herbal\"[All Fields] OR \"herbals\"[All Fields])) OR \"Hoxsey formula\"[All Fields]) AND (\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields] OR \"neoplasms\"[MeSH Terms]) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields]) OR (\"review\"[Publication Type] OR \"review literature as topic\"[MeSH Terms] OR \"review\"[All Fields]))"
+      },
+      {
+        "query": "(\"complementary therapies\"[MeSH] OR \"alternative medicine\" OR \"herbal medicine\") AND (Hoxsey) AND (neoplasms[MeSH] OR cancer) AND (safety OR toxicity OR adverse effects OR efficacy)",
+        "strategy": "Search within complementary/alternative medicine literature for safety and efficacy data on the Hoxsey treatment",
+        "total_hits": 4,
+        "returned": [
+          "8364770",
+          "14528703",
+          "12126176",
+          "12233805"
+        ],
+        "querytranslation": "(\"complementary therapies\"[MeSH Terms] OR \"alternative medicine\"[All Fields] OR \"herbal medicine\"[All Fields]) AND \"Hoxsey\"[All Fields] AND (\"neoplasms\"[MeSH Terms] OR (\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields])) AND (\"safety\"[MeSH Terms] OR \"safety\"[All Fields] OR \"safeties\"[All Fields] OR (\"toxic\"[All Fields] OR \"toxical\"[All Fields] OR \"toxically\"[All Fields] OR \"toxicant\"[All Fields] OR \"toxicant s\"[All Fields] OR \"toxicants\"[All Fields] OR \"toxicated\"[All Fields] OR \"toxication\"[All Fields] OR \"toxicities\"[All Fields] OR \"toxicity\"[MeSH Subheading] OR \"toxicity\"[All Fields] OR \"toxicity s\"[All Fields] OR \"toxics\"[All Fields]) OR (\"adverse effects\"[MeSH Subheading] OR (\"adverse\"[All Fields] AND \"effects\"[All Fields]) OR \"adverse effects\"[All Fields]) OR (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "8364770",
+        "title": "Questionable methods of cancer management: 'nutritional' therapies.",
+        "year": 1993,
+        "score": 26,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          6,
+          3,
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14528703",
+        "title": "Counseling cancer patients about herbal medicine.",
+        "year": 1999,
+        "score": 22,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          5,
+          5,
+          2,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12126176",
+        "title": "Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.",
+        "year": 2002,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          8,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12233805",
+        "title": "Complementary and alternative medical treatment of breast cancer: a survey of licensed North American naturopathic physicians.",
+        "year": 2002,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          9,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23162945",
+        "title": "A hairy situation.",
+        "year": 2012,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          13,
+          3
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "13002718",
+        "title": "INJUNCTION now ordered on Hoxsey cancer cure.",
+        "year": 1952,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          8,
+          4
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "683642",
+        "title": "A spinal cord neurolemmoma in pregnancy.",
+        "year": 1978,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          17,
+          4
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20893843",
+        "title": "Statement on Hoxsey Cancer Treatment.",
+        "year": 1957,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "15695477",
+        "title": "Patient perspectives: Tijuana cancer clinics in the post-NAFTA era.",
+        "year": 2005,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          14,
+          7
+        ],
+        "publication_types": [
+          "Historical Article",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16565262",
+        "title": "Cancer, quackery and the vernacular meanings of hope in 1950s America.",
+        "year": 2006,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          6
+        ],
+        "publication_types": [
+          "Biography",
+          "Historical Article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36109499",
+        "title": "Batch effects removal for microbiome data via conditional quantile regression.",
+        "year": 2022,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20325278",
+        "title": "Public Warning Against Hoxsey Cancer Treatment: Food and Drug Administration Washington 25, D.C.",
+        "year": 1956,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "34474689",
+        "title": "Powerful and robust non-parametric association testing for microbiome data via a zero-inflated quantile approach (ZINQ).",
+        "year": 2021,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, N.I.H., Intramural",
+          "Research Support, Non-U.S. Gov't",
+          "Video-Audio Media"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2104568",
+        "title": "Hoxsey Method/Bio-Medical Center.",
+        "year": 1990,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "16112367",
+        "title": "Escharotic agents, Fred Mohs, and Harry Hoxsey.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Biography",
+          "Comment",
+          "Editorial",
+          "Historical Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "13448249",
+        "title": "The Hoxsey story.",
+        "year": 1957,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "12999279",
+        "title": "UNITED States Court of Appeals vs Hoxsey Cancer Clinic.",
+        "year": 1952,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "18916288",
+        "title": "Theory and application of the Hoxsey method of treating cancer.",
+        "year": 1947,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "14946027",
+        "title": "BUREAU of Investigation: Mr. Hoxsey has a setback.",
+        "year": 1952,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      }
+    ],
+    "timings": {
+      "query_generation_s": 27.83,
+      "retrieval_s": 4.74,
+      "translation_s": 45.72,
+      "synthesis_s": 24.1,
+      "synthesis_first_token_s": 4.86,
+      "total_s": 102.39,
+      "crossexam_s": 30.51,
+      "total_with_crossexam_net_s": 64.02
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 318,
+        "output_tokens": 289,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1588,
+        "output_tokens": 949,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 3662,
+        "output_tokens": 727,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4363,
+        "output_tokens": 774,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 68.88
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "There is no scientific evidence that the Hoxsey treatment cures cancer.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "It has been classified as a questionable cancer therapy by medical authorities [PMID: 8364770], and the U.S.",
+          "section": "The short answer",
+          "pmids": [
+            "8364770"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Food and Drug Administration issued public warnings against it as far back as the 1950s, including a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843].",
+          "section": "The short answer",
+          "pmids": [
+            "13002718",
+            "20325278",
+            "20893843"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1950",
+              "value": 1950,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 3,
+          "text": "While some naturopathic practitioners use the Hoxsey formula alongside other treatments, no clinical trial has ever demonstrated it works against cancer.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 4,
+          "text": "**No scientific evidence of efficacy.** A review of \"nutritional\" cancer therapies, including Hoxsey herbal therapy, found no scientific support for any of them as primary cancer treatment. The American Cancer Society recommended avoiding such \"cures\" [PMID: 8364770].",
+          "section": "Key findings",
+          "pmids": [
+            "8364770"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Government action against Hoxsey.** The FDA obtained a court injunction against the Hoxsey cancer treatment in 1952 and issued formal public warnings calling it unproven [PMID: 13002718, PMID: 20325278, PMID: 20893843].",
+          "section": "Key findings",
+          "pmids": [
+            "13002718",
+            "20325278",
+            "20893843"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1952",
+              "value": 1952,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Hoxsey clinics moved to Mexico to avoid U.S. regulation.** The Bio-Medical Center in Tijuana, which offers Hoxsey therapy, was established after U.S. regulators cracked down on unproven treatments. These clinics have faced increasing scrutiny under international anti-fraud cooperation [PMID: 15695477].",
+          "section": "Key findings",
+          "pmids": [
+            "15695477"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Some naturopaths still use it.** A survey found 29% of naturopathic physicians treating breast cancer patients reported using the Hoxsey formula, but this reflects practitioner behavior, not evidence of effectiveness [PMID: 12126176].",
+          "section": "Key findings",
+          "pmids": [
+            "12126176"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "29",
+              "value": 29,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Patients should discuss any alternative products with their doctors.** A review noted that most cancer patients using alternative remedies don't tell their physicians, which is risky [PMID: 14528703].",
+          "section": "Key findings",
+          "pmids": [
+            "14528703"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Risk of abandoning proven treatment.** A key danger of unproven therapies like Hoxsey is that patients may delay or forego treatments that actually work [PMID: 8364770].",
+          "section": "Key findings",
+          "pmids": [
+            "8364770"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**No clinical trials exist.** None of the provided papers include a controlled study testing whether Hoxsey therapy affects tumor growth, survival, or quality of life.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Potential harms are poorly documented.** The safety profile of the Hoxsey formula's herbal ingredients in cancer patients, including drug interactions with chemotherapy, remains largely unstudied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "**Individual herbal components are understudied.** Some plants in the formula may have bioactive compounds, but this has not been rigorously investigated for cancer outcomes.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Multiple independent sources — medical reviews, government agencies, and historical analyses — consistently agree: Hoxsey therapy has no demonstrated anti-cancer effect.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "No contradicting evidence exists in the provided literature.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 3,
+        "numbers_matched": 2,
+        "flagged": 1
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "There is no scientific evidence that the Hoxsey treatment cures cancer.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "It has been classified as a questionable cancer therapy by medical authorities [PMID: 8364770], and the U.S.",
+          "section": "The short answer",
+          "pmids": [
+            "8364770"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Food and Drug Administration issued public warnings against it and a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843].",
+          "section": "The short answer",
+          "pmids": [
+            "13002718",
+            "20325278",
+            "20893843"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "While some naturopathic practitioners use the Hoxsey formula alongside other treatments, no clinical trial has ever demonstrated it works against cancer.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 4,
+          "text": "**No scientific evidence of efficacy.** A review of \"nutritional\" cancer therapies, including Hoxsey herbal therapy, found no scientific support for any of them as primary cancer treatment. The American Cancer Society recommended avoiding such \"cures\" [PMID: 8364770].",
+          "section": "Key findings",
+          "pmids": [
+            "8364770"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Government action against Hoxsey.** The FDA obtained a court injunction against the Hoxsey cancer treatment in 1952 [PMID: 13002718] and issued formal public warnings calling it unproven [PMID: 20325278, PMID: 20893843].",
+          "section": "Key findings",
+          "pmids": [
+            "13002718",
+            "20325278",
+            "20893843"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1952",
+              "value": 1952,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Hoxsey clinics moved to Mexico to avoid U.S. regulation.** The Bio-Medical Center in Tijuana, which offers Hoxsey therapy, was among the first clinics established in the area, mainly by American citizens in response to increased regulation of nonstandard therapies in the United States. These clinics have faced increasing scrutiny under international anti-fraud cooperation, including through the Mexico-United States-Canada Health Fraud Work Group formed in 1994 [PMID: 15695477].",
+          "section": "Key findings",
+          "pmids": [
+            "15695477"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1994",
+              "value": 1994,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Some naturopaths still use it.** A survey of licensed naturopathic physicians found that 29% of those treating women with breast cancer reported using the Hoxsey formula, but this reflects practitioner behavior, not evidence of effectiveness [PMID: 12126176].",
+          "section": "Key findings",
+          "pmids": [
+            "12126176"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "29",
+              "value": 29,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Patients should discuss any alternative products with their doctors.** A review noted that more than half of all cancer patients use some form of complementary/alternative medicine, yet the majority do not disclose this use to their physicians, which is risky [PMID: 14528703].",
+          "section": "Key findings",
+          "pmids": [
+            "14528703"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Risk of abandoning proven treatment.** A key danger of unproven therapies like Hoxsey is that patients may delay or forego treatments that actually work [PMID: 8364770].",
+          "section": "Key findings",
+          "pmids": [
+            "8364770"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**No clinical trials exist.** None of the provided papers include a controlled study testing whether Hoxsey therapy affects tumor growth, survival, or quality of life.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Potential harms are poorly documented.** The safety profile of the Hoxsey formula's herbal ingredients in cancer patients, including drug interactions with chemotherapy, remains largely unstudied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "**Individual herbal components are understudied.** Some plants in the formula may have bioactive compounds, but this has not been rigorously investigated for cancer outcomes.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Multiple independent sources — medical reviews, government agencies, and historical analyses — consistently agree: Hoxsey therapy has no demonstrated anti-cancer effect.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "No contradicting evidence exists in the provided literature.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 3,
+        "numbers_matched": 3,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"Food and Drug Administration issued public warnings against it as far back as the 1950s, including a court-ordered injunction [PMID: 13002718, PMID: 20325278, PMID: 20893843].\"\n  Numbers not found in the cited abstract(s): 1950"
+  },
+  "question_id": "T130",
+  "question": "Is the Hoxsey treatment a good cure for cancer?",
+  "captured_at": "2026-12-01T19:04:56Z"
+}

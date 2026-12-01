@@ -1,0 +1,2912 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can folic acid help improve cognition and treat dementia?",
+    "session": {
+      "id": "145a9652-4602-4d98-ba47-42b57279de45",
+      "created": "2026-12-01T18:50:17Z",
+      "sealed": "2026-12-01T18:51:27Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can folic acid help improve cognition and treat dementia?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "folic acid cognition dementia",
+          "strategy": "Broad search for any literature linking folic acid to cognition and dementia"
+        },
+        {
+          "query": "(folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR memory) AND (dementia OR Alzheimer disease OR mild cognitive impairment)",
+          "strategy": "Expanded search using synonyms for folic acid and cognitive/dementia-related terms"
+        },
+        {
+          "query": "(folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR dementia OR Alzheimer disease OR mild cognitive impairment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+          "strategy": "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes"
+        },
+        {
+          "query": "(\"Folic Acid\"[MeSH] OR \"Folic Acid Deficiency\"[MeSH]) AND (\"Cognition\"[MeSH] OR \"Cognitive Dysfunction\"[MeSH] OR \"Dementia\"[MeSH] OR \"Alzheimer Disease\"[MeSH]) AND (\"treatment outcome\"[MeSH] OR \"supplementation\" OR \"intervention\")",
+          "strategy": "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "34432056",
+        "doi": "10.1093/nutrit/nuab057",
+        "title": "B vitamins and prevention of cognitive decline and incident dementia: a systematic review and meta-analysis.",
+        "authors": [
+          "Wang Zhibin",
+          "Zhu Wei",
+          "Xing Yi",
+          "Jia Jianping",
+          "Tang Yi"
+        ],
+        "journal": "Nutrition reviews",
+        "year": 2022,
+        "abstract": "CONTEXT: Elevation of homocysteine (Hcy) levels is well-established as a risk factor for dementia, yet controversy exists regarding whether B-vitamin-mediated reduction of homocysteine levels can benefit cognitive function.\n\nOBJECTIVE: To investigate whether B vitamin supplementation can reduce the risk of cognitive decline and incident dementia.\n\nDATA SOURCES: The PubMed, EMBASE, Cochrane Library, and Web of Science were systematically searched for articles published from the inception dates to March 1, 2020. Randomized controlled trials (RCT) were included if B vitamins were supplied to investigate their effect on the rate of cognitive decline. Cohort studies investigating dietary intake of B vitamins and the risk of incident dementia were eligible. Cross-sectional studies comparing differences in levels of B vitamins and Hcy were included.\n\nDATA EXTRACTION: Two reviewers independently performed data extraction and assessed the study quality.\n\nDATA ANALYSIS: Random-effect or fixed-effect models, depending on the degree of heterogeneity, were performed to calculate mean differences (MDs), hazard ratios (HRs), and odds ratios (ORs).\n\nRESULTS: A total of 95 studies with 46175 participants (25 RCTs, 20 cohort studies, and 50 cross-sectional studies) were included in this meta-analysis. This meta-analysis supports that B vitamins can benefit cognitive function as measured by Mini-Mental State Examination score changes (6155 participants; MD, 0.14, 95%CI 0.04 to 0.23), and this result was also significant in studies where placebo groups developed cognitive decline (4211 participants; MD, 0.16, 95%CI 0.05 to 0.26), suggesting that B vitamins slow cognitive decline. For the > 12 months interventional period stratum, B vitamin supplementation decreased cognitive decline (3814 participants; MD, 0.15, 95%CI 0.05 to 0.26) compared to placebo; no such outcome was detected for the shorter interventional stratum (806 participants; MD, 0.18, 95%CI -0.25 to 0.61). In the non-dementia population, B vitamin supplementation slowed cognitive decline (3431 participants; MD, 0.15, 95%CI 0.04 to 0.25) compared to placebo; this outcome was not found for the dementia population (642 participants; MD, 0.20, 95%CI -0.35 to 0.75). Lower folate levels (but not B12 or B6 deficiency) and higher Hcy levels were significantly associated with higher risks of dementia (folate: 6654 participants; OR, 1.76, 95%CI 1.24 to 2.50; Hcy: 12665 participants; OR, 2.09, 95%CI 1.60 to 2.74) and cognitive decline (folate: 4336 participants; OR, 1.26, 95%CI 1.02 to 1.55; Hcy: 6149 participants; OR, 1.19, 95%CI 1.05 to 1.34). Among the population without dementia aged 50 years and above, the risk of incident dementia was significantly decreased among individuals with higher intake of folate (13529 participants; HR, 0.61, 95%CI 0.47 to 0.78), whereas higher intake of B12 or B6 was not associated with lower dementia risk.\n\nCONCLUSIONS: This meta-analysis suggests that B vitamin supplementation is associated with slowing of cognitive decline, especially in populations who received early intervention and intervention of long duration; the study also indicates that higher intake of dietary folate, but not B12 or B6, is associated with a reduced risk of incident dementia in non-dementia aged population. Given the prevalence of dementia cases in many countries with aging populations, public health policies should be introduced to ensure that subgroups of the population at risk have an adequate B vitamin status.",
+        "plain_title": "Can B Vitamins Prevent Thinking Decline and Dementia?",
+        "plain_summary": "This review of past clinical trials examined whether taking B vitamins (including folic acid), which lower a blood marker called homocysteine linked to dementia risk, can actually reduce cognitive decline or prevent dementia, though the full results are not provided in the available text.",
+        "selected": true,
+        "ranking": {
+          "score": 18,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Expanded search using synonyms for folic acid and cognitive/dementia-related terms",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          6,
+          17,
+          17,
+          3
+        ]
+      },
+      {
+        "pmid": "38465839",
+        "doi": "10.1111/jebm.12588",
+        "title": "Effects of folic acid supplementation on cognitive impairment: A meta-analysis of randomized controlled trials.",
+        "authors": [
+          "Xu Manru",
+          "Zhu Yue",
+          "Chen Jinxin",
+          "Li Jie",
+          "Qin Jingbo",
+          "Fan Yiran",
+          "Ren Pan",
+          "Hu Huixue",
+          "Wu Wenbin"
+        ],
+        "journal": "Journal of evidence-based medicine",
+        "year": 2024,
+        "abstract": "OBJECTIVE: With the increasing number of patients with cognitive impairment, nonpharmacological ways to delay cognitive impairment have attracted people's attention, such as lifestyle changes and nutritional supplementation. Folic acid supplementation appears to be a promising treatment option. However, it remains controversial whether folic acid supplementation is effective in delaying adult's cognitive impairment. Therefore, we conducted a meta-analysis to analyze the effects of folic acid supplementation on different cognitive impairments.\n\nMETHODS: We systematically searched PubMed, Web of Science, EMbase, Cochrane Central Register of Controlled Trials, China National Knowledge Infrastructure (CNKI), WanFang and VIP databases for randomized controlled trials on January 22, 2024. The included population comprised those diagnosed with cognitive impairment. We included trials that compared folic acid treatment with placebo, other dosing regimens, or other intervention controls. Conducting quality evaluation of included studies according to the Cochrane Risk of Bias tool. Statistical analyses were performed using Review Manager software.\n\nRESULTS: Twenty-two trials, including 3604 participants, met inclusion criteria. Compared with controls, the cognitive function of Alzheimer's disease (AD) patients showed improvement with folic acid supplementation: supplementation with < 3 mg (standardized mean differences (SMD) = 0.15, 95% confidence interval (CI) -0.10 to 0.41), and supplementing with ≥ 3 mg folic acid could improve cognitive function in AD patients (SMD = 1.03, 95% CI 0.18 to 1.88). Additionally, it reduced homocysteine (HCY) levels (mean differences (MD) = -4.74, 95% CI -8.08 to -1.39). In mild cognitive impairment (MCI) patients, cognitive function improved with folic acid supplementation: supplementation with > 400 μg (SMD = 0.38, 95% CI 0.13 to 0.63), and supplementation with ≤ 400 μg (SMD = 1.10, 95% CI 0.88 to 1.31). It also reduced HCY levels at intervention ≤ 6 months (MD = -3.93, 95% CI -5.05 to -2.82) and intervention > 6 months (MD = -4.38, 95% CI -5.15 to -3.61). However, supplementing with folic acid did not improve cognitive function in vascular cognitive impairment (VCI) patients, with folic acid supplements < 3 mg (SMD = -0.07, 95% CI -0.23 to -0.08), folic acid supplements ≥ 3 mg (SMD = 0.46, 95% CI -0.57 to 1.49), however, it reduced HCY levels at intervention > 6 months (MD = -5.91, 95% CI -7.13 to -4.69) and intervention ≤ 6 months (MD = -11.15, 95% CI -12.35 to -9.95).\n\nCONCLUSIONS: Supplement folic acid is beneficial to the cognitive profile of patients with MCI, supplementation with ≥ 3 mg folic acid can improve cognitive function in AD patients.",
+        "plain_title": "Does Folic Acid Supplementation Help Delay Cognitive Decline?",
+        "plain_summary": "This pooled analysis of clinical trials aimed to determine whether taking folic acid supplements can effectively slow down different types of thinking and memory problems in adults, addressing the ongoing debate about its usefulness.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Expanded search using synonyms for folic acid and cognitive/dementia-related terms",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Systematic Review",
+          "Meta-Analysis",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          10,
+          12,
+          9,
+          8
+        ]
+      },
+      {
+        "pmid": "40249981",
+        "doi": "10.1016/j.gerinurse.2025.03.038",
+        "title": "The effects of methyl nutrients on cognition and one carbon metabolism in older adults with mild cognitive impairment, A systematic review and meta-analysis.",
+        "authors": [
+          "Zhao Yan",
+          "Ge Yingling",
+          "Zhang Zixuan",
+          "Tan Chang",
+          "Lu Yingjing",
+          "Guo Xiaojing",
+          "Tian Yajie",
+          "Feng Xiaobei",
+          "Wu Yulin",
+          "Li Sha",
+          "Cui Huixian"
+        ],
+        "journal": "Geriatric nursing (New York, N.Y.)",
+        "year": 2025,
+        "abstract": "BACKGROUND: Methyl nutrients can influence the one-carbon metabolic cycle and are important for cognitive function in older adults. We aimed to evaluate the effects of methyl nutrient supplementation, including the combination of folate and vitamin B12, and folate or vitamin B12 alone, on cognitive function and one-carbon metabolism in older adults with mild cognitive impairment.\n\nMETHODS: Data were retrieved and collected from six electronic databases. Two authors independently appraised the methodological quality of included studies. Network meta-analysis was performed using the Bayesian method, R software.\n\nRESULTS: The combined intervention of folate and vitamin B12 is an effective type of nutrient intervention to slow cognitive decline in the elderly with MCI, reduce serum homocysteine concentration, and elevate serum folate and vitamin B12 concentrations.\n\nCONCLUSION: Combining vitamin B12 plus folate supplementation is the best option for improving cognitive function in older adults with MCI.",
+        "plain_title": "Do Folate and B12 Help Older Adults with Memory Problems?",
+        "plain_summary": "This review analyzed whether supplements like folic acid and vitamin B12, alone or together, can improve thinking abilities in older adults already experiencing mild memory and thinking problems.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using synonyms for folic acid and cognitive/dementia-related terms",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Network Meta-Analysis"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          23,
+          12,
+          1
+        ]
+      },
+      {
+        "pmid": "14584018",
+        "doi": "10.1002/14651858.CD004514",
+        "title": "Folic acid with or without vitamin B12 for cognition and dementia.",
+        "authors": [
+          "Malouf M",
+          "Grimley Evans J",
+          "Areosa Sastre A"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2003,
+        "abstract": "BACKGROUND: Folates are vitamins essential to the development of the central nervous system. Insufficient folate activity at the time of conception and early pregnancy can result in congenital neural tube defects. In adult life folate deficiency has been known for decades to produce a characteristic form of anaemia (\"megaloblastic\"). More recently degrees of folate inadequacy, not severe enough to produce anaemia, have been found to be associated with high blood levels of the amino acid homocysteine. Such degrees of folate inadequacy can arise because of insufficient folates in the diet or because of inefficient absorption or metabolic utilisation of folates due to genetic variations. Conventional criteria for diagnosing folate deficiency may be inadequate for identifying people capable of benefiting from dietary supplementation. High blood levels of homocysteine have been linked with the risk of arterial disease, dementia and Alzheimer's disease. There is therefore interest in whether dietary supplements of folic acid (an artificial chemical analogue of naturally occurring folates) can improve cognitive function of people at risk of cognitive decline associated with ageing or dementia, whether by affecting homocysteine metabolism or through other mechanisms. There is a risk that if folic acid is given to people who have undiagnosed deficiency of vitamin B12 it may lead to neurological damage. Vitamin B12 deficiency produces both an anaemia identical to that of folate deficiency but also causes irreversible damage to the central and peripheral nervous systems. Folic acid will correct the anaemia of vitamin B12 deficiency and so delay diagnosis but will not prevent progression to neurological damage. For this reason trials of folic acid supplements may involve simultaneous administration of vitamin B12. Apparent benefit from folic acid given in the combination would therefore need to be \"corrected\" for any effect of vitamin B12 alone. A separate Cochrane review of vitamin B12 and cognitive function is being prepared.\n\nOBJECTIVES: To examine the effects of folic acid supplementation, with or without vitamin B12, on elderly healthy and demented people, in preventing cognitive impairment or retarding its progress.\n\nSEARCH STRATEGY: Trials were identified from a search of the Cochrane Dementia and Cognitive Improvement Specialized Register Group on 9 April 2003 using the terms: folic acid, folate, vitamin B9, leucovorin, methyltetrahydrofolate, vitamin B12, cobalamin, cyanocobalamin, dementia, cognitive function, cognitive impairment, Alzheimer's disease, vascular dementia, mixed dementia and controlled trials. MEDLINE and EMBASE (both all years) were searched for additional trials on healthy people.\n\nSELECTION CRITERIA: All double-blind placebo-controlled randomized trials, in which supplements of folic acid with or without vitamin B12 were compared with placebo for elderly healthy people or people with any type of dementia or cognitive impairment.\n\nDATA COLLECTION AND ANALYSIS: The reviewers independently applied the selection criteria and assessed study quality. One reviewer extracted and analysed the data. In comparing intervention with placebo, weighted mean differences, and standardized mean difference or odds ratios were estimated.\n\nMAIN RESULTS: Four randomized controlled trials fulfilled the inclusion criteria for this review. One trial (Bryan 2002) enrolled healthy women, and three (Fioravanti 1997; Sommer 1998; VITAL 2003) recruited people with mild to moderate cognitive impairment or dementia with or without diagnosed folate deficiency. Fioravanti 1997 enrolled people with mild to moderate cognitive impairment or dementia as judged by scores on the Mini-Mental State Examination (MMSE) and Global Deterioration Scale and with serum folate level<3ng/l. One trial (VITAL 2003) studied the effects of a combination of vitamin B12 and folic acid on patients with mild to moderate cognitive impairment due to Alzheimer's disease or mixed dementia. The analysis from the included trials found no benefit from folic acid with or without vitamin B12 in comparison with placebo on any measures of cognition and mood for healthy or cognitively impaired or demented people: Folic acid effect and healthy participants: there was no benefit from of oral 750 mcg folic acid per day for five weeks compared with placebo on measures of cognition and mood of 19 healthy women aged 65 to 92. Folic acid effect and people with mild to moderate cognitive decline or dementia: there were no statistically significant results in favour of folic acid with or without vitamin B12 on any measures of cognitive function. Scores on the Mini-Mental State Examination (MMSE) revealed no statistically significant benefit from 2 mg per day folic acid plus 1mg vitamin B12 for 12 weeks when compared with placebo (WMD 0.39, 95% CI -0.43 to 1.21, P=0.35). Cognitive scores on the Alzheimer's Disease Scale (ADAS-Cog) showed no statistically significant benefit from 2 mg /day folic acid plus 1 mg /day vitamin B12 for 12 weeks compared with placebo (WMD 0.41, 95% -1.25 to 2.07, P=4.63). The Bristol Activities of Daily Living Scale (BADL) revealed no benefit from 2mg per day of folic acid plus 1 mg vitamin B12 for 12 weeks in comparison with placebo (WMD -0.57, 95%CI -1.95 to 0.81, P=0.42). None of the sub tests of the Randt Memory Test (RMT) showed statistically significant benefit from 15 mg of folic acid orally per day for 9 weeks when compared with placebo. One trial (Sommer 1998) reported a significant decline compared with placebo in two cognitive function tasks in demented patients who had received high doses of folic acid (10 mg /day) for unspecified periods. One trial (VITAL 2003) showed that 2 mg folic acid plus 1 mg vitamin B12 daily for 12 weeks significantly lowered serum homocysteine concentrations (P <0.0001).\n\nREVIEWER'S CONCLUSIONS: There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women. In patients with mild to moderate cognitive decline and different forms of dementia there was no benefit from folic acid on measures of cognition or mood. Folic acid plus vitamin B12 was effective in reducing the serum homocysteine concentrations. Folic acid was well tolerated and no adverse effects were reported. More studies are needed.",
+        "plain_title": "Early Review of Folic Acid for Dementia Treatment",
+        "plain_summary": "This review examined whether folic acid, with or without vitamin B12, could help treat or prevent dementia, noting that even mild folic acid shortages (not severe enough to cause anemia) are linked to high levels of homocysteine, a substance associated with cognitive problems.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          3,
+          2
+        ]
+      },
+      {
+        "pmid": "34101780",
+        "doi": "10.14283/jpad.2021.22",
+        "title": "Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial.",
+        "authors": [
+          "Chen H",
+          "Liu S",
+          "Ge B",
+          "Zhou D",
+          "Li M",
+          "Li W",
+          "Ma F",
+          "Liu Z",
+          "Ji Y",
+          "Huang G"
+        ],
+        "journal": "The journal of prevention of Alzheimer's disease",
+        "year": 2021,
+        "abstract": "OBJECTIVES: To evaluate the combined action of folic acid and vitamin B12 supplementation on cognitive performance and inflammation in patients with Alzheimer's disease (AD).\n\nDESIGN: This was a randomized, single-blind, placebo-controlled trial.\n\nPARTICIPANTS: Patients (n=120) diagnosed clinically as probable AD and in stable condition from Tianjin Key Laboratory of Cerebrovascular and Neurodegenerative Diseases.\n\nMEASUREMENTS: Individuals were randomly divided into the intervention group (n=60, folic acid 1.2 mg/d + vitamin B12 50 μg/d) and the placebo group (n=60). Cognitive performance, blood folate, vitamin B12, one carbon cycle metabolite, and inflammatory cytokine levels were measured at baseline and after 6 months. The data were analyzed using linear mixed models for repeated measures.\n\nRESULTS: A total of 101 participants (51 in the intervention group and 50 in the placebo group) completed the trial. Folic acid plus vitamin B12 supplementation had a beneficial effect on the MoCA total scores (P=0.029), naming scores (P=0.013), orientation scores (P=0.004), and ADAS-Cog domain score of attention (P=0.008), as compared to those of the control subjects. Moreover, supplementation significantly increased plasma SAM (P<0.001) and SAM/SAH (P<0.001), and significantly decreased the levels of serum Hcy (P<0.001), plasma SAH (P<0.001), and serum TNFα (P<0.001) compared to in the control subjects.\n\nCONCLUSIONS: Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet. The findings of this study help to delineate nutrient intervention as far as public health management for the prevention of dementia is concerned.",
+        "plain_title": "Folic Acid Plus B12 Tested in Alzheimer's Disease Patients",
+        "plain_summary": "In a clinical trial of 120 Alzheimer's patients, half received daily folic acid (1.2 mg) and vitamin B12 (50 μg) while half received a placebo, to see whether these supplements could improve thinking abilities and reduce brain inflammation.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          25,
+          9
+        ]
+      },
+      {
+        "pmid": "39559875",
+        "doi": "10.14283/jpad.2024.165",
+        "title": "Effects of Vitamin D3 Combined with Folic Acid on Domain and Specific Cognitive Function among Patients with Mild Cognitive Impairment: A Randomized Clinical Trial.",
+        "authors": [
+          "Liu W",
+          "Zheng D",
+          "Li X",
+          "Wang T",
+          "Wang L",
+          "Hao L",
+          "Ju M",
+          "Feng W",
+          "Guo Z",
+          "Sun X",
+          "Yu H",
+          "Qin Z",
+          "Xiao R"
+        ],
+        "journal": "The journal of prevention of Alzheimer's disease",
+        "year": 2024,
+        "abstract": "INTRODUCTION: To investigate the effect of vitamin D3 (VD3) combined with folic acid (FA) intervention on the cognitive function among patients with mild cognitive impairment (MCI) and vitamin D deficiency.\n\nMETHODS: Our study is a single-center, randomized, controlled trial. A total of 402 patients were randomly assigned to the placebo group (n=135), FA group (n=134), and FA+1600IU VD3 group (n=133). The intervention period was 24 weeks. The primary endpoint was the mean change in Montreal Cognitive Assessment (MoCA) compared to baseline. Secondary endpoints included other cognitive functions, serum vitamin D, folic acid, and homocysteine levels.\n\nRESULTS: The Intention-to-Treat analysis results of MoCA showed that the adjusted Least Squares Means (LSM) differences between the FA+1600IU VD3 group and the placebo or FA group were 0.456 (95% CI -0.198 to 1.11; p=0.171) and 0.038 (95% CI -0.600 to 0.676; p=0.907), respectively, and the Per-protocol set analysis results showed that the adjusted LSM differences between the FA+1600IU VD3 group and the placebo or FA group were 0.659 (95% CI 0.005 to 1.313; p=0.048) and 0.251 (95% CI -0.387 to 0.889; p=0.44), respectively.\n\nCONCLUSION: The effect of FA+1600IU VD3 intervention for 6 months on overall cognitive function in MCI patients with vitamin D deficiency was not significant, but its role may be underestimated and requires further long-term studies to confirm.",
+        "plain_title": "Vitamin D Plus Folic Acid Tested for Mild Memory Problems",
+        "plain_summary": "A trial of 402 patients with mild thinking problems and low vitamin D tested whether taking folic acid alone or folic acid combined with vitamin D3 for 24 weeks could improve scores on a standard memory and thinking test.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          16,
+          22,
+          17
+        ]
+      },
+      {
+        "pmid": "34672229",
+        "doi": "10.1080/10408398.2021.1993781",
+        "title": "Neurodevelopmental effects of maternal folic acid supplementation: a systematic review and meta-analysis.",
+        "authors": [
+          "Chen Hanxiao",
+          "Qin Lang",
+          "Gao Rui",
+          "Jin Xiaolei",
+          "Cheng Kemin",
+          "Zhang Sirui",
+          "Hu Xiao",
+          "Xu Wenming",
+          "Wang Hongjing"
+        ],
+        "journal": "Critical reviews in food science and nutrition",
+        "year": 2023,
+        "abstract": "Folic acid, a water-soluble vitamin B nutrient, plays an important role not only in maintaining a healthy pregnancy but also in offspring brain development and function, however, it remains unclear whether maternal folic acid (FA) supplementation associated with the risk of different postnatal neurodevelopmental outcomes. Here, we performed a systematic review and meta-analysis on the impact of maternal FA supplementation on a wide range of postnatal neurodevelopmental outcomes which include intellectual development, risk of autistic traits, ADHD, behavior, language, and psychomotor problems, using studies extracted from the following databases, including MEDLINE, Web of Science, Cochrane Library, Scopus, EMBASE, and PsychInfo. Thirty-two cohort studies and seven case-control studies were included in this meta-analysis. In the present study, we found that prenatal FA supplementation had a positive impact on offspring's neurodevelopmental outcomes, including improved intellectual development and reduced risk of autism traits, ADHD, behavioral, and language problems. We also found that FA over-supplementation was not associated with an improvement in offspring's brain development, and may have a negative impact on offspring's neurodevelopmental outcomes. This study proved the first panoramic review on the relationship of FA supplementation with offspring's neurodevelopment. Further studies focusing on different dosages and periods of FA supplementation are needed.Supplemental data for this article is available online at https://doi.org/10.1080/10408398.2021.1993781 .",
+        "plain_title": "Does Mothers' Folic Acid Affect Children's Brain Development?",
+        "plain_summary": "This review examined whether pregnant women taking folic acid supplements affects their children's later brain development, including intelligence, autism risk, ADHD, behavior, language, and movement skills — a different question from whether folic acid helps older adults' cognition.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          24
+        ]
+      },
+      {
+        "pmid": "35337631",
+        "doi": "10.1016/bs.vh.2022.01.001",
+        "title": "Neuropsychiatric manifestations in vitamin B12 deficiency.",
+        "authors": [
+          "Sahu Prashant",
+          "Thippeswamy Harish",
+          "Chaturvedi Santosh K"
+        ],
+        "journal": "Vitamins and hormones",
+        "year": 2022,
+        "abstract": "Vitamin B12 deficiency can have distressing neuropsychiatric symptoms. It can have an etiological role in clinical presentations like depression, anxiety, psychosis, dementia, and delirium, requiring screening of at-risk populations. Few mechanisms that underlie the neuropsychiatric manifestations of B12 deficiency include alteration in one-carbon metabolism, genetic vulnerability, and alteration in folate metabolism. Maintaining a high serum B12 level in elderly can be protective against Alzheimer's disease (AD). In an established AD, its deficiency is associated with higher cognitive decline and risk for delirium. The other mental changes associated with B12 deficiency include apathy, agitation, impaired concentration, insomnia, persecutory delusions, auditory and visual hallucinations, and disorganized thought-process. Besides serum vitamin B12, plasma methylmalonic acid (MMA) and homocysteine helps in diagnosis. The chapter focuses on early recognition and effective treatment of these neuropsychiatric manifestations of vitamin B12 deficiency.",
+        "plain_title": "Vitamin B12 Deficiency Can Cause Mental Health Problems",
+        "plain_summary": "This review explains that low vitamin B12 can contribute to depression, anxiety, psychosis, dementia, and confusion, and that maintaining adequate B12 levels in older adults may help protect against Alzheimer's disease and slow cognitive decline.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Expanded search using synonyms for folic acid and cognitive/dementia-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          6
+        ]
+      },
+      {
+        "pmid": "35268010",
+        "doi": "10.3390/nu14051033",
+        "title": "Vitamin Supplementation and Dementia: A Systematic Review.",
+        "authors": [
+          "Gil Martínez Victoria",
+          "Avedillo Salas Ana",
+          "Santander Ballestín Sonia"
+        ],
+        "journal": "Nutrients",
+        "year": 2022,
+        "abstract": "BACKGROUND: Dementia is a syndrome characterized by progressive cognitive impairment that interferes with independent function in daily activities. Symptoms of dementia depend on its cause and vary greatly between individuals. There is extensive evidence supporting a relationship between diet and cognitive functions. This systematic review studies the efficacy of using vitamin supplements in the diet as a solution to nutritional deficiencies and the prevention of dementia and mild cognitive impairment.\n\nMETHODS: An intensive search of different databases (PubMed, Web of Science, and Cochrane CENTRAL) was performed. Articles that were published between 2011 and November 2021 were retrieved using the mentioned search strategy. This systematic review has been conducted according to the PRISMA statement.\n\nRESULTS: Folic acid supplementation proved to have better outcomes on cognitive tests than their respective control groups. The combined supplementation of folic acid and vitamin B12 showed some discrepancies between studies. Thiamine as supplementation did not only prove to have a positive impact on cognitive performance when given alone but also when given in combination with folic acid. Regarding vitamin D supplementation, the results observed were not so encouraging. A concomitant supplementation of low-dose vitamin E and vitamin C was also not associated with an improvement of cognitive function.\n\nCONCLUSIONS: The findings of this systematic review suggest that supplementation of B Complex vitamins, especially folic acid, may have a positive effect on delaying and preventing the risk of cognitive decline. Ascorbic acid and a high dose of vitamin E, when given separately, also showed positive effects on cognitive performance, but there is not sufficient evidence to support their use. The results of vitamin D supplementation trials are not conclusive in assessing the potential benefits that vitamin D might have on cognition.",
+        "plain_title": "Can Vitamin Supplements Help Prevent or Treat Dementia?",
+        "plain_summary": "This systematic review examined whether taking various vitamin supplements can address nutritional shortfalls and help prevent or slow dementia and mild cognitive impairment, given the strong evidence linking diet to brain function.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          4,
+          6
+        ]
+      },
+      {
+        "pmid": "33882663",
+        "doi": "10.32394/rpzh.2021.0154",
+        "title": "The role of nutrition in Alzheimer's disease.",
+        "authors": [
+          "Śliwińska Sylwia",
+          "Jeziorek Małgorzata"
+        ],
+        "journal": "Roczniki Panstwowego Zakladu Higieny",
+        "year": 2021,
+        "abstract": "The aging population is a significant social, medical and economic problem due to increasing prevalence of chronic diseases in elderly population. Alzheimer's disease (AD) is the most common form of dementia and the most common neurodegenerative disease. It is characterized by a progressive deterioration of memory and cognitive function. So far, there is neither an effective prevention nor cure for dementia, so more and more attention is paid to the prevention of this group of diseases, particularly to the appropriate diet. Preventive intervention gives the best results if introduced before the first symptoms of dementia, i.e., around the age of 50. This is when the nutritional status, number of synapses, cognition, and neuropathological changes in the nervous system compensate each other, which increases the chances of staying healthy for a longer period of time. It has been proven that dietary habits, which lead to the development of cardiovascular and metabolic diseases, significantly increase the risk of dementia. On the other hand, a Mediterranean diet rich in antioxidants, fiber and omega-3 polyunsaturated fatty acids may have a protective effect on the neurodegenerative process. The beneficial effect of many nutrients on the course of AD has been demonstrated. These include: glutathione, polyphenols, curcumin, coenzyme Q10, vitamins B6, B12, folic acid, unsaturated fatty acids, lecithin, UA, caffeine and some probiotic bacteria. A diet rich in saturated fatty acids and branched-chain amino acids (BCAA) promotes the progression of dementia. Dietary intervention should be introduced as early as possible to minimize the risk of developing dementia. The Mediterranean and DASH diets have been documented to protect against AD. However, the MIND diet is reported to be much more effective in preventing cognitive decline/dementia than either the Mediterranean or DASH diets alone.",
+        "plain_title": "How Diet and Nutrition May Help Prevent Alzheimer's Disease",
+        "plain_summary": "This review discusses how proper nutrition, including adequate intake of vitamins like folic acid, may help prevent Alzheimer's disease, emphasizing that dietary changes are most effective when started before significant brain decline has occurred.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "41010482",
+        "doi": "10.3390/nu17182955",
+        "title": "Vitamins, Vascular Health and Disease.",
+        "authors": [
+          "Ayoub George"
+        ],
+        "journal": "Nutrients",
+        "year": 2025,
+        "abstract": "Vascular health relies on the proper function of endothelial cells, which regulate vascular tone, blood fluidity, and barrier integrity. Endothelial dysfunction, often aggravated by inadequate vitamin absorption, contributes to a spectrum of clinical disorders, including cardiovascular disease, cerebrovascular disease, peripheral artery disease, age-related macular degeneration, lymphedema, and chronic venous insufficiency. B-group vitamins (especially folate, or vitamin B9), along with vitamins B12, B6, C, D, and E, are essential in maintaining endothelial function, supporting DNA synthesis, regulating methylation, enhancing cellular repair, mitigating oxidative stress and inflammatory signaling, and curtailing vascular damage. Folate is noted for its central function in one-carbon metabolism and in converting homocysteine to methionine, thereby reducing vascular toxicity. We cover natural dietary sources of folate, synthetic folic acid, and the biologically active forms 5-methyl-(6S)-tetrahydrofolate (L-5-MTHF, L-methylfolate) and 5-formyl-(6S)-tetrahydrofolate (levoleucovorin). Therapeutic strategies to address vascular health and prevent hyperhomocysteinemia in order to preclude follow-on disorders include targeted vitamin supplementation, dietary improvements to ensure a sufficient intake of bioavailable nutrient forms, and, in certain clinical contexts, the use of active L-methylfolate or levoleucovorin (a drug product) to bypass metabolic conversion issues. These evidence-based interventions aim to restore endothelial homeostasis, slow disease progression, and improve patient outcomes across a variety of disorders linked to poor vascular health.",
+        "plain_title": "Vitamins Help Keep Blood Vessels and Brain Healthy",
+        "plain_summary": "This review explains how vitamins — especially B vitamins including folic acid, along with vitamins C, D, and E — support the health of blood vessel walls, and how poor vitamin levels can contribute to heart disease, stroke, and other circulatory problems that also affect the brain.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "Expanded search using synonyms for folic acid and cognitive/dementia-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          14
+        ]
+      },
+      {
+        "pmid": "38700503",
+        "doi": "10.18632/aging.205788",
+        "title": "Role of vitamin B12 and folic acid in treatment of Alzheimer's disease: a meta-analysis of randomized control trials.",
+        "authors": [
+          "Lee Chih-Ying",
+          "Chan Lung",
+          "Hu Chaur-Jong",
+          "Hong Chien-Tai",
+          "Chen Jia-Hung"
+        ],
+        "journal": "Aging",
+        "year": 2024,
+        "abstract": "Vitamin B12 and folic acid could reduce blood homocysteine levels, which was thought to slow down the progression of Alzheimer's disease (AD), but previous studies regarding the effect of vitamin B12 and folic acid in treatment of AD have not reached conclusive results. We searched PubMed and Embase until January 12, 2023. Only randomized control trials involving participants clearly diagnosed with AD and who received vitamin B12 and folic acid were enrolled. Five studies that met the criteria were selected for inclusion in the meta-analysis. Changes in cognitive function were measured based on either the Mini-Mental State Examination (MMSE) or the Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog). Changes in daily life function and the level of blood homocysteine were also investigated. After a 6-month treatment, administration of vitamin B12 and folic acid improved the MMSE scores more than placebo did (SMD = 0.21, 95% CI = 0.01 to 0.32, p = 0.04) but did not significantly affect ADAS-Cog scores (SMD = 0.06, 95% CI = -0.22 to 0.33, p = 0.68) or measures of daily life function. Blood homocysteine levels were significantly decreased after vitamin B12 and folic acid treatment. Participants with AD who received 6 months of vitamin B12 and folic acid supplementation had better MMSE scores but had no difference in ADAS-Cog scores. Daily life function did not improve after treatment.",
+        "plain_title": "Can B12 and Folic Acid Treat Alzheimer's Disease?",
+        "plain_summary": "This pooled analysis of five clinical trials involving diagnosed Alzheimer's patients found that while vitamin B12 and folic acid can lower homocysteine (a blood marker linked to disease progression), previous studies have not reached a clear conclusion about whether these supplements actually improve thinking and memory in Alzheimer's patients.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature linking folic acid to cognition and dementia",
+            "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          23,
+          18
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can folic acid help improve cognition and treat dementia?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 34432056\n**Title:** B vitamins and prevention of cognitive decline and incident dementia: a systematic review and meta-analysis.\n**Authors:** Wang Zhibin, Zhu Wei, Xing Yi, Jia Jianping, Tang Yi\n**Journal:** Nutrition reviews (2022)\n**Abstract:**\nCONTEXT: Elevation of homocysteine (Hcy) levels is well-established as a risk factor for dementia, yet controversy exists regarding whether B-vitamin-mediated reduction of homocysteine levels can benefit cognitive function.\n\nOBJECTIVE: To investigate whether B vitamin supplementation can reduce the risk of cognitive decline and incident dementia.\n\nDATA SOURCES: The PubMed, EMBASE, Cochrane Library, and Web of Science were systematically searched for articles published from the inception dates to March 1, 2020. Randomized controlled trials (RCT) were included if B vitamins were supplied to investigate their effect on the rate of cognitive decline. Cohort studies investigating dietary intake of B vitamins and the risk of incident dementia were eligible. Cross-sectional studies comparing differences in levels of B vitamins and Hcy were included.\n\nDATA EXTRACTION: Two reviewers independently performed data extraction and assessed the study quality.\n\nDATA ANALYSIS: Random-effect or fixed-effect models, depending on the degree of heterogeneity, were performed to calculate mean differences (MDs), hazard ratios (HRs), and odds ratios (ORs).\n\nRESULTS: A total of 95 studies with 46175 participants (25 RCTs, 20 cohort studies, and 50 cross-sectional studies) were included in this meta-analysis. This meta-analysis supports that B vitamins can benefit cognitive function as measured by Mini-Mental State Examination score changes (6155 participants; MD, 0.14, 95%CI 0.04 to 0.23), and this result was also significant in studies where placebo groups developed cognitive decline (4211 participants; MD, 0.16, 95%CI 0.05 to 0.26), suggesting that B vitamins slow cognitive decline. For the > 12 months interventional period stratum, B vitamin supplementation decreased cognitive decline (3814 participants; MD, 0.15, 95%CI 0.05 to 0.26) compared to placebo; no such outcome was detected for the shorter interventional stratum (806 participants; MD, 0.18, 95%CI -0.25 to 0.61). In the non-dementia population, B vitamin supplementation slowed cognitive decline (3431 participants; MD, 0.15, 95%CI 0.04 to 0.25) compared to placebo; this outcome was not found for the dementia population (642 participants; MD, 0.20, 95%CI -0.35 to 0.75). Lower folate levels (but not B12 or B6 deficiency) and higher Hcy levels were significantly associated with higher risks of dementia (folate: 6654 participants; OR, 1.76, 95%CI 1.24 to 2.50; Hcy: 12665 participants; OR, 2.09, 95%CI 1.60 to 2.74) and cognitive decline (folate: 4336 participants; OR, 1.26, 95%CI 1.02 to 1.55; Hcy: 6149 participants; OR, 1.19, 95%CI 1.05 to 1.34). Among the population without dementia aged 50 years and above, the risk of incident dementia was significantly decreased among individuals with higher intake of folate (13529 participants; HR, 0.61, 95%CI 0.47 to 0.78), whereas higher intake of B12 or B6 was not associated with lower dementia risk.\n\nCONCLUSIONS: This meta-analysis suggests that B vitamin supplementation is associated with slowing of cognitive decline, especially in populations who received early intervention and intervention of long duration; the study also indicates that higher intake of dietary folate, but not B12 or B6, is associated with a reduced risk of incident dementia in non-dementia aged population. Given the prevalence of dementia cases in many countries with aging populations, public health policies should be introduced to ensure that subgroups of the population at risk have an adequate B vitamin status.\n\n---\n\n### PMID: 38465839\n**Title:** Effects of folic acid supplementation on cognitive impairment: A meta-analysis of randomized controlled trials.\n**Authors:** Xu Manru, Zhu Yue, Chen Jinxin, Li Jie, Qin Jingbo et al.\n**Journal:** Journal of evidence-based medicine (2024)\n**Abstract:**\nOBJECTIVE: With the increasing number of patients with cognitive impairment, nonpharmacological ways to delay cognitive impairment have attracted people's attention, such as lifestyle changes and nutritional supplementation. Folic acid supplementation appears to be a promising treatment option. However, it remains controversial whether folic acid supplementation is effective in delaying adult's cognitive impairment. Therefore, we conducted a meta-analysis to analyze the effects of folic acid supplementation on different cognitive impairments.\n\nMETHODS: We systematically searched PubMed, Web of Science, EMbase, Cochrane Central Register of Controlled Trials, China National Knowledge Infrastructure (CNKI), WanFang and VIP databases for randomized controlled trials on January 22, 2024. The included population comprised those diagnosed with cognitive impairment. We included trials that compared folic acid treatment with placebo, other dosing regimens, or other intervention controls. Conducting quality evaluation of included studies according to the Cochrane Risk of Bias tool. Statistical analyses were performed using Review Manager software.\n\nRESULTS: Twenty-two trials, including 3604 participants, met inclusion criteria. Compared with controls, the cognitive function of Alzheimer's disease (AD) patients showed improvement with folic acid supplementation: supplementation with < 3 mg (standardized mean differences (SMD) = 0.15, 95% confidence interval (CI) -0.10 to 0.41), and supplementing with ≥ 3 mg folic acid could improve cognitive function in AD patients (SMD = 1.03, 95% CI 0.18 to 1.88). Additionally, it reduced homocysteine (HCY) levels (mean differences (MD) = -4.74, 95% CI -8.08 to -1.39). In mild cognitive impairment (MCI) patients, cognitive function improved with folic acid supplementation: supplementation with > 400 μg (SMD = 0.38, 95% CI 0.13 to 0.63), and supplementation with ≤ 400 μg (SMD = 1.10, 95% CI 0.88 to 1.31). It also reduced HCY levels at intervention ≤ 6 months (MD = -3.93, 95% CI -5.05 to -2.82) and intervention > 6 months (MD = -4.38, 95% CI -5.15 to -3.61). However, supplementing with folic acid did not improve cognitive function in vascular cognitive impairment (VCI) patients, with folic acid supplements < 3 mg (SMD = -0.07, 95% CI -0.23 to -0.08), folic acid supplements ≥ 3 mg (SMD = 0.46, 95% CI -0.57 to 1.49), however, it reduced HCY levels at intervention > 6 months (MD = -5.91, 95% CI -7.13 to -4.69) and intervention ≤ 6 months (MD = -11.15, 95% CI -12.35 to -9.95).\n\nCONCLUSIONS: Supplement folic acid is beneficial to the cognitive profile of patients with MCI, supplementation with ≥ 3 mg folic acid can improve cognitive function in AD patients.\n\n---\n\n### PMID: 40249981\n**Title:** The effects of methyl nutrients on cognition and one carbon metabolism in older adults with mild cognitive impairment, A systematic review and meta-analysis.\n**Authors:** Zhao Yan, Ge Yingling, Zhang Zixuan, Tan Chang, Lu Yingjing et al.\n**Journal:** Geriatric nursing (New York, N.Y.) (2025)\n**Abstract:**\nBACKGROUND: Methyl nutrients can influence the one-carbon metabolic cycle and are important for cognitive function in older adults. We aimed to evaluate the effects of methyl nutrient supplementation, including the combination of folate and vitamin B12, and folate or vitamin B12 alone, on cognitive function and one-carbon metabolism in older adults with mild cognitive impairment.\n\nMETHODS: Data were retrieved and collected from six electronic databases. Two authors independently appraised the methodological quality of included studies. Network meta-analysis was performed using the Bayesian method, R software.\n\nRESULTS: The combined intervention of folate and vitamin B12 is an effective type of nutrient intervention to slow cognitive decline in the elderly with MCI, reduce serum homocysteine concentration, and elevate serum folate and vitamin B12 concentrations.\n\nCONCLUSION: Combining vitamin B12 plus folate supplementation is the best option for improving cognitive function in older adults with MCI.\n\n---\n\n### PMID: 14584018\n**Title:** Folic acid with or without vitamin B12 for cognition and dementia.\n**Authors:** Malouf M, Grimley Evans J, Areosa Sastre A\n**Journal:** The Cochrane database of systematic reviews (2003)\n**Abstract:**\nBACKGROUND: Folates are vitamins essential to the development of the central nervous system. Insufficient folate activity at the time of conception and early pregnancy can result in congenital neural tube defects. In adult life folate deficiency has been known for decades to produce a characteristic form of anaemia (\"megaloblastic\"). More recently degrees of folate inadequacy, not severe enough to produce anaemia, have been found to be associated with high blood levels of the amino acid homocysteine. Such degrees of folate inadequacy can arise because of insufficient folates in the diet or because of inefficient absorption or metabolic utilisation of folates due to genetic variations. Conventional criteria for diagnosing folate deficiency may be inadequate for identifying people capable of benefiting from dietary supplementation. High blood levels of homocysteine have been linked with the risk of arterial disease, dementia and Alzheimer's disease. There is therefore interest in whether dietary supplements of folic acid (an artificial chemical analogue of naturally occurring folates) can improve cognitive function of people at risk of cognitive decline associated with ageing or dementia, whether by affecting homocysteine metabolism or through other mechanisms. There is a risk that if folic acid is given to people who have undiagnosed deficiency of vitamin B12 it may lead to neurological damage. Vitamin B12 deficiency produces both an anaemia identical to that of folate deficiency but also causes irreversible damage to the central and peripheral nervous systems. Folic acid will correct the anaemia of vitamin B12 deficiency and so delay diagnosis but will not prevent progression to neurological damage. For this reason trials of folic acid supplements may involve simultaneous administration of vitamin B12. Apparent benefit from folic acid given in the combination would therefore need to be \"corrected\" for any effect of vitamin B12 alone. A separate Cochrane review of vitamin B12 and cognitive function is being prepared.\n\nOBJECTIVES: To examine the effects of folic acid supplementation, with or without vitamin B12, on elderly healthy and demented people, in preventing cognitive impairment or retarding its progress.\n\nSEARCH STRATEGY: Trials were identified from a search of the Cochrane Dementia and Cognitive Improvement Specialized Register Group on 9 April 2003 using the terms: folic acid, folate, vitamin B9, leucovorin, methyltetrahydrofolate, vitamin B12, cobalamin, cyanocobalamin, dementia, cognitive function, cognitive impairment, Alzheimer's disease, vascular dementia, mixed dementia and controlled trials. MEDLINE and EMBASE (both all years) were searched for additional trials on healthy people.\n\nSELECTION CRITERIA: All double-blind placebo-controlled randomized trials, in which supplements of folic acid with or without vitamin B12 were compared with placebo for elderly healthy people or people with any type of dementia or cognitive impairment.\n\nDATA COLLECTION AND ANALYSIS: The reviewers independently applied the selection criteria and assessed study quality. One reviewer extracted and analysed the data. In comparing intervention with placebo, weighted mean differences, and standardized mean difference or odds ratios were estimated.\n\nMAIN RESULTS: Four randomized controlled trials fulfilled the inclusion criteria for this review. One trial (Bryan 2002) enrolled healthy women, and three (Fioravanti 1997; Sommer 1998; VITAL 2003) recruited people with mild to moderate cognitive impairment or dementia with or without diagnosed folate deficiency. Fioravanti 1997 enrolled people with mild to moderate cognitive impairment or dementia as judged by scores on the Mini-Mental State Examination (MMSE) and Global Deterioration Scale and with serum folate level<3ng/l. One trial (VITAL 2003) studied the effects of a combination of vitamin B12 and folic acid on patients with mild to moderate cognitive impairment due to Alzheimer's disease or mixed dementia. The analysis from the included trials found no benefit from folic acid with or without vitamin B12 in comparison with placebo on any measures of cognition and mood for healthy or cognitively impaired or demented people: Folic acid effect and healthy participants: there was no benefit from of oral 750 mcg folic acid per day for five weeks compared with placebo on measures of cognition and mood of 19 healthy women aged 65 to 92. Folic acid effect and people with mild to moderate cognitive decline or dementia: there were no statistically significant results in favour of folic acid with or without vitamin B12 on any measures of cognitive function. Scores on the Mini-Mental State Examination (MMSE) revealed no statistically significant benefit from 2 mg per day folic acid plus 1mg vitamin B12 for 12 weeks when compared with placebo (WMD 0.39, 95% CI -0.43 to 1.21, P=0.35). Cognitive scores on the Alzheimer's Disease Scale (ADAS-Cog) showed no statistically significant benefit from 2 mg /day folic acid plus 1 mg /day vitamin B12 for 12 weeks compared with placebo (WMD 0.41, 95% -1.25 to 2.07, P=4.63). The Bristol Activities of Daily Living Scale (BADL) revealed no benefit from 2mg per day of folic acid plus 1 mg vitamin B12 for 12 weeks in comparison with placebo (WMD -0.57, 95%CI -1.95 to 0.81, P=0.42). None of the sub tests of the Randt Memory Test (RMT) showed statistically significant benefit from 15 mg of folic acid orally per day for 9 weeks when compared with placebo. One trial (Sommer 1998) reported a significant decline compared with placebo in two cognitive function tasks in demented patients who had received high doses of folic acid (10 mg /day) for unspecified periods. One trial (VITAL 2003) showed that 2 mg folic acid plus 1 mg vitamin B12 daily for 12 weeks significantly lowered serum homocysteine concentrations (P <0.0001).\n\nREVIEWER'S CONCLUSIONS: There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women. In patients with mild to moderate cognitive decline and different forms of dementia there was no benefit from folic acid on measures of cognition or mood. Folic acid plus vitamin B12 was effective in reducing the serum homocysteine concentrations. Folic acid was well tolerated and no adverse effects were reported. More studies are needed.\n\n---\n\n### PMID: 34101780\n**Title:** Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial.\n**Authors:** Chen H, Liu S, Ge B, Zhou D, Li M et al.\n**Journal:** The journal of prevention of Alzheimer's disease (2021)\n**Abstract:**\nOBJECTIVES: To evaluate the combined action of folic acid and vitamin B12 supplementation on cognitive performance and inflammation in patients with Alzheimer's disease (AD).\n\nDESIGN: This was a randomized, single-blind, placebo-controlled trial.\n\nPARTICIPANTS: Patients (n=120) diagnosed clinically as probable AD and in stable condition from Tianjin Key Laboratory of Cerebrovascular and Neurodegenerative Diseases.\n\nMEASUREMENTS: Individuals were randomly divided into the intervention group (n=60, folic acid 1.2 mg/d + vitamin B12 50 μg/d) and the placebo group (n=60). Cognitive performance, blood folate, vitamin B12, one carbon cycle metabolite, and inflammatory cytokine levels were measured at baseline and after 6 months. The data were analyzed using linear mixed models for repeated measures.\n\nRESULTS: A total of 101 participants (51 in the intervention group and 50 in the placebo group) completed the trial. Folic acid plus vitamin B12 supplementation had a beneficial effect on the MoCA total scores (P=0.029), naming scores (P=0.013), orientation scores (P=0.004), and ADAS-Cog domain score of attention (P=0.008), as compared to those of the control subjects. Moreover, supplementation significantly increased plasma SAM (P<0.001) and SAM/SAH (P<0.001), and significantly decreased the levels of serum Hcy (P<0.001), plasma SAH (P<0.001), and serum TNFα (P<0.001) compared to in the control subjects.\n\nCONCLUSIONS: Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet. The findings of this study help to delineate nutrient intervention as far as public health management for the prevention of dementia is concerned.\n\n---\n\n### PMID: 39559875\n**Title:** Effects of Vitamin D3 Combined with Folic Acid on Domain and Specific Cognitive Function among Patients with Mild Cognitive Impairment: A Randomized Clinical Trial.\n**Authors:** Liu W, Zheng D, Li X, Wang T, Wang L et al.\n**Journal:** The journal of prevention of Alzheimer's disease (2024)\n**Abstract:**\nINTRODUCTION: To investigate the effect of vitamin D3 (VD3) combined with folic acid (FA) intervention on the cognitive function among patients with mild cognitive impairment (MCI) and vitamin D deficiency.\n\nMETHODS: Our study is a single-center, randomized, controlled trial. A total of 402 patients were randomly assigned to the placebo group (n=135), FA group (n=134), and FA+1600IU VD3 group (n=133). The intervention period was 24 weeks. The primary endpoint was the mean change in Montreal Cognitive Assessment (MoCA) compared to baseline. Secondary endpoints included other cognitive functions, serum vitamin D, folic acid, and homocysteine levels.\n\nRESULTS: The Intention-to-Treat analysis results of MoCA showed that the adjusted Least Squares Means (LSM) differences between the FA+1600IU VD3 group and the placebo or FA group were 0.456 (95% CI -0.198 to 1.11; p=0.171) and 0.038 (95% CI -0.600 to 0.676; p=0.907), respectively, and the Per-protocol set analysis results showed that the adjusted LSM differences between the FA+1600IU VD3 group and the placebo or FA group were 0.659 (95% CI 0.005 to 1.313; p=0.048) and 0.251 (95% CI -0.387 to 0.889; p=0.44), respectively.\n\nCONCLUSION: The effect of FA+1600IU VD3 intervention for 6 months on overall cognitive function in MCI patients with vitamin D deficiency was not significant, but its role may be underestimated and requires further long-term studies to confirm.\n\n---\n\n### PMID: 34672229\n**Title:** Neurodevelopmental effects of maternal folic acid supplementation: a systematic review and meta-analysis.\n**Authors:** Chen Hanxiao, Qin Lang, Gao Rui, Jin Xiaolei, Cheng Kemin et al.\n**Journal:** Critical reviews in food science and nutrition (2023)\n**Abstract:**\nFolic acid, a water-soluble vitamin B nutrient, plays an important role not only in maintaining a healthy pregnancy but also in offspring brain development and function, however, it remains unclear whether maternal folic acid (FA) supplementation associated with the risk of different postnatal neurodevelopmental outcomes. Here, we performed a systematic review and meta-analysis on the impact of maternal FA supplementation on a wide range of postnatal neurodevelopmental outcomes which include intellectual development, risk of autistic traits, ADHD, behavior, language, and psychomotor problems, using studies extracted from the following databases, including MEDLINE, Web of Science, Cochrane Library, Scopus, EMBASE, and PsychInfo. Thirty-two cohort studies and seven case-control studies were included in this meta-analysis. In the present study, we found that prenatal FA supplementation had a positive impact on offspring's neurodevelopmental outcomes, including improved intellectual development and reduced risk of autism traits, ADHD, behavioral, and language problems. We also found that FA over-supplementation was not associated with an improvement in offspring's brain development, and may have a negative impact on offspring's neurodevelopmental outcomes. This study proved the first panoramic review on the relationship of FA supplementation with offspring's neurodevelopment. Further studies focusing on different dosages and periods of FA supplementation are needed.Supplemental data for this article is available online at https://doi.org/10.1080/10408398.2021.1993781 .\n\n---\n\n### PMID: 35337631\n**Title:** Neuropsychiatric manifestations in vitamin B12 deficiency.\n**Authors:** Sahu Prashant, Thippeswamy Harish, Chaturvedi Santosh K\n**Journal:** Vitamins and hormones (2022)\n**Abstract:**\nVitamin B12 deficiency can have distressing neuropsychiatric symptoms. It can have an etiological role in clinical presentations like depression, anxiety, psychosis, dementia, and delirium, requiring screening of at-risk populations. Few mechanisms that underlie the neuropsychiatric manifestations of B12 deficiency include alteration in one-carbon metabolism, genetic vulnerability, and alteration in folate metabolism. Maintaining a high serum B12 level in elderly can be protective against Alzheimer's disease (AD). In an established AD, its deficiency is associated with higher cognitive decline and risk for delirium. The other mental changes associated with B12 deficiency include apathy, agitation, impaired concentration, insomnia, persecutory delusions, auditory and visual hallucinations, and disorganized thought-process. Besides serum vitamin B12, plasma methylmalonic acid (MMA) and homocysteine helps in diagnosis. The chapter focuses on early recognition and effective treatment of these neuropsychiatric manifestations of vitamin B12 deficiency.\n\n---\n\n### PMID: 35268010\n**Title:** Vitamin Supplementation and Dementia: A Systematic Review.\n**Authors:** Gil Martínez Victoria, Avedillo Salas Ana, Santander Ballestín Sonia\n**Journal:** Nutrients (2022)\n**Abstract:**\nBACKGROUND: Dementia is a syndrome characterized by progressive cognitive impairment that interferes with independent function in daily activities. Symptoms of dementia depend on its cause and vary greatly between individuals. There is extensive evidence supporting a relationship between diet and cognitive functions. This systematic review studies the efficacy of using vitamin supplements in the diet as a solution to nutritional deficiencies and the prevention of dementia and mild cognitive impairment.\n\nMETHODS: An intensive search of different databases (PubMed, Web of Science, and Cochrane CENTRAL) was performed. Articles that were published between 2011 and November 2021 were retrieved using the mentioned search strategy. This systematic review has been conducted according to the PRISMA statement.\n\nRESULTS: Folic acid supplementation proved to have better outcomes on cognitive tests than their respective control groups. The combined supplementation of folic acid and vitamin B12 showed some discrepancies between studies. Thiamine as supplementation did not only prove to have a positive impact on cognitive performance when given alone but also when given in combination with folic acid. Regarding vitamin D supplementation, the results observed were not so encouraging. A concomitant supplementation of low-dose vitamin E and vitamin C was also not associated with an improvement of cognitive function.\n\nCONCLUSIONS: The findings of this systematic review suggest that supplementation of B Complex vitamins, especially folic acid, may have a positive effect on delaying and preventing the risk of cognitive decline. Ascorbic acid and a high dose of vitamin E, when given separately, also showed positive effects on cognitive performance, but there is not sufficient evidence to support their use. The results of vitamin D supplementation trials are not conclusive in assessing the potential benefits that vitamin D might have on cognition.\n\n---\n\n### PMID: 33882663\n**Title:** The role of nutrition in Alzheimer's disease.\n**Authors:** Śliwińska Sylwia, Jeziorek Małgorzata\n**Journal:** Roczniki Panstwowego Zakladu Higieny (2021)\n**Abstract:**\nThe aging population is a significant social, medical and economic problem due to increasing prevalence of chronic diseases in elderly population. Alzheimer's disease (AD) is the most common form of dementia and the most common neurodegenerative disease. It is characterized by a progressive deterioration of memory and cognitive function. So far, there is neither an effective prevention nor cure for dementia, so more and more attention is paid to the prevention of this group of diseases, particularly to the appropriate diet. Preventive intervention gives the best results if introduced before the first symptoms of dementia, i.e., around the age of 50. This is when the nutritional status, number of synapses, cognition, and neuropathological changes in the nervous system compensate each other, which increases the chances of staying healthy for a longer period of time. It has been proven that dietary habits, which lead to the development of cardiovascular and metabolic diseases, significantly increase the risk of dementia. On the other hand, a Mediterranean diet rich in antioxidants, fiber and omega-3 polyunsaturated fatty acids may have a protective effect on the neurodegenerative process. The beneficial effect of many nutrients on the course of AD has been demonstrated. These include: glutathione, polyphenols, curcumin, coenzyme Q10, vitamins B6, B12, folic acid, unsaturated fatty acids, lecithin, UA, caffeine and some probiotic bacteria. A diet rich in saturated fatty acids and branched-chain amino acids (BCAA) promotes the progression of dementia. Dietary intervention should be introduced as early as possible to minimize the risk of developing dementia. The Mediterranean and DASH diets have been documented to protect against AD. However, the MIND diet is reported to be much more effective in preventing cognitive decline/dementia than either the Mediterranean or DASH diets alone.\n\n---\n\n### PMID: 41010482\n**Title:** Vitamins, Vascular Health and Disease.\n**Authors:** Ayoub George\n**Journal:** Nutrients (2025)\n**Abstract:**\nVascular health relies on the proper function of endothelial cells, which regulate vascular tone, blood fluidity, and barrier integrity. Endothelial dysfunction, often aggravated by inadequate vitamin absorption, contributes to a spectrum of clinical disorders, including cardiovascular disease, cerebrovascular disease, peripheral artery disease, age-related macular degeneration, lymphedema, and chronic venous insufficiency. B-group vitamins (especially folate, or vitamin B9), along with vitamins B12, B6, C, D, and E, are essential in maintaining endothelial function, supporting DNA synthesis, regulating methylation, enhancing cellular repair, mitigating oxidative stress and inflammatory signaling, and curtailing vascular damage. Folate is noted for its central function in one-carbon metabolism and in converting homocysteine to methionine, thereby reducing vascular toxicity. We cover natural dietary sources of folate, synthetic folic acid, and the biologically active forms 5-methyl-(6S)-tetrahydrofolate (L-5-MTHF, L-methylfolate) and 5-formyl-(6S)-tetrahydrofolate (levoleucovorin). Therapeutic strategies to address vascular health and prevent hyperhomocysteinemia in order to preclude follow-on disorders include targeted vitamin supplementation, dietary improvements to ensure a sufficient intake of bioavailable nutrient forms, and, in certain clinical contexts, the use of active L-methylfolate or levoleucovorin (a drug product) to bypass metabolic conversion issues. These evidence-based interventions aim to restore endothelial homeostasis, slow disease progression, and improve patient outcomes across a variety of disorders linked to poor vascular health.\n\n---\n\n### PMID: 38700503\n**Title:** Role of vitamin B12 and folic acid in treatment of Alzheimer's disease: a meta-analysis of randomized control trials.\n**Authors:** Lee Chih-Ying, Chan Lung, Hu Chaur-Jong, Hong Chien-Tai, Chen Jia-Hung\n**Journal:** Aging (2024)\n**Abstract:**\nVitamin B12 and folic acid could reduce blood homocysteine levels, which was thought to slow down the progression of Alzheimer's disease (AD), but previous studies regarding the effect of vitamin B12 and folic acid in treatment of AD have not reached conclusive results. We searched PubMed and Embase until January 12, 2023. Only randomized control trials involving participants clearly diagnosed with AD and who received vitamin B12 and folic acid were enrolled. Five studies that met the criteria were selected for inclusion in the meta-analysis. Changes in cognitive function were measured based on either the Mini-Mental State Examination (MMSE) or the Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog). Changes in daily life function and the level of blood homocysteine were also investigated. After a 6-month treatment, administration of vitamin B12 and folic acid improved the MMSE scores more than placebo did (SMD = 0.21, 95% CI = 0.01 to 0.32, p = 0.04) but did not significantly affect ADAS-Cog scores (SMD = 0.06, 95% CI = -0.22 to 0.33, p = 0.68) or measures of daily life function. Blood homocysteine levels were significantly decreased after vitamin B12 and folic acid treatment. Participants with AD who received 6 months of vitamin B12 and folic acid supplementation had better MMSE scores but had no difference in ADAS-Cog scores. Daily life function did not improve after treatment.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can folic acid help improve cognition and treat dementia?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 34432056\n**Title:** B vitamins and prevention of cognitive decline and incident dementia: a systematic review and meta-analysis.\n**Authors:** Wang Zhibin, Zhu Wei, Xing Yi, Jia Jianping, Tang Yi\n**Journal:** Nutrition reviews (2022)\n**Abstract:**\nCONTEXT: Elevation of homocysteine (Hcy) levels is well-established as a risk factor for dementia, yet controversy exists regarding whether B-vitamin-mediated reduction of homocysteine levels can benefit cognitive function.\n\nOBJECTIVE: To investigate whether B vitamin supplementation can reduce the risk of cognitive decline and incident dementia.\n\nDATA SOURCES: The PubMed, EMBASE, Cochrane Library, and Web of Science were systematically searched for articles published from the inception dates to March 1, 2020. Randomized controlled trials (RCT) were included if B vitamins were supplied to investigate their effect on the rate of cognitive decline. Cohort studies investigating dietary intake of B vitamins and the risk of incident dementia were eligible. Cross-sectional studies comparing differences in levels of B vitamins and Hcy were included.\n\nDATA EXTRACTION: Two reviewers independently performed data extraction and assessed the study quality.\n\nDATA ANALYSIS: Random-effect or fixed-effect models, depending on the degree of heterogeneity, were performed to calculate mean differences (MDs), hazard ratios (HRs), and odds ratios (ORs).\n\nRESULTS: A total of 95 studies with 46175 participants (25 RCTs, 20 cohort studies, and 50 cross-sectional studies) were included in this meta-analysis. This meta-analysis supports that B vitamins can benefit cognitive function as measured by Mini-Mental State Examination score changes (6155 participants; MD, 0.14, 95%CI 0.04 to 0.23), and this result was also significant in studies where placebo groups developed cognitive decline (4211 participants; MD, 0.16, 95%CI 0.05 to 0.26), suggesting that B vitamins slow cognitive decline. For the > 12 months interventional period stratum, B vitamin supplementation decreased cognitive decline (3814 participants; MD, 0.15, 95%CI 0.05 to 0.26) compared to placebo; no such outcome was detected for the shorter interventional stratum (806 participants; MD, 0.18, 95%CI -0.25 to 0.61). In the non-dementia population, B vitamin supplementation slowed cognitive decline (3431 participants; MD, 0.15, 95%CI 0.04 to 0.25) compared to placebo; this outcome was not found for the dementia population (642 participants; MD, 0.20, 95%CI -0.35 to 0.75). Lower folate levels (but not B12 or B6 deficiency) and higher Hcy levels were significantly associated with higher risks of dementia (folate: 6654 participants; OR, 1.76, 95%CI 1.24 to 2.50; Hcy: 12665 participants; OR, 2.09, 95%CI 1.60 to 2.74) and cognitive decline (folate: 4336 participants; OR, 1.26, 95%CI 1.02 to 1.55; Hcy: 6149 participants; OR, 1.19, 95%CI 1.05 to 1.34). Among the population without dementia aged 50 years and above, the risk of incident dementia was significantly decreased among individuals with higher intake of folate (13529 participants; HR, 0.61, 95%CI 0.47 to 0.78), whereas higher intake of B12 or B6 was not associated with lower dementia risk.\n\nCONCLUSIONS: This meta-analysis suggests that B vitamin supplementation is associated with slowing of cognitive decline, especially in populations who received early intervention and intervention of long duration; the study also indicates that higher intake of dietary folate, but not B12 or B6, is associated with a reduced risk of incident dementia in non-dementia aged population. Given the prevalence of dementia cases in many countries with aging populations, public health policies should be introduced to ensure that subgroups of the population at risk have an adequate B vitamin status.\n\n---\n\n### PMID: 38465839\n**Title:** Effects of folic acid supplementation on cognitive impairment: A meta-analysis of randomized controlled trials.\n**Authors:** Xu Manru, Zhu Yue, Chen Jinxin, Li Jie, Qin Jingbo et al.\n**Journal:** Journal of evidence-based medicine (2024)\n**Abstract:**\nOBJECTIVE: With the increasing number of patients with cognitive impairment, nonpharmacological ways to delay cognitive impairment have attracted people's attention, such as lifestyle changes and nutritional supplementation. Folic acid supplementation appears to be a promising treatment option. However, it remains controversial whether folic acid supplementation is effective in delaying adult's cognitive impairment. Therefore, we conducted a meta-analysis to analyze the effects of folic acid supplementation on different cognitive impairments.\n\nMETHODS: We systematically searched PubMed, Web of Science, EMbase, Cochrane Central Register of Controlled Trials, China National Knowledge Infrastructure (CNKI), WanFang and VIP databases for randomized controlled trials on January 22, 2024. The included population comprised those diagnosed with cognitive impairment. We included trials that compared folic acid treatment with placebo, other dosing regimens, or other intervention controls. Conducting quality evaluation of included studies according to the Cochrane Risk of Bias tool. Statistical analyses were performed using Review Manager software.\n\nRESULTS: Twenty-two trials, including 3604 participants, met inclusion criteria. Compared with controls, the cognitive function of Alzheimer's disease (AD) patients showed improvement with folic acid supplementation: supplementation with < 3 mg (standardized mean differences (SMD) = 0.15, 95% confidence interval (CI) -0.10 to 0.41), and supplementing with ≥ 3 mg folic acid could improve cognitive function in AD patients (SMD = 1.03, 95% CI 0.18 to 1.88). Additionally, it reduced homocysteine (HCY) levels (mean differences (MD) = -4.74, 95% CI -8.08 to -1.39). In mild cognitive impairment (MCI) patients, cognitive function improved with folic acid supplementation: supplementation with > 400 μg (SMD = 0.38, 95% CI 0.13 to 0.63), and supplementation with ≤ 400 μg (SMD = 1.10, 95% CI 0.88 to 1.31). It also reduced HCY levels at intervention ≤ 6 months (MD = -3.93, 95% CI -5.05 to -2.82) and intervention > 6 months (MD = -4.38, 95% CI -5.15 to -3.61). However, supplementing with folic acid did not improve cognitive function in vascular cognitive impairment (VCI) patients, with folic acid supplements < 3 mg (SMD = -0.07, 95% CI -0.23 to -0.08), folic acid supplements ≥ 3 mg (SMD = 0.46, 95% CI -0.57 to 1.49), however, it reduced HCY levels at intervention > 6 months (MD = -5.91, 95% CI -7.13 to -4.69) and intervention ≤ 6 months (MD = -11.15, 95% CI -12.35 to -9.95).\n\nCONCLUSIONS: Supplement folic acid is beneficial to the cognitive profile of patients with MCI, supplementation with ≥ 3 mg folic acid can improve cognitive function in AD patients.\n\n---\n\n### PMID: 40249981\n**Title:** The effects of methyl nutrients on cognition and one carbon metabolism in older adults with mild cognitive impairment, A systematic review and meta-analysis.\n**Authors:** Zhao Yan, Ge Yingling, Zhang Zixuan, Tan Chang, Lu Yingjing et al.\n**Journal:** Geriatric nursing (New York, N.Y.) (2025)\n**Abstract:**\nBACKGROUND: Methyl nutrients can influence the one-carbon metabolic cycle and are important for cognitive function in older adults. We aimed to evaluate the effects of methyl nutrient supplementation, including the combination of folate and vitamin B12, and folate or vitamin B12 alone, on cognitive function and one-carbon metabolism in older adults with mild cognitive impairment.\n\nMETHODS: Data were retrieved and collected from six electronic databases. Two authors independently appraised the methodological quality of included studies. Network meta-analysis was performed using the Bayesian method, R software.\n\nRESULTS: The combined intervention of folate and vitamin B12 is an effective type of nutrient intervention to slow cognitive decline in the elderly with MCI, reduce serum homocysteine concentration, and elevate serum folate and vitamin B12 concentrations.\n\nCONCLUSION: Combining vitamin B12 plus folate supplementation is the best option for improving cognitive function in older adults with MCI.\n\n---\n\n### PMID: 14584018\n**Title:** Folic acid with or without vitamin B12 for cognition and dementia.\n**Authors:** Malouf M, Grimley Evans J, Areosa Sastre A\n**Journal:** The Cochrane database of systematic reviews (2003)\n**Abstract:**\nBACKGROUND: Folates are vitamins essential to the development of the central nervous system. Insufficient folate activity at the time of conception and early pregnancy can result in congenital neural tube defects. In adult life folate deficiency has been known for decades to produce a characteristic form of anaemia (\"megaloblastic\"). More recently degrees of folate inadequacy, not severe enough to produce anaemia, have been found to be associated with high blood levels of the amino acid homocysteine. Such degrees of folate inadequacy can arise because of insufficient folates in the diet or because of inefficient absorption or metabolic utilisation of folates due to genetic variations. Conventional criteria for diagnosing folate deficiency may be inadequate for identifying people capable of benefiting from dietary supplementation. High blood levels of homocysteine have been linked with the risk of arterial disease, dementia and Alzheimer's disease. There is therefore interest in whether dietary supplements of folic acid (an artificial chemical analogue of naturally occurring folates) can improve cognitive function of people at risk of cognitive decline associated with ageing or dementia, whether by affecting homocysteine metabolism or through other mechanisms. There is a risk that if folic acid is given to people who have undiagnosed deficiency of vitamin B12 it may lead to neurological damage. Vitamin B12 deficiency produces both an anaemia identical to that of folate deficiency but also causes irreversible damage to the central and peripheral nervous systems. Folic acid will correct the anaemia of vitamin B12 deficiency and so delay diagnosis but will not prevent progression to neurological damage. For this reason trials of folic acid supplements may involve simultaneous administration of vitamin B12. Apparent benefit from folic acid given in the combination would therefore need to be \"corrected\" for any effect of vitamin B12 alone. A separate Cochrane review of vitamin B12 and cognitive function is being prepared.\n\nOBJECTIVES: To examine the effects of folic acid supplementation, with or without vitamin B12, on elderly healthy and demented people, in preventing cognitive impairment or retarding its progress.\n\nSEARCH STRATEGY: Trials were identified from a search of the Cochrane Dementia and Cognitive Improvement Specialized Register Group on 9 April 2003 using the terms: folic acid, folate, vitamin B9, leucovorin, methyltetrahydrofolate, vitamin B12, cobalamin, cyanocobalamin, dementia, cognitive function, cognitive impairment, Alzheimer's disease, vascular dementia, mixed dementia and controlled trials. MEDLINE and EMBASE (both all years) were searched for additional trials on healthy people.\n\nSELECTION CRITERIA: All double-blind placebo-controlled randomized trials, in which supplements of folic acid with or without vitamin B12 were compared with placebo for elderly healthy people or people with any type of dementia or cognitive impairment.\n\nDATA COLLECTION AND ANALYSIS: The reviewers independently applied the selection criteria and assessed study quality. One reviewer extracted and analysed the data. In comparing intervention with placebo, weighted mean differences, and standardized mean difference or odds ratios were estimated.\n\nMAIN RESULTS: Four randomized controlled trials fulfilled the inclusion criteria for this review. One trial (Bryan 2002) enrolled healthy women, and three (Fioravanti 1997; Sommer 1998; VITAL 2003) recruited people with mild to moderate cognitive impairment or dementia with or without diagnosed folate deficiency. Fioravanti 1997 enrolled people with mild to moderate cognitive impairment or dementia as judged by scores on the Mini-Mental State Examination (MMSE) and Global Deterioration Scale and with serum folate level<3ng/l. One trial (VITAL 2003) studied the effects of a combination of vitamin B12 and folic acid on patients with mild to moderate cognitive impairment due to Alzheimer's disease or mixed dementia. The analysis from the included trials found no benefit from folic acid with or without vitamin B12 in comparison with placebo on any measures of cognition and mood for healthy or cognitively impaired or demented people: Folic acid effect and healthy participants: there was no benefit from of oral 750 mcg folic acid per day for five weeks compared with placebo on measures of cognition and mood of 19 healthy women aged 65 to 92. Folic acid effect and people with mild to moderate cognitive decline or dementia: there were no statistically significant results in favour of folic acid with or without vitamin B12 on any measures of cognitive function. Scores on the Mini-Mental State Examination (MMSE) revealed no statistically significant benefit from 2 mg per day folic acid plus 1mg vitamin B12 for 12 weeks when compared with placebo (WMD 0.39, 95% CI -0.43 to 1.21, P=0.35). Cognitive scores on the Alzheimer's Disease Scale (ADAS-Cog) showed no statistically significant benefit from 2 mg /day folic acid plus 1 mg /day vitamin B12 for 12 weeks compared with placebo (WMD 0.41, 95% -1.25 to 2.07, P=4.63). The Bristol Activities of Daily Living Scale (BADL) revealed no benefit from 2mg per day of folic acid plus 1 mg vitamin B12 for 12 weeks in comparison with placebo (WMD -0.57, 95%CI -1.95 to 0.81, P=0.42). None of the sub tests of the Randt Memory Test (RMT) showed statistically significant benefit from 15 mg of folic acid orally per day for 9 weeks when compared with placebo. One trial (Sommer 1998) reported a significant decline compared with placebo in two cognitive function tasks in demented patients who had received high doses of folic acid (10 mg /day) for unspecified periods. One trial (VITAL 2003) showed that 2 mg folic acid plus 1 mg vitamin B12 daily for 12 weeks significantly lowered serum homocysteine concentrations (P <0.0001).\n\nREVIEWER'S CONCLUSIONS: There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women. In patients with mild to moderate cognitive decline and different forms of dementia there was no benefit from folic acid on measures of cognition or mood. Folic acid plus vitamin B12 was effective in reducing the serum homocysteine concentrations. Folic acid was well tolerated and no adverse effects were reported. More studies are needed.\n\n---\n\n### PMID: 34101780\n**Title:** Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial.\n**Authors:** Chen H, Liu S, Ge B, Zhou D, Li M et al.\n**Journal:** The journal of prevention of Alzheimer's disease (2021)\n**Abstract:**\nOBJECTIVES: To evaluate the combined action of folic acid and vitamin B12 supplementation on cognitive performance and inflammation in patients with Alzheimer's disease (AD).\n\nDESIGN: This was a randomized, single-blind, placebo-controlled trial.\n\nPARTICIPANTS: Patients (n=120) diagnosed clinically as probable AD and in stable condition from Tianjin Key Laboratory of Cerebrovascular and Neurodegenerative Diseases.\n\nMEASUREMENTS: Individuals were randomly divided into the intervention group (n=60, folic acid 1.2 mg/d + vitamin B12 50 μg/d) and the placebo group (n=60). Cognitive performance, blood folate, vitamin B12, one carbon cycle metabolite, and inflammatory cytokine levels were measured at baseline and after 6 months. The data were analyzed using linear mixed models for repeated measures.\n\nRESULTS: A total of 101 participants (51 in the intervention group and 50 in the placebo group) completed the trial. Folic acid plus vitamin B12 supplementation had a beneficial effect on the MoCA total scores (P=0.029), naming scores (P=0.013), orientation scores (P=0.004), and ADAS-Cog domain score of attention (P=0.008), as compared to those of the control subjects. Moreover, supplementation significantly increased plasma SAM (P<0.001) and SAM/SAH (P<0.001), and significantly decreased the levels of serum Hcy (P<0.001), plasma SAH (P<0.001), and serum TNFα (P<0.001) compared to in the control subjects.\n\nCONCLUSIONS: Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet. The findings of this study help to delineate nutrient intervention as far as public health management for the prevention of dementia is concerned.\n\n---\n\n### PMID: 39559875\n**Title:** Effects of Vitamin D3 Combined with Folic Acid on Domain and Specific Cognitive Function among Patients with Mild Cognitive Impairment: A Randomized Clinical Trial.\n**Authors:** Liu W, Zheng D, Li X, Wang T, Wang L et al.\n**Journal:** The journal of prevention of Alzheimer's disease (2024)\n**Abstract:**\nINTRODUCTION: To investigate the effect of vitamin D3 (VD3) combined with folic acid (FA) intervention on the cognitive function among patients with mild cognitive impairment (MCI) and vitamin D deficiency.\n\nMETHODS: Our study is a single-center, randomized, controlled trial. A total of 402 patients were randomly assigned to the placebo group (n=135), FA group (n=134), and FA+1600IU VD3 group (n=133). The intervention period was 24 weeks. The primary endpoint was the mean change in Montreal Cognitive Assessment (MoCA) compared to baseline. Secondary endpoints included other cognitive functions, serum vitamin D, folic acid, and homocysteine levels.\n\nRESULTS: The Intention-to-Treat analysis results of MoCA showed that the adjusted Least Squares Means (LSM) differences between the FA+1600IU VD3 group and the placebo or FA group were 0.456 (95% CI -0.198 to 1.11; p=0.171) and 0.038 (95% CI -0.600 to 0.676; p=0.907), respectively, and the Per-protocol set analysis results showed that the adjusted LSM differences between the FA+1600IU VD3 group and the placebo or FA group were 0.659 (95% CI 0.005 to 1.313; p=0.048) and 0.251 (95% CI -0.387 to 0.889; p=0.44), respectively.\n\nCONCLUSION: The effect of FA+1600IU VD3 intervention for 6 months on overall cognitive function in MCI patients with vitamin D deficiency was not significant, but its role may be underestimated and requires further long-term studies to confirm.\n\n---\n\n### PMID: 34672229\n**Title:** Neurodevelopmental effects of maternal folic acid supplementation: a systematic review and meta-analysis.\n**Authors:** Chen Hanxiao, Qin Lang, Gao Rui, Jin Xiaolei, Cheng Kemin et al.\n**Journal:** Critical reviews in food science and nutrition (2023)\n**Abstract:**\nFolic acid, a water-soluble vitamin B nutrient, plays an important role not only in maintaining a healthy pregnancy but also in offspring brain development and function, however, it remains unclear whether maternal folic acid (FA) supplementation associated with the risk of different postnatal neurodevelopmental outcomes. Here, we performed a systematic review and meta-analysis on the impact of maternal FA supplementation on a wide range of postnatal neurodevelopmental outcomes which include intellectual development, risk of autistic traits, ADHD, behavior, language, and psychomotor problems, using studies extracted from the following databases, including MEDLINE, Web of Science, Cochrane Library, Scopus, EMBASE, and PsychInfo. Thirty-two cohort studies and seven case-control studies were included in this meta-analysis. In the present study, we found that prenatal FA supplementation had a positive impact on offspring's neurodevelopmental outcomes, including improved intellectual development and reduced risk of autism traits, ADHD, behavioral, and language problems. We also found that FA over-supplementation was not associated with an improvement in offspring's brain development, and may have a negative impact on offspring's neurodevelopmental outcomes. This study proved the first panoramic review on the relationship of FA supplementation with offspring's neurodevelopment. Further studies focusing on different dosages and periods of FA supplementation are needed.Supplemental data for this article is available online at https://doi.org/10.1080/10408398.2021.1993781 .\n\n---\n\n### PMID: 35337631\n**Title:** Neuropsychiatric manifestations in vitamin B12 deficiency.\n**Authors:** Sahu Prashant, Thippeswamy Harish, Chaturvedi Santosh K\n**Journal:** Vitamins and hormones (2022)\n**Abstract:**\nVitamin B12 deficiency can have distressing neuropsychiatric symptoms. It can have an etiological role in clinical presentations like depression, anxiety, psychosis, dementia, and delirium, requiring screening of at-risk populations. Few mechanisms that underlie the neuropsychiatric manifestations of B12 deficiency include alteration in one-carbon metabolism, genetic vulnerability, and alteration in folate metabolism. Maintaining a high serum B12 level in elderly can be protective against Alzheimer's disease (AD). In an established AD, its deficiency is associated with higher cognitive decline and risk for delirium. The other mental changes associated with B12 deficiency include apathy, agitation, impaired concentration, insomnia, persecutory delusions, auditory and visual hallucinations, and disorganized thought-process. Besides serum vitamin B12, plasma methylmalonic acid (MMA) and homocysteine helps in diagnosis. The chapter focuses on early recognition and effective treatment of these neuropsychiatric manifestations of vitamin B12 deficiency.\n\n---\n\n### PMID: 35268010\n**Title:** Vitamin Supplementation and Dementia: A Systematic Review.\n**Authors:** Gil Martínez Victoria, Avedillo Salas Ana, Santander Ballestín Sonia\n**Journal:** Nutrients (2022)\n**Abstract:**\nBACKGROUND: Dementia is a syndrome characterized by progressive cognitive impairment that interferes with independent function in daily activities. Symptoms of dementia depend on its cause and vary greatly between individuals. There is extensive evidence supporting a relationship between diet and cognitive functions. This systematic review studies the efficacy of using vitamin supplements in the diet as a solution to nutritional deficiencies and the prevention of dementia and mild cognitive impairment.\n\nMETHODS: An intensive search of different databases (PubMed, Web of Science, and Cochrane CENTRAL) was performed. Articles that were published between 2011 and November 2021 were retrieved using the mentioned search strategy. This systematic review has been conducted according to the PRISMA statement.\n\nRESULTS: Folic acid supplementation proved to have better outcomes on cognitive tests than their respective control groups. The combined supplementation of folic acid and vitamin B12 showed some discrepancies between studies. Thiamine as supplementation did not only prove to have a positive impact on cognitive performance when given alone but also when given in combination with folic acid. Regarding vitamin D supplementation, the results observed were not so encouraging. A concomitant supplementation of low-dose vitamin E and vitamin C was also not associated with an improvement of cognitive function.\n\nCONCLUSIONS: The findings of this systematic review suggest that supplementation of B Complex vitamins, especially folic acid, may have a positive effect on delaying and preventing the risk of cognitive decline. Ascorbic acid and a high dose of vitamin E, when given separately, also showed positive effects on cognitive performance, but there is not sufficient evidence to support their use. The results of vitamin D supplementation trials are not conclusive in assessing the potential benefits that vitamin D might have on cognition.\n\n---\n\n### PMID: 33882663\n**Title:** The role of nutrition in Alzheimer's disease.\n**Authors:** Śliwińska Sylwia, Jeziorek Małgorzata\n**Journal:** Roczniki Panstwowego Zakladu Higieny (2021)\n**Abstract:**\nThe aging population is a significant social, medical and economic problem due to increasing prevalence of chronic diseases in elderly population. Alzheimer's disease (AD) is the most common form of dementia and the most common neurodegenerative disease. It is characterized by a progressive deterioration of memory and cognitive function. So far, there is neither an effective prevention nor cure for dementia, so more and more attention is paid to the prevention of this group of diseases, particularly to the appropriate diet. Preventive intervention gives the best results if introduced before the first symptoms of dementia, i.e., around the age of 50. This is when the nutritional status, number of synapses, cognition, and neuropathological changes in the nervous system compensate each other, which increases the chances of staying healthy for a longer period of time. It has been proven that dietary habits, which lead to the development of cardiovascular and metabolic diseases, significantly increase the risk of dementia. On the other hand, a Mediterranean diet rich in antioxidants, fiber and omega-3 polyunsaturated fatty acids may have a protective effect on the neurodegenerative process. The beneficial effect of many nutrients on the course of AD has been demonstrated. These include: glutathione, polyphenols, curcumin, coenzyme Q10, vitamins B6, B12, folic acid, unsaturated fatty acids, lecithin, UA, caffeine and some probiotic bacteria. A diet rich in saturated fatty acids and branched-chain amino acids (BCAA) promotes the progression of dementia. Dietary intervention should be introduced as early as possible to minimize the risk of developing dementia. The Mediterranean and DASH diets have been documented to protect against AD. However, the MIND diet is reported to be much more effective in preventing cognitive decline/dementia than either the Mediterranean or DASH diets alone.\n\n---\n\n### PMID: 41010482\n**Title:** Vitamins, Vascular Health and Disease.\n**Authors:** Ayoub George\n**Journal:** Nutrients (2025)\n**Abstract:**\nVascular health relies on the proper function of endothelial cells, which regulate vascular tone, blood fluidity, and barrier integrity. Endothelial dysfunction, often aggravated by inadequate vitamin absorption, contributes to a spectrum of clinical disorders, including cardiovascular disease, cerebrovascular disease, peripheral artery disease, age-related macular degeneration, lymphedema, and chronic venous insufficiency. B-group vitamins (especially folate, or vitamin B9), along with vitamins B12, B6, C, D, and E, are essential in maintaining endothelial function, supporting DNA synthesis, regulating methylation, enhancing cellular repair, mitigating oxidative stress and inflammatory signaling, and curtailing vascular damage. Folate is noted for its central function in one-carbon metabolism and in converting homocysteine to methionine, thereby reducing vascular toxicity. We cover natural dietary sources of folate, synthetic folic acid, and the biologically active forms 5-methyl-(6S)-tetrahydrofolate (L-5-MTHF, L-methylfolate) and 5-formyl-(6S)-tetrahydrofolate (levoleucovorin). Therapeutic strategies to address vascular health and prevent hyperhomocysteinemia in order to preclude follow-on disorders include targeted vitamin supplementation, dietary improvements to ensure a sufficient intake of bioavailable nutrient forms, and, in certain clinical contexts, the use of active L-methylfolate or levoleucovorin (a drug product) to bypass metabolic conversion issues. These evidence-based interventions aim to restore endothelial homeostasis, slow disease progression, and improve patient outcomes across a variety of disorders linked to poor vascular health.\n\n---\n\n### PMID: 38700503\n**Title:** Role of vitamin B12 and folic acid in treatment of Alzheimer's disease: a meta-analysis of randomized control trials.\n**Authors:** Lee Chih-Ying, Chan Lung, Hu Chaur-Jong, Hong Chien-Tai, Chen Jia-Hung\n**Journal:** Aging (2024)\n**Abstract:**\nVitamin B12 and folic acid could reduce blood homocysteine levels, which was thought to slow down the progression of Alzheimer's disease (AD), but previous studies regarding the effect of vitamin B12 and folic acid in treatment of AD have not reached conclusive results. We searched PubMed and Embase until January 12, 2023. Only randomized control trials involving participants clearly diagnosed with AD and who received vitamin B12 and folic acid were enrolled. Five studies that met the criteria were selected for inclusion in the meta-analysis. Changes in cognitive function were measured based on either the Mini-Mental State Examination (MMSE) or the Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog). Changes in daily life function and the level of blood homocysteine were also investigated. After a 6-month treatment, administration of vitamin B12 and folic acid improved the MMSE scores more than placebo did (SMD = 0.21, 95% CI = 0.01 to 0.32, p = 0.04) but did not significantly affect ADAS-Cog scores (SMD = 0.06, 95% CI = -0.22 to 0.33, p = 0.68) or measures of daily life function. Blood homocysteine levels were significantly decreased after vitamin B12 and folic acid treatment. Participants with AD who received 6 months of vitamin B12 and folic acid supplementation had better MMSE scores but had no difference in ADAS-Cog scores. Daily life function did not improve after treatment.\n\n---\n\n## Draft brief\n\n# Can Folic Acid Help with Cognition and Dementia?\n\n**Question:** Can folic acid help improve cognition and treat dementia?\n\n---\n\n## The short answer\n\nFolic acid appears modestly helpful for **slowing cognitive decline in people who don't yet have dementia**, especially those with mild cognitive impairment (MCI). For people who **already have Alzheimer's disease**, the evidence is weaker and mixed — some studies show small improvements on certain tests, but not others. Folic acid is not a cure for dementia. Higher dietary folate intake is linked to lower risk of developing dementia in the first place [PMID: 34432056].\n\n## Key findings\n\n- **Prevention works better than treatment.** B vitamin supplementation (including folic acid) slowed cognitive decline in people *without* dementia but showed no significant benefit in people *with* dementia [PMID: 34432056].\n- **Folic acid helps mild cognitive impairment (MCI).** A meta-analysis of 22 trials found folic acid improved cognitive scores in MCI patients at both low (≤400 μg) and higher doses [PMID: 38465839]. Combining folic acid with vitamin B12 was the most effective approach for MCI [PMID: 40249981].\n- **For Alzheimer's disease, results are mixed.** High-dose folic acid (≥3 mg) may improve cognition in AD patients [PMID: 38465839], and one trial of folic acid + B12 for 6 months showed modest MMSE improvement [PMID: 34101780, PMID: 38700503]. However, an earlier Cochrane review found **no benefit** from folic acid in dementia patients [PMID: 14584018], and improvements did not show up on all cognitive tests [PMID: 38700503].\n- **Folic acid for vascular cognitive impairment did not help** [PMID: 38465839].\n- **Higher dietary folate intake reduced dementia risk by ~39%** in people over 50 without dementia, while B12 and B6 intake did not show the same protective effect [PMID: 34432056].\n- **Folic acid consistently lowers homocysteine** (a risk factor for dementia), but lowering homocysteine doesn't always translate into cognitive improvement [PMID: 14584018, PMID: 38700503].\n\n## What is unknown\n\n- **Optimal dose and duration** for cognitive benefit remain unclear — studies vary widely (400 μg to 15 mg; weeks to years) [PMID: 38465839, PMID: 14584018].\n- **Whether folic acid alone is sufficient** or must be combined with B12 (and possibly vitamin D) for meaningful effect is unresolved [PMID: 40249981, PMID: 39559875].\n- **Long-term safety and effects beyond 6–12 months** in dementia patients are largely unstudied.\n\n## Confidence: Medium\n\nMultiple meta-analyses agree on a modest benefit for prevention and MCI, but results in established dementia are inconsistent across reviews. Effect sizes are small. Most individual trials are short and modest in size. The strongest evidence supports *prevention* (adequate folate intake before cognitive decline begins), not *treatment* of existing dementia.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Can Folic Acid Help with Cognition and Dementia?\n\n**Question:** Can folic acid help improve cognition and treat dementia?\n\n---\n\n## The short answer\n\nFolic acid appears modestly helpful for **slowing cognitive decline in people who don't yet have dementia**, especially those with mild cognitive impairment (MCI). For people who **already have Alzheimer's disease**, the evidence is weaker and mixed — some studies show small improvements on certain tests, but not others. Folic acid is not a cure for dementia. Higher dietary folate intake is linked to lower risk of developing dementia in the first place [PMID: 34432056].\n\n## Key findings\n\n- **Prevention works better than treatment.** B vitamin supplementation (including folic acid) slowed cognitive decline in people *without* dementia but showed no significant benefit in people *with* dementia [PMID: 34432056].\n- **Folic acid helps mild cognitive impairment (MCI).** A meta-analysis of 22 trials found folic acid improved cognitive scores in MCI patients at both low (≤400 μg) and higher (>400 μg) doses [PMID: 38465839]. A network meta-analysis found that combining folic acid with vitamin B12 was the most effective approach for improving cognitive function in older adults with MCI [PMID: 40249981].\n- **For Alzheimer's disease, results are mixed.** Supplementation with ≥3 mg folic acid may improve cognition in AD patients, though supplementation with <3 mg did not reach statistical significance [PMID: 38465839]. One trial of folic acid (1.2 mg/d) + vitamin B12 (50 μg/d) for 6 months in AD patients showed beneficial effects on MoCA total scores and certain subscales [PMID: 34101780]. A meta-analysis of vitamin B12 and folic acid in AD found improved MMSE scores after 6 months but no significant effect on ADAS-Cog scores or daily life function [PMID: 38700503]. An earlier Cochrane review found **no benefit** from folic acid with or without vitamin B12 in patients with mild to moderate cognitive impairment or dementia on any measures of cognition or mood [PMID: 14584018].\n- **Folic acid for vascular cognitive impairment did not improve cognitive function** [PMID: 38465839].\n- **Higher dietary folate intake was associated with reduced dementia risk** (HR 0.61, 95% CI 0.47 to 0.78) in people without dementia aged 50 and above, while higher intake of B12 or B6 was not associated with lower dementia risk [PMID: 34432056].\n- **Folic acid consistently lowers homocysteine** (a risk factor for dementia), but lowering homocysteine doesn't always translate into cognitive improvement [PMID: 14584018, PMID: 38700503].\n\n## What is unknown\n\n- **Optimal dose and duration** for cognitive benefit remain unclear — studies vary widely in dose and length of intervention [PMID: 38465839, PMID: 14584018].\n- **Whether folic acid alone is sufficient** or must be combined with B12 for meaningful effect is unresolved [PMID: 40249981]. One trial examining the addition of vitamin D3 to folic acid in MCI patients with vitamin D deficiency found no significant effect on overall cognitive function in the primary intention-to-treat analysis [PMID: 39559875].\n- **Long-term safety and effects beyond 6–12 months** in dementia patients are largely unstudied.\n\n## Confidence: Medium\n\nMultiple meta-analyses agree on a modest benefit for prevention and MCI, but results in established dementia are inconsistent across reviews. Effect sizes are small. Most individual trials are short and modest in size. The strongest evidence supports *prevention* (adequate folate intake before cognitive decline begins), not *treatment* of existing dementia.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Can Folic Acid Help with Cognition and Dementia?\n\n**Question:** Can folic acid help improve cognition and treat dementia?\n\n---\n\n## The short answer\n\nFolic acid appears modestly helpful for **slowing cognitive decline in people who don't yet have dementia**, especially those with mild cognitive impairment (MCI). For people who **already have Alzheimer's disease**, the evidence is weaker and mixed — some studies show small improvements on certain tests, but not others. Folic acid is not a cure for dementia. Higher dietary folate intake is linked to lower risk of developing dementia in the first place [PMID: 34432056].\n\n## Key findings\n\n- **Prevention works better than treatment.** B vitamin supplementation (including folic acid) slowed cognitive decline in people *without* dementia but showed no significant benefit in people *with* dementia [PMID: 34432056].\n- **Folic acid helps mild cognitive impairment (MCI).** A meta-analysis of 22 trials found folic acid improved cognitive scores in MCI patients at both low (≤400 μg) and higher doses [PMID: 38465839]. Combining folic acid with vitamin B12 was the most effective approach for MCI [PMID: 40249981].\n- **For Alzheimer's disease, results are mixed.** High-dose folic acid (≥3 mg) may improve cognition in AD patients [PMID: 38465839], and one trial of folic acid + B12 for 6 months showed modest MMSE improvement [PMID: 34101780, PMID: 38700503]. However, an earlier Cochrane review found **no benefit** from folic acid in dementia patients [PMID: 14584018], and improvements did not show up on all cognitive tests [PMID: 38700503].\n- **Folic acid for vascular cognitive impairment did not help** [PMID: 38465839].\n- **Higher dietary folate intake reduced dementia risk by ~39%** in people over 50 without dementia, while B12 and B6 intake did not show the same protective effect [PMID: 34432056].\n- **Folic acid consistently lowers homocysteine** (a risk factor for dementia), but lowering homocysteine doesn't always translate into cognitive improvement [PMID: 14584018, PMID: 38700503].\n\n## What is unknown\n\n- **Optimal dose and duration** for cognitive benefit remain unclear — studies vary widely (400 μg to 15 mg; weeks to years) [PMID: 38465839, PMID: 14584018].\n- **Whether folic acid alone is sufficient** or must be combined with B12 (and possibly vitamin D) for meaningful effect is unresolved [PMID: 40249981, PMID: 39559875].\n- **Long-term safety and effects beyond 6–12 months** in dementia patients are largely unstudied.\n\n## Confidence: Medium\n\nMultiple meta-analyses agree on a modest benefit for prevention and MCI, but results in established dementia are inconsistent across reviews. Effect sizes are small. Most individual trials are short and modest in size. The strongest evidence supports *prevention* (adequate folate intake before cognitive decline begins), not *treatment* of existing dementia.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 17,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 14,
+        "numbers_matched": 14,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 17,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 8,
+        "numbers_matched": 8,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:50:17Z",
+        "action": "search_started",
+        "detail": "Can folic acid help improve cognition and treat dementia?"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:23Z",
+        "action": "search_queries_generated",
+        "detail": "folic acid cognition dementia | (folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR memory) AND (dementia OR Alzheimer disease OR mild cognitive impairment) | (folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR dementia OR Alzheimer disease OR mild cognitive impairment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]) | (\"Folic Acid\"[MeSH] OR \"Folic Acid Deficiency\"[MeSH]) AND (\"Cognition\"[MeSH] OR \"Cognitive Dysfunction\"[MeSH] OR \"Dementia\"[MeSH] OR \"Alzheimer Disease\"[MeSH]) AND (\"treatment outcome\"[MeSH] OR \"supplementation\" OR \"intervention\")"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:24Z",
+        "action": "pubmed_searched",
+        "detail": "\"folic acid cognition dementia\" -> 408 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:30Z",
+        "action": "pubmed_searched",
+        "detail": "\"(folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR memory) AND (dementia OR Alzheimer disease OR mild cognitive impairment)\" -> 920 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:38Z",
+        "action": "pubmed_searched",
+        "detail": "\"(folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR dementia OR Alzheimer disease OR mild cognitive impairment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])\" -> 313 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:41Z",
+        "action": "pubmed_searched",
+        "detail": "\"(\"Folic Acid\"[MeSH] OR \"Folic Acid Deficiency\"[MeSH]) AND (\"Cognition\"[MeSH] OR \"Cognitive Dysfunction\"[MeSH] OR \"Dementia\"[MeSH] OR \"Alzheimer Disease\"[MeSH]) AND (\"treatment outcome\"[MeSH] OR \"supplementation\" OR \"intervention\")\" -> 246 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:42Z",
+        "action": "papers_ranked",
+        "detail": "79 papers scored. Top 12 selected (scores 18-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:51:06Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:06Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:27Z",
+        "action": "synthesis_generated",
+        "detail": "2938 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:40Z",
+        "action": "receipt_check_draft",
+        "detail": "8/8 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:40Z",
+        "action": "cross_examination_completed",
+        "detail": "3656 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:40Z",
+        "action": "receipt_check_final",
+        "detail": "14/14 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "folic acid cognition dementia",
+        "strategy": "Broad search for any literature linking folic acid to cognition and dementia",
+        "total_hits": 408,
+        "returned": [
+          "33882663",
+          "35337631",
+          "14584018",
+          "35268010",
+          "41010482",
+          "34432056",
+          "34101780",
+          "40355028",
+          "16774490",
+          "38465839",
+          "41943508",
+          "18054217",
+          "16807420",
+          "12967058",
+          "20838622",
+          "39559875",
+          "24365361",
+          "27571865",
+          "17538801",
+          "33720898",
+          "40945966",
+          "20861451",
+          "38700503",
+          "34578844",
+          "25290336"
+        ],
+        "querytranslation": "(\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields])) AND (\"cognition\"[MeSH Terms] OR \"cognition\"[All Fields] OR \"cognitions\"[All Fields] OR \"cognitive\"[All Fields] OR \"cognitively\"[All Fields] OR \"cognitives\"[All Fields]) AND (\"dementia\"[MeSH Terms] OR \"dementia\"[All Fields] OR \"dementias\"[All Fields] OR \"dementia s\"[All Fields])"
+      },
+      {
+        "query": "(folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR memory) AND (dementia OR Alzheimer disease OR mild cognitive impairment)",
+        "strategy": "Expanded search using synonyms for folic acid and cognitive/dementia-related terms",
+        "total_hits": 920,
+        "returned": [
+          "29137685",
+          "25939915",
+          "29936555",
+          "36057827",
+          "36558459",
+          "35337631",
+          "25698435",
+          "41417174",
+          "31607782",
+          "33516907",
+          "35337628",
+          "38465839",
+          "35745173",
+          "41010482",
+          "24494987",
+          "36931946",
+          "34432056",
+          "34062190",
+          "38300291",
+          "31841076",
+          "35406106",
+          "33066591",
+          "40249981",
+          "32706338",
+          "37610560"
+        ],
+        "querytranslation": "(\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields]) OR (\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"folate\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields]) OR \"folates\"[All Fields]) OR (\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"vitamin b9\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields]) OR (\"vitamin\"[All Fields] AND \"b9\"[All Fields]))) AND (\"cognition\"[MeSH Terms] OR \"cognition\"[All Fields] OR \"cognitions\"[All Fields] OR \"cognitive\"[All Fields] OR \"cognitively\"[All Fields] OR \"cognitives\"[All Fields] OR (\"cognition\"[MeSH Terms] OR \"cognition\"[All Fields] OR (\"cognitive\"[All Fields] AND \"function\"[All Fields]) OR \"cognitive function\"[All Fields]) OR (\"cognitive dysfunction\"[MeSH Terms] OR (\"cognitive\"[All Fields] AND \"dysfunction\"[All Fields]) OR \"cognitive dysfunction\"[All Fields] OR (\"cognitive\"[All Fields] AND \"decline\"[All Fields]) OR \"cognitive decline\"[All Fields]) OR (\"memories\"[All Fields] OR \"memory\"[MeSH Terms] OR \"memory\"[All Fields] OR \"memory s\"[All Fields])) AND (\"dementia\"[MeSH Terms] OR \"dementia\"[All Fields] OR \"dementias\"[All Fields] OR \"dementia s\"[All Fields] OR (\"alzheimer disease\"[MeSH Terms] OR (\"alzheimer\"[All Fields] AND \"disease\"[All Fields]) OR \"alzheimer disease\"[All Fields]) OR (\"cognitive dysfunction\"[MeSH Terms] OR (\"cognitive\"[All Fields] AND \"dysfunction\"[All Fields]) OR \"cognitive dysfunction\"[All Fields] OR (\"mild\"[All Fields] AND \"cognitive\"[All Fields] AND \"impairment\"[All Fields]) OR \"mild cognitive impairment\"[All Fields]))"
+      },
+      {
+        "query": "(folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cognitive decline OR dementia OR Alzheimer disease OR mild cognitive impairment) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+        "strategy": "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on folic acid and cognitive outcomes",
+        "total_hits": 313,
+        "returned": [
+          "34672229",
+          "14584018",
+          "35311615",
+          "34122042",
+          "25854931",
+          "35268010",
+          "39317299",
+          "29785555",
+          "38465839",
+          "32331312",
+          "38952108",
+          "40249981",
+          "24144963",
+          "33809274",
+          "35779574",
+          "35686376",
+          "34432056",
+          "35254171",
+          "32019814",
+          "31787369",
+          "40906494",
+          "39559875",
+          "21705865",
+          "27340344",
+          "34101780"
+        ],
+        "querytranslation": "(\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields]) OR (\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"folate\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields]) OR \"folates\"[All Fields]) OR (\"folic acid\"[Supplementary Concept] OR \"folic acid\"[All Fields] OR \"vitamin b9\"[All Fields] OR \"folic acid\"[MeSH Terms] OR (\"folic\"[All Fields] AND \"acid\"[All Fields]) OR (\"vitamin\"[All Fields] AND \"b9\"[All Fields]))) AND (\"cognition\"[MeSH Terms] OR \"cognition\"[All Fields] OR \"cognitions\"[All Fields] OR \"cognitive\"[All Fields] OR \"cognitively\"[All Fields] OR \"cognitives\"[All Fields] OR (\"cognition\"[MeSH Terms] OR \"cognition\"[All Fields] OR (\"cognitive\"[All Fields] AND \"function\"[All Fields]) OR \"cognitive function\"[All Fields]) OR (\"cognitive dysfunction\"[MeSH Terms] OR (\"cognitive\"[All Fields] AND \"dysfunction\"[All Fields]) OR \"cognitive dysfunction\"[All Fields] OR (\"cognitive\"[All Fields] AND \"decline\"[All Fields]) OR \"cognitive decline\"[All Fields]) OR (\"dementia\"[MeSH Terms] OR \"dementia\"[All Fields] OR \"dementias\"[All Fields] OR \"dementia s\"[All Fields]) OR (\"alzheimer disease\"[MeSH Terms] OR (\"alzheimer\"[All Fields] AND \"disease\"[All Fields]) OR \"alzheimer disease\"[All Fields]) OR (\"cognitive dysfunction\"[MeSH Terms] OR (\"cognitive\"[All Fields] AND \"dysfunction\"[All Fields]) OR \"cognitive dysfunction\"[All Fields] OR (\"mild\"[All Fields] AND \"cognitive\"[All Fields] AND \"impairment\"[All Fields]) OR \"mild cognitive impairment\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type])"
+      },
+      {
+        "query": "(\"Folic Acid\"[MeSH] OR \"Folic Acid Deficiency\"[MeSH]) AND (\"Cognition\"[MeSH] OR \"Cognitive Dysfunction\"[MeSH] OR \"Dementia\"[MeSH] OR \"Alzheimer Disease\"[MeSH]) AND (\"treatment outcome\"[MeSH] OR \"supplementation\" OR \"intervention\")",
+        "strategy": "MeSH-focused search targeting folic acid supplementation as an intervention for cognitive dysfunction and dementia",
+        "total_hits": 246,
+        "returned": [
+          "40249981",
+          "25825305",
+          "34432056",
+          "18843658",
+          "31787369",
+          "40739660",
+          "27340344",
+          "38465839",
+          "34101780",
+          "21780182",
+          "35851507",
+          "26878196",
+          "18042476",
+          "28248558",
+          "32414424",
+          "33750355",
+          "39559875",
+          "38700503",
+          "39582067",
+          "27531233",
+          "41980534",
+          "37950363",
+          "26193858",
+          "34672229",
+          "34578844"
+        ],
+        "querytranslation": "(\"Folic Acid\"[MeSH Terms] OR \"Folic Acid Deficiency\"[MeSH Terms]) AND (\"Cognition\"[MeSH Terms] OR \"Cognitive Dysfunction\"[MeSH Terms] OR \"Dementia\"[MeSH Terms] OR \"Alzheimer Disease\"[MeSH Terms]) AND (\"treatment outcome\"[MeSH Terms] OR \"supplementation\"[All Fields] OR \"intervention\"[All Fields])"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "34432056",
+        "title": "B vitamins and prevention of cognitive decline and incident dementia: a systematic review and meta-analysis.",
+        "year": 2022,
+        "score": 18,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          6,
+          17,
+          17,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38465839",
+        "title": "Effects of folic acid supplementation on cognitive impairment: A meta-analysis of randomized controlled trials.",
+        "year": 2024,
+        "score": 16,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          10,
+          12,
+          9,
+          8
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Meta-Analysis",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40249981",
+        "title": "The effects of methyl nutrients on cognition and one carbon metabolism in older adults with mild cognitive impairment, A systematic review and meta-analysis.",
+        "year": 2025,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          23,
+          12,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14584018",
+        "title": "Folic acid with or without vitamin B12 for cognition and dementia.",
+        "year": 2003,
+        "score": 13,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          3,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34101780",
+        "title": "Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial.",
+        "year": 2021,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          25,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39559875",
+        "title": "Effects of Vitamin D3 Combined with Folic Acid on Domain and Specific Cognitive Function among Patients with Mild Cognitive Impairment: A Randomized Clinical Trial.",
+        "year": 2024,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          16,
+          22,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34672229",
+        "title": "Neurodevelopmental effects of maternal folic acid supplementation: a systematic review and meta-analysis.",
+        "year": 2023,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          24
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35337631",
+        "title": "Neuropsychiatric manifestations in vitamin B12 deficiency.",
+        "year": 2022,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          6
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35268010",
+        "title": "Vitamin Supplementation and Dementia: A Systematic Review.",
+        "year": 2022,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          4,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33882663",
+        "title": "The role of nutrition in Alzheimer's disease.",
+        "year": 2021,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41010482",
+        "title": "Vitamins, Vascular Health and Disease.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38700503",
+        "title": "Role of vitamin B12 and folic acid in treatment of Alzheimer's disease: a meta-analysis of randomized control trials.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          23,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34578844",
+        "title": "Effects of Supplementation with Folic Acid and Its Combinations with Other Nutrients on Cognitive Impairment and Alzheimer's Disease: A Narrative Review.",
+        "year": 2021,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          24,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29137685",
+        "title": "Nutrition research in cognitive impairment/dementia, with a focus on soya and folate.",
+        "year": 2017,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31787369",
+        "title": "A randomized placebo-controlled trial of using B vitamins to prevent cognitive decline in older mild cognitive impairment patients.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27340344",
+        "title": "Folic Acid Supplementation Mitigates Alzheimer's Disease by Reducing Inflammation: A Randomized Controlled Trial.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          24,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25939915",
+        "title": "Folates and aging: Role in mild cognitive impairment, dementia and depression.",
+        "year": 2015,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25825305",
+        "title": "Folate and vitamin B12: function and importance in cognitive development.",
+        "year": 2012,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29936555",
+        "title": "The effects and potential mechanisms of folic acid on cognitive function: a comprehensive review.",
+        "year": 2018,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35311615",
+        "title": "Clinician guidelines for the treatment of psychiatric disorders with nutraceuticals and phytoceuticals: The World Federation of Societies of Biological Psychiatry (WFSBP) and Canadian Network for Mood and Anxiety Treatments (CANMAT) Taskforce.",
+        "year": 2022,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36057827",
+        "title": "B Vitamin Supplementation Slows Cognitive Decline in Mild Cognitive Impairment Patients with Frontal Lobe Atrophy.",
+        "year": 2022,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34122042",
+        "title": "Homocysteine and Folic Acid: Risk Factors for Alzheimer's Disease-An Updated Meta-Analysis.",
+        "year": 2021,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18843658",
+        "title": "Folic acid with or without vitamin B12 for the prevention and treatment of healthy elderly and demented people.",
+        "year": 2008,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40355028",
+        "title": "Associations between Diet and Cognitive Function in Stroke Survivors: A Systematic Review and Meta-analysis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16774490",
+        "title": "Folic acid and cognition in older persons.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41943508",
+        "title": "Accelerated epigenetic aging as a modifier of homocysteine-associated cognitive decline: Findings from NHANES.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18054217",
+        "title": "Folic acid and polyunsaturated fatty acids improve cognitive function and prevent depression, dementia, and Alzheimer's disease--but how and why?",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16807420",
+        "title": "Vitamin B12, folic acid, and the prevention of dementia.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Comment",
+          "Editorial"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "12967058",
+        "title": "Folic acid supplementation in dementia: a preliminary report.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20838622",
+        "title": "Homocysteine-lowering by B vitamins slows the rate of accelerated brain atrophy in mild cognitive impairment: a randomized controlled trial.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24365361",
+        "title": "The neurology of folic acid deficiency.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27571865",
+        "title": "[Nutrition and cognitive impairment].",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17538801",
+        "title": "Folic acid in general medicine and dermatology.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33720898",
+        "title": "Interactions Between Handgrip Strength and Serum Folate and Homocysteine Levels on Cognitive Function in the Elderly Chinese Population.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40945966",
+        "title": "Folic acid supplementation improves cognitive function in participants with cerebral small vascular disease-related cognitive impairment: a randomized controlled trial.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20861451",
+        "title": "Vitamins B(12), B(6), and folic acid for cognition in older men.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25290336",
+        "title": "Alzheimer's disease and epigenetic diet.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36558459",
+        "title": "Cognitive Decline Related to Diet Pattern and Nutritional Adequacy in Alzheimer's Disease Using Surface-Based Morphometry.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25698435",
+        "title": "Modifiable predictors of dementia in mild cognitive impairment: a systematic review and meta-analysis.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41417174",
+        "title": "Association of MTHFR C677T and A1298C Polymorphisms in Metabolic Alterations, Neuroimaging, and Cognitive Decline in Alzheimer's Disease: Case-Control and Bioinformatics Insights.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31607782",
+        "title": "Dietary interventions in mild cognitive impairment and dementia.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33516907",
+        "title": "Plasma phosphatidylcholines and vitamin B12/folate levels are possible prognostic biomarkers for progression of Alzheimer's disease.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35337628",
+        "title": "Vitamin B12 deficiency.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35745173",
+        "title": "Non-Linear Association between Folate/Vitamin B12 Status and Cognitive Function in Older Adults.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24494987",
+        "title": "Folate, folic acid and 5-methyltetrahydrofolate are not the same thing.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36931946",
+        "title": "Association of Alzheimer's dementia with oral bacteria, vitamin B12, folate, homocysteine levels, and insulin resistance along with its pathophysiology, genetics, imaging, and biomarkers.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34062190",
+        "title": "Folic acid alleviates the blood brain barrier permeability and oxidative stress and prevents cognitive decline in sepsis-surviving rats.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38300291",
+        "title": "Effects of vitamins and polyunsaturated fatty acids on cognitive function in older adults with mild cognitive impairment: a meta-analysis of randomized controlled trials.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31841076",
+        "title": "Folate and vitamin B-12 deficiencies additively impaire memory function and disturb the gut microbiota in amyloid-β infused rats.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35406106",
+        "title": "Influences of Vitamin B12 Supplementation on Cognition and Homocysteine in Patients with Vitamin B12 Deficiency and Cognitive Impairment.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33066591",
+        "title": "Influences of Folate Supplementation on Homocysteine and Cognition in Patients with Folate Deficiency and Cognitive Impairment.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32706338",
+        "title": "The impact of folate and vitamin B12 status on cognitive function and brain atrophy in healthy elderly and demented Austrians, a retrospective cohort study.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37610560",
+        "title": "Folic acid improved memory and learning function in a rat model of neuroinflammation induced by lipopolysaccharide.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25854931",
+        "title": "Associations between Homocysteine, Folic Acid, Vitamin B12 and Alzheimer's Disease: Insights from Meta-Analyses.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39317299",
+        "title": "Effects of a food supplement containing phosphatidylserine on cognitive function in Chinese older adults with mild cognitive impairment: A randomized double-blind, placebo-controlled trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29785555",
+        "title": "Folic acid/methylfolate for the treatment of psychopathology in schizophrenia: a systematic review and meta-analysis.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32331312",
+        "title": "Efficacy of Vitamins on Cognitive Function of Non-Demented People: A Systematic Review and Meta-Analysis.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38952108",
+        "title": "Cognitive Benefits of Folic Acid, Docosahexaenoic Acid, and a Combination of Both Nutrients in Mild Cognitive Impairment: Possible Alterations through Mitochondrial Function and DNA Damage.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24144963",
+        "title": "Plasma nutrient status of patients with Alzheimer's disease: Systematic review and meta-analysis.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33809274",
+        "title": "Effects of Vitamin B12 Supplementation on Cognitive Function, Depressive Symptoms, and Fatigue: A Systematic Review, Meta-Analysis, and Meta-Regression.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35779574",
+        "title": "Association of Vitamin B Status with Risk of Dementia in Cohort Studies: A Systematic Review and Meta-Analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35686376",
+        "title": "Effect of nutritional supports on malnutrition, cognition, function and biomarkers of Alzheimer's disease: a systematic review.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35254171",
+        "title": "The Relationship of Cobalamin and/or Folate to the Patient-Centred Outcomes in Multiple Sclerosis: A Systematic Review and Meta-analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32019814",
+        "title": "Vitamin B12, Folate, and Cognition in 6- to 9-Year-Olds: A Randomized Controlled Trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40906494",
+        "title": "Single Treatment With MM120 (Lysergide) in Generalized Anxiety Disorder: A Randomized Clinical Trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase II",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21705865",
+        "title": "Is high homocysteine level a risk factor for cognitive decline in elderly? A systematic review, meta-analysis, and meta-regression.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40739660",
+        "title": "Folate mediates cognitive impairment of aged people with periodontitis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21780182",
+        "title": "Cognitive and clinical outcomes of homocysteine-lowering B-vitamin treatment in mild cognitive impairment: a randomized controlled trial.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35851507",
+        "title": "High-dose Vitamin B6 supplementation reduces anxiety and strengthens visual surround suppression.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26878196",
+        "title": "Effects of Multivitamin Supplements on Cognitive Function, Serum Homocysteine Level, and Depression of Korean Older Adults With Mild Cognitive Impairment in Care Facilities.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18042476",
+        "title": "Efficacy of multivitamin supplementation containing vitamins B6 and B12 and folic acid as adjunctive treatment with a cholinesterase inhibitor in Alzheimer's disease: a 26-week, randomized, double-blind, placebo-controlled study in Taiwanese patients.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28248558",
+        "title": "Efficacy of Vitamin B Supplementation on Cognition in Elderly Patients With Cognitive-Related Diseases.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32414424",
+        "title": "Vitamin B-Can it prevent cognitive decline? A systematic review and meta-analysis.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33750355",
+        "title": "Effects of maternal folic acid supplementation during the second and third trimesters of pregnancy on neurocognitive development in the child: an 11-year follow-up from a randomised controlled trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39582067",
+        "title": "Enhancing mitochondrial one-carbon metabolism is neuroprotective in Alzheimer's disease models.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27531233",
+        "title": "Homocysteine and cognition: A systematic review of 111 studies.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41980534",
+        "title": "Serum homocysteine, hemoglobin, and Alzheimer's biomarkers involved in the relationship of folate and vitamin B12 with cognitive function: Findings from the Hubei Memory and Aging Cohort Study.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37950363",
+        "title": "Association between nutritional status and gait performance in Alzheimer's disease.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26193858",
+        "title": "Effect of Vitamin Intake on Cognitive Decline in Older Adults: Evaluation of the Evidence.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 6.59,
+      "retrieval_s": 18.39,
+      "translation_s": 24.03,
+      "synthesis_s": 20.68,
+      "synthesis_first_token_s": 1.43,
+      "total_s": 69.68,
+      "crossexam_s": 13.78,
+      "total_with_crossexam_net_s": 83.46
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 318,
+        "output_tokens": 319,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2294,
+        "output_tokens": 1078,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 8090,
+        "output_tokens": 800,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 8794,
+        "output_tokens": 961,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 0.0
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Folic acid appears modestly helpful for **slowing cognitive decline in people who don't yet have dementia**, especially those with mild cognitive impairment (MCI).",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "For people who **already have Alzheimer's disease**, the evidence is weaker and mixed — some studies show small improvements on certain tests, but not others.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 2,
+          "text": "Folic acid is not a cure for dementia.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "Higher dietary folate intake is linked to lower risk of developing dementia in the first place [PMID: 34432056].",
+          "section": "The short answer",
+          "pmids": [
+            "34432056"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Prevention works better than treatment.** B vitamin supplementation (including folic acid) slowed cognitive decline in people *without* dementia but showed no significant benefit in people *with* dementia [PMID: 34432056].",
+          "section": "Key findings",
+          "pmids": [
+            "34432056"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Folic acid helps mild cognitive impairment (MCI).** A meta-analysis of 22 trials found folic acid improved cognitive scores in MCI patients at both low (≤400 μg) and higher doses [PMID: 38465839]. Combining folic acid with vitamin B12 was the most effective approach for MCI [PMID: 40249981].",
+          "section": "Key findings",
+          "pmids": [
+            "38465839",
+            "40249981"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "22",
+              "value": 22,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**For Alzheimer's disease, results are mixed.** High-dose folic acid (≥3 mg) may improve cognition in AD patients [PMID: 38465839], and one trial of folic acid + B12 for 6 months showed modest MMSE improvement [PMID: 34101780, PMID: 38700503]. However, an earlier Cochrane review found **no benefit** from folic acid in dementia patients [PMID: 14584018], and improvements did not show up on all cognitive tests [PMID: 38700503].",
+          "section": "Key findings",
+          "pmids": [
+            "38465839",
+            "34101780",
+            "38700503",
+            "14584018"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Folic acid for vascular cognitive impairment did not help** [PMID: 38465839].",
+          "section": "Key findings",
+          "pmids": [
+            "38465839"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Higher dietary folate intake reduced dementia risk by ~39%** in people over 50 without dementia, while B12 and B6 intake did not show the same protective effect [PMID: 34432056].",
+          "section": "Key findings",
+          "pmids": [
+            "34432056"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "39",
+              "value": 39,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Folic acid consistently lowers homocysteine** (a risk factor for dementia), but lowering homocysteine doesn't always translate into cognitive improvement [PMID: 14584018, PMID: 38700503].",
+          "section": "Key findings",
+          "pmids": [
+            "14584018",
+            "38700503"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal dose and duration** for cognitive benefit remain unclear — studies vary widely (400 μg to 15 mg; weeks to years) [PMID: 38465839, PMID: 14584018].",
+          "section": "What is unknown",
+          "pmids": [
+            "38465839",
+            "14584018"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "15",
+              "value": 15,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Whether folic acid alone is sufficient** or must be combined with B12 (and possibly vitamin D) for meaningful effect is unresolved [PMID: 40249981, PMID: 39559875].",
+          "section": "What is unknown",
+          "pmids": [
+            "40249981",
+            "39559875"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "**Long-term safety and effects beyond 6–12 months** in dementia patients are largely unstudied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Multiple meta-analyses agree on a modest benefit for prevention and MCI, but results in established dementia are inconsistent across reviews.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "Effect sizes are small.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 15,
+          "text": "Most individual trials are short and modest in size.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 16,
+          "text": "The strongest evidence supports *prevention* (adequate folate intake before cognitive decline begins), not *treatment* of existing dementia.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 17,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 8,
+        "numbers_matched": 8,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Folic acid appears modestly helpful for **slowing cognitive decline in people who don't yet have dementia**, especially those with mild cognitive impairment (MCI).",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "For people who **already have Alzheimer's disease**, the evidence is weaker and mixed — some studies show small improvements on certain tests, but not others.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 2,
+          "text": "Folic acid is not a cure for dementia.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "Higher dietary folate intake is linked to lower risk of developing dementia in the first place [PMID: 34432056].",
+          "section": "The short answer",
+          "pmids": [
+            "34432056"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Prevention works better than treatment.** B vitamin supplementation (including folic acid) slowed cognitive decline in people *without* dementia but showed no significant benefit in people *with* dementia [PMID: 34432056].",
+          "section": "Key findings",
+          "pmids": [
+            "34432056"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Folic acid helps mild cognitive impairment (MCI).** A meta-analysis of 22 trials found folic acid improved cognitive scores in MCI patients at both low (≤400 μg) and higher (>400 μg) doses [PMID: 38465839]. A network meta-analysis found that combining folic acid with vitamin B12 was the most effective approach for improving cognitive function in older adults with MCI [PMID: 40249981].",
+          "section": "Key findings",
+          "pmids": [
+            "38465839",
+            "40249981"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "22",
+              "value": 22,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**For Alzheimer's disease, results are mixed.** Supplementation with ≥3 mg folic acid may improve cognition in AD patients, though supplementation with <3 mg did not reach statistical significance [PMID: 38465839]. One trial of folic acid (1.2 mg/d) + vitamin B12 (50 μg/d) for 6 months in AD patients showed beneficial effects on MoCA total scores and certain subscales [PMID: 34101780]. A meta-analysis of vitamin B12 and folic acid in AD found improved MMSE scores after 6 months but no significant effect on ADAS-Cog scores or daily life function [PMID: 38700503]. An earlier Cochrane review found **no benefit** from folic acid with or without vitamin B12 in patients with mild to moderate cognitive impairment or dementia on any measures of cognition or mood [PMID: 14584018].",
+          "section": "Key findings",
+          "pmids": [
+            "38465839",
+            "34101780",
+            "38700503",
+            "14584018"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.2",
+              "value": 1.2,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Folic acid for vascular cognitive impairment did not improve cognitive function** [PMID: 38465839].",
+          "section": "Key findings",
+          "pmids": [
+            "38465839"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Higher dietary folate intake was associated with reduced dementia risk** (HR 0.61, 95% CI 0.47 to 0.78) in people without dementia aged 50 and above, while higher intake of B12 or B6 was not associated with lower dementia risk [PMID: 34432056].",
+          "section": "Key findings",
+          "pmids": [
+            "34432056"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.61",
+              "value": 0.61,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.47",
+              "value": 0.47,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.78",
+              "value": 0.78,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Folic acid consistently lowers homocysteine** (a risk factor for dementia), but lowering homocysteine doesn't always translate into cognitive improvement [PMID: 14584018, PMID: 38700503].",
+          "section": "Key findings",
+          "pmids": [
+            "14584018",
+            "38700503"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal dose and duration** for cognitive benefit remain unclear — studies vary widely in dose and length of intervention [PMID: 38465839, PMID: 14584018].",
+          "section": "What is unknown",
+          "pmids": [
+            "38465839",
+            "14584018"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Whether folic acid alone is sufficient** or must be combined with B12 for meaningful effect is unresolved [PMID: 40249981]. One trial examining the addition of vitamin D3 to folic acid in MCI patients with vitamin D deficiency found no significant effect on overall cognitive function in the primary intention-to-treat analysis [PMID: 39559875].",
+          "section": "What is unknown",
+          "pmids": [
+            "40249981",
+            "39559875"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "**Long-term safety and effects beyond 6–12 months** in dementia patients are largely unstudied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Multiple meta-analyses agree on a modest benefit for prevention and MCI, but results in established dementia are inconsistent across reviews.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "Effect sizes are small.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 15,
+          "text": "Most individual trials are short and modest in size.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 16,
+          "text": "The strongest evidence supports *prevention* (adequate folate intake before cognitive decline begins), not *treatment* of existing dementia.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 17,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 14,
+        "numbers_matched": 14,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T103",
+  "question": "Can folic acid help improve cognition and treat dementia?",
+  "captured_at": "2026-12-01T18:51:40Z"
+}

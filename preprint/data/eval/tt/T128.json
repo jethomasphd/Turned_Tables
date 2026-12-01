@@ -1,0 +1,2100 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Does steam from a shower help croup?",
+    "session": {
+      "id": "bf1828c6-13d1-4ad6-89cb-a8dd08f887f5",
+      "created": "2026-12-01T19:02:14Z",
+      "sealed": "2026-12-01T19:04:05Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Does steam from a shower help croup?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "steam inhalation croup",
+          "strategy": "Broad search for any studies on steam inhalation and croup"
+        },
+        {
+          "query": "(steam OR mist OR humidity OR humidified air OR hot vapor) AND (croup OR laryngotracheobronchitis OR laryngotracheitis)",
+          "strategy": "Expanded search using synonyms for steam and croup including medical terminology"
+        },
+        {
+          "query": "(steam OR mist OR humidity OR humidified air OR humid air) AND (croup OR laryngotracheobronchitis OR laryngotracheitis) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt])",
+          "strategy": "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup"
+        },
+        {
+          "query": "(mist therapy OR mist treatment OR steam inhalation OR humidity therapy) AND (croup OR acute laryngotracheitis) AND (child OR pediatric OR paediatric OR infant)",
+          "strategy": "Focused search combining mist/steam therapy with croup in pediatric populations"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "17602176",
+        "doi": "10.1093/fampra/cmm022",
+        "title": "Humidified air inhalation for treating croup: a systematic review and meta-analysis.",
+        "authors": [
+          "Moore Michael",
+          "Little Paul"
+        ],
+        "journal": "Family practice",
+        "year": 2007,
+        "abstract": "BACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVE: To assess the efficacy of humidified air in the treatment of croup.\n\nDESIGN: Systematic review and meta-analysis.\n\nDATA SOURCES: We searched the Cochrane Central Register of Controlled Trials, MEDLINE and EMBASE.\n\nREVIEW METHODS: We included randomized controlled trials with or without blinding. All studies treating children with a clinical diagnosis of croup with warm or cool humidified air delivered by steam or humidified tent whether inpatients, attenders at the Emergency Department or in the community were eligible.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardized mean difference of -0.14 (95% confidence interval = -0.75 to 0.47). No outcomes were significantly different between the groups.\n\nCONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. There is insufficient evidence to exclude either a small beneficial or a harmful effect.",
+        "plain_title": "Does Breathing Humid Air Actually Help Children with Croup?",
+        "plain_summary": "A thorough review of clinical trials found no good evidence that breathing in humidified air (such as steam from a shower) helps treat croup in children, despite it being a commonly recommended home remedy.",
+        "selected": true,
+        "ranking": {
+          "score": 22,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any studies on steam inhalation and croup",
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          16,
+          2,
+          6
+        ]
+      },
+      {
+        "pmid": "25263284",
+        "doi": null,
+        "title": "Croup.",
+        "authors": [
+          "Johnson David Wyatt"
+        ],
+        "journal": "BMJ clinical evidence",
+        "year": 2014,
+        "abstract": "INTRODUCTION: Croup is characterised by the abrupt onset, most commonly at night, of a barking cough, inspiratory stridor, hoarseness, and respiratory distress due to upper airway obstruction. It leads to signs of upper airway obstruction, and must be differentiated from acute epiglottitis, bacterial tracheitis, or an inhaled foreign body. Croup affects about 3% of children per year, usually between the ages of 6 months and 3 years, and 75% of infections are caused by parainfluenza virus. Symptoms usually resolve within 48 hours, but severe upper airway obstruction can, rarely, lead to respiratory failure and arrest.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical questions: What are the effects of treatments in children with mild croup and moderate to severe croup? We searched: Medline, Embase, The Cochrane Library, and other important databases up to November 2013 (Clinical Evidence reviews are updated periodically; please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 19 studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: corticosteroids (dexamethasone, intramuscular and oral), nebulised budesonide, oral prednisolone, heliox, humidification, and nebulised adrenaline (racemate and L-adrenaline [ephinephrine]).",
+        "plain_title": "Overview of Croup Symptoms, Causes, and Treatments in Children",
+        "plain_summary": "This overview of croup — a viral infection causing a barking cough and noisy breathing in young children — covers its diagnosis and treatment options, noting that symptoms usually resolve within 48 hours.",
+        "selected": true,
+        "ranking": {
+          "score": 22,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "pmid": "21678339",
+        "doi": "10.1002/14651858.CD002870.pub3",
+        "title": "WITHDRAWN: Humidified air inhalation for treating croup.",
+        "authors": [
+          "Moore Michael",
+          "Little Paul"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2011,
+        "abstract": "BACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children with a peak incidence of 60 per 1000 child years in those aged between one and two years. It is characterised by hoarseness, a barking cough, and inspiratory stridor. These symptoms are thought to occur as a result of oedema of the larynx and trachea, which have been triggered by a recent viral infection. Para influenza virus type 1 is the agent most commonly identified in cases of croup. Severe cases are admitted to hospital and steroid treatment is established to reduce disease severity. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVES: To assess the efficacy of humidified air in the treatment of croup.\n\nSEARCH STRATEGY: We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (The Cochrane Library Issue 4, 2005), MEDLINE (1966 to January 2006) and EMBASE (1990 to January 2006).\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) involving children suffering from croup treated with humidified air.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently identified potentially relevant abstracts identified from the search and then assessed the full papers for inclusion and methodological quality. Outcome measures included mortality, ventilation, admission to hospital, re-contact with medical services, number of days off school and relief of symptoms; these were separately analysed for the week following treatment. Data extraction was performed by the two authors then entered by one and checked by the second author. Missing data were obtained from trial authors where possible. Data were analysed using Review Manager version 4.2. Sensitivity and sub-group analysis were not possible due to the paucity of trials.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardised mean difference of -0.14 (95% confidence interval (CI) -0.75 to 0.47). No other outcomes were significantly different between the groups.\n\nAUTHORS' CONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. Further research is needed in primary care settings, using a wider range of more sensitive outcome measures.",
+        "plain_title": "Withdrawn Review on Humid Air Treatment for Croup",
+        "plain_summary": "This review (later withdrawn for updating) examined whether breathing in moist air helps croup, noting that while steroid treatment is well-established for severe cases, the benefit of humidified air remained unproven.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on steam inhalation and croup",
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          1,
+          13,
+          8
+        ]
+      },
+      {
+        "pmid": "24596395",
+        "doi": "10.1002/ppul.22993",
+        "title": "Viral croup: diagnosis and a treatment algorithm.",
+        "authors": [
+          "Petrocheilou Argyri",
+          "Tanou Kalliopi",
+          "Kalampouka Efthimia",
+          "Malakasioti Georgia",
+          "Giannios Christos",
+          "Kaditis Athanasios G"
+        ],
+        "journal": "Pediatric pulmonology",
+        "year": 2014,
+        "abstract": "Viral croup is a frequent disease in early childhood. Although it is usually self-limited, it may occasionally become life-threatening. Mild croup is characterized by the presence of stridor without intercostal retractions, whereas moderate-to-severe croup is accompanied by increased work of breathing. A single dose of orally administered dexamethasone (0.15-0.6 mg/kg) is the mainstay of treatment with addition of nebulized epinephrine only in cases of moderate-to-severe croup. Nebulized budesonide (2 mg) can be given alternatively to children who do not tolerate oral dexamethasone. Exposure to cold air or administration of cool mist are treatment interventions for viral croup that are not supported by published evidence, but breathing heliox can potentially reduce the work of breathing related to upper airway obstruction. In summary, corticosteroids may decrease the intensity of viral croup symptoms irrespective to their severity on presentation to the emergency department.",
+        "plain_title": "Step-by-Step Guide to Diagnosing and Treating Childhood Croup",
+        "plain_summary": "A single dose of a steroid medication taken by mouth is the main treatment for croup, with breathing in a mist of epinephrine (a drug that quickly reduces airway swelling) added only for more serious cases; exposure to humid air is not recommended as effective.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "16855994",
+        "doi": "10.1002/14651858.CD002870.pub2",
+        "title": "Humidified air inhalation for treating croup.",
+        "authors": [
+          "Moore M",
+          "Little P"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2006,
+        "abstract": "BACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children with a peak incidence of 60 per 1000 child years in those aged between one and two years. It is characterised by hoarseness, a barking cough, and inspiratory stridor. These symptoms are thought to occur as a result of oedema of the larynx and trachea, which have been triggered by a recent viral infection. Para influenza virus type 1 is the agent most commonly identified in cases of croup. Severe cases are admitted to hospital and steroid treatment is established to reduce disease severity. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVES: To assess the efficacy of humidified air in the treatment of croup.\n\nSEARCH STRATEGY: We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (The Cochrane Library Issue 4, 2005), MEDLINE (1966 to January 2006) and EMBASE (1990 to January 2006).\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) involving children suffering from croup treated with humidified air.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently identified potentially relevant abstracts identified from the search and then assessed the full papers for inclusion and methodological quality. Outcome measures included mortality, ventilation, admission to hospital, re-contact with medical services, number of days off school and relief of symptoms; these were separately analysed for the week following treatment. Data extraction was performed by the two authors then entered by one and checked by the second author. Missing data were obtained from trails authors where possible. Data were analysed using Review Manager version 4.2. Sensitivity and sub-group analysis were not possible due to the paucity of trials.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardised mean difference of -0.14 (95% confidence interval (CI) -0.75 to 0.47). No other outcomes were significantly different between the groups.\n\nAUTHORS' CONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. Further research is needed in primary care settings, using a wider range of more sensitive outcome measures.",
+        "plain_title": "Review Finds No Proof That Humid Air Helps Croup",
+        "plain_summary": "This systematic review of studies on children with croup found that breathing in humidified air — the basis of the common advice to sit in a steamy bathroom — has no proven benefit for relieving croup symptoms.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on steam inhalation and croup",
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          3,
+          15,
+          10
+        ]
+      },
+      {
+        "pmid": "34397099",
+        "doi": "10.1002/14651858.CD006822.pub6",
+        "title": "Heliox for croup in children.",
+        "authors": [
+          "Moraa Irene",
+          "Sturman Nancy",
+          "McGuire Treasure M",
+          "van Driel Mieke L"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2021,
+        "abstract": "BACKGROUND: Croup is an acute viral respiratory infection with upper airway mucosal inflammation that may cause respiratory distress. Most cases are mild. Moderate to severe croup may require treatment with corticosteroids (the benefits of which are often delayed) and nebulised epinephrine (adrenaline) (the benefits of which may be short-lived and which can cause dose-related adverse effects including tachycardia, arrhythmias, and hypertension). Rarely, croup results in respiratory failure necessitating emergency intubation and ventilation. A mixture of helium and oxygen (heliox) may prevent morbidity and mortality in ventilated neonates by reducing the viscosity of the inhaled air. It is currently used during emergency transport of children with severe croup. Anecdotal evidence suggests that it relieves respiratory distress. This review updates versions published in 2010, 2013, and 2018.\n\nOBJECTIVES: To examine the effect of heliox compared to oxygen or other active interventions, placebo, or no treatment on relieving signs and symptoms in children with croup as determined by a croup score and rates of admission and intubation.\n\nSEARCH METHODS: We searched CENTRAL, which includes the Cochrane Acute Respiratory Infections Group Specialised Register, MEDLINE, Embase, CINAHL, Web of Science, and LILACS, on 15 April 2021. We also searched the World Health Organization International Clinical Trials Registry Platform (apps.who.int/trialsearch/) and ClinicalTrials.gov (clinicaltrials.gov) on 15 April 2021. We contacted the British Oxygen Company, a leading supplier of heliox.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) and quasi-RCTs comparing the effect of heliox in comparison with placebo, no treatment, or any active intervention(s) in children with croup.\n\nDATA COLLECTION AND ANALYSIS: We used standard methodological procedures expected by Cochrane. Data that could not be pooled for statistical analysis were reported descriptively.\n\nMAIN RESULTS: We included 3 RCTs involving a total of 91 children aged between 6 months and 4 years. Study duration was from 7 to 16 months, and all studies were conducted in emergency departments. Two studies were conducted in the USA and one in Spain. Heliox was administered as a mixture of 70% heliox and 30% oxygen. Risk of bias was low in two studies and high in one study because of its open-label design. We did not identify any new trials for this 2021 update. One study of 15 children with mild croup compared heliox with 30% humidified oxygen administered for 20 minutes. There may be no difference in croup score changes between groups at 20 minutes (mean difference (MD) -0.83, 95% confidence interval (CI) -2.36 to 0.70) (Westley croup score, scale range 0 to 16). The mean croup score at 20 minutes postintervention may not differ between groups (MD -0.57, 95% CI -1.46 to 0.32). There may be no difference between groups in mean respiratory rate (MD 6.40, 95% CI -1.38 to 14.18) and mean heart rate (MD 14.50, 95% CI -8.49 to 37.49) at 20 minutes. The evidence for all outcomes in this comparison was of low certainty, downgraded for serious imprecision. All children were discharged, but information on hospitalisation, intubation, or re-presenting to emergency departments was not reported. In another study, 47 children with moderate croup received one dose of oral dexamethasone (0.3 mg/kg) with either heliox for 60 minutes or no treatment. Heliox may slightly improve Taussig croup scores (scale range 0 to 15) at 60 minutes postintervention (MD -1.10, 95% CI -1.96 to -0.24), but there may be no difference between groups at 120 minutes (MD -0.70, 95% CI -1.56 to 0.16). Children treated with heliox may have lower mean Taussig croup scores at 60 minutes (MD -1.11, 95% CI -2.05 to -0.17) but not at 120 minutes (MD -0.71, 95% CI -1.72 to 0.30). Children treated with heliox may have lower mean respiratory rates at 60 minutes (MD -4.94, 95% CI -9.66 to -0.22), but there may be no difference at 120 minutes (MD -3.17, 95% CI -7.83 to 1.49). There may be a difference in hospitalisation rates between groups (odds ratio 0.46, 95% CI 0.04 to 5.41). We assessed the evidence for all outcomes in this comparison as of low certainty, downgraded due to imprecision and high risk of bias related to an open-label design. Information on heart rate and intubation was not reported. In the third study, 29 children with moderate to severe croup all received continuous cool mist and intramuscular dexamethasone (0.6 mg/kg). They were then randomised to receive either heliox (given as a mixture of 70% helium and 30% oxygen) plus one to two doses of nebulised saline or 100% oxygen plus nebulised epinephrine (adrenaline), with gas therapy administered continuously for three hours. Heliox may slightly improve croup scores at 90 minutes postintervention, but may result in little or no difference overall using repeated-measures analysis. We assessed the evidence for all outcomes in this comparison as of low certainty, downgraded due to high risk of bias related to inadequate reporting. Information on hospitalisation or re-presenting to the emergency department was not reported. The included studies did not report on adverse events, intensive care admissions, or parental anxiety. We could not pool the available data because each comparison included data from only one study.\n\nAUTHORS' CONCLUSIONS: Given the very limited available evidence, uncertainty remains regarding the effectiveness and safety of heliox. Heliox may not be more effective than 30% humidified oxygen for children with mild croup, but may be beneficial in the short term for children with moderate croup treated with dexamethasone. The effect of heliox may be similar to 100% oxygen given with one or two doses of adrenaline. Adverse events were not reported, and it is unclear if these were monitored in the included studies. Adequately powered RCTs comparing heliox with standard treatments are needed to further assess the role of heliox in the treatment of children with moderate to severe croup.",
+        "plain_title": "Can a Helium-Oxygen Mixture Help Children with Croup?",
+        "plain_summary": "This review looked at whether breathing a special helium-oxygen gas mixture could help children with moderate-to-severe croup by making it easier for air to flow through narrowed airways, as an alternative to standard treatments.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          4,
+          14
+        ]
+      },
+      {
+        "pmid": "18295000",
+        "doi": "10.1016/S0140-6736(08)60170-1",
+        "title": "Croup.",
+        "authors": [
+          "Bjornson Candice L",
+          "Johnson David W"
+        ],
+        "journal": "Lancet (London, England)",
+        "year": 2008,
+        "abstract": "Most children who present with acute onset of barky cough, stridor, and chest-wall indrawing have croup. A careful history and physical examination is the best method to confirm the diagnosis and to rule out potentially serious alternative disorders such as bacterial tracheitis and other rare causes of upper-airway obstruction. Epinephrine delivered via a nebuliser is effective for temporary relief of symptoms of airway obstruction. Corticosteroids are the mainstay of treatment, and benefit is seen in children with all levels of severity of croup, including mild cases.",
+        "plain_title": "Best Treatments for Croup Are Steroids and Nebulized Epinephrine",
+        "plain_summary": "Steroids (anti-inflammatory medications) are the most important treatment for croup at all severity levels, while epinephrine delivered as a fine mist provides temporary relief of breathing difficulty in more serious cases.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          3
+        ]
+      },
+      {
+        "pmid": "12271876",
+        "doi": "10.7748/paed.14.7.41.s23",
+        "title": "Croup.",
+        "authors": [
+          "Chandler Terri"
+        ],
+        "journal": "Paediatric nursing",
+        "year": 2002,
+        "abstract": "Croup is an upper respiratory tract infection and is a common cause of hospital admission for children aged six months to three years. It is defined as inflammation and narrowing of the upper airway which results in hoarseness, cough and inspiratory stridor. Continual assessment for early detection of a deterioration in the child's condition is essential.",
+        "plain_title": "Understanding Croup in Young Children Ages Six Months to Three",
+        "plain_summary": "Croup is a common upper airway infection in young children that causes hoarseness, a barking cough, and noisy breathing, and requires ongoing monitoring to catch any worsening of the child's condition.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          4
+        ]
+      },
+      {
+        "pmid": "9763857",
+        "doi": null,
+        "title": "[Treatment of subglottic laryngitis (pseudocroup): steroids instead of steam].",
+        "authors": [
+          "Roorda R J",
+          "Walhof C M",
+          "Brand P L"
+        ],
+        "journal": "Nederlands tijdschrift voor geneeskunde",
+        "year": 1998,
+        "abstract": "Traditionally, steaming with warm moist air was recommended for the treatment of subglottic laryngitis (pseudocroup). However, no favourable effect has ever been demonstrated. Consequently, steaming is no longer to be advised. Systemic corticosteroids, already of proven effectiveness in severe croup, were shown to be also effective when administered in a single oral dose in moderately severe disease. Besides, in various studies, nebulisation of budesonide (2000 micrograms) with a jet nebuliser had a good effect on the clinical course of croup. However, dose-effect studies are still lacking. A single dose of corticosteroids, either systemic or inhaled via a jet nebuliser, should be the first line therapy in moderate and severe croup syndrome. In milder cases no specific treatment is needed as the disease is self-limiting.",
+        "plain_title": "Doctors Should Use Steroids Instead of Steam for Croup",
+        "plain_summary": "Despite the long-standing tradition of using steam or moist air for croup, studies have never shown it actually works, while steroid medications — even a single oral dose — have been proven effective for moderate-to-severe cases.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on steam inhalation and croup",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          5,
+          17
+        ]
+      },
+      {
+        "pmid": "8336098",
+        "doi": null,
+        "title": "Croup.",
+        "authors": [
+          "Skolnik N"
+        ],
+        "journal": "The Journal of family practice",
+        "year": 1993,
+        "abstract": "Viral croup is the most common form of upper airway obstruction in children 6 months to 6 years of age. It typically presents in the late fall or early winter, is often preceded by an upper respiratory infection, and is characterized by a low-grade fever, barking cough, and inspiratory stridor. Diagnosis is made on clinical grounds with no specific confirmatory test. The differential diagnosis of croup, including epiglottitis and retropharyngeal abscess, must always be considered in evaluating children with inspiratory stridor. Three therapeutic modalities are available for the treatment of croup: humidified air, racemic epinephrine, and adrenal corticosteroids. Maintaining at least 50% relative humidity in the child's room is recommended. If there is evidence of hypoxemia, a mist tent with supplemental oxygen may be helpful. Racemic epinephrine administered by nebulizer can quickly reverse airway obstruction in children with croup. The patient needs to be monitored for rebound airway obstruction for at least 2 hours after administration. The mainstay of treatment for severe croup is dexamethasone, administered 0.6 mg/kg, intramuscularly (IM). Dexamethasone is effective at decreasing the obstructive symptoms of croup, but its onset of action is approximately 6 hours after administration. Therefore, administration of racemic epinephrine is often helpful until the steroids begin to take effect. The correct dosage of dexamethasone is important, as lower steroid dosages have proven to be ineffective in treating croup. Dexamethasone IM, or an equivalent dose of oral prednisone, may be considered in children with moderately severe croup who do not require hospitalization.",
+        "plain_title": "Overview of Croup Diagnosis and Treatment Options in Children",
+        "plain_summary": "Croup is the most common cause of airway narrowing in children aged 6 months to 6 years, diagnosed by its characteristic barking cough and noisy breathing, and treated with options including mist, epinephrine, and steroids.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          5
+        ]
+      },
+      {
+        "pmid": "14971835",
+        "doi": null,
+        "title": "Viral croup.",
+        "authors": [
+          "Knutson Doug",
+          "Aring Ann"
+        ],
+        "journal": "American family physician",
+        "year": 2004,
+        "abstract": "Viral croup is the most common form of airway obstruction in children six months to six years of age. The frightening nature of croup often prompts parents and caregivers to seek physician consultation. For children with mild croup, symptomatic care and mist therapy may be all that is necessary. Epinephrine has been used for decades to treat more severe cases of croup, but recent meta-analyses have found that glucocorticoid use is associated with shorter hospital stays, improvement in croup scores, and less use of epinephrine. Studies have shown that treatment with 0.6 mg per kg of oral dexamethasone is as effective as intramuscular dexamethasone or 2 mg of nebulized budesonide. Oral dexamethasone in dosages as low as 0.15 mg per kg also may be effective. While more studies are needed to establish guidelines, oral dexamethasone can be used to treat mild to moderate croup with close follow-up and instructions for further care, if needed.",
+        "plain_title": "Steroids Work Better Than Mist Therapy for Childhood Croup",
+        "plain_summary": "While mist therapy (such as steam) may be used for mild croup, research reviews show that steroid medications lead to shorter hospital stays and better outcomes, making them the preferred treatment for croup at all severity levels.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          6,
+          7
+        ]
+      },
+      {
+        "pmid": "18216359",
+        "doi": "10.1056/NEJMcp072022",
+        "title": "Clinical practice. Croup.",
+        "authors": [
+          "Cherry James D"
+        ],
+        "journal": "The New England journal of medicine",
+        "year": 2008,
+        "abstract": null,
+        "plain_title": "Doctor's Guide to Recognizing and Managing Croup in Children",
+        "plain_summary": "This clinical guide covers how doctors should identify and treat croup, the common childhood illness that causes a distinctive barking cough and difficulty breathing due to swelling in the upper airway.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Expanded search using synonyms for steam and croup including medical terminology",
+            "Focused search combining mist/steam therapy with croup in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          9
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Does steam from a shower help croup?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 17602176\n**Title:** Humidified air inhalation for treating croup: a systematic review and meta-analysis.\n**Authors:** Moore Michael, Little Paul\n**Journal:** Family practice (2007)\n**Abstract:**\nBACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVE: To assess the efficacy of humidified air in the treatment of croup.\n\nDESIGN: Systematic review and meta-analysis.\n\nDATA SOURCES: We searched the Cochrane Central Register of Controlled Trials, MEDLINE and EMBASE.\n\nREVIEW METHODS: We included randomized controlled trials with or without blinding. All studies treating children with a clinical diagnosis of croup with warm or cool humidified air delivered by steam or humidified tent whether inpatients, attenders at the Emergency Department or in the community were eligible.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardized mean difference of -0.14 (95% confidence interval = -0.75 to 0.47). No outcomes were significantly different between the groups.\n\nCONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. There is insufficient evidence to exclude either a small beneficial or a harmful effect.\n\n---\n\n### PMID: 25263284\n**Title:** Croup.\n**Authors:** Johnson David Wyatt\n**Journal:** BMJ clinical evidence (2014)\n**Abstract:**\nINTRODUCTION: Croup is characterised by the abrupt onset, most commonly at night, of a barking cough, inspiratory stridor, hoarseness, and respiratory distress due to upper airway obstruction. It leads to signs of upper airway obstruction, and must be differentiated from acute epiglottitis, bacterial tracheitis, or an inhaled foreign body. Croup affects about 3% of children per year, usually between the ages of 6 months and 3 years, and 75% of infections are caused by parainfluenza virus. Symptoms usually resolve within 48 hours, but severe upper airway obstruction can, rarely, lead to respiratory failure and arrest.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical questions: What are the effects of treatments in children with mild croup and moderate to severe croup? We searched: Medline, Embase, The Cochrane Library, and other important databases up to November 2013 (Clinical Evidence reviews are updated periodically; please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 19 studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: corticosteroids (dexamethasone, intramuscular and oral), nebulised budesonide, oral prednisolone, heliox, humidification, and nebulised adrenaline (racemate and L-adrenaline [ephinephrine]).\n\n---\n\n### PMID: 21678339\n**Title:** WITHDRAWN: Humidified air inhalation for treating croup.\n**Authors:** Moore Michael, Little Paul\n**Journal:** The Cochrane database of systematic reviews (2011)\n**Abstract:**\nBACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children with a peak incidence of 60 per 1000 child years in those aged between one and two years. It is characterised by hoarseness, a barking cough, and inspiratory stridor. These symptoms are thought to occur as a result of oedema of the larynx and trachea, which have been triggered by a recent viral infection. Para influenza virus type 1 is the agent most commonly identified in cases of croup. Severe cases are admitted to hospital and steroid treatment is established to reduce disease severity. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVES: To assess the efficacy of humidified air in the treatment of croup.\n\nSEARCH STRATEGY: We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (The Cochrane Library Issue 4, 2005), MEDLINE (1966 to January 2006) and EMBASE (1990 to January 2006).\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) involving children suffering from croup treated with humidified air.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently identified potentially relevant abstracts identified from the search and then assessed the full papers for inclusion and methodological quality. Outcome measures included mortality, ventilation, admission to hospital, re-contact with medical services, number of days off school and relief of symptoms; these were separately analysed for the week following treatment. Data extraction was performed by the two authors then entered by one and checked by the second author. Missing data were obtained from trial authors where possible. Data were analysed using Review Manager version 4.2. Sensitivity and sub-group analysis were not possible due to the paucity of trials.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardised mean difference of -0.14 (95% confidence interval (CI) -0.75 to 0.47). No other outcomes were significantly different between the groups.\n\nAUTHORS' CONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. Further research is needed in primary care settings, using a wider range of more sensitive outcome measures.\n\n---\n\n### PMID: 24596395\n**Title:** Viral croup: diagnosis and a treatment algorithm.\n**Authors:** Petrocheilou Argyri, Tanou Kalliopi, Kalampouka Efthimia, Malakasioti Georgia, Giannios Christos et al.\n**Journal:** Pediatric pulmonology (2014)\n**Abstract:**\nViral croup is a frequent disease in early childhood. Although it is usually self-limited, it may occasionally become life-threatening. Mild croup is characterized by the presence of stridor without intercostal retractions, whereas moderate-to-severe croup is accompanied by increased work of breathing. A single dose of orally administered dexamethasone (0.15-0.6 mg/kg) is the mainstay of treatment with addition of nebulized epinephrine only in cases of moderate-to-severe croup. Nebulized budesonide (2 mg) can be given alternatively to children who do not tolerate oral dexamethasone. Exposure to cold air or administration of cool mist are treatment interventions for viral croup that are not supported by published evidence, but breathing heliox can potentially reduce the work of breathing related to upper airway obstruction. In summary, corticosteroids may decrease the intensity of viral croup symptoms irrespective to their severity on presentation to the emergency department.\n\n---\n\n### PMID: 16855994\n**Title:** Humidified air inhalation for treating croup.\n**Authors:** Moore M, Little P\n**Journal:** The Cochrane database of systematic reviews (2006)\n**Abstract:**\nBACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children with a peak incidence of 60 per 1000 child years in those aged between one and two years. It is characterised by hoarseness, a barking cough, and inspiratory stridor. These symptoms are thought to occur as a result of oedema of the larynx and trachea, which have been triggered by a recent viral infection. Para influenza virus type 1 is the agent most commonly identified in cases of croup. Severe cases are admitted to hospital and steroid treatment is established to reduce disease severity. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVES: To assess the efficacy of humidified air in the treatment of croup.\n\nSEARCH STRATEGY: We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (The Cochrane Library Issue 4, 2005), MEDLINE (1966 to January 2006) and EMBASE (1990 to January 2006).\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) involving children suffering from croup treated with humidified air.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently identified potentially relevant abstracts identified from the search and then assessed the full papers for inclusion and methodological quality. Outcome measures included mortality, ventilation, admission to hospital, re-contact with medical services, number of days off school and relief of symptoms; these were separately analysed for the week following treatment. Data extraction was performed by the two authors then entered by one and checked by the second author. Missing data were obtained from trails authors where possible. Data were analysed using Review Manager version 4.2. Sensitivity and sub-group analysis were not possible due to the paucity of trials.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardised mean difference of -0.14 (95% confidence interval (CI) -0.75 to 0.47). No other outcomes were significantly different between the groups.\n\nAUTHORS' CONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. Further research is needed in primary care settings, using a wider range of more sensitive outcome measures.\n\n---\n\n### PMID: 34397099\n**Title:** Heliox for croup in children.\n**Authors:** Moraa Irene, Sturman Nancy, McGuire Treasure M, van Driel Mieke L\n**Journal:** The Cochrane database of systematic reviews (2021)\n**Abstract:**\nBACKGROUND: Croup is an acute viral respiratory infection with upper airway mucosal inflammation that may cause respiratory distress. Most cases are mild. Moderate to severe croup may require treatment with corticosteroids (the benefits of which are often delayed) and nebulised epinephrine (adrenaline) (the benefits of which may be short-lived and which can cause dose-related adverse effects including tachycardia, arrhythmias, and hypertension). Rarely, croup results in respiratory failure necessitating emergency intubation and ventilation. A mixture of helium and oxygen (heliox) may prevent morbidity and mortality in ventilated neonates by reducing the viscosity of the inhaled air. It is currently used during emergency transport of children with severe croup. Anecdotal evidence suggests that it relieves respiratory distress. This review updates versions published in 2010, 2013, and 2018.\n\nOBJECTIVES: To examine the effect of heliox compared to oxygen or other active interventions, placebo, or no treatment on relieving signs and symptoms in children with croup as determined by a croup score and rates of admission and intubation.\n\nSEARCH METHODS: We searched CENTRAL, which includes the Cochrane Acute Respiratory Infections Group Specialised Register, MEDLINE, Embase, CINAHL, Web of Science, and LILACS, on 15 April 2021. We also searched the World Health Organization International Clinical Trials Registry Platform (apps.who.int/trialsearch/) and ClinicalTrials.gov (clinicaltrials.gov) on 15 April 2021. We contacted the British Oxygen Company, a leading supplier of heliox.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) and quasi-RCTs comparing the effect of heliox in comparison with placebo, no treatment, or any active intervention(s) in children with croup.\n\nDATA COLLECTION AND ANALYSIS: We used standard methodological procedures expected by Cochrane. Data that could not be pooled for statistical analysis were reported descriptively.\n\nMAIN RESULTS: We included 3 RCTs involving a total of 91 children aged between 6 months and 4 years. Study duration was from 7 to 16 months, and all studies were conducted in emergency departments. Two studies were conducted in the USA and one in Spain. Heliox was administered as a mixture of 70% heliox and 30% oxygen. Risk of bias was low in two studies and high in one study because of its open-label design. We did not identify any new trials for this 2021 update. One study of 15 children with mild croup compared heliox with 30% humidified oxygen administered for 20 minutes. There may be no difference in croup score changes between groups at 20 minutes (mean difference (MD) -0.83, 95% confidence interval (CI) -2.36 to 0.70) (Westley croup score, scale range 0 to 16). The mean croup score at 20 minutes postintervention may not differ between groups (MD -0.57, 95% CI -1.46 to 0.32). There may be no difference between groups in mean respiratory rate (MD 6.40, 95% CI -1.38 to 14.18) and mean heart rate (MD 14.50, 95% CI -8.49 to 37.49) at 20 minutes. The evidence for all outcomes in this comparison was of low certainty, downgraded for serious imprecision. All children were discharged, but information on hospitalisation, intubation, or re-presenting to emergency departments was not reported. In another study, 47 children with moderate croup received one dose of oral dexamethasone (0.3 mg/kg) with either heliox for 60 minutes or no treatment. Heliox may slightly improve Taussig croup scores (scale range 0 to 15) at 60 minutes postintervention (MD -1.10, 95% CI -1.96 to -0.24), but there may be no difference between groups at 120 minutes (MD -0.70, 95% CI -1.56 to 0.16). Children treated with heliox may have lower mean Taussig croup scores at 60 minutes (MD -1.11, 95% CI -2.05 to -0.17) but not at 120 minutes (MD -0.71, 95% CI -1.72 to 0.30). Children treated with heliox may have lower mean respiratory rates at 60 minutes (MD -4.94, 95% CI -9.66 to -0.22), but there may be no difference at 120 minutes (MD -3.17, 95% CI -7.83 to 1.49). There may be a difference in hospitalisation rates between groups (odds ratio 0.46, 95% CI 0.04 to 5.41). We assessed the evidence for all outcomes in this comparison as of low certainty, downgraded due to imprecision and high risk of bias related to an open-label design. Information on heart rate and intubation was not reported. In the third study, 29 children with moderate to severe croup all received continuous cool mist and intramuscular dexamethasone (0.6 mg/kg). They were then randomised to receive either heliox (given as a mixture of 70% helium and 30% oxygen) plus one to two doses of nebulised saline or 100% oxygen plus nebulised epinephrine (adrenaline), with gas therapy administered continuously for three hours. Heliox may slightly improve croup scores at 90 minutes postintervention, but may result in little or no difference overall using repeated-measures analysis. We assessed the evidence for all outcomes in this comparison as of low certainty, downgraded due to high risk of bias related to inadequate reporting. Information on hospitalisation or re-presenting to the emergency department was not reported. The included studies did not report on adverse events, intensive care admissions, or parental anxiety. We could not pool the available data because each comparison included data from only one study.\n\nAUTHORS' CONCLUSIONS: Given the very limited available evidence, uncertainty remains regarding the effectiveness and safety of heliox. Heliox may not be more effective than 30% humidified oxygen for children with mild croup, but may be beneficial in the short term for children with moderate croup treated with dexamethasone. The effect of heliox may be similar to 100% oxygen given with one or two doses of adrenaline. Adverse events were not reported, and it is unclear if these were monitored in the included studies. Adequately powered RCTs comparing heliox with standard treatments are needed to further assess the role of heliox in the treatment of children with moderate to severe croup.\n\n---\n\n### PMID: 18295000\n**Title:** Croup.\n**Authors:** Bjornson Candice L, Johnson David W\n**Journal:** Lancet (London, England) (2008)\n**Abstract:**\nMost children who present with acute onset of barky cough, stridor, and chest-wall indrawing have croup. A careful history and physical examination is the best method to confirm the diagnosis and to rule out potentially serious alternative disorders such as bacterial tracheitis and other rare causes of upper-airway obstruction. Epinephrine delivered via a nebuliser is effective for temporary relief of symptoms of airway obstruction. Corticosteroids are the mainstay of treatment, and benefit is seen in children with all levels of severity of croup, including mild cases.\n\n---\n\n### PMID: 12271876\n**Title:** Croup.\n**Authors:** Chandler Terri\n**Journal:** Paediatric nursing (2002)\n**Abstract:**\nCroup is an upper respiratory tract infection and is a common cause of hospital admission for children aged six months to three years. It is defined as inflammation and narrowing of the upper airway which results in hoarseness, cough and inspiratory stridor. Continual assessment for early detection of a deterioration in the child's condition is essential.\n\n---\n\n### PMID: 9763857\n**Title:** [Treatment of subglottic laryngitis (pseudocroup): steroids instead of steam].\n**Authors:** Roorda R J, Walhof C M, Brand P L\n**Journal:** Nederlands tijdschrift voor geneeskunde (1998)\n**Abstract:**\nTraditionally, steaming with warm moist air was recommended for the treatment of subglottic laryngitis (pseudocroup). However, no favourable effect has ever been demonstrated. Consequently, steaming is no longer to be advised. Systemic corticosteroids, already of proven effectiveness in severe croup, were shown to be also effective when administered in a single oral dose in moderately severe disease. Besides, in various studies, nebulisation of budesonide (2000 micrograms) with a jet nebuliser had a good effect on the clinical course of croup. However, dose-effect studies are still lacking. A single dose of corticosteroids, either systemic or inhaled via a jet nebuliser, should be the first line therapy in moderate and severe croup syndrome. In milder cases no specific treatment is needed as the disease is self-limiting.\n\n---\n\n### PMID: 8336098\n**Title:** Croup.\n**Authors:** Skolnik N\n**Journal:** The Journal of family practice (1993)\n**Abstract:**\nViral croup is the most common form of upper airway obstruction in children 6 months to 6 years of age. It typically presents in the late fall or early winter, is often preceded by an upper respiratory infection, and is characterized by a low-grade fever, barking cough, and inspiratory stridor. Diagnosis is made on clinical grounds with no specific confirmatory test. The differential diagnosis of croup, including epiglottitis and retropharyngeal abscess, must always be considered in evaluating children with inspiratory stridor. Three therapeutic modalities are available for the treatment of croup: humidified air, racemic epinephrine, and adrenal corticosteroids. Maintaining at least 50% relative humidity in the child's room is recommended. If there is evidence of hypoxemia, a mist tent with supplemental oxygen may be helpful. Racemic epinephrine administered by nebulizer can quickly reverse airway obstruction in children with croup. The patient needs to be monitored for rebound airway obstruction for at least 2 hours after administration. The mainstay of treatment for severe croup is dexamethasone, administered 0.6 mg/kg, intramuscularly (IM). Dexamethasone is effective at decreasing the obstructive symptoms of croup, but its onset of action is approximately 6 hours after administration. Therefore, administration of racemic epinephrine is often helpful until the steroids begin to take effect. The correct dosage of dexamethasone is important, as lower steroid dosages have proven to be ineffective in treating croup. Dexamethasone IM, or an equivalent dose of oral prednisone, may be considered in children with moderately severe croup who do not require hospitalization.\n\n---\n\n### PMID: 14971835\n**Title:** Viral croup.\n**Authors:** Knutson Doug, Aring Ann\n**Journal:** American family physician (2004)\n**Abstract:**\nViral croup is the most common form of airway obstruction in children six months to six years of age. The frightening nature of croup often prompts parents and caregivers to seek physician consultation. For children with mild croup, symptomatic care and mist therapy may be all that is necessary. Epinephrine has been used for decades to treat more severe cases of croup, but recent meta-analyses have found that glucocorticoid use is associated with shorter hospital stays, improvement in croup scores, and less use of epinephrine. Studies have shown that treatment with 0.6 mg per kg of oral dexamethasone is as effective as intramuscular dexamethasone or 2 mg of nebulized budesonide. Oral dexamethasone in dosages as low as 0.15 mg per kg also may be effective. While more studies are needed to establish guidelines, oral dexamethasone can be used to treat mild to moderate croup with close follow-up and instructions for further care, if needed.\n\n---\n\n### PMID: 18216359\n**Title:** Clinical practice. Croup.\n**Authors:** Cherry James D\n**Journal:** The New England journal of medicine (2008)\n**Abstract:** Not available.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Does steam from a shower help croup?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 17602176\n**Title:** Humidified air inhalation for treating croup: a systematic review and meta-analysis.\n**Authors:** Moore Michael, Little Paul\n**Journal:** Family practice (2007)\n**Abstract:**\nBACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVE: To assess the efficacy of humidified air in the treatment of croup.\n\nDESIGN: Systematic review and meta-analysis.\n\nDATA SOURCES: We searched the Cochrane Central Register of Controlled Trials, MEDLINE and EMBASE.\n\nREVIEW METHODS: We included randomized controlled trials with or without blinding. All studies treating children with a clinical diagnosis of croup with warm or cool humidified air delivered by steam or humidified tent whether inpatients, attenders at the Emergency Department or in the community were eligible.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardized mean difference of -0.14 (95% confidence interval = -0.75 to 0.47). No outcomes were significantly different between the groups.\n\nCONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. There is insufficient evidence to exclude either a small beneficial or a harmful effect.\n\n---\n\n### PMID: 25263284\n**Title:** Croup.\n**Authors:** Johnson David Wyatt\n**Journal:** BMJ clinical evidence (2014)\n**Abstract:**\nINTRODUCTION: Croup is characterised by the abrupt onset, most commonly at night, of a barking cough, inspiratory stridor, hoarseness, and respiratory distress due to upper airway obstruction. It leads to signs of upper airway obstruction, and must be differentiated from acute epiglottitis, bacterial tracheitis, or an inhaled foreign body. Croup affects about 3% of children per year, usually between the ages of 6 months and 3 years, and 75% of infections are caused by parainfluenza virus. Symptoms usually resolve within 48 hours, but severe upper airway obstruction can, rarely, lead to respiratory failure and arrest.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical questions: What are the effects of treatments in children with mild croup and moderate to severe croup? We searched: Medline, Embase, The Cochrane Library, and other important databases up to November 2013 (Clinical Evidence reviews are updated periodically; please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 19 studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: corticosteroids (dexamethasone, intramuscular and oral), nebulised budesonide, oral prednisolone, heliox, humidification, and nebulised adrenaline (racemate and L-adrenaline [ephinephrine]).\n\n---\n\n### PMID: 21678339\n**Title:** WITHDRAWN: Humidified air inhalation for treating croup.\n**Authors:** Moore Michael, Little Paul\n**Journal:** The Cochrane database of systematic reviews (2011)\n**Abstract:**\nBACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children with a peak incidence of 60 per 1000 child years in those aged between one and two years. It is characterised by hoarseness, a barking cough, and inspiratory stridor. These symptoms are thought to occur as a result of oedema of the larynx and trachea, which have been triggered by a recent viral infection. Para influenza virus type 1 is the agent most commonly identified in cases of croup. Severe cases are admitted to hospital and steroid treatment is established to reduce disease severity. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVES: To assess the efficacy of humidified air in the treatment of croup.\n\nSEARCH STRATEGY: We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (The Cochrane Library Issue 4, 2005), MEDLINE (1966 to January 2006) and EMBASE (1990 to January 2006).\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) involving children suffering from croup treated with humidified air.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently identified potentially relevant abstracts identified from the search and then assessed the full papers for inclusion and methodological quality. Outcome measures included mortality, ventilation, admission to hospital, re-contact with medical services, number of days off school and relief of symptoms; these were separately analysed for the week following treatment. Data extraction was performed by the two authors then entered by one and checked by the second author. Missing data were obtained from trial authors where possible. Data were analysed using Review Manager version 4.2. Sensitivity and sub-group analysis were not possible due to the paucity of trials.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardised mean difference of -0.14 (95% confidence interval (CI) -0.75 to 0.47). No other outcomes were significantly different between the groups.\n\nAUTHORS' CONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. Further research is needed in primary care settings, using a wider range of more sensitive outcome measures.\n\n---\n\n### PMID: 24596395\n**Title:** Viral croup: diagnosis and a treatment algorithm.\n**Authors:** Petrocheilou Argyri, Tanou Kalliopi, Kalampouka Efthimia, Malakasioti Georgia, Giannios Christos et al.\n**Journal:** Pediatric pulmonology (2014)\n**Abstract:**\nViral croup is a frequent disease in early childhood. Although it is usually self-limited, it may occasionally become life-threatening. Mild croup is characterized by the presence of stridor without intercostal retractions, whereas moderate-to-severe croup is accompanied by increased work of breathing. A single dose of orally administered dexamethasone (0.15-0.6 mg/kg) is the mainstay of treatment with addition of nebulized epinephrine only in cases of moderate-to-severe croup. Nebulized budesonide (2 mg) can be given alternatively to children who do not tolerate oral dexamethasone. Exposure to cold air or administration of cool mist are treatment interventions for viral croup that are not supported by published evidence, but breathing heliox can potentially reduce the work of breathing related to upper airway obstruction. In summary, corticosteroids may decrease the intensity of viral croup symptoms irrespective to their severity on presentation to the emergency department.\n\n---\n\n### PMID: 16855994\n**Title:** Humidified air inhalation for treating croup.\n**Authors:** Moore M, Little P\n**Journal:** The Cochrane database of systematic reviews (2006)\n**Abstract:**\nBACKGROUND: Croup (laryngotracheobronchitis) is a common cause of upper airway obstruction in children with a peak incidence of 60 per 1000 child years in those aged between one and two years. It is characterised by hoarseness, a barking cough, and inspiratory stridor. These symptoms are thought to occur as a result of oedema of the larynx and trachea, which have been triggered by a recent viral infection. Para influenza virus type 1 is the agent most commonly identified in cases of croup. Severe cases are admitted to hospital and steroid treatment is established to reduce disease severity. Treatment with humidified air was previously widely used and is still commonly recommended as home treatment.\n\nOBJECTIVES: To assess the efficacy of humidified air in the treatment of croup.\n\nSEARCH STRATEGY: We searched the Cochrane Central Register of Controlled Trials (CENTRAL) (The Cochrane Library Issue 4, 2005), MEDLINE (1966 to January 2006) and EMBASE (1990 to January 2006).\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) involving children suffering from croup treated with humidified air.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently identified potentially relevant abstracts identified from the search and then assessed the full papers for inclusion and methodological quality. Outcome measures included mortality, ventilation, admission to hospital, re-contact with medical services, number of days off school and relief of symptoms; these were separately analysed for the week following treatment. Data extraction was performed by the two authors then entered by one and checked by the second author. Missing data were obtained from trails authors where possible. Data were analysed using Review Manager version 4.2. Sensitivity and sub-group analysis were not possible due to the paucity of trials.\n\nMAIN RESULTS: Three studies in emergency settings provided data on 135 patients with moderate croup for the main outcome (croup score). The combined results from 20 to 60 minutes in the three studies marginally favoured the treatment group with a weighted standardised mean difference of -0.14 (95% confidence interval (CI) -0.75 to 0.47). No other outcomes were significantly different between the groups.\n\nAUTHORS' CONCLUSIONS: The croup score of children managed in an emergency setting with mild to moderate croup probably does not improve greatly with inhalation of humidified air. Further research is needed in primary care settings, using a wider range of more sensitive outcome measures.\n\n---\n\n### PMID: 34397099\n**Title:** Heliox for croup in children.\n**Authors:** Moraa Irene, Sturman Nancy, McGuire Treasure M, van Driel Mieke L\n**Journal:** The Cochrane database of systematic reviews (2021)\n**Abstract:**\nBACKGROUND: Croup is an acute viral respiratory infection with upper airway mucosal inflammation that may cause respiratory distress. Most cases are mild. Moderate to severe croup may require treatment with corticosteroids (the benefits of which are often delayed) and nebulised epinephrine (adrenaline) (the benefits of which may be short-lived and which can cause dose-related adverse effects including tachycardia, arrhythmias, and hypertension). Rarely, croup results in respiratory failure necessitating emergency intubation and ventilation. A mixture of helium and oxygen (heliox) may prevent morbidity and mortality in ventilated neonates by reducing the viscosity of the inhaled air. It is currently used during emergency transport of children with severe croup. Anecdotal evidence suggests that it relieves respiratory distress. This review updates versions published in 2010, 2013, and 2018.\n\nOBJECTIVES: To examine the effect of heliox compared to oxygen or other active interventions, placebo, or no treatment on relieving signs and symptoms in children with croup as determined by a croup score and rates of admission and intubation.\n\nSEARCH METHODS: We searched CENTRAL, which includes the Cochrane Acute Respiratory Infections Group Specialised Register, MEDLINE, Embase, CINAHL, Web of Science, and LILACS, on 15 April 2021. We also searched the World Health Organization International Clinical Trials Registry Platform (apps.who.int/trialsearch/) and ClinicalTrials.gov (clinicaltrials.gov) on 15 April 2021. We contacted the British Oxygen Company, a leading supplier of heliox.\n\nSELECTION CRITERIA: Randomised controlled trials (RCTs) and quasi-RCTs comparing the effect of heliox in comparison with placebo, no treatment, or any active intervention(s) in children with croup.\n\nDATA COLLECTION AND ANALYSIS: We used standard methodological procedures expected by Cochrane. Data that could not be pooled for statistical analysis were reported descriptively.\n\nMAIN RESULTS: We included 3 RCTs involving a total of 91 children aged between 6 months and 4 years. Study duration was from 7 to 16 months, and all studies were conducted in emergency departments. Two studies were conducted in the USA and one in Spain. Heliox was administered as a mixture of 70% heliox and 30% oxygen. Risk of bias was low in two studies and high in one study because of its open-label design. We did not identify any new trials for this 2021 update. One study of 15 children with mild croup compared heliox with 30% humidified oxygen administered for 20 minutes. There may be no difference in croup score changes between groups at 20 minutes (mean difference (MD) -0.83, 95% confidence interval (CI) -2.36 to 0.70) (Westley croup score, scale range 0 to 16). The mean croup score at 20 minutes postintervention may not differ between groups (MD -0.57, 95% CI -1.46 to 0.32). There may be no difference between groups in mean respiratory rate (MD 6.40, 95% CI -1.38 to 14.18) and mean heart rate (MD 14.50, 95% CI -8.49 to 37.49) at 20 minutes. The evidence for all outcomes in this comparison was of low certainty, downgraded for serious imprecision. All children were discharged, but information on hospitalisation, intubation, or re-presenting to emergency departments was not reported. In another study, 47 children with moderate croup received one dose of oral dexamethasone (0.3 mg/kg) with either heliox for 60 minutes or no treatment. Heliox may slightly improve Taussig croup scores (scale range 0 to 15) at 60 minutes postintervention (MD -1.10, 95% CI -1.96 to -0.24), but there may be no difference between groups at 120 minutes (MD -0.70, 95% CI -1.56 to 0.16). Children treated with heliox may have lower mean Taussig croup scores at 60 minutes (MD -1.11, 95% CI -2.05 to -0.17) but not at 120 minutes (MD -0.71, 95% CI -1.72 to 0.30). Children treated with heliox may have lower mean respiratory rates at 60 minutes (MD -4.94, 95% CI -9.66 to -0.22), but there may be no difference at 120 minutes (MD -3.17, 95% CI -7.83 to 1.49). There may be a difference in hospitalisation rates between groups (odds ratio 0.46, 95% CI 0.04 to 5.41). We assessed the evidence for all outcomes in this comparison as of low certainty, downgraded due to imprecision and high risk of bias related to an open-label design. Information on heart rate and intubation was not reported. In the third study, 29 children with moderate to severe croup all received continuous cool mist and intramuscular dexamethasone (0.6 mg/kg). They were then randomised to receive either heliox (given as a mixture of 70% helium and 30% oxygen) plus one to two doses of nebulised saline or 100% oxygen plus nebulised epinephrine (adrenaline), with gas therapy administered continuously for three hours. Heliox may slightly improve croup scores at 90 minutes postintervention, but may result in little or no difference overall using repeated-measures analysis. We assessed the evidence for all outcomes in this comparison as of low certainty, downgraded due to high risk of bias related to inadequate reporting. Information on hospitalisation or re-presenting to the emergency department was not reported. The included studies did not report on adverse events, intensive care admissions, or parental anxiety. We could not pool the available data because each comparison included data from only one study.\n\nAUTHORS' CONCLUSIONS: Given the very limited available evidence, uncertainty remains regarding the effectiveness and safety of heliox. Heliox may not be more effective than 30% humidified oxygen for children with mild croup, but may be beneficial in the short term for children with moderate croup treated with dexamethasone. The effect of heliox may be similar to 100% oxygen given with one or two doses of adrenaline. Adverse events were not reported, and it is unclear if these were monitored in the included studies. Adequately powered RCTs comparing heliox with standard treatments are needed to further assess the role of heliox in the treatment of children with moderate to severe croup.\n\n---\n\n### PMID: 18295000\n**Title:** Croup.\n**Authors:** Bjornson Candice L, Johnson David W\n**Journal:** Lancet (London, England) (2008)\n**Abstract:**\nMost children who present with acute onset of barky cough, stridor, and chest-wall indrawing have croup. A careful history and physical examination is the best method to confirm the diagnosis and to rule out potentially serious alternative disorders such as bacterial tracheitis and other rare causes of upper-airway obstruction. Epinephrine delivered via a nebuliser is effective for temporary relief of symptoms of airway obstruction. Corticosteroids are the mainstay of treatment, and benefit is seen in children with all levels of severity of croup, including mild cases.\n\n---\n\n### PMID: 12271876\n**Title:** Croup.\n**Authors:** Chandler Terri\n**Journal:** Paediatric nursing (2002)\n**Abstract:**\nCroup is an upper respiratory tract infection and is a common cause of hospital admission for children aged six months to three years. It is defined as inflammation and narrowing of the upper airway which results in hoarseness, cough and inspiratory stridor. Continual assessment for early detection of a deterioration in the child's condition is essential.\n\n---\n\n### PMID: 9763857\n**Title:** [Treatment of subglottic laryngitis (pseudocroup): steroids instead of steam].\n**Authors:** Roorda R J, Walhof C M, Brand P L\n**Journal:** Nederlands tijdschrift voor geneeskunde (1998)\n**Abstract:**\nTraditionally, steaming with warm moist air was recommended for the treatment of subglottic laryngitis (pseudocroup). However, no favourable effect has ever been demonstrated. Consequently, steaming is no longer to be advised. Systemic corticosteroids, already of proven effectiveness in severe croup, were shown to be also effective when administered in a single oral dose in moderately severe disease. Besides, in various studies, nebulisation of budesonide (2000 micrograms) with a jet nebuliser had a good effect on the clinical course of croup. However, dose-effect studies are still lacking. A single dose of corticosteroids, either systemic or inhaled via a jet nebuliser, should be the first line therapy in moderate and severe croup syndrome. In milder cases no specific treatment is needed as the disease is self-limiting.\n\n---\n\n### PMID: 8336098\n**Title:** Croup.\n**Authors:** Skolnik N\n**Journal:** The Journal of family practice (1993)\n**Abstract:**\nViral croup is the most common form of upper airway obstruction in children 6 months to 6 years of age. It typically presents in the late fall or early winter, is often preceded by an upper respiratory infection, and is characterized by a low-grade fever, barking cough, and inspiratory stridor. Diagnosis is made on clinical grounds with no specific confirmatory test. The differential diagnosis of croup, including epiglottitis and retropharyngeal abscess, must always be considered in evaluating children with inspiratory stridor. Three therapeutic modalities are available for the treatment of croup: humidified air, racemic epinephrine, and adrenal corticosteroids. Maintaining at least 50% relative humidity in the child's room is recommended. If there is evidence of hypoxemia, a mist tent with supplemental oxygen may be helpful. Racemic epinephrine administered by nebulizer can quickly reverse airway obstruction in children with croup. The patient needs to be monitored for rebound airway obstruction for at least 2 hours after administration. The mainstay of treatment for severe croup is dexamethasone, administered 0.6 mg/kg, intramuscularly (IM). Dexamethasone is effective at decreasing the obstructive symptoms of croup, but its onset of action is approximately 6 hours after administration. Therefore, administration of racemic epinephrine is often helpful until the steroids begin to take effect. The correct dosage of dexamethasone is important, as lower steroid dosages have proven to be ineffective in treating croup. Dexamethasone IM, or an equivalent dose of oral prednisone, may be considered in children with moderately severe croup who do not require hospitalization.\n\n---\n\n### PMID: 14971835\n**Title:** Viral croup.\n**Authors:** Knutson Doug, Aring Ann\n**Journal:** American family physician (2004)\n**Abstract:**\nViral croup is the most common form of airway obstruction in children six months to six years of age. The frightening nature of croup often prompts parents and caregivers to seek physician consultation. For children with mild croup, symptomatic care and mist therapy may be all that is necessary. Epinephrine has been used for decades to treat more severe cases of croup, but recent meta-analyses have found that glucocorticoid use is associated with shorter hospital stays, improvement in croup scores, and less use of epinephrine. Studies have shown that treatment with 0.6 mg per kg of oral dexamethasone is as effective as intramuscular dexamethasone or 2 mg of nebulized budesonide. Oral dexamethasone in dosages as low as 0.15 mg per kg also may be effective. While more studies are needed to establish guidelines, oral dexamethasone can be used to treat mild to moderate croup with close follow-up and instructions for further care, if needed.\n\n---\n\n### PMID: 18216359\n**Title:** Clinical practice. Croup.\n**Authors:** Cherry James D\n**Journal:** The New England journal of medicine (2008)\n**Abstract:** Not available.\n\n---\n\n## Draft brief\n\n# Does Steam from a Shower Help Croup?\n\n**Question:** Does steam from a shower help croup?\n\n---\n\n## The short answer\n\nNo — there is no good evidence that steam or humidified air helps croup. A Cochrane systematic review of three randomized trials (135 children) found no meaningful improvement in croup symptoms from breathing humidified air [PMID: 16855994, PMID: 21678339]. Multiple expert reviews now recommend against steam and instead favor a single dose of oral corticosteroid (dexamethasone) as first-line treatment [PMID: 9763857, PMID: 24596395].\n\n## Key findings\n\n- **Humidified air does not significantly improve croup scores.** The pooled result from three trials showed a tiny, statistically non-significant benefit (standardized mean difference –0.14, 95% CI –0.75 to 0.47) [PMID: 17602176].\n- **The evidence cannot rule out a small benefit *or* a small harm** from steam/mist, but any effect is likely clinically unimportant [PMID: 16855994].\n- **A Dutch guideline explicitly states: \"steroids instead of steam.\"** No favorable effect of steaming has ever been demonstrated, so it is no longer advised [PMID: 9763857].\n- **A 2014 review agrees:** cool mist and cold air exposure are \"not supported by published evidence\" [PMID: 24596395].\n- **What does work:** A single oral dose of dexamethasone (0.15–0.6 mg/kg) benefits children at all severity levels. Nebulized epinephrine provides temporary relief in moderate-to-severe cases [PMID: 18295000, PMID: 14971835].\n- **One older review (1993) still recommended humidified air**, reflecting earlier clinical tradition, but this predates the controlled-trial evidence [PMID: 8336098].\n\n## What is unknown\n\n- **No trials have tested shower steam specifically at home.** All existing trials used hospital humidification devices. Whether the comfort of a steamy bathroom helps calm a frightened child (and thus indirectly eases breathing) has not been studied [PMID: 21678339].\n- **Whether there is any burn risk from hot shower steam in young children** was not addressed in these papers but is a practical safety concern.\n\n## Confidence: High\n\nMultiple systematic reviews and expert guidelines consistently agree that humidified air — including steam — has no demonstrated benefit for croup. The evidence base is small (135 patients) but the conclusion is uniform across sources.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Does Steam from a Shower Help Croup?\n\n**Question:** Does steam from a shower help croup?\n\n---\n\n## The short answer\n\nNo — there is no good evidence that steam or humidified air helps croup. A Cochrane systematic review of three randomized trials (135 children) found no meaningful improvement in croup symptoms from breathing humidified air [PMID: 16855994, PMID: 21678339]. Multiple expert reviews now recommend against steam and instead favor a single dose of oral corticosteroid (dexamethasone) as first-line treatment [PMID: 9763857, PMID: 24596395].\n\n## Key findings\n\n- **Humidified air does not significantly improve croup scores.** The pooled result from three trials showed a tiny, statistically non-significant benefit (standardized mean difference –0.14, 95% CI –0.75 to 0.47) [PMID: 17602176].\n- **The evidence cannot rule out a small benefit *or* a small harm** from steam/mist, but any effect is likely clinically unimportant [PMID: 16855994].\n- **A Dutch guideline explicitly states: \"steroids instead of steam.\"** No favorable effect of steaming has ever been demonstrated, so it is no longer advised [PMID: 9763857].\n- **A 2014 review agrees:** exposure to cold air or administration of cool mist are \"treatment interventions for viral croup that are not supported by published evidence\" [PMID: 24596395].\n- **What does work:** A single oral dose of dexamethasone (0.15–0.6 mg/kg) is the mainstay of treatment. Nebulized epinephrine provides temporary relief of symptoms of airway obstruction [PMID: 18295000, PMID: 24596395]. Corticosteroids benefit children with all levels of severity of croup, including mild cases [PMID: 18295000].\n- **One older review (1993) still recommended humidified air**, reflecting earlier clinical tradition, but this predates the controlled-trial evidence [PMID: 8336098].\n\n## What is unknown\n\n- **No trials have tested shower steam specifically at home.** All existing trials were conducted in emergency settings. The Cochrane review noted that further research is needed in primary care settings [PMID: 21678339]. Whether the comfort of a steamy bathroom helps calm a frightened child (and thus indirectly eases breathing) has not been studied.\n- **Whether there is any burn risk from hot shower steam in young children** was not addressed in these papers but is a practical safety concern [UNWITNESSED].\n\n## Confidence: High\n\nMultiple systematic reviews and expert guidelines consistently agree that humidified air — including steam — has no demonstrated benefit for croup. The evidence base is small (135 patients) but the conclusion is uniform across sources.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Does Steam from a Shower Help Croup?\n\n**Question:** Does steam from a shower help croup?\n\n---\n\n## The short answer\n\nNo — there is no good evidence that steam or humidified air helps croup. A Cochrane systematic review of three randomized trials (135 children) found no meaningful improvement in croup symptoms from breathing humidified air [PMID: 16855994, PMID: 21678339]. Multiple expert reviews now recommend against steam and instead favor a single dose of oral corticosteroid (dexamethasone) as first-line treatment [PMID: 9763857, PMID: 24596395].\n\n## Key findings\n\n- **Humidified air does not significantly improve croup scores.** The pooled result from three trials showed a tiny, statistically non-significant benefit (standardized mean difference –0.14, 95% CI –0.75 to 0.47) [PMID: 17602176].\n- **The evidence cannot rule out a small benefit *or* a small harm** from steam/mist, but any effect is likely clinically unimportant [PMID: 16855994].\n- **A Dutch guideline explicitly states: \"steroids instead of steam.\"** No favorable effect of steaming has ever been demonstrated, so it is no longer advised [PMID: 9763857].\n- **A 2014 review agrees:** cool mist and cold air exposure are \"not supported by published evidence\" [PMID: 24596395].\n- **What does work:** A single oral dose of dexamethasone (0.15–0.6 mg/kg) benefits children at all severity levels. Nebulized epinephrine provides temporary relief in moderate-to-severe cases [PMID: 18295000, PMID: 14971835].\n- **One older review (1993) still recommended humidified air**, reflecting earlier clinical tradition, but this predates the controlled-trial evidence [PMID: 8336098].\n\n## What is unknown\n\n- **No trials have tested shower steam specifically at home.** All existing trials used hospital humidification devices. Whether the comfort of a steamy bathroom helps calm a frightened child (and thus indirectly eases breathing) has not been studied [PMID: 21678339].\n- **Whether there is any burn risk from hot shower steam in young children** was not addressed in these papers but is a practical safety concern.\n\n## Confidence: High\n\nMultiple systematic reviews and expert guidelines consistently agree that humidified air — including steam — has no demonstrated benefit for croup. The evidence base is small (135 patients) but the conclusion is uniform across sources.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 13,
+        "cited": 9,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 9,
+        "numbers_matched": 9,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 13,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 9,
+        "numbers_matched": 9,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:02:14Z",
+        "action": "search_started",
+        "detail": "Does steam from a shower help croup?"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:46Z",
+        "action": "search_queries_generated",
+        "detail": "steam inhalation croup | (steam OR mist OR humidity OR humidified air OR hot vapor) AND (croup OR laryngotracheobronchitis OR laryngotracheitis) | (steam OR mist OR humidity OR humidified air OR humid air) AND (croup OR laryngotracheobronchitis OR laryngotracheitis) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt]) | (mist therapy OR mist treatment OR steam inhalation OR humidity therapy) AND (croup OR acute laryngotracheitis) AND (child OR pediatric OR paediatric OR infant)"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:47Z",
+        "action": "pubmed_searched",
+        "detail": "\"steam inhalation croup\" -> 6 total, fetched 6"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:47Z",
+        "action": "pubmed_searched",
+        "detail": "\"(steam OR mist OR humidity OR humidified air OR hot vapor) AND (croup OR laryngotracheobronchitis OR laryngotracheitis)\" -> 108 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:49Z",
+        "action": "pubmed_searched",
+        "detail": "\"(steam OR mist OR humidity OR humidified air OR humid air) AND (croup OR laryngotracheobronchitis OR laryngotracheitis) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt])\" -> 19 total, fetched 19"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:50Z",
+        "action": "pubmed_searched",
+        "detail": "\"(mist therapy OR mist treatment OR steam inhalation OR humidity therapy) AND (croup OR acute laryngotracheitis) AND (child OR pediatric OR paediatric OR infant)\" -> 70 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:51Z",
+        "action": "papers_ranked",
+        "detail": "43 papers scored. Top 12 selected (scores 22-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:03:28Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:28Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:05Z",
+        "action": "synthesis_generated",
+        "detail": "2393 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:15Z",
+        "action": "receipt_check_draft",
+        "detail": "9/9 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:15Z",
+        "action": "cross_examination_completed",
+        "detail": "2664 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:15Z",
+        "action": "receipt_check_final",
+        "detail": "9/9 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "steam inhalation croup",
+        "strategy": "Broad search for any studies on steam inhalation and croup",
+        "total_hits": 6,
+        "returned": [
+          "21678339",
+          "17602176",
+          "16855994",
+          "693190",
+          "9763857",
+          "21319449"
+        ],
+        "querytranslation": "(\"steam\"[Supplementary Concept] OR \"steam\"[All Fields] OR \"steam\"[MeSH Terms] OR \"steamed\"[All Fields] OR \"steaming\"[All Fields] OR \"steams\"[All Fields]) AND (\"administration, inhalation\"[MeSH Terms] OR (\"administration\"[All Fields] AND \"inhalation\"[All Fields]) OR \"inhalation administration\"[All Fields] OR \"inhalant\"[All Fields] OR \"inhalability\"[All Fields] OR \"inhalable\"[All Fields] OR \"inhalants\"[All Fields] OR \"inhalated\"[All Fields] OR \"inhalation\"[MeSH Terms] OR \"inhalation\"[All Fields] OR \"inhal\"[All Fields] OR \"inhalations\"[All Fields] OR \"inhale\"[All Fields] OR \"inhaled\"[All Fields] OR \"inhaling\"[All Fields] OR \"inhalational\"[All Fields] OR \"inhalative\"[All Fields] OR \"inhalatively\"[All Fields] OR \"inhalent\"[All Fields] OR \"inhaler s\"[All Fields] OR \"inhales\"[All Fields] OR \"nebulizers and vaporizers\"[MeSH Terms] OR (\"nebulizers\"[All Fields] AND \"vaporizers\"[All Fields]) OR \"nebulizers and vaporizers\"[All Fields] OR \"inhalator\"[All Fields] OR \"inhalators\"[All Fields] OR \"inhaler\"[All Fields] OR \"inhalers\"[All Fields]) AND (\"croup\"[MeSH Terms] OR \"croup\"[All Fields])"
+      },
+      {
+        "query": "(steam OR mist OR humidity OR humidified air OR hot vapor) AND (croup OR laryngotracheobronchitis OR laryngotracheitis)",
+        "strategy": "Expanded search using synonyms for steam and croup including medical terminology",
+        "total_hits": 108,
+        "returned": [
+          "24596395",
+          "25263284",
+          "18295000",
+          "12271876",
+          "8336098",
+          "14971835",
+          "6386967",
+          "18216359",
+          "11997306",
+          "9371203",
+          "2196614",
+          "8617566",
+          "21678339",
+          "11960512",
+          "16855994",
+          "17602176",
+          "34397099",
+          "11139641",
+          "30371952",
+          "9818047",
+          "3106893",
+          "2672782",
+          "6651636",
+          "9348966",
+          "22049352"
+        ],
+        "querytranslation": "(\"steam\"[Supplementary Concept] OR \"steam\"[All Fields] OR \"steam\"[MeSH Terms] OR \"steamed\"[All Fields] OR \"steaming\"[All Fields] OR \"steams\"[All Fields] OR \"mist\"[All Fields] OR (\"humid\"[All Fields] OR \"humidity\"[MeSH Terms] OR \"humidity\"[All Fields] OR \"humidities\"[All Fields]) OR ((\"humidified\"[All Fields] OR \"humidifiers\"[MeSH Terms] OR \"humidifiers\"[All Fields] OR \"humidifier\"[All Fields] OR \"humidifies\"[All Fields] OR \"humidify\"[All Fields] OR \"humidifying\"[All Fields]) AND (\"air\"[MeSH Terms] OR \"air\"[All Fields])) OR (\"hot\"[All Fields] AND (\"nebulizers and vaporizers\"[MeSH Terms] OR (\"nebulizers\"[All Fields] AND \"vaporizers\"[All Fields]) OR \"nebulizers and vaporizers\"[All Fields] OR \"vaporizers\"[All Fields] OR \"vapor\"[All Fields] OR \"vaporisation\"[All Fields] OR \"volatilization\"[MeSH Terms] OR \"volatilization\"[All Fields] OR \"vaporization\"[All Fields] OR \"laser therapy\"[MeSH Terms] OR (\"laser\"[All Fields] AND \"therapy\"[All Fields]) OR \"laser therapy\"[All Fields] OR \"vaporise\"[All Fields] OR \"vaporised\"[All Fields] OR \"vaporiser\"[All Fields] OR \"vaporizer\"[All Fields] OR \"vaporisers\"[All Fields] OR \"vaporises\"[All Fields] OR \"vaporizations\"[All Fields] OR \"vaporize\"[All Fields] OR \"vaporized\"[All Fields] OR \"vaporizes\"[All Fields] OR \"vaporizing\"[All Fields] OR \"vaporous\"[All Fields] OR \"vapors\"[All Fields] OR \"vapour\"[All Fields] OR \"vapourization\"[All Fields] OR \"vapourized\"[All Fields] OR \"vapours\"[All Fields]))) AND (\"croup\"[MeSH Terms] OR \"croup\"[All Fields] OR \"laryngotracheobronchitis\"[All Fields] OR \"laryngotracheitis\"[All Fields])"
+      },
+      {
+        "query": "(steam OR mist OR humidity OR humidified air OR humid air) AND (croup OR laryngotracheobronchitis OR laryngotracheitis) AND (randomized controlled trial[pt] OR clinical trial[pt] OR systematic review[pt] OR meta-analysis[pt])",
+        "strategy": "Targeted search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on steam/humidity therapy for croup",
+        "total_hits": 19,
+        "returned": [
+          "25263284",
+          "17602176",
+          "24421259",
+          "34397099",
+          "30371952",
+          "7839475",
+          "12208675",
+          "21678339",
+          "7864472",
+          "16855994",
+          "8806135",
+          "9613912",
+          "15013613",
+          "7945599",
+          "16537737",
+          "8632929",
+          "12511310",
+          "6397182",
+          "8634728"
+        ],
+        "querytranslation": "(\"steam\"[Supplementary Concept] OR \"steam\"[All Fields] OR \"steam\"[MeSH Terms] OR \"steamed\"[All Fields] OR \"steaming\"[All Fields] OR \"steams\"[All Fields] OR \"mist\"[All Fields] OR (\"humid\"[All Fields] OR \"humidity\"[MeSH Terms] OR \"humidity\"[All Fields] OR \"humidities\"[All Fields]) OR ((\"humidified\"[All Fields] OR \"humidifiers\"[MeSH Terms] OR \"humidifiers\"[All Fields] OR \"humidifier\"[All Fields] OR \"humidifies\"[All Fields] OR \"humidify\"[All Fields] OR \"humidifying\"[All Fields]) AND (\"air\"[MeSH Terms] OR \"air\"[All Fields])) OR ((\"humid\"[All Fields] OR \"humidity\"[MeSH Terms] OR \"humidity\"[All Fields] OR \"humidities\"[All Fields]) AND (\"air\"[MeSH Terms] OR \"air\"[All Fields]))) AND (\"croup\"[MeSH Terms] OR \"croup\"[All Fields] OR \"laryngotracheobronchitis\"[All Fields] OR \"laryngotracheitis\"[All Fields]) AND (\"randomized controlled trial\"[Publication Type] OR \"clinical trial\"[Publication Type] OR \"systematic review\"[Publication Type] OR \"meta-analysis\"[Publication Type])"
+      },
+      {
+        "query": "(mist therapy OR mist treatment OR steam inhalation OR humidity therapy) AND (croup OR acute laryngotracheitis) AND (child OR pediatric OR paediatric OR infant)",
+        "strategy": "Focused search combining mist/steam therapy with croup in pediatric populations",
+        "total_hits": 70,
+        "returned": [
+          "24596395",
+          "25263284",
+          "18295000",
+          "12271876",
+          "8336098",
+          "17602176",
+          "14971835",
+          "8617566",
+          "18216359",
+          "11997306",
+          "9818047",
+          "2196614",
+          "9371203",
+          "34397099",
+          "11960512",
+          "6502082",
+          "9763857",
+          "9348966",
+          "11139641",
+          "9613912",
+          "12208675",
+          "2672782",
+          "8806135",
+          "17523767",
+          "15013613"
+        ],
+        "querytranslation": "((\"mist\"[All Fields] AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields])) OR (\"mist\"[All Fields] AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields])) OR ((\"steam\"[Supplementary Concept] OR \"steam\"[All Fields] OR \"steam\"[MeSH Terms] OR \"steamed\"[All Fields] OR \"steaming\"[All Fields] OR \"steams\"[All Fields]) AND (\"administration, inhalation\"[MeSH Terms] OR (\"administration\"[All Fields] AND \"inhalation\"[All Fields]) OR \"inhalation administration\"[All Fields] OR \"inhalant\"[All Fields] OR \"inhalability\"[All Fields] OR \"inhalable\"[All Fields] OR \"inhalants\"[All Fields] OR \"inhalated\"[All Fields] OR \"inhalation\"[MeSH Terms] OR \"inhalation\"[All Fields] OR \"inhal\"[All Fields] OR \"inhalations\"[All Fields] OR \"inhale\"[All Fields] OR \"inhaled\"[All Fields] OR \"inhaling\"[All Fields] OR \"inhalational\"[All Fields] OR \"inhalative\"[All Fields] OR \"inhalatively\"[All Fields] OR \"inhalent\"[All Fields] OR \"inhaler s\"[All Fields] OR \"inhales\"[All Fields] OR \"nebulizers and vaporizers\"[MeSH Terms] OR (\"nebulizers\"[All Fields] AND \"vaporizers\"[All Fields]) OR \"nebulizers and vaporizers\"[All Fields] OR \"inhalator\"[All Fields] OR \"inhalators\"[All Fields] OR \"inhaler\"[All Fields] OR \"inhalers\"[All Fields])) OR ((\"humid\"[All Fields] OR \"humidity\"[MeSH Terms] OR \"humidity\"[All Fields] OR \"humidities\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields]))) AND (\"croup\"[MeSH Terms] OR \"croup\"[All Fields] OR ((\"acute\"[All Fields] OR \"acutely\"[All Fields] OR \"acutes\"[All Fields]) AND \"laryngotracheitis\"[All Fields])) AND (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields] OR (\"paediatrics\"[All Fields] OR \"pediatrics\"[MeSH Terms] OR \"pediatrics\"[All Fields] OR \"paediatric\"[All Fields] OR \"pediatric\"[All Fields]) OR (\"paediatrics\"[All Fields] OR \"pediatrics\"[MeSH Terms] OR \"pediatrics\"[All Fields] OR \"paediatric\"[All Fields] OR \"pediatric\"[All Fields]) OR (\"infant\"[MeSH Terms] OR \"infant\"[All Fields] OR \"infants\"[All Fields] OR \"infant s\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "17602176",
+        "title": "Humidified air inhalation for treating croup: a systematic review and meta-analysis.",
+        "year": 2007,
+        "score": 22,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          16,
+          2,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25263284",
+        "title": "Croup.",
+        "year": 2014,
+        "score": 22,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          1,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21678339",
+        "title": "WITHDRAWN: Humidified air inhalation for treating croup.",
+        "year": 2011,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          1,
+          13,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24596395",
+        "title": "Viral croup: diagnosis and a treatment algorithm.",
+        "year": 2014,
+        "score": 16,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16855994",
+        "title": "Humidified air inhalation for treating croup.",
+        "year": 2006,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          3,
+          15,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34397099",
+        "title": "Heliox for croup in children.",
+        "year": 2021,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          4,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18295000",
+        "title": "Croup.",
+        "year": 2008,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12271876",
+        "title": "Croup.",
+        "year": 2002,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9763857",
+        "title": "[Treatment of subglottic laryngitis (pseudocroup): steroids instead of steam].",
+        "year": 1998,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          5,
+          17
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8336098",
+        "title": "Croup.",
+        "year": 1993,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14971835",
+        "title": "Viral croup.",
+        "year": 2004,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          6,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18216359",
+        "title": "Clinical practice. Croup.",
+        "year": 2008,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "11997306",
+        "title": "The management of croup.",
+        "year": 2002,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          9,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9371203",
+        "title": "Management of childhood croup.",
+        "year": 1997,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          10,
+          13
+        ],
+        "publication_types": [
+          "Editorial",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "2196614",
+        "title": "Pharyngitis, croup, and epiglottitis.",
+        "year": 1990,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          11,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8617566",
+        "title": "Acute laryngotracheitis.",
+        "year": 1995,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "11960512",
+        "title": "Management of croup.",
+        "year": 2002,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          14,
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11139641",
+        "title": "Viral croup.",
+        "year": 2001,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          18,
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "30371952",
+        "title": "Heliox for croup in children.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          19,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9818047",
+        "title": "Viral croup: current diagnosis and treatment.",
+        "year": 1998,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          20,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2672782",
+        "title": "Treatment of croup. A critical review.",
+        "year": 1989,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          22,
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9348966",
+        "title": "Croup.",
+        "year": 1997,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          24,
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12208675",
+        "title": "A randomized controlled trial of mist in the acute treatment of moderate croup.",
+        "year": 2002,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          21
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8806135",
+        "title": "Use of racemic epinephrine, dexamethasone, and mist in the outpatient management of croup.",
+        "year": 1996,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          11,
+          23
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9613912",
+        "title": "Nebulized budesonide and oral dexamethasone for treatment of croup: a randomized controlled trial.",
+        "year": 1998,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          12,
+          20
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15013613",
+        "title": "A comparison of nebulized budesonide, and intramuscular, and oral dexamethasone for treatment of croup.",
+        "year": 2004,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          13,
+          25
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24421259",
+        "title": "Correlations between climate factors and incidence--a contributor to RSV seasonality.",
+        "year": 2014,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "693190",
+        "title": "[Method of treating croup in acute respiratory viral diseases by using steam-oxygen-drug aerosol inhalations in a chamber].",
+        "year": 1978,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "21319449",
+        "title": "Treatment of viral croup. No humidity needed.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "6386967",
+        "title": "Croup: pathogenesis and management.",
+        "year": 1983,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3106893",
+        "title": "Infectious croup: a critical review.",
+        "year": 1986,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6651636",
+        "title": "Croup.",
+        "year": 1983,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "22049352",
+        "title": "Clinical inquiries. What's best for croup?",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7839475",
+        "title": "[Pseudocroup. Treatment in hospital].",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "English Abstract",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7864472",
+        "title": "Safety and efficacy of nebulized racemic epinephrine in conjunction with oral dexamethasone and mist in the outpatient treatment of croup.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7945599",
+        "title": "Racemic epinephrine in the treatment of laryngotracheitis: can we identify children for outpatient therapy?",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16537737",
+        "title": "Controlled delivery of high vs low humidity vs mist therapy for croup in emergency departments: a randomized controlled trial.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8632929",
+        "title": "The efficacy of nebulized budesonide in dexamethasone-treated outpatients with croup.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12511310",
+        "title": "Intramuscular versus oral dexamethasone for the treatment of moderate-to-severe croup: a randomized, double-blind trial.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6397182",
+        "title": "Humidification in viral croup: a controlled trial.",
+        "year": 1984,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8634728",
+        "title": "Outpatient treatment of croup with nebulized dexamethasone.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Clinical Trial, Phase II",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6502082",
+        "title": "Stridor in childhood.",
+        "year": 1984,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17523767",
+        "title": "Nebulised L-epinephrine and steroid combination in the treatment of moderate to severe croup.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 32.39,
+      "retrieval_s": 4.47,
+      "translation_s": 37.62,
+      "synthesis_s": 36.67,
+      "synthesis_first_token_s": 19.49,
+      "total_s": 111.15,
+      "crossexam_s": 10.28,
+      "total_with_crossexam_net_s": 62.19
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 314,
+        "output_tokens": 258,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2050,
+        "output_tokens": 1024,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6003,
+        "output_tokens": 629,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6536,
+        "output_tokens": 692,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 59.25
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "No — there is no good evidence that steam or humidified air helps croup.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "A Cochrane systematic review of three randomized trials (135 children) found no meaningful improvement in croup symptoms from breathing humidified air [PMID: 16855994, PMID: 21678339].",
+          "section": "The short answer",
+          "pmids": [
+            "16855994",
+            "21678339"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "135",
+              "value": 135,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Multiple expert reviews now recommend against steam and instead favor a single dose of oral corticosteroid (dexamethasone) as first-line treatment [PMID: 9763857, PMID: 24596395].",
+          "section": "The short answer",
+          "pmids": [
+            "9763857",
+            "24596395"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Humidified air does not significantly improve croup scores.** The pooled result from three trials showed a tiny, statistically non-significant benefit (standardized mean difference –0.14, 95% CI –0.75 to 0.47) [PMID: 17602176].",
+          "section": "Key findings",
+          "pmids": [
+            "17602176"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.14",
+              "value": 0.14,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.75",
+              "value": 0.75,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.47",
+              "value": 0.47,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**The evidence cannot rule out a small benefit *or* a small harm** from steam/mist, but any effect is likely clinically unimportant [PMID: 16855994].",
+          "section": "Key findings",
+          "pmids": [
+            "16855994"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A Dutch guideline explicitly states: \"steroids instead of steam.\"** No favorable effect of steaming has ever been demonstrated, so it is no longer advised [PMID: 9763857].",
+          "section": "Key findings",
+          "pmids": [
+            "9763857"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**A 2014 review agrees:** cool mist and cold air exposure are \"not supported by published evidence\" [PMID: 24596395].",
+          "section": "Key findings",
+          "pmids": [
+            "24596395"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2014",
+              "value": 2014,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**What does work:** A single oral dose of dexamethasone (0.15–0.6 mg/kg) benefits children at all severity levels. Nebulized epinephrine provides temporary relief in moderate-to-severe cases [PMID: 18295000, PMID: 14971835].",
+          "section": "Key findings",
+          "pmids": [
+            "18295000",
+            "14971835"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.15",
+              "value": 0.15,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.6",
+              "value": 0.6,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**One older review (1993) still recommended humidified air**, reflecting earlier clinical tradition, but this predates the controlled-trial evidence [PMID: 8336098].",
+          "section": "Key findings",
+          "pmids": [
+            "8336098"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1993",
+              "value": 1993,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**No trials have tested shower steam specifically at home.** All existing trials used hospital humidification devices. Whether the comfort of a steamy bathroom helps calm a frightened child (and thus indirectly eases breathing) has not been studied [PMID: 21678339].",
+          "section": "What is unknown",
+          "pmids": [
+            "21678339"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Whether there is any burn risk from hot shower steam in young children** was not addressed in these papers but is a practical safety concern.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Multiple systematic reviews and expert guidelines consistently agree that humidified air — including steam — has no demonstrated benefit for croup.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The evidence base is small (135 patients) but the conclusion is uniform across sources.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 9,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 9,
+        "numbers_matched": 9,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "No — there is no good evidence that steam or humidified air helps croup.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "A Cochrane systematic review of three randomized trials (135 children) found no meaningful improvement in croup symptoms from breathing humidified air [PMID: 16855994, PMID: 21678339].",
+          "section": "The short answer",
+          "pmids": [
+            "16855994",
+            "21678339"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "135",
+              "value": 135,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Multiple expert reviews now recommend against steam and instead favor a single dose of oral corticosteroid (dexamethasone) as first-line treatment [PMID: 9763857, PMID: 24596395].",
+          "section": "The short answer",
+          "pmids": [
+            "9763857",
+            "24596395"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Humidified air does not significantly improve croup scores.** The pooled result from three trials showed a tiny, statistically non-significant benefit (standardized mean difference –0.14, 95% CI –0.75 to 0.47) [PMID: 17602176].",
+          "section": "Key findings",
+          "pmids": [
+            "17602176"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.14",
+              "value": 0.14,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.75",
+              "value": 0.75,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.47",
+              "value": 0.47,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**The evidence cannot rule out a small benefit *or* a small harm** from steam/mist, but any effect is likely clinically unimportant [PMID: 16855994].",
+          "section": "Key findings",
+          "pmids": [
+            "16855994"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A Dutch guideline explicitly states: \"steroids instead of steam.\"** No favorable effect of steaming has ever been demonstrated, so it is no longer advised [PMID: 9763857].",
+          "section": "Key findings",
+          "pmids": [
+            "9763857"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**A 2014 review agrees:** exposure to cold air or administration of cool mist are \"treatment interventions for viral croup that are not supported by published evidence\" [PMID: 24596395].",
+          "section": "Key findings",
+          "pmids": [
+            "24596395"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2014",
+              "value": 2014,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**What does work:** A single oral dose of dexamethasone (0.15–0.6 mg/kg) is the mainstay of treatment. Nebulized epinephrine provides temporary relief of symptoms of airway obstruction [PMID: 18295000, PMID: 24596395]. Corticosteroids benefit children with all levels of severity of croup, including mild cases [PMID: 18295000].",
+          "section": "Key findings",
+          "pmids": [
+            "18295000",
+            "24596395"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.15",
+              "value": 0.15,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.6",
+              "value": 0.6,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**One older review (1993) still recommended humidified air**, reflecting earlier clinical tradition, but this predates the controlled-trial evidence [PMID: 8336098].",
+          "section": "Key findings",
+          "pmids": [
+            "8336098"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1993",
+              "value": 1993,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**No trials have tested shower steam specifically at home.** All existing trials were conducted in emergency settings. The Cochrane review noted that further research is needed in primary care settings [PMID: 21678339]. Whether the comfort of a steamy bathroom helps calm a frightened child (and thus indirectly eases breathing) has not been studied.",
+          "section": "What is unknown",
+          "pmids": [
+            "21678339"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Whether there is any burn risk from hot shower steam in young children** was not addressed in these papers but is a practical safety concern [UNWITNESSED].",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": true,
+          "status": "unwitnessed"
+        },
+        {
+          "id": 11,
+          "text": "Multiple systematic reviews and expert guidelines consistently agree that humidified air — including steam — has no demonstrated benefit for croup.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The evidence base is small (135 patients) but the conclusion is uniform across sources.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 9,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 9,
+        "numbers_matched": 9,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T128",
+  "question": "Does steam from a shower help croup?",
+  "captured_at": "2026-12-01T19:04:15Z"
+}

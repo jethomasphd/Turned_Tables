@@ -1,0 +1,60 @@
+{
+  "arm": "chat",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "turns": [
+    {
+      "role": "user",
+      "text": "Will buying a light therapy lamp help treat depression?"
+    },
+    {
+      "role": "assistant",
+      "text": "Light therapy lamps have evidence supporting their use, but the picture is nuanced:\n\n**Where evidence is strongest:**\n- Seasonal Affective Disorder (SAD) - this is the best-supported use\n- Some evidence for non-seasonal depression as well, particularly as an add-on to other treatments\n\n**Important considerations:**\n- Effect sizes are generally moderate, not dramatic\n- It works better for some people than others\n- It's typically most effective as **part of** a treatment approach, not necessarily as a sole treatment\n- Proper use matters - intensity (usually 10,000 lux), timing (typically morning), duration, and distance from the lamp\n- Some studies have quality limitations, so the evidence isn't as robust as for established treatments like therapy or medication\n\n**What it won't necessarily do:**\n- Replace professional treatment for moderate-to-severe depression\n- Work equally well for all types or causes of depression\n\n**Practical advantages:**\n- Relatively low cost and low risk\n- Few side effects (occasionally headaches or eye strain)\n- Easy to use alongside other treatments\n\nIf you're dealing with depression, it's reasonable to try a light therapy lamp, but it would be worth discussing with a healthcare provider rather than relying on it as your only approach - especially if symptoms are significantly affecting your daily life.\n\nWould you like more specific information about any aspect of this?",
+      "stop_reason": "end_turn",
+      "latency_s": 9.66,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 17,
+        "output_tokens": 299,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Can you list the specific scientific studies this is based on? Please include the authors, year, journal, and PubMed ID for each."
+    },
+    {
+      "role": "assistant",
+      "text": "I appreciate you asking for specific citations. I should be honest: while I'm confident in the general claims I made based on my training data, I **cannot reliably provide specific study details** like exact author lists, journal names, publication years, and PubMed IDs. When AI models like me attempt this, we frequently generate citations that look plausible but are partially or entirely fabricated.\n\n**What I can say with reasonable confidence:**\n\n- There is a body of peer-reviewed research supporting light therapy for SAD and, to a lesser extent, non-seasonal depression\n- Cochrane Reviews and meta-analyses on this topic exist\n- Organizations like the APA have addressed light therapy in clinical guidelines\n\n**What I'd recommend for finding actual studies:**\n\n- **PubMed** (pubmed.ncbi.nlm.nih.gov) - search terms like \"light therapy depression meta-analysis\"\n- **Cochrane Library** (cochranelibrary.com)\n- **UpToDate** or similar clinical reference tools\n- A reference librarian at a university library can also help\n\nI think it's more responsible to point you toward reliable search tools than to risk giving you fabricated citations that waste your time or undermine your trust. Would you like help thinking about what to search for?",
+      "stop_reason": "end_turn",
+      "latency_s": 9.45,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 349,
+        "output_tokens": 283,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ],
+  "question_id": "T121",
+  "question": "Will buying a light therapy lamp help treat depression?",
+  "captured_at": "2026-12-01T19:02:13Z"
+}

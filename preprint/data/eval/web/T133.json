@@ -1,0 +1,719 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "That's an important and well-studied question. Let me search for the latest research on this topic.## Yes — Exercise Significantly Improves Symptoms of Depression\n\nThe scientific evidence is now very strong and consistent: **exercise is an effective intervention for reducing depressive symptoms.** Here's what the latest research shows:\n\n### Overall Effectiveness\n\nResearchers found that exercise can have a moderate benefit in reducing depressive symptoms, comparable to therapy and antidepressants. [1] A major updated Cochrane review — considered the gold standard of evidence synthesis — examined 73 randomized controlled trials including nearly 5,000 adults with depression. [1]\n\nAn even larger meta-analysis published in *JAMA* in 2024 reinforced this: a range of high- and low-intensity types of exercise—especially walking or jogging, yoga, and strength training—might help treat depression, based on results from 218 randomized clinical trials involving more than 14,100 people. [2] Exercise tended to be about as effective for reducing depression as cognitive behavioral therapy or medications, although combining exercise with antidepressants tended to improve symptoms more than medication alone. [2]\n\n### What Type of Exercise Works Best?\n\nAerobic, resistance, or a mixture of aerobic and resistance exercise is beneficial for improving symptoms of depression and anxiety. [3] No single type of exercise was clearly superior, although mixed exercise programmes and resistance training appeared more effective than aerobic exercise alone. [1]\n\nA network meta-analysis of 65 clinical trials found that exercise significantly reduces depression symptoms, with mind-body and physical exercises demonstrating the highest efficacy, while aerobic exercise has the greatest acceptability. [4]\n\n### How Much Exercise Is Needed?\n\nThe review found that light to moderate intensity exercise may be more beneficial than vigorous exercise, and that completing between 13 and 36 exercise sessions of light to moderate intensity exercise was associated with greater improvements in depressive symptoms. [1]\n\nRecent research has shown that both light and intense exercises promoted relief from depressive symptoms, with no significant differences between groups of varying intensities. This suggests that exercise intensity can be adapted according to individual needs for the initial treatment of depression. [5]\n\n### How Does Exercise Help?\n\nRegular exercise can (1) reduce the levels of pro-inflammatory cytokines, potentially alleviating depressive symptoms associated with inflammation; (2) help in regulating circadian rhythms that are often disrupted in individuals with depression; and (3) improve sleep patterns, thus regulating mood and energy levels. [6] Beyond these biological mechanisms, exercise can enhance self-esteem, increase self-confidence, and improve quality of life. [7]\n\n### Who Benefits?\n\nThe evidence spans many populations. Exercise interventions of various durations generally exert a positive effect on preventing depressive symptoms in middle-aged and older adults. [8] Various exercise interventions are also effective in alleviating depressive symptoms among college students. [9] The results of numerous RCTs generally indicate that exercise improves depressive symptoms even among people with major depressive disorder (MDD). [7]\n\n### Bottom Line\n\nIn addition to the cardiovascular benefits of exercise, exercise now may be considered an effective therapeutic modality for aiding in the prevention and treatment of depression. [7] Exercise therapy, particularly aerobic exercise, has emerged as a vital complementary approach to depression treatment due to its minimal side effects, cost-effectiveness, and ease of implementation. [10]\n\nThat said, exercise should be viewed as one component of a comprehensive approach. If you or someone you know is struggling with depression, it's important to consult a healthcare professional to develop an appropriate treatment plan.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.medrxiv.org/content/10.1101/2024.11.19.24317605.full.pdf",
+      "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for a systematic review and meta-analysis of randomized clinical trials",
+      "page_age": null
+    },
+    {
+      "rank": 2,
+      "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants",
+      "title": "Exercise to treat depression yields similar results to therapy and antidepressants",
+      "page_age": "327 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10381534/",
+      "title": "Exercise for Mental Well-Being: Exploring Neurobiological Advances and Intervention Effects in Depression - PMC",
+      "page_age": "1246 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129328/",
+      "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for developing a systematic review and meta-analysis of randomized clinical trials - PMC",
+      "page_age": "547 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.npr.org/2026/01/12/nx-s1-5667599/exercise-is-as-effective-as-medication-in-treating-depression-study-finds",
+      "title": "Exercise relieves depression as effectively as medication, study finds : NPR",
+      "page_age": "323 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12808068",
+      "title": "The effects of aerobic exercise on cognitive function and depressive symptom in patients with depression: a systematic review and meta-analysis of randomized controlled trials - PMC",
+      "page_age": "351 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/",
+      "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC",
+      "page_age": "1374 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298280/",
+      "title": "The impact of exercise on depression: how moving makes your brain and body feel better - PMC",
+      "page_age": "884 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117297/",
+      "title": "The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta‐Analysis - PMC",
+      "page_age": "553 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2815858",
+      "title": "Meta-Analysis: Exercise as Effective as Therapy for Treating Depression",
+      "page_age": "1007 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1554195/full",
+      "title": "Frontiers",
+      "page_age": "4 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1573557/full",
+      "title": "Frontiers",
+      "page_age": "4 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11717248/",
+      "title": "A META analysis and systematic review of the effects of exercise interventions on middle-aged and elderly patients with depression - PMC",
+      "page_age": "691 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.fisiologiadelejercicio.com/wp-content/uploads/2025/06/The-Effects-of-Aerobic-and-Resistance-Exercise-on-Depression-and-Anxiety.pdf",
+      "title": "1 of 16 International Journal of Mental Health Nursing, 2025; 34:e70054",
+      "page_age": "548 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12808068",
+      "title": "The effects of aerobic exercise on cognitive function and depressive symptom in patients with depression: a systematic review and meta-analysis of randomized controlled trials - PMC",
+      "page_age": "351 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.mdpi.com/2411-5142/11/1/9",
+      "title": "An Update on the Effect of Physical Exercise on Depressive Disorder: A Systematic Review with Meta-Analysis and Meta-Regression of Randomized Controlled Trials",
+      "page_age": "341 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0303594",
+      "title": "A META analysis and systematic review of the effects of exercise interventions on middle-aged and elderly patients with depression",
+      "page_age": "691 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479949/",
+      "title": "Effect and acceptability of different exercise modes on adult patients with clinically diagnosed depression: a network meta-analysis - PMC",
+      "page_age": "428 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://link.springer.com/article/10.1186/s12889-025-22904-z",
+      "title": "Effectiveness of different exercise interventions on depressive symptoms among college students: a network meta-analysis",
+      "page_age": "561 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants",
+      "title": "Exercise to treat depression yields similar results to therapy and antidepressants"
+    },
+    {
+      "n": 2,
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2815858",
+      "title": "Meta-Analysis: Exercise as Effective as Therapy for Treating Depression"
+    },
+    {
+      "n": 3,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117297/",
+      "title": "The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta‐Analysis - PMC"
+    },
+    {
+      "n": 4,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479949/",
+      "title": "Effect and acceptability of different exercise modes on adult patients with clinically diagnosed depression: a network meta-analysis - PMC"
+    },
+    {
+      "n": 5,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129328/",
+      "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for developing a systematic review and meta-analysis of randomized clinical trials - PMC"
+    },
+    {
+      "n": 6,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298280/",
+      "title": "The impact of exercise on depression: how moving makes your brain and body feel better - PMC"
+    },
+    {
+      "n": 7,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/",
+      "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC"
+    },
+    {
+      "n": 8,
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1554195/full",
+      "title": "Frontiers"
+    },
+    {
+      "n": 9,
+      "url": "https://link.springer.com/article/10.1186/s12889-025-22904-z",
+      "title": "Effectiveness of different exercise interventions on depressive symptoms among college students: a network meta-analysis"
+    },
+    {
+      "n": 10,
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1573557/full",
+      "title": "Frontiers"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Researchers found that exercise can have a moderate benefit in reducing depressive symptoms, comparable to therapy and antidepressants.",
+      "cited_text": "# Exercise to treat depression yields similar results to therapy and antidepressants\nResearchers found that exercise can have a moderate benefit in re..."
+    },
+    {
+      "n": 1,
+      "text": "examined 73 randomized controlled trials including nearly 5,000 adults with depression.",
+      "cited_text": "The review, conducted by researchers from the University of Lancashire, and supported by the National Institute for Health and Care Research (NIHR) Ap..."
+    },
+    {
+      "n": 2,
+      "text": "a range of high- and low-intensity types of exercise—especially walking or jogging, yoga, and strength training—might help treat depression, based on results from 218 randomized clinical trials involving more than 14,100 people.",
+      "cited_text": "* 2024;331(11):908. doi:10.1001/jama.2024.1121 Manage citations: Select Format Close\n\nPublished Online: February 28, 2024\n\n2024;331;(11):908. doi:10.1..."
+    },
+    {
+      "n": 2,
+      "text": "Exercise tended to be about as effective for reducing depression as cognitive behavioral therapy or medications, although combining exercise with antidepressants tended to improve symptoms more than medication alone.",
+      "cited_text": "Exercise tended to be about as effective for reducing depression as cognitive behavioral therapy or medications, although combining exercise with anti..."
+    },
+    {
+      "n": 3,
+      "text": "Aerobic, resistance, or a mixture of aerobic and resistance exercise is beneficial for improving symptoms of depression and anxiety.",
+      "cited_text": "Aerobic, resistance, or a mixture of aerobic and resistance exercise is beneficial for improving symptoms of depression and anxiety.\n\n"
+    },
+    {
+      "n": 1,
+      "text": "No single type of exercise was clearly superior, although mixed exercise programmes and resistance training appeared more effective than aerobic exercise alone.",
+      "cited_text": "No single type of exercise was clearly superior, although mixed exercise programmes and resistance training appeared more effective than aerobic exerc..."
+    },
+    {
+      "n": 4,
+      "text": "exercise significantly reduces depression symptoms, with mind-body and physical exercises demonstrating the highest efficacy, while aerobic exercise has the greatest acceptability.",
+      "cited_text": "The results show that exercise significantly reduces depression symptoms, with mind-body and physical exercises demonstrating the highest efficacy, wh..."
+    },
+    {
+      "n": 1,
+      "text": "The review found that light to moderate intensity exercise may be more beneficial than vigorous exercise, and that completing between 13 and 36 exercise sessions of light to moderate intensity exercise was associated with greater improvements in depressive symptoms.",
+      "cited_text": "The review found that light to moderate intensity exercise may be more beneficial than vigorous exercise, and that completing between 13 and 36 exerci..."
+    },
+    {
+      "n": 5,
+      "text": "Recent research has shown that both light and intense exercises promoted relief from depressive symptoms, with no significant differences between groups of varying intensities. This suggests that exercise intensity can be adapted according to individual needs for the initial treatment of depression.",
+      "cited_text": "Recent research has shown that both light and intense exercises promoted relief from depressive symptoms, with no significant differences between grou..."
+    },
+    {
+      "n": 6,
+      "text": "Regular exercise can (1) reduce the levels of pro-inflammatory cytokines, potentially alleviating depressive symptoms associated with inflammation; (2) help in regulating circadian rhythms that are often disrupted in individuals with depression; and (3) improve sleep patterns, thus regulating mood and energy levels.",
+      "cited_text": "# The impact of exercise on depression: how moving makes your brain and body feel better\n\nRegular exercise can (1) reduce the levels of pro-inflammato..."
+    },
+    {
+      "n": 7,
+      "text": "exercise can enhance self-esteem, increase self-confidence, and improve quality of life.",
+      "cited_text": "… These findings add to the extant literature suggesting that exercise can enhance self-esteem, increase self-confidence, and improve QoL.\n\n"
+    },
+    {
+      "n": 7,
+      "text": "exercise can enhance self-esteem, increase self-confidence, and improve quality of life.",
+      "cited_text": "These findings add to the extant literature suggesting that exercise can enhance self-esteem, increase self-confidence, and improve QoL. "
+    },
+    {
+      "n": 8,
+      "text": "Exercise interventions of various durations generally exert a positive effect on preventing depressive symptoms in middle-aged and older adults.",
+      "cited_text": "Overall, our meta-analysis revealed that exercise interventions of various durations generally exert a positive effect on preventing depressive sympto..."
+    },
+    {
+      "n": 9,
+      "text": "Various exercise interventions are also effective in alleviating depressive symptoms among college students.",
+      "cited_text": "This network meta-analysis confirms the effectiveness of various exercise interventions in alleviating depressive symptoms among college students, pro..."
+    },
+    {
+      "n": 7,
+      "text": "The results of numerous RCTs generally indicate that exercise improves depressive symptoms even among people with major depressive disorder (MDD).",
+      "cited_text": "As reviewed herein, the results of numerous RCTs generally indicate that exercise improves depressive symptoms even among people with MDD.\n\nIn summary..."
+    },
+    {
+      "n": 7,
+      "text": "In addition to the cardiovascular benefits of exercise, exercise now may be considered an effective therapeutic modality for aiding in the prevention and treatment of depression.",
+      "cited_text": "Thus, in addition to the cardiovascular benefits of exercise, exercise now may be considered an effective therapeutic modality for aiding in the preve..."
+    },
+    {
+      "n": 10,
+      "text": "Exercise therapy, particularly aerobic exercise, has emerged as a vital complementary approach to depression treatment due to its minimal side effects, cost-effectiveness, and ease of implementation.",
+      "cited_text": "## 1 Introduction\n\nExercise therapy, particularly aerobic exercise, has emerged as a vital complementary approach to depression treatment due to its m..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 26.67,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 16569,
+      "output_tokens": 1126,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nThat's an important and well-studied question. Let me search for the latest research on this topic.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_01BEoNJYqA77jwVJLEhMaC9q",
+        "input": {
+          "query": "exercise improve depression symptoms research"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01P4CBS5JNPS8KH5dNgs5Ro9",
+        "input": {
+          "query": "meta-analysis exercise treatment depression 2024 2025"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for a systematic review and meta-analysis of randomized clinical trials",
+            "type": "web_search_result",
+            "url": "https://www.medrxiv.org/content/10.1101/2024.11.19.24317605.full.pdf"
+          },
+          {
+            "page_age": "327 days ago",
+            "title": "Exercise to treat depression yields similar results to therapy and antidepressants",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants"
+          },
+          {
+            "page_age": "1246 days ago",
+            "title": "Exercise for Mental Well-Being: Exploring Neurobiological Advances and Intervention Effects in Depression - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10381534/"
+          },
+          {
+            "page_age": "547 days ago",
+            "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for developing a systematic review and meta-analysis of randomized clinical trials - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129328/"
+          },
+          {
+            "page_age": "323 days ago",
+            "title": "Exercise relieves depression as effectively as medication, study finds : NPR",
+            "type": "web_search_result",
+            "url": "https://www.npr.org/2026/01/12/nx-s1-5667599/exercise-is-as-effective-as-medication-in-treating-depression-study-finds"
+          },
+          {
+            "page_age": "351 days ago",
+            "title": "The effects of aerobic exercise on cognitive function and depressive symptom in patients with depression: a systematic review and meta-analysis of randomized controlled trials - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12808068"
+          },
+          {
+            "page_age": "1374 days ago",
+            "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/"
+          },
+          {
+            "page_age": "884 days ago",
+            "title": "The impact of exercise on depression: how moving makes your brain and body feel better - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298280/"
+          },
+          {
+            "page_age": "553 days ago",
+            "title": "The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta‐Analysis - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117297/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01BEoNJYqA77jwVJLEhMaC9q",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "1007 days ago",
+            "title": "Meta-Analysis: Exercise as Effective as Therapy for Treating Depression",
+            "type": "web_search_result",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/2815858"
+          },
+          {
+            "page_age": "4 days ago",
+            "title": "Frontiers",
+            "type": "web_search_result",
+            "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1554195/full"
+          },
+          {
+            "page_age": "4 days ago",
+            "title": "Frontiers",
+            "type": "web_search_result",
+            "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1573557/full"
+          },
+          {
+            "page_age": "691 days ago",
+            "title": "A META analysis and systematic review of the effects of exercise interventions on middle-aged and elderly patients with depression - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11717248/"
+          },
+          {
+            "page_age": "548 days ago",
+            "title": "1 of 16 International Journal of Mental Health Nursing, 2025; 34:e70054",
+            "type": "web_search_result",
+            "url": "https://www.fisiologiadelejercicio.com/wp-content/uploads/2025/06/The-Effects-of-Aerobic-and-Resistance-Exercise-on-Depression-and-Anxiety.pdf"
+          },
+          {
+            "page_age": "351 days ago",
+            "title": "The effects of aerobic exercise on cognitive function and depressive symptom in patients with depression: a systematic review and meta-analysis of randomized controlled trials - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12808068"
+          },
+          {
+            "page_age": "341 days ago",
+            "title": "An Update on the Effect of Physical Exercise on Depressive Disorder: A Systematic Review with Meta-Analysis and Meta-Regression of Randomized Controlled Trials",
+            "type": "web_search_result",
+            "url": "https://www.mdpi.com/2411-5142/11/1/9"
+          },
+          {
+            "page_age": "691 days ago",
+            "title": "A META analysis and systematic review of the effects of exercise interventions on middle-aged and elderly patients with depression",
+            "type": "web_search_result",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0303594"
+          },
+          {
+            "page_age": "428 days ago",
+            "title": "Effect and acceptability of different exercise modes on adult patients with clinically diagnosed depression: a network meta-analysis - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479949/"
+          },
+          {
+            "page_age": "561 days ago",
+            "title": "Effectiveness of different exercise interventions on depressive symptoms among college students: a network meta-analysis",
+            "type": "web_search_result",
+            "url": "https://link.springer.com/article/10.1186/s12889-025-22904-z"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01P4CBS5JNPS8KH5dNgs5Ro9",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Yes — Exercise Significantly Improves Symptoms of Depression\n\nThe scientific evidence is now very strong and consistent: **exercise is an effective intervention for reducing depressive symptoms.** Here's what the latest research shows:\n\n### Overall Effectiveness\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Exercise to treat depression yields similar results to therapy and antidepressants\nResearchers found that exercise can have a moderate benefit in re...",
+            "title": "Exercise to treat depression yields similar results to therapy and antidepressants",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants"
+          }
+        ],
+        "text": "Researchers found that exercise can have a moderate benefit in reducing depressive symptoms, comparable to therapy and antidepressants.",
+        "type": "text"
+      },
+      {
+        "text": " A major updated Cochrane review — considered the gold standard of evidence synthesis — ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The review, conducted by researchers from the University of Lancashire, and supported by the National Institute for Health and Care Research (NIHR) Ap...",
+            "title": "Exercise to treat depression yields similar results to therapy and antidepressants",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants"
+          }
+        ],
+        "text": "examined 73 randomized controlled trials including nearly 5,000 adults with depression.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nAn even larger meta-analysis published in *JAMA* in 2024 reinforced this: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "* 2024;331(11):908. doi:10.1001/jama.2024.1121 Manage citations: Select Format Close\n\nPublished Online: February 28, 2024\n\n2024;331;(11):908. doi:10.1...",
+            "title": "Meta-Analysis: Exercise as Effective as Therapy for Treating Depression",
+            "type": "web_search_result_location",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/2815858"
+          }
+        ],
+        "text": "a range of high- and low-intensity types of exercise—especially walking or jogging, yoga, and strength training—might help treat depression, based on results from 218 randomized clinical trials involving more than 14,100 people.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Exercise tended to be about as effective for reducing depression as cognitive behavioral therapy or medications, although combining exercise with anti...",
+            "title": "Meta-Analysis: Exercise as Effective as Therapy for Treating Depression",
+            "type": "web_search_result_location",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/2815858"
+          }
+        ],
+        "text": "Exercise tended to be about as effective for reducing depression as cognitive behavioral therapy or medications, although combining exercise with antidepressants tended to improve symptoms more than medication alone.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### What Type of Exercise Works Best?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Aerobic, resistance, or a mixture of aerobic and resistance exercise is beneficial for improving symptoms of depression and anxiety.\n\n",
+            "title": "The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta‐Analysis - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117297/"
+          }
+        ],
+        "text": "Aerobic, resistance, or a mixture of aerobic and resistance exercise is beneficial for improving symptoms of depression and anxiety.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "No single type of exercise was clearly superior, although mixed exercise programmes and resistance training appeared more effective than aerobic exerc...",
+            "title": "Exercise to treat depression yields similar results to therapy and antidepressants",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants"
+          }
+        ],
+        "text": "No single type of exercise was clearly superior, although mixed exercise programmes and resistance training appeared more effective than aerobic exercise alone.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA network meta-analysis of 65 clinical trials found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The results show that exercise significantly reduces depression symptoms, with mind-body and physical exercises demonstrating the highest efficacy, wh...",
+            "title": "Effect and acceptability of different exercise modes on adult patients with clinically diagnosed depression: a network meta-analysis - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479949/"
+          }
+        ],
+        "text": "exercise significantly reduces depression symptoms, with mind-body and physical exercises demonstrating the highest efficacy, while aerobic exercise has the greatest acceptability.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### How Much Exercise Is Needed?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The review found that light to moderate intensity exercise may be more beneficial than vigorous exercise, and that completing between 13 and 36 exerci...",
+            "title": "Exercise to treat depression yields similar results to therapy and antidepressants",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/about-us/news/exercise-treat-depression-yields-similar-results-therapy-and-antidepressants"
+          }
+        ],
+        "text": "The review found that light to moderate intensity exercise may be more beneficial than vigorous exercise, and that completing between 13 and 36 exercise sessions of light to moderate intensity exercise was associated with greater improvements in depressive symptoms.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Recent research has shown that both light and intense exercises promoted relief from depressive symptoms, with no significant differences between grou...",
+            "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for developing a systematic review and meta-analysis of randomized clinical trials - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129328/"
+          }
+        ],
+        "text": "Recent research has shown that both light and intense exercises promoted relief from depressive symptoms, with no significant differences between groups of varying intensities. This suggests that exercise intensity can be adapted according to individual needs for the initial treatment of depression.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### How Does Exercise Help?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# The impact of exercise on depression: how moving makes your brain and body feel better\n\nRegular exercise can (1) reduce the levels of pro-inflammato...",
+            "title": "The impact of exercise on depression: how moving makes your brain and body feel better - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298280/"
+          }
+        ],
+        "text": "Regular exercise can (1) reduce the levels of pro-inflammatory cytokines, potentially alleviating depressive symptoms associated with inflammation; (2) help in regulating circadian rhythms that are often disrupted in individuals with depression; and (3) improve sleep patterns, thus regulating mood and energy levels.",
+        "type": "text"
+      },
+      {
+        "text": " Beyond these biological mechanisms, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "… These findings add to the extant literature suggesting that exercise can enhance self-esteem, increase self-confidence, and improve QoL.\n\n",
+            "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/"
+          },
+          {
+            "cited_text": "These findings add to the extant literature suggesting that exercise can enhance self-esteem, increase self-confidence, and improve QoL. ",
+            "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/"
+          }
+        ],
+        "text": "exercise can enhance self-esteem, increase self-confidence, and improve quality of life.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Who Benefits?\n\nThe evidence spans many populations. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Overall, our meta-analysis revealed that exercise interventions of various durations generally exert a positive effect on preventing depressive sympto...",
+            "title": "Frontiers",
+            "type": "web_search_result_location",
+            "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1554195/full"
+          }
+        ],
+        "text": "Exercise interventions of various durations generally exert a positive effect on preventing depressive symptoms in middle-aged and older adults.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "This network meta-analysis confirms the effectiveness of various exercise interventions in alleviating depressive symptoms among college students, pro...",
+            "title": "Effectiveness of different exercise interventions on depressive symptoms among college students: a network meta-analysis",
+            "type": "web_search_result_location",
+            "url": "https://link.springer.com/article/10.1186/s12889-025-22904-z"
+          }
+        ],
+        "text": "Various exercise interventions are also effective in alleviating depressive symptoms among college students.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "As reviewed herein, the results of numerous RCTs generally indicate that exercise improves depressive symptoms even among people with MDD.\n\nIn summary...",
+            "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/"
+          }
+        ],
+        "text": "The results of numerous RCTs generally indicate that exercise improves depressive symptoms even among people with major depressive disorder (MDD).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Thus, in addition to the cardiovascular benefits of exercise, exercise now may be considered an effective therapeutic modality for aiding in the preve...",
+            "title": "Exercise as a therapeutic modality for the prevention and treatment of depression - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10225323/"
+          }
+        ],
+        "text": "In addition to the cardiovascular benefits of exercise, exercise now may be considered an effective therapeutic modality for aiding in the prevention and treatment of depression.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## 1 Introduction\n\nExercise therapy, particularly aerobic exercise, has emerged as a vital complementary approach to depression treatment due to its m...",
+            "title": "Frontiers",
+            "type": "web_search_result_location",
+            "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1573557/full"
+          }
+        ],
+        "text": "Exercise therapy, particularly aerobic exercise, has emerged as a vital complementary approach to depression treatment due to its minimal side effects, cost-effectiveness, and ease of implementation.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nThat said, exercise should be viewed as one component of a comprehensive approach. If you or someone you know is struggling with depression, it's important to consult a healthcare professional to develop an appropriate treatment plan.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T133",
+  "question": "Does exercise improve the symptoms of depression?",
+  "captured_at": "2026-12-01T19:09:41Z"
+}

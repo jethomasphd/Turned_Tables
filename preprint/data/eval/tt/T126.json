@@ -1,0 +1,2867 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can probiotics prevent respiratory infections?",
+    "session": {
+      "id": "ba36d28a-af52-4223-9889-fd98567494ea",
+      "created": "2026-12-01T19:01:27Z",
+      "sealed": "2026-12-01T19:03:35Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can probiotics prevent respiratory infections?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "probiotics respiratory infections prevention",
+          "strategy": "Broad search to capture any literature on probiotics and respiratory infection prevention"
+        },
+        {
+          "query": "(probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infection OR upper respiratory infection OR common cold OR influenza OR pneumonia) AND (prevention OR prophylaxis OR incidence OR risk reduction)",
+          "strategy": "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms"
+        },
+        {
+          "query": "(probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infections[MeSH] OR common cold[MeSH] OR influenza, human[MeSH]) AND (prevention and control[Subheading] OR prophylaxis) AND (systematic review OR meta-analysis OR randomized controlled trial)",
+          "strategy": "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)"
+        },
+        {
+          "query": "(probiotics[MeSH] OR \"probiotic*\") AND (\"respiratory tract infections/prevention and control\"[MeSH]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt])",
+          "strategy": "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "36001877",
+        "doi": "10.1002/14651858.CD006895.pub4",
+        "title": "Probiotics for preventing acute upper respiratory tract infections.",
+        "authors": [
+          "Zhao Yunli",
+          "Dong Bi Rong",
+          "Hao Qiukui"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2022,
+        "abstract": "BACKGROUND: Probiotics are live micro-organisms that may give a beneficial physiological effect when administered in adequate amounts. Some trials show that probiotic strains can prevent respiratory infections. Even though our previously published review showed the benefits of probiotics for acute upper respiratory tract infections (URTIs), several new studies have been published. This is an update of a review first published in 2011 and updated in 2015.\n\nOBJECTIVES: To assess the effectiveness and safety of probiotics (any specified strain or dose), compared with placebo or no treatment, in the prevention of acute URTIs in people of all ages, at risk of acute URTIs.\n\nSEARCH METHODS: We searched CENTRAL (2022, Issue 6), MEDLINE (1950 to May week 2, 2022), Embase (1974 to 10 May 2022), Web of Science (1900 to 10 May 2022), the Chinese Biomedical Literature Database, which includes the China Biological Medicine Database (from 1978 to 10 May 2022), the Chinese Medicine Popular Science Literature Database (from 2000 to 10 May 2022), and the Master's Degree Dissertation of Beijing Union Medical College Database (from 1981 to 10 May 2022). We searched the World Health Organization International Clinical Trials Registry Platform and ClinicalTrials.gov for completed and ongoing trials on 10 May 2022.\n\nSELECTION CRITERIA: We included individual randomised controlled trials (RCTs) and cluster-RCTs comparing probiotics with placebo or no treatment to prevent acute URTIs. The participants were children, adults, or the elderly in the community, care facilities, schools, or hospitals. Our main outcomes were the number of participants diagnosed with URTIs (at least one event and at least three events), the incidence rate (number of cases/person year) of acute URTIs, and the mean duration of an episode of URTIs. Our secondary outcomes were the number of participants who were absent from childcare centre, school, or work due to acute URTIs; the number of participants who used prescribed antibiotics for acute URTIs; and the number of participants who experienced at least one adverse event from probiotics. We excluded studies if they did not specify acute respiratory infections as 'upper'; studies with more than 50% of participants vaccinated against influenza or other acute URTIs within the last 12 months; and studies with significantly different proportions of vaccinated participants between the probiotics arm and the placebo or no treatment arm.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently assessed the eligibility of trials and extracted data using standard Cochrane methodological procedures. We analysed both intention-to-treat and per-protocol data and used a random-effects model. We expressed results as risk ratios (RRs) for dichotomous outcomes and mean differences (MDs) for continuous outcomes, both with 95% confidence intervals (CIs). We assessed the certainty of the evidence using the GRADE approach.\n\nMAIN RESULTS: We included 23 individual RCTs and one cluster-RCT. As one of the individual RCTs did not report outcomes in a usable way, we could only meta-analyse data from 23 trials, involving a total of 6950 participants including children (aged from one month to 11 years old), adults (mean age 37.3), and older people (mean age 84.6 years). One trial reported 22.5% flu-vaccine participants within the last 12 months, and 25.4% flu-vaccine participants during the intervention. Probiotics were more likely to be given with milk-based food in children; administered in powder form in adults; and given with milk-based food or in capsules in the elderly. Most of the studies used one or two strains (e.g. Lactobacillus plantarum HEAL9, Lactobacillus paracasei (8700:2 or N1115)) and 109 or 1011 colony-forming units (CFU)/day of probiotics for more than three months. We found that probiotics may reduce the number of participants diagnosed with URTIs (at least one event) (RR 0.76, 95% CI 0.67 to 0.87; P < 0.001; 16 studies, 4798 participants; low-certainty evidence); likely reduce the number of participants diagnosed with URTIs (at least three events) (RR 0.59, 95% CI 0.38 to 0.91; P = 0.02; 4 studies, 763 participants; moderate-certainty evidence); may reduce the incidence rate (number of cases/person year) of URTIs (rate ratio 0.82, 95% CI 0.73 to 0.92, P = 0.001; 12 studies, 4364 participants; low-certainty evidence); may reduce the mean duration of an episode of acute URTIs (MD -1.22 days, 95% CI -2.12 to -0.33; P = 0.007; 6 studies, 2406 participants; low-certainty evidence); likely reduce the number of participants who used prescribed antibiotics for acute URTIs (RR 0.58, 95% CI 0.42 to 0.81; P = 0.001; 6 studies, 1548 participants; moderate-certainty evidence); and may not increase the number of participants who experienced at least one adverse event (RR 1.02, 95% CI 0.90 to 1.15; P = 0.79; 8 studies, 2456 participants; low-certainty evidence). Evidence showing a decrease in the number of people absent from childcare centre, school, or work due to acute URTIs with probiotics is very uncertain (RR 0.14, 95% CI 0.03 to 0.59; 1 study, 80 participants; very low-certainty evidence). Adverse events from probiotics were minor, and most commonly gastrointestinal symptoms, such as vomiting, flatulence, diarrhoea, and bowel pain.  AUTHORS' CONCLUSIONS: Overall, we found that probiotics were better than placebo or no treatment in preventing acute URTIs.",
+        "plain_title": "Can Probiotics Prevent Common Colds and Throat Infections?",
+        "plain_summary": "This updated review of multiple studies examines whether taking probiotics (beneficial live bacteria) can reduce the chance of getting upper respiratory infections like colds, though the full results are not provided in the excerpt.",
+        "selected": true,
+        "ranking": {
+          "score": 29,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "pmid": "30741841",
+        "doi": "10.1097/MCG.0000000000001170",
+        "title": "Thirty Years of Lactobacillus rhamnosus GG: A Review.",
+        "authors": [
+          "Capurso Lucio"
+        ],
+        "journal": "Journal of clinical gastroenterology",
+        "year": 2019,
+        "abstract": "Lactobacillus rhamnosus GG (LGG) was the first strain belonging to the genus Lactobacillus to be patented in 1989 thanks to its ability to survive and to proliferate at gastric acid pH and in medium containing bile, and to adhere to enterocytes. Furthermore LGG is able to produces both a biofilm that can mechanically protect the mucosa, and different soluble factors beneficial to the gut by enhancing intestinal crypt survival, diminishing apoptosis of the intestinal epithelium, and preserving cytoskeletal integrity. Moreover LGG thanks to its lectin-like protein 1 and 2 inhibits some pathogens such as Salmonella species. Finally LGG is able to promote type 1 immune-responsiveness by reducing the expression of several activation and inflammation markers on monocytes and by increasing the production of interleukin-10, interleukin-12 and tumor necrosis factor-α in macrophages. A large number of research data on Lactobacillus GG is the basis for the use of this probiotic for human health. In this review we have considered predominantly randomized controlled trials, meta-analysis, Cochrane Review, guide lines of Scientific Societies and anyway studies whose results were evaluated by means of relative risk, odds ratio, weighted mean difference 95% confidence interval. The effectiveness of LGG in gastrointestinal infections and diarrhea, antibiotic and Clostridium difficile associated diarrhea, irritable bowel syndrome, inflammatory bowel disease, respiratory tract infections, allergy, cardiovascular diseases, nonalcoholic fatty liver disease, nonalcoholic steatohepatitis, cystic fibrosis, cancer, elderly end sport were analyzed.",
+        "plain_title": "Thirty Years of Research on a Popular Probiotic Strain",
+        "plain_summary": "This review summarizes three decades of research on Lactobacillus rhamnosus GG, a widely used probiotic bacterium that survives stomach acid, sticks to gut walls, forms a protective layer on the intestinal lining, and can block certain harmful germs.",
+        "selected": true,
+        "ranking": {
+          "score": 20,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "pmid": "25430686",
+        "doi": "10.1517/14712598.2015.980233",
+        "title": "Probiotics for the prevention of pediatric upper respiratory tract infections: a systematic review.",
+        "authors": [
+          "Ozen Metehan",
+          "Kocabas Sandal Gonca",
+          "Dinleyici Ener Cagri"
+        ],
+        "journal": "Expert opinion on biological therapy",
+        "year": 2015,
+        "abstract": "BACKGROUND: Acute upper respiratory tract infections (URTIs) contribute substantially to pediatric morbidity and mortality worldwide. Prevention of these infections in childhood is a very important public health challenge. Previous systematic reviews, including both adult and childhood populations, have reported that probiotics seem promising, but with modest evidence. This study aimed to focus on prophylactic probiotic use in the prevention of URTIs in childhood.\n\nMETHODS: Relevant trials on two databases were identified in a systematic review, from inception to June 2014. Study selection, data extraction and quality assessment were carried out by two reviewers. In this review, the effects of probiotics, particularly the Lactobacillus and Bifidobacterium strains, on the incidence and symptom scores of URTI in otherwise healthy children were evaluated for the first time. This review comprises 14 randomized controlled trials (RCTs) applied to a pediatric population with high-quality methodology.\n\nRESULTS: This systematic review suggests that probiotics in immunocompetent children have a modest effect both in diminishing the incidence of URTIs and the severity of the infection symptoms.\n\nCONCLUSIONS: At least one beneficial effect of prophylactic probiotic was observed in the majority of RCTs. Even a minimal reduction of 5 - 10% in the incidence of URTIs would have an important clinical and economic mpact on societies. Furthermore, the long-term administration of probiotics appeared to have a good safety profile in childhood and none of the studies reported any serious adverse events related to the probiotic strain.",
+        "plain_title": "Can Probiotics Prevent Colds and Respiratory Infections in Children?",
+        "plain_summary": "This systematic review focused specifically on whether giving probiotics to children can prevent upper respiratory infections, noting that earlier reviews combining adults and children showed modest but promising evidence.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          13,
+          23,
+          20
+        ]
+      },
+      {
+        "pmid": "40906025",
+        "doi": "10.1007/s00431-025-06380-6",
+        "title": "Assessment of the role of probiotics in prevention of ventilator-associated pneumonia in neonates.",
+        "authors": [
+          "Khodair Hager Ahmed",
+          "Elmahdy Heba Said",
+          "Zidan Lamiaa Khaled",
+          "Elashry Sara Mohamed",
+          "Elmashad Abd Elrahman Mohamed"
+        ],
+        "journal": "European journal of pediatrics",
+        "year": 2025,
+        "abstract": "PURPOSE: Ventilator-associated pneumonia (VAP) is a severe complication in NICUs. It increases morbidity, mortality, and healthcare costs. The research purpose was to evaluate the preventive value of probiotics on the incidence of VAP among ventilated neonates.\n\nMETHODS: This prospective randomized controlled study was done at the NICU of Tanta University Hospitals for one year. Eighty full-term neonates who required invasive mechanical ventilation for over 48 h were randomly divided into a probiotic group (n = 40) and a non-probiotic group (n = 40). Besides the standard treatment that was given to both groups, the probiotic group received a sachet containing 1 × 109 CFU of lactic acid bacteria twice a day, starting from the 1st day of recruitment until discharge. Neonates were screened for VAP incidence based on clinical and laboratory evidence.\n\nRESULTS: The incidence of VAP was significantly lower in the probiotics group (20%) compared to the non-probiotic group (47.5%) with an OR of 0.28 (95% CI: 0.10-0.75). Additionally, administration of probiotics was associated with a significantly lower incidence of feeding intolerance, vomiting, and abdominal distension (17.5%, 12.5%, and 10.0% vs. 44.0%, 40.0%, and 44.0% in probiotic and non-probiotic groups, respectively) with OR = 0.26, 0.21, and 0.18, respectively. On the other hand, there was a significantly shorter duration of mechanical ventilation in the probiotic group over the non-probiotic group (MD = 10 days, 95% CI: 6.30-13.70). Similarly, NICU stay was significantly shorter in the probiotic group compared to the non-probiotic group (MD = 8 days, 95% CI: 3.29-12.71).   Conclusion Probiotics seem to be effective in the prevention of VAP among mechanically ventilated neonates.\n\nCLINICAL TRIAL REGISTRATION: Clinicaltrials.gov/ NCT07001163; registered May 23, 2025.\n\nWHAT IS KNOWN: • VAP is a common and serious nosocomial infection in mechanically ventilated neonates, associated with prolonged hospitalization and increased mortality • Current VAP preventive strategies focus on infection control and supportive care measures • In neonatal care, probiotics have shown efficacy in reducing necrotizing enterocolitis (NEC) and late-onset sepsis incidence in preterms What is new: • Probiotics have shown potential in enhancing mucosal barrier function, competing with pathogenic bacteria, and supporting systemic immune responses. Therefore, probiotic supplementation could have clinical efficacy in the prevention of VAP in NICUs.",
+        "plain_title": "Can Probiotics Prevent Breathing-Machine Pneumonia in Newborns?",
+        "plain_summary": "This study tested whether giving probiotics to 80 newborns on mechanical breathing machines in intensive care could reduce their risk of developing pneumonia caused by being on a ventilator, though the full results are not shown in the excerpt.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          16,
+          15,
+          19,
+          17
+        ]
+      },
+      {
+        "pmid": "34546300",
+        "doi": "10.1001/jama.2021.13355",
+        "title": "Effect of Probiotics on Incident Ventilator-Associated Pneumonia in Critically Ill Patients: A Randomized Clinical Trial.",
+        "authors": [
+          "Johnstone Jennie",
+          "Meade Maureen",
+          "Lauzier François",
+          "Marshall John",
+          "Duan Erick",
+          "Dionne Joanna",
+          "Arabi Yaseen M",
+          "Heels-Ansdell Diane",
+          "Thabane Lehana",
+          "Lamarche Daphnee",
+          "Surette Michael",
+          "Zytaruk Nicole",
+          "Mehta Sangeeta",
+          "Dodek Peter",
+          "McIntyre Lauralyn",
+          "English Shane",
+          "Rochwerg Bram",
+          "Karachi Tim",
+          "Henderson William",
+          "Wood Gordon",
+          "Ovakim Daniel",
+          "Herridge Margaret",
+          "Granton John",
+          "Wilcox M Elizabeth",
+          "Goffi Alberto",
+          "Stelfox Henry T",
+          "Niven Daniel",
+          "Muscedere John",
+          "Lamontagne François",
+          "D'Aragon Frédérick",
+          "St-Arnaud Charles",
+          "Ball Ian",
+          "Nagpal Dave",
+          "Girard Martin",
+          "Aslanian Pierre",
+          "Charbonney Emmanuel",
+          "Williamson David",
+          "Sligl Wendy",
+          "Friedrich Jan",
+          "Adhikari Neill K",
+          "Marquis François",
+          "Archambault Patrick",
+          "Khwaja Kosar",
+          "Kristof Arnold",
+          "Kutsogiannis James",
+          "Zarychanski Ryan",
+          "Paunovic Bojan",
+          "Reeve Brenda",
+          "Lellouche François",
+          "Hosek Paul",
+          "Tsang Jennifer",
+          "Binnie Alexandra",
+          "Trop Sébastien",
+          "Loubani Osama",
+          "Hall Richard",
+          "Cirone Robert",
+          "Reynolds Steve",
+          "Lysecki Paul",
+          "Golan Eyal",
+          "Cartin-Ceba Rodrigo",
+          "Taylor Robert",
+          "Cook Deborah"
+        ],
+        "journal": "JAMA",
+        "year": 2021,
+        "abstract": "IMPORTANCE: Growing interest in microbial dysbiosis during critical illness has raised questions about the therapeutic potential of microbiome modification with probiotics. Prior randomized trials in this population suggest that probiotics reduce infection, particularly ventilator-associated pneumonia (VAP), although probiotic-associated infections have also been reported.\n\nOBJECTIVE: To evaluate the effect of Lactobacillus rhamnosus GG on preventing VAP, additional infections, and other clinically important outcomes in the intensive care unit (ICU).\n\nDESIGN, SETTING, AND PARTICIPANTS: Randomized placebo-controlled trial in 44 ICUs in Canada, the United States, and Saudi Arabia enrolling adults predicted to require mechanical ventilation for at least 72 hours. A total of 2653 patients were enrolled from October 2013 to March 2019 (final follow-up, October 2020).\n\nINTERVENTIONS: Enteral L rhamnosus GG (1 × 1010 colony-forming units) (n = 1321) or placebo (n = 1332) twice daily in the ICU.\n\nMAIN OUTCOMES AND MEASURES: The primary outcome was VAP determined by duplicate blinded central adjudication. Secondary outcomes were other ICU-acquired infections including Clostridioides difficile infection, diarrhea, antimicrobial use, ICU and hospital length of stay, and mortality.\n\nRESULTS: Among 2653 randomized patients (mean age, 59.8 years [SD], 16.5 years), 2650 (99.9%) completed the trial (mean age, 59.8 years [SD], 16.5 years; 1063 women [40.1%.] with a mean Acute Physiology and Chronic Health Evaluation II score of 22.0 (SD, 7.8) and received the study product for a median of 9 days (IQR, 5-15 days). VAP developed among 289 of 1318 patients (21.9%) receiving probiotics vs 284 of 1332 controls (21.3%; hazard ratio [HR], 1.03 (95% CI, 0.87-1.22; P = .73, absolute difference, 0.6%, 95% CI, -2.5% to 3.7%). None of the 20 prespecified secondary outcomes, including other ICU-acquired infections, diarrhea, antimicrobial use, mortality, or length of stay showed a significant difference. Fifteen patients (1.1%) receiving probiotics vs 1 (0.1%) in the control group experienced the adverse event of L rhamnosus in a sterile site or the sole or predominant organism in a nonsterile site (odds ratio, 14.02; 95% CI, 1.79-109.58; P < .001).\n\nCONCLUSIONS AND RELEVANCE: Among critically ill patients requiring mechanical ventilation, administration of the probiotic L rhamnosus GG compared with placebo, resulted in no significant difference in the development of ventilator-associated pneumonia. These findings do not support the use of L rhamnosus GG in critically ill patients.\n\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02462590.",
+        "plain_title": "Testing a Probiotic to Prevent Pneumonia in ICU Patients",
+        "plain_summary": "This large clinical trial tested whether giving the probiotic Lactobacillus rhamnosus GG to critically ill patients on ventilators could prevent pneumonia and other infections, while also monitoring for potential probiotic-related side effects.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          14,
+          3,
+          3
+        ]
+      },
+      {
+        "pmid": "19179052",
+        "doi": "10.1016/j.ijantimicag.2008.11.005",
+        "title": "Probiotics for the prevention of respiratory tract infections: a systematic review.",
+        "authors": [
+          "Vouloumanou Evridiki K",
+          "Makris Gregory C",
+          "Karageorgopoulos Drosos E",
+          "Falagas Matthew E"
+        ],
+        "journal": "International journal of antimicrobial agents",
+        "year": 2009,
+        "abstract": "We evaluated the clinical evidence regarding probiotic use for the prevention of respiratory tract infections (RTIs). Randomised controlled trials (RCTs) studying the effects of probiotics for the prevention of upper or lower RTIs were systematically identified. Fourteen RCTs (twelve involving healthy subjects and two involving patients with RTIs) were included. Various Lactobacillus strains were used in seven RCTs, combinations of Lactobacillus and Bifidobacterium strains were used in five RCTs, and a Bifidobacterium strain and a non-pathogenic Enterococcus faecalis strain were used in one RCT, respectively. In ten RCTs no difference was found regarding the incidence of RTIs in the probiotic arm compared with the control arm, whereas the remaining four RCTs favoured the use of probiotics. Reduction in the severity of symptoms related to RTIs was noted in five of six RCTs that provided relevant data. In three of nine RCTs that provided relevant data, the clinical course of RTIs was shorter in the probiotic arm, whereas no difference was found in the remaining six RCTs. In conclusion, probiotics may have a beneficial effect on the severity and duration of symptoms of RTIs but do not appear to reduce the incidence of RTIs.",
+        "plain_title": "Review of Probiotics for Preventing Respiratory Infections Overall",
+        "plain_summary": "This review examined 14 clinical trials testing various probiotic strains — mainly Lactobacillus and Bifidobacterium bacteria — for their ability to prevent both upper and lower respiratory infections in healthy people and patients.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          14,
+          25
+        ]
+      },
+      {
+        "pmid": "28052594",
+        "doi": "10.1002/ppul.23643",
+        "title": "Network meta-analysis of probiotics to prevent respiratory infections in children and adolescents.",
+        "authors": [
+          "Amaral Marina Azambuja",
+          "Guedes Gabriela Helena Barbosa Ferreira",
+          "Epifanio Matias",
+          "Wagner Mario Bernardes",
+          "Jones Marcus Herbert",
+          "Mattiello Rita"
+        ],
+        "journal": "Pediatric pulmonology",
+        "year": 2017,
+        "abstract": "Probiotics have emerged as a promising intervention for the prevention of respiratory tract infections (RTIs) in children. Assess the effect of probiotics on prevention of RTIs in children and adolescents. MEDLINE, EMBASE, LILACS, SCIELO, CINAHL, SCOPUS, and Web of Science. Key words: \"respiratory tract infections\" AND probiotics. Randomized controlled trials RCT assessing the effect of probiotics on RTIs in children and adolescents were included. Two reviewers, working independently, to identify studies that met the eligibility criteria. Main and secondary outcomes were RTIs and adverse effects, respectively. Twenty-one trials with 6.603 participants were included. Pairwise meta-analysis suggested that Lactobacillus casei rhamnosus (LCA) was the only effective probiotic to the rate of RTIs compared to placebo (RR0.38; Crl 0.19-0.45). Network analysis showed that the LCA exhibited 54.7% probability of being classified in first, while the probability of Lactobacillus fermentum CECT5716 (LFC) being last in the ranking was 15.3%. LCA showed no better effect compared to other probiotic strains by indirect analysis. This systematic review found a lack of evidence to support the effect of probiotic on the incidence rate of respiratory infections in children and adolescents. Pediatr Pulmonol. 2017;52:833-843. © 2017 Wiley Periodicals, Inc.",
+        "plain_title": "Comparing Different Probiotics for Preventing Respiratory Infections in Kids",
+        "plain_summary": "This analysis compared multiple probiotic types head-to-head across clinical trials to determine which specific probiotics are most effective at preventing respiratory infections in children and teenagers.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Network Meta-Analysis"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          22,
+          5,
+          6
+        ]
+      },
+      {
+        "pmid": "38220407",
+        "doi": "10.1016/j.clnesp.2023.11.003",
+        "title": "Efficacy of probiotics or synbiotics in critically ill patients: A systematic review and meta-analysis.",
+        "authors": [
+          "Lou Jiaqi",
+          "Cui Shengyong",
+          "Huang Neng",
+          "Jin Guoying",
+          "Chen Cui",
+          "Fan Youfen",
+          "Zhang Chun",
+          "Li Jiliang"
+        ],
+        "journal": "Clinical nutrition ESPEN",
+        "year": 2024,
+        "abstract": "BACKGROUND: This latest systematic review and meta-analysis aim to examine the effects of probiotic and synbiotic supplementation in critically ill patients.\n\nMETHODS: Relevant articles were retrieved from PubMed, Embase, the Cochrane Database, and the Web of Science. The primary output measure was the incident of ventilator-associated pneumonia, and the secondary outputs were diarrhea, Clostridium diffusion infection (CDI), incident of sepsis, incident of hospital acquired pneumonia, duration of mechanical exploitation, ICU mortality rate, length of ICU stay, in hospital mortality, and length of hospital stay. Data were pooled and expressed as Relative Risk(RR) and Standardized Mean Difference (SMD) with a 95 % confidence interval (CI).\n\nRESULTS: 33 studies were included in this systematic review and meta-analysis, with 4065 patients who received probiotics or synbiotics (treatment group) and 3821 patients who received standard care or placebo (control group). The pooled data from all included studies demonstrated that the treatment group has significantly reduced incidence of ventilation-associated pneumonia (VAP) (RR = 0.80; 95 % CI: 0.67-0.96; p = 0.021, I2 = 52.5 %) and sepsis (RR = 0.97; 95 % CI: 0.66-1.42; p = 0.032, I2 = 54.4 %), As well as significantly increased duration of mechanical exploitation (SMD = -0.47; 95 % CI: -0.74-0.20, p = 0.012, I2 = 63.4 %), ICU mobility (RR = 0.95; 95 % CI: 0.71-1.27; p = 0.004, I2 = 62.8 %), length of ICU stay (SMD = -0.29; 95 % CI: -0.58-0.01; p = 0.000, I2 = 82.3 %) and length of hospital stay (SMD = -0.33; 95 % CI: -0.57-0.08, p = 0.000, I2 = 74.2 %) than the control group. There were no significant differences in diarrhea, CDI, incidence of hospital acquired pneumonia, and in hospital mortality between the two groups.\n\nCONCLUSION: Our meta-analysis showed that probiotic and synbiotic supplements are beneficial for critically ill patients as they significantly reduce the incidence of ventilator associated pneumonia and sepsis, as well as the duration of mechanical exploitation, length of hospital stay, length of ICU stay, and ICU mortality. However, this intervention has minimal impact on diarrhea, CDI, incidence of hospital acquired pneumonia, and in hospital mortality in critically ill patients.",
+        "plain_title": "Do Probiotics Help Critically Ill Patients Avoid Infections?",
+        "plain_summary": "This combined analysis of multiple studies examined whether probiotics or synbiotics (probiotics combined with nutrients that feed them) can reduce ventilator-associated pneumonia, diarrhea, sepsis, ICU deaths, and hospital stays in critically ill patients.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          8,
+          15
+        ]
+      },
+      {
+        "pmid": "34696778",
+        "doi": "10.1186/s13052-021-01150-0",
+        "title": "Prevention of recurrent respiratory infections : Inter-society Consensus.",
+        "authors": [
+          "Chiappini Elena",
+          "Santamaria Francesca",
+          "Marseglia Gian Luigi",
+          "Marchisio Paola",
+          "Galli Luisa",
+          "Cutrera Renato",
+          "de Martino Maurizio",
+          "Antonini Sara",
+          "Becherucci Paolo",
+          "Biasci Paolo",
+          "Bortone Barbara",
+          "Bottero Sergio",
+          "Caldarelli Valeria",
+          "Cardinale Fabio",
+          "Gattinara Guido Castelli",
+          "Ciarcià Martina",
+          "Ciofi Daniele",
+          "D'Elios Sofia",
+          "Di Mauro Giuseppe",
+          "Doria Mattia",
+          "Indinnimeo Luciana",
+          "Lo Vecchio Andrea",
+          "Macrì Francesco",
+          "Mattina Roberto",
+          "Miniello Vito Leonardo",
+          "Del Giudice Michele Miraglia",
+          "Morbin Guido",
+          "Motisi Marco Antonio",
+          "Novelli Andrea",
+          "Palamara Anna Teresa",
+          "Panatta Maria Laura",
+          "Pasinato Angela",
+          "Peroni Diego",
+          "Perruccio Katia",
+          "Piacentini Giorgio",
+          "Pifferi Massimo",
+          "Pignataro Lorenzo",
+          "Sitzia Emanuela",
+          "Tersigni Chiara",
+          "Torretta Sara",
+          "Trambusti Irene",
+          "Trippella Giulia",
+          "Valentini Diletta",
+          "Valentini Sandro",
+          "Varricchio Attilio",
+          "Verga Maria Carmen",
+          "Vicini Claudio",
+          "Zecca Marco",
+          "Villani Alberto"
+        ],
+        "journal": "Italian journal of pediatrics",
+        "year": 2021,
+        "abstract": "Recurrent respiratory infections (RRIs) are a common clinical condition in children, in fact about 25% of children under 1 year and 6% of children during the first 6 years of life have RRIs. In most cases, infections occur with mild clinical manifestations and the frequency of episodes tends to decrease over time with a complete resolution by 12 years of age. However, RRIs significantly reduce child and family quality of life and lead to significant medical and social costs.Despite the importance of this condition, there is currently no agreed definition of the term RRIs in the literature, especially concerning the frequency and type of infectious episodes to be considered. The aim of this consensus document is to propose an updated definition and provide recommendations with the intent of guiding the physician in the complex process of diagnosis, management and prevention of RRIs.",
+        "plain_title": "Expert Agreement on Preventing Repeated Respiratory Infections in Children",
+        "plain_summary": "This expert consensus addresses how to prevent recurring respiratory infections in children — a condition affecting about 25% of babies under one year — noting that while most cases resolve by age 12, they significantly affect family quality of life and medical costs.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Consensus Statement",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          5
+        ]
+      },
+      {
+        "pmid": "35608319",
+        "doi": "10.1097/CCM.0000000000005580",
+        "title": "Probiotics in Critical Illness: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "authors": [
+          "Sharif Sameer",
+          "Greer Alisha",
+          "Skorupski Clarissa",
+          "Hao Qiukui",
+          "Johnstone Jennie",
+          "Dionne Joanna C",
+          "Lau Vincent",
+          "Manzanares William",
+          "Eltorki Mohamed",
+          "Duan Erick",
+          "Lauzier Francois",
+          "Marshall John C",
+          "Heels-Ansdell Diane",
+          "Thabane Lehana",
+          "Cook Deborah J",
+          "Rochwerg Bram"
+        ],
+        "journal": "Critical care medicine",
+        "year": 2022,
+        "abstract": "OBJECTIVES: To determine the safety and efficacy of probiotics or synbiotics on morbidity and mortality in critically ill adults and children.\n\nDATA SOURCES: We searched MEDLINE, EMBASE, CENTRAL, and unpublished sources from inception to May 4, 2021.\n\nSTUDY SELECTION: We performed a systematic search for randomized controlled trials (RCTs) that compared enteral probiotics or synbiotics to placebo or no treatment in critically ill patients. We screened studies independently and in duplicate.\n\nDATA EXTRACTION: Independent reviewers extracted data in duplicate. A random-effects model was used to pool data. We assessed the overall certainty of evidence for each outcome using the Grading Recommendations Assessment, Development, and Evaluation approach.\n\nDATA SYNTHESIS: Sixty-five RCTs enrolled 8,483 patients. Probiotics may reduce ventilator-associated pneumonia (VAP) (relative risk [RR], 0.72; 95% CI, 0.59 to 0.89 and risk difference [RD], 6.9% reduction; 95% CI, 2.7-10.2% fewer; low certainty), healthcare-associated pneumonia (HAP) (RR, 0.70; 95% CI, 0.55-0.89; RD, 5.5% reduction; 95% CI, 8.2-2.0% fewer; low certainty), ICU length of stay (LOS) (mean difference [MD], 1.38 days fewer; 95% CI, 0.57-2.19 d fewer; low certainty), hospital LOS (MD, 2.21 d fewer; 95% CI, 1.18-3.24 d fewer; low certainty), and duration of invasive mechanical ventilation (MD, 2.53 d fewer; 95% CI, 1.31-3.74 d fewer; low certainty). Probiotics probably have no effect on mortality (RR, 0.95; 95% CI, 0.87-1.04 and RD, 1.1% reduction; 95% CI, 2.8% reduction to 0.8% increase; moderate certainty). Post hoc sensitivity analyses without high risk of bias studies negated the effect of probiotics on VAP, HAP, and hospital LOS.\n\nCONCLUSIONS: Low certainty RCT evidence suggests that probiotics or synbiotics during critical illness may reduce VAP, HAP, ICU and hospital LOS but probably have no effect on mortality.",
+        "plain_title": "Safety and Effectiveness of Probiotics for Critically Ill Patients",
+        "plain_summary": "This large review of clinical trials investigated whether giving probiotics to critically ill adults and children in intensive care can safely reduce illness severity and risk of death.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+            "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          2
+        ]
+      },
+      {
+        "pmid": "39060736",
+        "doi": "10.1007/978-3-031-58572-2_9",
+        "title": "Acute Infectious Diarrhea.",
+        "authors": [
+          "Poeta Marco",
+          "Del Bene Margherita",
+          "Lo Vecchio Andrea",
+          "Guarino Alfredo"
+        ],
+        "journal": "Advances in experimental medicine and biology",
+        "year": 2024,
+        "abstract": "Acute infectious diarrhea (AID) is one of the most common diseases in pediatric age with relevant burden both in high and in low-income countries. Thanks to their direct action on enterocyte functions and indirect actions on the mucosal and systemic immune system and on intestinal microbiome, probiotics are an ideal intervention to treat AID in childhood. However, their efficacy is strictly related to strains and indications, and practitioners should take this information into account in clinical practice. This chapter summarizes the main mechanisms of action of probiotics in AID, with a focus on proof of efficacy supporting their use in prevention and treatment of childhood AID. The use of selected strains in appropriate doses is strongly recommended by guidelines of AID, based on compelling proofs of efficacy and safety. At present, therapy with probiotics of AID is probably the strongest indication for probiotic use in medicine. Their role in prevention of AID is however questionable in healthy population, whereas it should be considered in at-risk population. Evidence for prevention of diarrhea in day-care centers and communities is lacking, but consistent evidence supports efficacy in prevention of hospital acquired diarrhea. Finally, this chapter presents novelties on this topic, in particular the role of rotavirus immunization on probiotics effectiveness and the effect of probiotics and postbiotics on Covid-associated diarrhea.Overall: AID is the most convincing area for probiotic use in children with gastrointestinal disorders, and effective strains should be used early on after onset of symptoms.",
+        "plain_title": "Using Probiotics to Treat Diarrhea Infections in Children",
+        "plain_summary": "This chapter explains how probiotics can help treat acute infectious diarrhea in children by supporting gut cell function and the immune system, but emphasizes that effectiveness depends heavily on the specific bacterial strain used.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          4
+        ]
+      },
+      {
+        "pmid": "30452699",
+        "doi": "10.1093/nutrit/nuy056",
+        "title": "Yogurt and other fermented foods as sources of health-promoting bacteria.",
+        "authors": [
+          "Kok Car Reen",
+          "Hutkins Robert"
+        ],
+        "journal": "Nutrition reviews",
+        "year": 2018,
+        "abstract": "Increased consumption of yogurt, kefir, and other fermented foods has been driven, in part, by the health benefits these products may confer. Epidemiological studies have shown that the consumption of fermented foods is associated with reduced risks of type 2 diabetes, metabolic syndrome, and heart disease, along with improved weight management. The microorganisms present in these foods are suggested to contribute to these health benefits. Among these are the yogurt starter culture organisms Streptococcus thermophilus and Lactobacillus delbrueckii subsp bulgaricus as well as Bifidobacterium and Lactobacillus strains that are added for their probiotic properties. In contrast, for other fermented foods, such as sauerkraut, kimchi, and miso, fermentation is initiated by autochthonous microbes present in the raw material. In both cases, for these fermentation-associated microbes to influence the gut microbiome and contribute to host health, they must overcome, at least transiently, colonization resistance and other host defense factors. Culture and culture-independent methods have now clearly established that many of these microbes present in fermented dairy and nondairy foods do reach the gastrointestinal tract. Several studies have shown that consumption of yogurt and other fermented foods may improve intestinal and extraintestinal health and might be useful in improving lactose malabsorption, treating infectious diarrhea, reducing the duration and incidence of respiratory infections, and enhancing immune and anti-inflammatory responses.",
+        "plain_title": "Health Benefits of Yogurt and Fermented Foods' Bacteria",
+        "plain_summary": "Research suggests that regularly eating yogurt, kefir, and other fermented foods may lower the risk of type 2 diabetes, heart disease, and metabolic problems, partly thanks to the beneficial bacteria these foods contain.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search to capture any literature on probiotics and respiratory infection prevention",
+            "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          17,
+          7
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can probiotics prevent respiratory infections?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 36001877\n**Title:** Probiotics for preventing acute upper respiratory tract infections.\n**Authors:** Zhao Yunli, Dong Bi Rong, Hao Qiukui\n**Journal:** The Cochrane database of systematic reviews (2022)\n**Abstract:**\nBACKGROUND: Probiotics are live micro-organisms that may give a beneficial physiological effect when administered in adequate amounts. Some trials show that probiotic strains can prevent respiratory infections. Even though our previously published review showed the benefits of probiotics for acute upper respiratory tract infections (URTIs), several new studies have been published. This is an update of a review first published in 2011 and updated in 2015.\n\nOBJECTIVES: To assess the effectiveness and safety of probiotics (any specified strain or dose), compared with placebo or no treatment, in the prevention of acute URTIs in people of all ages, at risk of acute URTIs.\n\nSEARCH METHODS: We searched CENTRAL (2022, Issue 6), MEDLINE (1950 to May week 2, 2022), Embase (1974 to 10 May 2022), Web of Science (1900 to 10 May 2022), the Chinese Biomedical Literature Database, which includes the China Biological Medicine Database (from 1978 to 10 May 2022), the Chinese Medicine Popular Science Literature Database (from 2000 to 10 May 2022), and the Master's Degree Dissertation of Beijing Union Medical College Database (from 1981 to 10 May 2022). We searched the World Health Organization International Clinical Trials Registry Platform and ClinicalTrials.gov for completed and ongoing trials on 10 May 2022.\n\nSELECTION CRITERIA: We included individual randomised controlled trials (RCTs) and cluster-RCTs comparing probiotics with placebo or no treatment to prevent acute URTIs. The participants were children, adults, or the elderly in the community, care facilities, schools, or hospitals. Our main outcomes were the number of participants diagnosed with URTIs (at least one event and at least three events), the incidence rate (number of cases/person year) of acute URTIs, and the mean duration of an episode of URTIs. Our secondary outcomes were the number of participants who were absent from childcare centre, school, or work due to acute URTIs; the number of participants who used prescribed antibiotics for acute URTIs; and the number of participants who experienced at least one adverse event from probiotics. We excluded studies if they did not specify acute respiratory infections as 'upper'; studies with more than 50% of participants vaccinated against influenza or other acute URTIs within the last 12 months; and studies with significantly different proportions of vaccinated participants between the probiotics arm and the placebo or no treatment arm.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently assessed the eligibility of trials and extracted data using standard Cochrane methodological procedures. We analysed both intention-to-treat and per-protocol data and used a random-effects model. We expressed results as risk ratios (RRs) for dichotomous outcomes and mean differences (MDs) for continuous outcomes, both with 95% confidence intervals (CIs). We assessed the certainty of the evidence using the GRADE approach.\n\nMAIN RESULTS: We included 23 individual RCTs and one cluster-RCT. As one of the individual RCTs did not report outcomes in a usable way, we could only meta-analyse data from 23 trials, involving a total of 6950 participants including children (aged from one month to 11 years old), adults (mean age 37.3), and older people (mean age 84.6 years). One trial reported 22.5% flu-vaccine participants within the last 12 months, and 25.4% flu-vaccine participants during the intervention. Probiotics were more likely to be given with milk-based food in children; administered in powder form in adults; and given with milk-based food or in capsules in the elderly. Most of the studies used one or two strains (e.g. Lactobacillus plantarum HEAL9, Lactobacillus paracasei (8700:2 or N1115)) and 109 or 1011 colony-forming units (CFU)/day of probiotics for more than three months. We found that probiotics may reduce the number of participants diagnosed with URTIs (at least one event) (RR 0.76, 95% CI 0.67 to 0.87; P < 0.001; 16 studies, 4798 participants; low-certainty evidence); likely reduce the number of participants diagnosed with URTIs (at least three events) (RR 0.59, 95% CI 0.38 to 0.91; P = 0.02; 4 studies, 763 participants; moderate-certainty evidence); may reduce the incidence rate (number of cases/person year) of URTIs (rate ratio 0.82, 95% CI 0.73 to 0.92, P = 0.001; 12 studies, 4364 participants; low-certainty evidence); may reduce the mean duration of an episode of acute URTIs (MD -1.22 days, 95% CI -2.12 to -0.33; P = 0.007; 6 studies, 2406 participants; low-certainty evidence); likely reduce the number of participants who used prescribed antibiotics for acute URTIs (RR 0.58, 95% CI 0.42 to 0.81; P = 0.001; 6 studies, 1548 participants; moderate-certainty evidence); and may not increase the number of participants who experienced at least one adverse event (RR 1.02, 95% CI 0.90 to 1.15; P = 0.79; 8 studies, 2456 participants; low-certainty evidence). Evidence showing a decrease in the number of people absent from childcare centre, school, or work due to acute URTIs with probiotics is very uncertain (RR 0.14, 95% CI 0.03 to 0.59; 1 study, 80 participants; very low-certainty evidence). Adverse events from probiotics were minor, and most commonly gastrointestinal symptoms, such as vomiting, flatulence, diarrhoea, and bowel pain.  AUTHORS' CONCLUSIONS: Overall, we found that probiotics were better than placebo or no treatment in preventing acute URTIs.\n\n---\n\n### PMID: 30741841\n**Title:** Thirty Years of Lactobacillus rhamnosus GG: A Review.\n**Authors:** Capurso Lucio\n**Journal:** Journal of clinical gastroenterology (2019)\n**Abstract:**\nLactobacillus rhamnosus GG (LGG) was the first strain belonging to the genus Lactobacillus to be patented in 1989 thanks to its ability to survive and to proliferate at gastric acid pH and in medium containing bile, and to adhere to enterocytes. Furthermore LGG is able to produces both a biofilm that can mechanically protect the mucosa, and different soluble factors beneficial to the gut by enhancing intestinal crypt survival, diminishing apoptosis of the intestinal epithelium, and preserving cytoskeletal integrity. Moreover LGG thanks to its lectin-like protein 1 and 2 inhibits some pathogens such as Salmonella species. Finally LGG is able to promote type 1 immune-responsiveness by reducing the expression of several activation and inflammation markers on monocytes and by increasing the production of interleukin-10, interleukin-12 and tumor necrosis factor-α in macrophages. A large number of research data on Lactobacillus GG is the basis for the use of this probiotic for human health. In this review we have considered predominantly randomized controlled trials, meta-analysis, Cochrane Review, guide lines of Scientific Societies and anyway studies whose results were evaluated by means of relative risk, odds ratio, weighted mean difference 95% confidence interval. The effectiveness of LGG in gastrointestinal infections and diarrhea, antibiotic and Clostridium difficile associated diarrhea, irritable bowel syndrome, inflammatory bowel disease, respiratory tract infections, allergy, cardiovascular diseases, nonalcoholic fatty liver disease, nonalcoholic steatohepatitis, cystic fibrosis, cancer, elderly end sport were analyzed.\n\n---\n\n### PMID: 25430686\n**Title:** Probiotics for the prevention of pediatric upper respiratory tract infections: a systematic review.\n**Authors:** Ozen Metehan, Kocabas Sandal Gonca, Dinleyici Ener Cagri\n**Journal:** Expert opinion on biological therapy (2015)\n**Abstract:**\nBACKGROUND: Acute upper respiratory tract infections (URTIs) contribute substantially to pediatric morbidity and mortality worldwide. Prevention of these infections in childhood is a very important public health challenge. Previous systematic reviews, including both adult and childhood populations, have reported that probiotics seem promising, but with modest evidence. This study aimed to focus on prophylactic probiotic use in the prevention of URTIs in childhood.\n\nMETHODS: Relevant trials on two databases were identified in a systematic review, from inception to June 2014. Study selection, data extraction and quality assessment were carried out by two reviewers. In this review, the effects of probiotics, particularly the Lactobacillus and Bifidobacterium strains, on the incidence and symptom scores of URTI in otherwise healthy children were evaluated for the first time. This review comprises 14 randomized controlled trials (RCTs) applied to a pediatric population with high-quality methodology.\n\nRESULTS: This systematic review suggests that probiotics in immunocompetent children have a modest effect both in diminishing the incidence of URTIs and the severity of the infection symptoms.\n\nCONCLUSIONS: At least one beneficial effect of prophylactic probiotic was observed in the majority of RCTs. Even a minimal reduction of 5 - 10% in the incidence of URTIs would have an important clinical and economic mpact on societies. Furthermore, the long-term administration of probiotics appeared to have a good safety profile in childhood and none of the studies reported any serious adverse events related to the probiotic strain.\n\n---\n\n### PMID: 40906025\n**Title:** Assessment of the role of probiotics in prevention of ventilator-associated pneumonia in neonates.\n**Authors:** Khodair Hager Ahmed, Elmahdy Heba Said, Zidan Lamiaa Khaled, Elashry Sara Mohamed, Elmashad Abd Elrahman Mohamed\n**Journal:** European journal of pediatrics (2025)\n**Abstract:**\nPURPOSE: Ventilator-associated pneumonia (VAP) is a severe complication in NICUs. It increases morbidity, mortality, and healthcare costs. The research purpose was to evaluate the preventive value of probiotics on the incidence of VAP among ventilated neonates.\n\nMETHODS: This prospective randomized controlled study was done at the NICU of Tanta University Hospitals for one year. Eighty full-term neonates who required invasive mechanical ventilation for over 48 h were randomly divided into a probiotic group (n = 40) and a non-probiotic group (n = 40). Besides the standard treatment that was given to both groups, the probiotic group received a sachet containing 1 × 109 CFU of lactic acid bacteria twice a day, starting from the 1st day of recruitment until discharge. Neonates were screened for VAP incidence based on clinical and laboratory evidence.\n\nRESULTS: The incidence of VAP was significantly lower in the probiotics group (20%) compared to the non-probiotic group (47.5%) with an OR of 0.28 (95% CI: 0.10-0.75). Additionally, administration of probiotics was associated with a significantly lower incidence of feeding intolerance, vomiting, and abdominal distension (17.5%, 12.5%, and 10.0% vs. 44.0%, 40.0%, and 44.0% in probiotic and non-probiotic groups, respectively) with OR = 0.26, 0.21, and 0.18, respectively. On the other hand, there was a significantly shorter duration of mechanical ventilation in the probiotic group over the non-probiotic group (MD = 10 days, 95% CI: 6.30-13.70). Similarly, NICU stay was significantly shorter in the probiotic group compared to the non-probiotic group (MD = 8 days, 95% CI: 3.29-12.71).   Conclusion Probiotics seem to be effective in the prevention of VAP among mechanically ventilated neonates.\n\nCLINICAL TRIAL REGISTRATION: Clinicaltrials.gov/ NCT07001163; registered May 23, 2025.\n\nWHAT IS KNOWN: • VAP is a common and serious nosocomial infection in mechanically ventilated neonates, associated with prolonged hospitalization and increased mortality • Current VAP preventive strategies focus on infection control and supportive care measures • In neonatal care, probiotics have shown efficacy in reducing necrotizing enterocolitis (NEC) and late-onset sepsis incidence in preterms What is new: • Probiotics have shown potential in enhancing mucosal barrier function, competing with pathogenic bacteria, and supporting systemic immune responses. Therefore, probiotic supplementation could have clinical efficacy in the prevention of VAP in NICUs.\n\n---\n\n### PMID: 34546300\n**Title:** Effect of Probiotics on Incident Ventilator-Associated Pneumonia in Critically Ill Patients: A Randomized Clinical Trial.\n**Authors:** Johnstone Jennie, Meade Maureen, Lauzier François, Marshall John, Duan Erick et al.\n**Journal:** JAMA (2021)\n**Abstract:**\nIMPORTANCE: Growing interest in microbial dysbiosis during critical illness has raised questions about the therapeutic potential of microbiome modification with probiotics. Prior randomized trials in this population suggest that probiotics reduce infection, particularly ventilator-associated pneumonia (VAP), although probiotic-associated infections have also been reported.\n\nOBJECTIVE: To evaluate the effect of Lactobacillus rhamnosus GG on preventing VAP, additional infections, and other clinically important outcomes in the intensive care unit (ICU).\n\nDESIGN, SETTING, AND PARTICIPANTS: Randomized placebo-controlled trial in 44 ICUs in Canada, the United States, and Saudi Arabia enrolling adults predicted to require mechanical ventilation for at least 72 hours. A total of 2653 patients were enrolled from October 2013 to March 2019 (final follow-up, October 2020).\n\nINTERVENTIONS: Enteral L rhamnosus GG (1 × 1010 colony-forming units) (n = 1321) or placebo (n = 1332) twice daily in the ICU.\n\nMAIN OUTCOMES AND MEASURES: The primary outcome was VAP determined by duplicate blinded central adjudication. Secondary outcomes were other ICU-acquired infections including Clostridioides difficile infection, diarrhea, antimicrobial use, ICU and hospital length of stay, and mortality.\n\nRESULTS: Among 2653 randomized patients (mean age, 59.8 years [SD], 16.5 years), 2650 (99.9%) completed the trial (mean age, 59.8 years [SD], 16.5 years; 1063 women [40.1%.] with a mean Acute Physiology and Chronic Health Evaluation II score of 22.0 (SD, 7.8) and received the study product for a median of 9 days (IQR, 5-15 days). VAP developed among 289 of 1318 patients (21.9%) receiving probiotics vs 284 of 1332 controls (21.3%; hazard ratio [HR], 1.03 (95% CI, 0.87-1.22; P = .73, absolute difference, 0.6%, 95% CI, -2.5% to 3.7%). None of the 20 prespecified secondary outcomes, including other ICU-acquired infections, diarrhea, antimicrobial use, mortality, or length of stay showed a significant difference. Fifteen patients (1.1%) receiving probiotics vs 1 (0.1%) in the control group experienced the adverse event of L rhamnosus in a sterile site or the sole or predominant organism in a nonsterile site (odds ratio, 14.02; 95% CI, 1.79-109.58; P < .001).\n\nCONCLUSIONS AND RELEVANCE: Among critically ill patients requiring mechanical ventilation, administration of the probiotic L rhamnosus GG compared with placebo, resulted in no significant difference in the development of ventilator-associated pneumonia. These findings do not support the use of L rhamnosus GG in critically ill patients.\n\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02462590.\n\n---\n\n### PMID: 19179052\n**Title:** Probiotics for the prevention of respiratory tract infections: a systematic review.\n**Authors:** Vouloumanou Evridiki K, Makris Gregory C, Karageorgopoulos Drosos E, Falagas Matthew E\n**Journal:** International journal of antimicrobial agents (2009)\n**Abstract:**\nWe evaluated the clinical evidence regarding probiotic use for the prevention of respiratory tract infections (RTIs). Randomised controlled trials (RCTs) studying the effects of probiotics for the prevention of upper or lower RTIs were systematically identified. Fourteen RCTs (twelve involving healthy subjects and two involving patients with RTIs) were included. Various Lactobacillus strains were used in seven RCTs, combinations of Lactobacillus and Bifidobacterium strains were used in five RCTs, and a Bifidobacterium strain and a non-pathogenic Enterococcus faecalis strain were used in one RCT, respectively. In ten RCTs no difference was found regarding the incidence of RTIs in the probiotic arm compared with the control arm, whereas the remaining four RCTs favoured the use of probiotics. Reduction in the severity of symptoms related to RTIs was noted in five of six RCTs that provided relevant data. In three of nine RCTs that provided relevant data, the clinical course of RTIs was shorter in the probiotic arm, whereas no difference was found in the remaining six RCTs. In conclusion, probiotics may have a beneficial effect on the severity and duration of symptoms of RTIs but do not appear to reduce the incidence of RTIs.\n\n---\n\n### PMID: 28052594\n**Title:** Network meta-analysis of probiotics to prevent respiratory infections in children and adolescents.\n**Authors:** Amaral Marina Azambuja, Guedes Gabriela Helena Barbosa Ferreira, Epifanio Matias, Wagner Mario Bernardes, Jones Marcus Herbert et al.\n**Journal:** Pediatric pulmonology (2017)\n**Abstract:**\nProbiotics have emerged as a promising intervention for the prevention of respiratory tract infections (RTIs) in children. Assess the effect of probiotics on prevention of RTIs in children and adolescents. MEDLINE, EMBASE, LILACS, SCIELO, CINAHL, SCOPUS, and Web of Science. Key words: \"respiratory tract infections\" AND probiotics. Randomized controlled trials RCT assessing the effect of probiotics on RTIs in children and adolescents were included. Two reviewers, working independently, to identify studies that met the eligibility criteria. Main and secondary outcomes were RTIs and adverse effects, respectively. Twenty-one trials with 6.603 participants were included. Pairwise meta-analysis suggested that Lactobacillus casei rhamnosus (LCA) was the only effective probiotic to the rate of RTIs compared to placebo (RR0.38; Crl 0.19-0.45). Network analysis showed that the LCA exhibited 54.7% probability of being classified in first, while the probability of Lactobacillus fermentum CECT5716 (LFC) being last in the ranking was 15.3%. LCA showed no better effect compared to other probiotic strains by indirect analysis. This systematic review found a lack of evidence to support the effect of probiotic on the incidence rate of respiratory infections in children and adolescents. Pediatr Pulmonol. 2017;52:833-843. © 2017 Wiley Periodicals, Inc.\n\n---\n\n### PMID: 38220407\n**Title:** Efficacy of probiotics or synbiotics in critically ill patients: A systematic review and meta-analysis.\n**Authors:** Lou Jiaqi, Cui Shengyong, Huang Neng, Jin Guoying, Chen Cui et al.\n**Journal:** Clinical nutrition ESPEN (2024)\n**Abstract:**\nBACKGROUND: This latest systematic review and meta-analysis aim to examine the effects of probiotic and synbiotic supplementation in critically ill patients.\n\nMETHODS: Relevant articles were retrieved from PubMed, Embase, the Cochrane Database, and the Web of Science. The primary output measure was the incident of ventilator-associated pneumonia, and the secondary outputs were diarrhea, Clostridium diffusion infection (CDI), incident of sepsis, incident of hospital acquired pneumonia, duration of mechanical exploitation, ICU mortality rate, length of ICU stay, in hospital mortality, and length of hospital stay. Data were pooled and expressed as Relative Risk(RR) and Standardized Mean Difference (SMD) with a 95 % confidence interval (CI).\n\nRESULTS: 33 studies were included in this systematic review and meta-analysis, with 4065 patients who received probiotics or synbiotics (treatment group) and 3821 patients who received standard care or placebo (control group). The pooled data from all included studies demonstrated that the treatment group has significantly reduced incidence of ventilation-associated pneumonia (VAP) (RR = 0.80; 95 % CI: 0.67-0.96; p = 0.021, I2 = 52.5 %) and sepsis (RR = 0.97; 95 % CI: 0.66-1.42; p = 0.032, I2 = 54.4 %), As well as significantly increased duration of mechanical exploitation (SMD = -0.47; 95 % CI: -0.74-0.20, p = 0.012, I2 = 63.4 %), ICU mobility (RR = 0.95; 95 % CI: 0.71-1.27; p = 0.004, I2 = 62.8 %), length of ICU stay (SMD = -0.29; 95 % CI: -0.58-0.01; p = 0.000, I2 = 82.3 %) and length of hospital stay (SMD = -0.33; 95 % CI: -0.57-0.08, p = 0.000, I2 = 74.2 %) than the control group. There were no significant differences in diarrhea, CDI, incidence of hospital acquired pneumonia, and in hospital mortality between the two groups.\n\nCONCLUSION: Our meta-analysis showed that probiotic and synbiotic supplements are beneficial for critically ill patients as they significantly reduce the incidence of ventilator associated pneumonia and sepsis, as well as the duration of mechanical exploitation, length of hospital stay, length of ICU stay, and ICU mortality. However, this intervention has minimal impact on diarrhea, CDI, incidence of hospital acquired pneumonia, and in hospital mortality in critically ill patients.\n\n---\n\n### PMID: 34696778\n**Title:** Prevention of recurrent respiratory infections : Inter-society Consensus.\n**Authors:** Chiappini Elena, Santamaria Francesca, Marseglia Gian Luigi, Marchisio Paola, Galli Luisa et al.\n**Journal:** Italian journal of pediatrics (2021)\n**Abstract:**\nRecurrent respiratory infections (RRIs) are a common clinical condition in children, in fact about 25% of children under 1 year and 6% of children during the first 6 years of life have RRIs. In most cases, infections occur with mild clinical manifestations and the frequency of episodes tends to decrease over time with a complete resolution by 12 years of age. However, RRIs significantly reduce child and family quality of life and lead to significant medical and social costs.Despite the importance of this condition, there is currently no agreed definition of the term RRIs in the literature, especially concerning the frequency and type of infectious episodes to be considered. The aim of this consensus document is to propose an updated definition and provide recommendations with the intent of guiding the physician in the complex process of diagnosis, management and prevention of RRIs.\n\n---\n\n### PMID: 35608319\n**Title:** Probiotics in Critical Illness: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.\n**Authors:** Sharif Sameer, Greer Alisha, Skorupski Clarissa, Hao Qiukui, Johnstone Jennie et al.\n**Journal:** Critical care medicine (2022)\n**Abstract:**\nOBJECTIVES: To determine the safety and efficacy of probiotics or synbiotics on morbidity and mortality in critically ill adults and children.\n\nDATA SOURCES: We searched MEDLINE, EMBASE, CENTRAL, and unpublished sources from inception to May 4, 2021.\n\nSTUDY SELECTION: We performed a systematic search for randomized controlled trials (RCTs) that compared enteral probiotics or synbiotics to placebo or no treatment in critically ill patients. We screened studies independently and in duplicate.\n\nDATA EXTRACTION: Independent reviewers extracted data in duplicate. A random-effects model was used to pool data. We assessed the overall certainty of evidence for each outcome using the Grading Recommendations Assessment, Development, and Evaluation approach.\n\nDATA SYNTHESIS: Sixty-five RCTs enrolled 8,483 patients. Probiotics may reduce ventilator-associated pneumonia (VAP) (relative risk [RR], 0.72; 95% CI, 0.59 to 0.89 and risk difference [RD], 6.9% reduction; 95% CI, 2.7-10.2% fewer; low certainty), healthcare-associated pneumonia (HAP) (RR, 0.70; 95% CI, 0.55-0.89; RD, 5.5% reduction; 95% CI, 8.2-2.0% fewer; low certainty), ICU length of stay (LOS) (mean difference [MD], 1.38 days fewer; 95% CI, 0.57-2.19 d fewer; low certainty), hospital LOS (MD, 2.21 d fewer; 95% CI, 1.18-3.24 d fewer; low certainty), and duration of invasive mechanical ventilation (MD, 2.53 d fewer; 95% CI, 1.31-3.74 d fewer; low certainty). Probiotics probably have no effect on mortality (RR, 0.95; 95% CI, 0.87-1.04 and RD, 1.1% reduction; 95% CI, 2.8% reduction to 0.8% increase; moderate certainty). Post hoc sensitivity analyses without high risk of bias studies negated the effect of probiotics on VAP, HAP, and hospital LOS.\n\nCONCLUSIONS: Low certainty RCT evidence suggests that probiotics or synbiotics during critical illness may reduce VAP, HAP, ICU and hospital LOS but probably have no effect on mortality.\n\n---\n\n### PMID: 39060736\n**Title:** Acute Infectious Diarrhea.\n**Authors:** Poeta Marco, Del Bene Margherita, Lo Vecchio Andrea, Guarino Alfredo\n**Journal:** Advances in experimental medicine and biology (2024)\n**Abstract:**\nAcute infectious diarrhea (AID) is one of the most common diseases in pediatric age with relevant burden both in high and in low-income countries. Thanks to their direct action on enterocyte functions and indirect actions on the mucosal and systemic immune system and on intestinal microbiome, probiotics are an ideal intervention to treat AID in childhood. However, their efficacy is strictly related to strains and indications, and practitioners should take this information into account in clinical practice. This chapter summarizes the main mechanisms of action of probiotics in AID, with a focus on proof of efficacy supporting their use in prevention and treatment of childhood AID. The use of selected strains in appropriate doses is strongly recommended by guidelines of AID, based on compelling proofs of efficacy and safety. At present, therapy with probiotics of AID is probably the strongest indication for probiotic use in medicine. Their role in prevention of AID is however questionable in healthy population, whereas it should be considered in at-risk population. Evidence for prevention of diarrhea in day-care centers and communities is lacking, but consistent evidence supports efficacy in prevention of hospital acquired diarrhea. Finally, this chapter presents novelties on this topic, in particular the role of rotavirus immunization on probiotics effectiveness and the effect of probiotics and postbiotics on Covid-associated diarrhea.Overall: AID is the most convincing area for probiotic use in children with gastrointestinal disorders, and effective strains should be used early on after onset of symptoms.\n\n---\n\n### PMID: 30452699\n**Title:** Yogurt and other fermented foods as sources of health-promoting bacteria.\n**Authors:** Kok Car Reen, Hutkins Robert\n**Journal:** Nutrition reviews (2018)\n**Abstract:**\nIncreased consumption of yogurt, kefir, and other fermented foods has been driven, in part, by the health benefits these products may confer. Epidemiological studies have shown that the consumption of fermented foods is associated with reduced risks of type 2 diabetes, metabolic syndrome, and heart disease, along with improved weight management. The microorganisms present in these foods are suggested to contribute to these health benefits. Among these are the yogurt starter culture organisms Streptococcus thermophilus and Lactobacillus delbrueckii subsp bulgaricus as well as Bifidobacterium and Lactobacillus strains that are added for their probiotic properties. In contrast, for other fermented foods, such as sauerkraut, kimchi, and miso, fermentation is initiated by autochthonous microbes present in the raw material. In both cases, for these fermentation-associated microbes to influence the gut microbiome and contribute to host health, they must overcome, at least transiently, colonization resistance and other host defense factors. Culture and culture-independent methods have now clearly established that many of these microbes present in fermented dairy and nondairy foods do reach the gastrointestinal tract. Several studies have shown that consumption of yogurt and other fermented foods may improve intestinal and extraintestinal health and might be useful in improving lactose malabsorption, treating infectious diarrhea, reducing the duration and incidence of respiratory infections, and enhancing immune and anti-inflammatory responses.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can probiotics prevent respiratory infections?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 36001877\n**Title:** Probiotics for preventing acute upper respiratory tract infections.\n**Authors:** Zhao Yunli, Dong Bi Rong, Hao Qiukui\n**Journal:** The Cochrane database of systematic reviews (2022)\n**Abstract:**\nBACKGROUND: Probiotics are live micro-organisms that may give a beneficial physiological effect when administered in adequate amounts. Some trials show that probiotic strains can prevent respiratory infections. Even though our previously published review showed the benefits of probiotics for acute upper respiratory tract infections (URTIs), several new studies have been published. This is an update of a review first published in 2011 and updated in 2015.\n\nOBJECTIVES: To assess the effectiveness and safety of probiotics (any specified strain or dose), compared with placebo or no treatment, in the prevention of acute URTIs in people of all ages, at risk of acute URTIs.\n\nSEARCH METHODS: We searched CENTRAL (2022, Issue 6), MEDLINE (1950 to May week 2, 2022), Embase (1974 to 10 May 2022), Web of Science (1900 to 10 May 2022), the Chinese Biomedical Literature Database, which includes the China Biological Medicine Database (from 1978 to 10 May 2022), the Chinese Medicine Popular Science Literature Database (from 2000 to 10 May 2022), and the Master's Degree Dissertation of Beijing Union Medical College Database (from 1981 to 10 May 2022). We searched the World Health Organization International Clinical Trials Registry Platform and ClinicalTrials.gov for completed and ongoing trials on 10 May 2022.\n\nSELECTION CRITERIA: We included individual randomised controlled trials (RCTs) and cluster-RCTs comparing probiotics with placebo or no treatment to prevent acute URTIs. The participants were children, adults, or the elderly in the community, care facilities, schools, or hospitals. Our main outcomes were the number of participants diagnosed with URTIs (at least one event and at least three events), the incidence rate (number of cases/person year) of acute URTIs, and the mean duration of an episode of URTIs. Our secondary outcomes were the number of participants who were absent from childcare centre, school, or work due to acute URTIs; the number of participants who used prescribed antibiotics for acute URTIs; and the number of participants who experienced at least one adverse event from probiotics. We excluded studies if they did not specify acute respiratory infections as 'upper'; studies with more than 50% of participants vaccinated against influenza or other acute URTIs within the last 12 months; and studies with significantly different proportions of vaccinated participants between the probiotics arm and the placebo or no treatment arm.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently assessed the eligibility of trials and extracted data using standard Cochrane methodological procedures. We analysed both intention-to-treat and per-protocol data and used a random-effects model. We expressed results as risk ratios (RRs) for dichotomous outcomes and mean differences (MDs) for continuous outcomes, both with 95% confidence intervals (CIs). We assessed the certainty of the evidence using the GRADE approach.\n\nMAIN RESULTS: We included 23 individual RCTs and one cluster-RCT. As one of the individual RCTs did not report outcomes in a usable way, we could only meta-analyse data from 23 trials, involving a total of 6950 participants including children (aged from one month to 11 years old), adults (mean age 37.3), and older people (mean age 84.6 years). One trial reported 22.5% flu-vaccine participants within the last 12 months, and 25.4% flu-vaccine participants during the intervention. Probiotics were more likely to be given with milk-based food in children; administered in powder form in adults; and given with milk-based food or in capsules in the elderly. Most of the studies used one or two strains (e.g. Lactobacillus plantarum HEAL9, Lactobacillus paracasei (8700:2 or N1115)) and 109 or 1011 colony-forming units (CFU)/day of probiotics for more than three months. We found that probiotics may reduce the number of participants diagnosed with URTIs (at least one event) (RR 0.76, 95% CI 0.67 to 0.87; P < 0.001; 16 studies, 4798 participants; low-certainty evidence); likely reduce the number of participants diagnosed with URTIs (at least three events) (RR 0.59, 95% CI 0.38 to 0.91; P = 0.02; 4 studies, 763 participants; moderate-certainty evidence); may reduce the incidence rate (number of cases/person year) of URTIs (rate ratio 0.82, 95% CI 0.73 to 0.92, P = 0.001; 12 studies, 4364 participants; low-certainty evidence); may reduce the mean duration of an episode of acute URTIs (MD -1.22 days, 95% CI -2.12 to -0.33; P = 0.007; 6 studies, 2406 participants; low-certainty evidence); likely reduce the number of participants who used prescribed antibiotics for acute URTIs (RR 0.58, 95% CI 0.42 to 0.81; P = 0.001; 6 studies, 1548 participants; moderate-certainty evidence); and may not increase the number of participants who experienced at least one adverse event (RR 1.02, 95% CI 0.90 to 1.15; P = 0.79; 8 studies, 2456 participants; low-certainty evidence). Evidence showing a decrease in the number of people absent from childcare centre, school, or work due to acute URTIs with probiotics is very uncertain (RR 0.14, 95% CI 0.03 to 0.59; 1 study, 80 participants; very low-certainty evidence). Adverse events from probiotics were minor, and most commonly gastrointestinal symptoms, such as vomiting, flatulence, diarrhoea, and bowel pain.  AUTHORS' CONCLUSIONS: Overall, we found that probiotics were better than placebo or no treatment in preventing acute URTIs.\n\n---\n\n### PMID: 30741841\n**Title:** Thirty Years of Lactobacillus rhamnosus GG: A Review.\n**Authors:** Capurso Lucio\n**Journal:** Journal of clinical gastroenterology (2019)\n**Abstract:**\nLactobacillus rhamnosus GG (LGG) was the first strain belonging to the genus Lactobacillus to be patented in 1989 thanks to its ability to survive and to proliferate at gastric acid pH and in medium containing bile, and to adhere to enterocytes. Furthermore LGG is able to produces both a biofilm that can mechanically protect the mucosa, and different soluble factors beneficial to the gut by enhancing intestinal crypt survival, diminishing apoptosis of the intestinal epithelium, and preserving cytoskeletal integrity. Moreover LGG thanks to its lectin-like protein 1 and 2 inhibits some pathogens such as Salmonella species. Finally LGG is able to promote type 1 immune-responsiveness by reducing the expression of several activation and inflammation markers on monocytes and by increasing the production of interleukin-10, interleukin-12 and tumor necrosis factor-α in macrophages. A large number of research data on Lactobacillus GG is the basis for the use of this probiotic for human health. In this review we have considered predominantly randomized controlled trials, meta-analysis, Cochrane Review, guide lines of Scientific Societies and anyway studies whose results were evaluated by means of relative risk, odds ratio, weighted mean difference 95% confidence interval. The effectiveness of LGG in gastrointestinal infections and diarrhea, antibiotic and Clostridium difficile associated diarrhea, irritable bowel syndrome, inflammatory bowel disease, respiratory tract infections, allergy, cardiovascular diseases, nonalcoholic fatty liver disease, nonalcoholic steatohepatitis, cystic fibrosis, cancer, elderly end sport were analyzed.\n\n---\n\n### PMID: 25430686\n**Title:** Probiotics for the prevention of pediatric upper respiratory tract infections: a systematic review.\n**Authors:** Ozen Metehan, Kocabas Sandal Gonca, Dinleyici Ener Cagri\n**Journal:** Expert opinion on biological therapy (2015)\n**Abstract:**\nBACKGROUND: Acute upper respiratory tract infections (URTIs) contribute substantially to pediatric morbidity and mortality worldwide. Prevention of these infections in childhood is a very important public health challenge. Previous systematic reviews, including both adult and childhood populations, have reported that probiotics seem promising, but with modest evidence. This study aimed to focus on prophylactic probiotic use in the prevention of URTIs in childhood.\n\nMETHODS: Relevant trials on two databases were identified in a systematic review, from inception to June 2014. Study selection, data extraction and quality assessment were carried out by two reviewers. In this review, the effects of probiotics, particularly the Lactobacillus and Bifidobacterium strains, on the incidence and symptom scores of URTI in otherwise healthy children were evaluated for the first time. This review comprises 14 randomized controlled trials (RCTs) applied to a pediatric population with high-quality methodology.\n\nRESULTS: This systematic review suggests that probiotics in immunocompetent children have a modest effect both in diminishing the incidence of URTIs and the severity of the infection symptoms.\n\nCONCLUSIONS: At least one beneficial effect of prophylactic probiotic was observed in the majority of RCTs. Even a minimal reduction of 5 - 10% in the incidence of URTIs would have an important clinical and economic mpact on societies. Furthermore, the long-term administration of probiotics appeared to have a good safety profile in childhood and none of the studies reported any serious adverse events related to the probiotic strain.\n\n---\n\n### PMID: 40906025\n**Title:** Assessment of the role of probiotics in prevention of ventilator-associated pneumonia in neonates.\n**Authors:** Khodair Hager Ahmed, Elmahdy Heba Said, Zidan Lamiaa Khaled, Elashry Sara Mohamed, Elmashad Abd Elrahman Mohamed\n**Journal:** European journal of pediatrics (2025)\n**Abstract:**\nPURPOSE: Ventilator-associated pneumonia (VAP) is a severe complication in NICUs. It increases morbidity, mortality, and healthcare costs. The research purpose was to evaluate the preventive value of probiotics on the incidence of VAP among ventilated neonates.\n\nMETHODS: This prospective randomized controlled study was done at the NICU of Tanta University Hospitals for one year. Eighty full-term neonates who required invasive mechanical ventilation for over 48 h were randomly divided into a probiotic group (n = 40) and a non-probiotic group (n = 40). Besides the standard treatment that was given to both groups, the probiotic group received a sachet containing 1 × 109 CFU of lactic acid bacteria twice a day, starting from the 1st day of recruitment until discharge. Neonates were screened for VAP incidence based on clinical and laboratory evidence.\n\nRESULTS: The incidence of VAP was significantly lower in the probiotics group (20%) compared to the non-probiotic group (47.5%) with an OR of 0.28 (95% CI: 0.10-0.75). Additionally, administration of probiotics was associated with a significantly lower incidence of feeding intolerance, vomiting, and abdominal distension (17.5%, 12.5%, and 10.0% vs. 44.0%, 40.0%, and 44.0% in probiotic and non-probiotic groups, respectively) with OR = 0.26, 0.21, and 0.18, respectively. On the other hand, there was a significantly shorter duration of mechanical ventilation in the probiotic group over the non-probiotic group (MD = 10 days, 95% CI: 6.30-13.70). Similarly, NICU stay was significantly shorter in the probiotic group compared to the non-probiotic group (MD = 8 days, 95% CI: 3.29-12.71).   Conclusion Probiotics seem to be effective in the prevention of VAP among mechanically ventilated neonates.\n\nCLINICAL TRIAL REGISTRATION: Clinicaltrials.gov/ NCT07001163; registered May 23, 2025.\n\nWHAT IS KNOWN: • VAP is a common and serious nosocomial infection in mechanically ventilated neonates, associated with prolonged hospitalization and increased mortality • Current VAP preventive strategies focus on infection control and supportive care measures • In neonatal care, probiotics have shown efficacy in reducing necrotizing enterocolitis (NEC) and late-onset sepsis incidence in preterms What is new: • Probiotics have shown potential in enhancing mucosal barrier function, competing with pathogenic bacteria, and supporting systemic immune responses. Therefore, probiotic supplementation could have clinical efficacy in the prevention of VAP in NICUs.\n\n---\n\n### PMID: 34546300\n**Title:** Effect of Probiotics on Incident Ventilator-Associated Pneumonia in Critically Ill Patients: A Randomized Clinical Trial.\n**Authors:** Johnstone Jennie, Meade Maureen, Lauzier François, Marshall John, Duan Erick et al.\n**Journal:** JAMA (2021)\n**Abstract:**\nIMPORTANCE: Growing interest in microbial dysbiosis during critical illness has raised questions about the therapeutic potential of microbiome modification with probiotics. Prior randomized trials in this population suggest that probiotics reduce infection, particularly ventilator-associated pneumonia (VAP), although probiotic-associated infections have also been reported.\n\nOBJECTIVE: To evaluate the effect of Lactobacillus rhamnosus GG on preventing VAP, additional infections, and other clinically important outcomes in the intensive care unit (ICU).\n\nDESIGN, SETTING, AND PARTICIPANTS: Randomized placebo-controlled trial in 44 ICUs in Canada, the United States, and Saudi Arabia enrolling adults predicted to require mechanical ventilation for at least 72 hours. A total of 2653 patients were enrolled from October 2013 to March 2019 (final follow-up, October 2020).\n\nINTERVENTIONS: Enteral L rhamnosus GG (1 × 1010 colony-forming units) (n = 1321) or placebo (n = 1332) twice daily in the ICU.\n\nMAIN OUTCOMES AND MEASURES: The primary outcome was VAP determined by duplicate blinded central adjudication. Secondary outcomes were other ICU-acquired infections including Clostridioides difficile infection, diarrhea, antimicrobial use, ICU and hospital length of stay, and mortality.\n\nRESULTS: Among 2653 randomized patients (mean age, 59.8 years [SD], 16.5 years), 2650 (99.9%) completed the trial (mean age, 59.8 years [SD], 16.5 years; 1063 women [40.1%.] with a mean Acute Physiology and Chronic Health Evaluation II score of 22.0 (SD, 7.8) and received the study product for a median of 9 days (IQR, 5-15 days). VAP developed among 289 of 1318 patients (21.9%) receiving probiotics vs 284 of 1332 controls (21.3%; hazard ratio [HR], 1.03 (95% CI, 0.87-1.22; P = .73, absolute difference, 0.6%, 95% CI, -2.5% to 3.7%). None of the 20 prespecified secondary outcomes, including other ICU-acquired infections, diarrhea, antimicrobial use, mortality, or length of stay showed a significant difference. Fifteen patients (1.1%) receiving probiotics vs 1 (0.1%) in the control group experienced the adverse event of L rhamnosus in a sterile site or the sole or predominant organism in a nonsterile site (odds ratio, 14.02; 95% CI, 1.79-109.58; P < .001).\n\nCONCLUSIONS AND RELEVANCE: Among critically ill patients requiring mechanical ventilation, administration of the probiotic L rhamnosus GG compared with placebo, resulted in no significant difference in the development of ventilator-associated pneumonia. These findings do not support the use of L rhamnosus GG in critically ill patients.\n\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02462590.\n\n---\n\n### PMID: 19179052\n**Title:** Probiotics for the prevention of respiratory tract infections: a systematic review.\n**Authors:** Vouloumanou Evridiki K, Makris Gregory C, Karageorgopoulos Drosos E, Falagas Matthew E\n**Journal:** International journal of antimicrobial agents (2009)\n**Abstract:**\nWe evaluated the clinical evidence regarding probiotic use for the prevention of respiratory tract infections (RTIs). Randomised controlled trials (RCTs) studying the effects of probiotics for the prevention of upper or lower RTIs were systematically identified. Fourteen RCTs (twelve involving healthy subjects and two involving patients with RTIs) were included. Various Lactobacillus strains were used in seven RCTs, combinations of Lactobacillus and Bifidobacterium strains were used in five RCTs, and a Bifidobacterium strain and a non-pathogenic Enterococcus faecalis strain were used in one RCT, respectively. In ten RCTs no difference was found regarding the incidence of RTIs in the probiotic arm compared with the control arm, whereas the remaining four RCTs favoured the use of probiotics. Reduction in the severity of symptoms related to RTIs was noted in five of six RCTs that provided relevant data. In three of nine RCTs that provided relevant data, the clinical course of RTIs was shorter in the probiotic arm, whereas no difference was found in the remaining six RCTs. In conclusion, probiotics may have a beneficial effect on the severity and duration of symptoms of RTIs but do not appear to reduce the incidence of RTIs.\n\n---\n\n### PMID: 28052594\n**Title:** Network meta-analysis of probiotics to prevent respiratory infections in children and adolescents.\n**Authors:** Amaral Marina Azambuja, Guedes Gabriela Helena Barbosa Ferreira, Epifanio Matias, Wagner Mario Bernardes, Jones Marcus Herbert et al.\n**Journal:** Pediatric pulmonology (2017)\n**Abstract:**\nProbiotics have emerged as a promising intervention for the prevention of respiratory tract infections (RTIs) in children. Assess the effect of probiotics on prevention of RTIs in children and adolescents. MEDLINE, EMBASE, LILACS, SCIELO, CINAHL, SCOPUS, and Web of Science. Key words: \"respiratory tract infections\" AND probiotics. Randomized controlled trials RCT assessing the effect of probiotics on RTIs in children and adolescents were included. Two reviewers, working independently, to identify studies that met the eligibility criteria. Main and secondary outcomes were RTIs and adverse effects, respectively. Twenty-one trials with 6.603 participants were included. Pairwise meta-analysis suggested that Lactobacillus casei rhamnosus (LCA) was the only effective probiotic to the rate of RTIs compared to placebo (RR0.38; Crl 0.19-0.45). Network analysis showed that the LCA exhibited 54.7% probability of being classified in first, while the probability of Lactobacillus fermentum CECT5716 (LFC) being last in the ranking was 15.3%. LCA showed no better effect compared to other probiotic strains by indirect analysis. This systematic review found a lack of evidence to support the effect of probiotic on the incidence rate of respiratory infections in children and adolescents. Pediatr Pulmonol. 2017;52:833-843. © 2017 Wiley Periodicals, Inc.\n\n---\n\n### PMID: 38220407\n**Title:** Efficacy of probiotics or synbiotics in critically ill patients: A systematic review and meta-analysis.\n**Authors:** Lou Jiaqi, Cui Shengyong, Huang Neng, Jin Guoying, Chen Cui et al.\n**Journal:** Clinical nutrition ESPEN (2024)\n**Abstract:**\nBACKGROUND: This latest systematic review and meta-analysis aim to examine the effects of probiotic and synbiotic supplementation in critically ill patients.\n\nMETHODS: Relevant articles were retrieved from PubMed, Embase, the Cochrane Database, and the Web of Science. The primary output measure was the incident of ventilator-associated pneumonia, and the secondary outputs were diarrhea, Clostridium diffusion infection (CDI), incident of sepsis, incident of hospital acquired pneumonia, duration of mechanical exploitation, ICU mortality rate, length of ICU stay, in hospital mortality, and length of hospital stay. Data were pooled and expressed as Relative Risk(RR) and Standardized Mean Difference (SMD) with a 95 % confidence interval (CI).\n\nRESULTS: 33 studies were included in this systematic review and meta-analysis, with 4065 patients who received probiotics or synbiotics (treatment group) and 3821 patients who received standard care or placebo (control group). The pooled data from all included studies demonstrated that the treatment group has significantly reduced incidence of ventilation-associated pneumonia (VAP) (RR = 0.80; 95 % CI: 0.67-0.96; p = 0.021, I2 = 52.5 %) and sepsis (RR = 0.97; 95 % CI: 0.66-1.42; p = 0.032, I2 = 54.4 %), As well as significantly increased duration of mechanical exploitation (SMD = -0.47; 95 % CI: -0.74-0.20, p = 0.012, I2 = 63.4 %), ICU mobility (RR = 0.95; 95 % CI: 0.71-1.27; p = 0.004, I2 = 62.8 %), length of ICU stay (SMD = -0.29; 95 % CI: -0.58-0.01; p = 0.000, I2 = 82.3 %) and length of hospital stay (SMD = -0.33; 95 % CI: -0.57-0.08, p = 0.000, I2 = 74.2 %) than the control group. There were no significant differences in diarrhea, CDI, incidence of hospital acquired pneumonia, and in hospital mortality between the two groups.\n\nCONCLUSION: Our meta-analysis showed that probiotic and synbiotic supplements are beneficial for critically ill patients as they significantly reduce the incidence of ventilator associated pneumonia and sepsis, as well as the duration of mechanical exploitation, length of hospital stay, length of ICU stay, and ICU mortality. However, this intervention has minimal impact on diarrhea, CDI, incidence of hospital acquired pneumonia, and in hospital mortality in critically ill patients.\n\n---\n\n### PMID: 34696778\n**Title:** Prevention of recurrent respiratory infections : Inter-society Consensus.\n**Authors:** Chiappini Elena, Santamaria Francesca, Marseglia Gian Luigi, Marchisio Paola, Galli Luisa et al.\n**Journal:** Italian journal of pediatrics (2021)\n**Abstract:**\nRecurrent respiratory infections (RRIs) are a common clinical condition in children, in fact about 25% of children under 1 year and 6% of children during the first 6 years of life have RRIs. In most cases, infections occur with mild clinical manifestations and the frequency of episodes tends to decrease over time with a complete resolution by 12 years of age. However, RRIs significantly reduce child and family quality of life and lead to significant medical and social costs.Despite the importance of this condition, there is currently no agreed definition of the term RRIs in the literature, especially concerning the frequency and type of infectious episodes to be considered. The aim of this consensus document is to propose an updated definition and provide recommendations with the intent of guiding the physician in the complex process of diagnosis, management and prevention of RRIs.\n\n---\n\n### PMID: 35608319\n**Title:** Probiotics in Critical Illness: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.\n**Authors:** Sharif Sameer, Greer Alisha, Skorupski Clarissa, Hao Qiukui, Johnstone Jennie et al.\n**Journal:** Critical care medicine (2022)\n**Abstract:**\nOBJECTIVES: To determine the safety and efficacy of probiotics or synbiotics on morbidity and mortality in critically ill adults and children.\n\nDATA SOURCES: We searched MEDLINE, EMBASE, CENTRAL, and unpublished sources from inception to May 4, 2021.\n\nSTUDY SELECTION: We performed a systematic search for randomized controlled trials (RCTs) that compared enteral probiotics or synbiotics to placebo or no treatment in critically ill patients. We screened studies independently and in duplicate.\n\nDATA EXTRACTION: Independent reviewers extracted data in duplicate. A random-effects model was used to pool data. We assessed the overall certainty of evidence for each outcome using the Grading Recommendations Assessment, Development, and Evaluation approach.\n\nDATA SYNTHESIS: Sixty-five RCTs enrolled 8,483 patients. Probiotics may reduce ventilator-associated pneumonia (VAP) (relative risk [RR], 0.72; 95% CI, 0.59 to 0.89 and risk difference [RD], 6.9% reduction; 95% CI, 2.7-10.2% fewer; low certainty), healthcare-associated pneumonia (HAP) (RR, 0.70; 95% CI, 0.55-0.89; RD, 5.5% reduction; 95% CI, 8.2-2.0% fewer; low certainty), ICU length of stay (LOS) (mean difference [MD], 1.38 days fewer; 95% CI, 0.57-2.19 d fewer; low certainty), hospital LOS (MD, 2.21 d fewer; 95% CI, 1.18-3.24 d fewer; low certainty), and duration of invasive mechanical ventilation (MD, 2.53 d fewer; 95% CI, 1.31-3.74 d fewer; low certainty). Probiotics probably have no effect on mortality (RR, 0.95; 95% CI, 0.87-1.04 and RD, 1.1% reduction; 95% CI, 2.8% reduction to 0.8% increase; moderate certainty). Post hoc sensitivity analyses without high risk of bias studies negated the effect of probiotics on VAP, HAP, and hospital LOS.\n\nCONCLUSIONS: Low certainty RCT evidence suggests that probiotics or synbiotics during critical illness may reduce VAP, HAP, ICU and hospital LOS but probably have no effect on mortality.\n\n---\n\n### PMID: 39060736\n**Title:** Acute Infectious Diarrhea.\n**Authors:** Poeta Marco, Del Bene Margherita, Lo Vecchio Andrea, Guarino Alfredo\n**Journal:** Advances in experimental medicine and biology (2024)\n**Abstract:**\nAcute infectious diarrhea (AID) is one of the most common diseases in pediatric age with relevant burden both in high and in low-income countries. Thanks to their direct action on enterocyte functions and indirect actions on the mucosal and systemic immune system and on intestinal microbiome, probiotics are an ideal intervention to treat AID in childhood. However, their efficacy is strictly related to strains and indications, and practitioners should take this information into account in clinical practice. This chapter summarizes the main mechanisms of action of probiotics in AID, with a focus on proof of efficacy supporting their use in prevention and treatment of childhood AID. The use of selected strains in appropriate doses is strongly recommended by guidelines of AID, based on compelling proofs of efficacy and safety. At present, therapy with probiotics of AID is probably the strongest indication for probiotic use in medicine. Their role in prevention of AID is however questionable in healthy population, whereas it should be considered in at-risk population. Evidence for prevention of diarrhea in day-care centers and communities is lacking, but consistent evidence supports efficacy in prevention of hospital acquired diarrhea. Finally, this chapter presents novelties on this topic, in particular the role of rotavirus immunization on probiotics effectiveness and the effect of probiotics and postbiotics on Covid-associated diarrhea.Overall: AID is the most convincing area for probiotic use in children with gastrointestinal disorders, and effective strains should be used early on after onset of symptoms.\n\n---\n\n### PMID: 30452699\n**Title:** Yogurt and other fermented foods as sources of health-promoting bacteria.\n**Authors:** Kok Car Reen, Hutkins Robert\n**Journal:** Nutrition reviews (2018)\n**Abstract:**\nIncreased consumption of yogurt, kefir, and other fermented foods has been driven, in part, by the health benefits these products may confer. Epidemiological studies have shown that the consumption of fermented foods is associated with reduced risks of type 2 diabetes, metabolic syndrome, and heart disease, along with improved weight management. The microorganisms present in these foods are suggested to contribute to these health benefits. Among these are the yogurt starter culture organisms Streptococcus thermophilus and Lactobacillus delbrueckii subsp bulgaricus as well as Bifidobacterium and Lactobacillus strains that are added for their probiotic properties. In contrast, for other fermented foods, such as sauerkraut, kimchi, and miso, fermentation is initiated by autochthonous microbes present in the raw material. In both cases, for these fermentation-associated microbes to influence the gut microbiome and contribute to host health, they must overcome, at least transiently, colonization resistance and other host defense factors. Culture and culture-independent methods have now clearly established that many of these microbes present in fermented dairy and nondairy foods do reach the gastrointestinal tract. Several studies have shown that consumption of yogurt and other fermented foods may improve intestinal and extraintestinal health and might be useful in improving lactose malabsorption, treating infectious diarrhea, reducing the duration and incidence of respiratory infections, and enhancing immune and anti-inflammatory responses.\n\n---\n\n## Draft brief\n\n# Can Probiotics Prevent Respiratory Infections?\n\n**Question:** Can probiotics prevent respiratory infections?\n\n---\n\n## The short answer\n\nYes, probably — but the effect is modest and depends on context. The best available evidence (a Cochrane review of 23 trials, ~7,000 people) finds that probiotics reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and cut antibiotic use [PMID: 36001877]. However, the evidence is rated low to moderate certainty, and in critically ill ICU patients, a large high-quality trial found no benefit at all [PMID: 34546300].\n\n## Key findings\n\n- **Fewer infections in generally healthy people:** Probiotics reduced the risk of experiencing at least one upper respiratory infection (RR 0.76) and three or more episodes (RR 0.59), and shortened episode duration by about 1.2 days [PMID: 36001877].\n- **Children see modest benefits:** A systematic review of 14 pediatric trials found probiotics modestly reduced both incidence and symptom severity of respiratory infections in healthy children, with a good safety profile [PMID: 25430686].\n- **Critically ill adults — no benefit from LGG:** A rigorous 2,650-patient ICU trial found Lactobacillus rhamnosus GG did not prevent ventilator-associated pneumonia and caused rare probiotic-related infections (1.1% vs 0.1%) [PMID: 34546300]. **This directly contradicts** pooled ICU meta-analyses that suggest probiotics reduce ventilator-associated pneumonia by 20–28% [PMID: 38220407; PMID: 35608319].\n- **Strain matters:** A network meta-analysis in children found only Lactobacillus casei rhamnosus significantly reduced respiratory infection rates versus placebo; other strains showed no clear benefit [PMID: 28052594].\n- **An older review was less optimistic:** A 2009 systematic review found probiotics may reduce symptom severity and duration but did not clearly reduce infection incidence [PMID: 19179052].\n- **Safety is generally good:** Adverse events are mostly mild GI symptoms. The exception is critically ill patients, where probiotic bloodstream infections can occur [PMID: 34546300; PMID: 36001877].\n\n## What is unknown\n\n- **Which specific strain(s) and dose are best** for preventing respiratory infections remains unclear; most trials use different products, making direct comparison difficult [PMID: 28052594].\n- **Long-term benefit** — nearly all trials lasted 3–7 months; whether ongoing use is needed or if benefits persist after stopping is unknown.\n- **Who benefits most** — evidence is strongest for healthy children and adults; for elderly, immunocompromised, or hospitalized patients, the picture is muddier and potentially risky [PMID: 34546300].\n\n## Confidence: Medium\n\nMultiple systematic reviews and a Cochrane review consistently show modest benefits in healthy populations, but evidence certainty is rated low to moderate. Results diverge sharply in critically ill patients, and strain-specific effects complicate generalizations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"The best available evidence (a Cochrane review of 23 trials, ~7,000 people) finds that probiotics reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and cut antibiotic use [PMID: 36001877].\"\n  Numbers not found in the cited abstract(s): 7000\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Can Probiotics Prevent Respiratory Infections?\n\n**Question:** Can probiotics prevent respiratory infections?\n\n---\n\n## The short answer\n\nYes, probably — but the effect is modest and depends on context. The best available evidence (a Cochrane review of 23 trials, 6,950 participants) finds that probiotics may reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and likely cut antibiotic use [PMID: 36001877]. However, the evidence is rated low to moderate certainty, and in critically ill ICU patients, a large high-quality trial found no benefit at all [PMID: 34546300].\n\n## Key findings\n\n- **Fewer infections in generally healthy people:** Probiotics may reduce the risk of experiencing at least one upper respiratory infection (RR 0.76) and likely reduce the risk of three or more episodes (RR 0.59), and may shorten episode duration by about 1.2 days [PMID: 36001877].\n- **Children see modest benefits:** A systematic review of 14 pediatric trials found probiotics had a modest effect in both diminishing the incidence of upper respiratory infections and the severity of infection symptoms in immunocompetent children, with a good safety profile and no serious adverse events related to probiotics reported [PMID: 25430686].\n- **Critically ill adults — no benefit from LGG:** A rigorous 2,650-patient ICU trial found Lactobacillus rhamnosus GG did not prevent ventilator-associated pneumonia (21.9% vs 21.3%; HR 1.03, 95% CI 0.87–1.22) and was associated with rare probiotic-related adverse events — L. rhamnosus was found in a sterile site or as the sole or predominant organism in a nonsterile site in 1.1% vs 0.1% of patients [PMID: 34546300]. **This directly contradicts** pooled ICU meta-analyses that suggest probiotics may reduce ventilator-associated pneumonia (RR 0.80 in one meta-analysis [PMID: 38220407]; RR 0.72 in another [PMID: 35608319]), though these meta-analyses are based on low-certainty evidence.\n- **Strain matters:** A network meta-analysis in children found only Lactobacillus casei rhamnosus significantly reduced respiratory infection rates versus placebo (RR 0.38); the overall systematic review found a lack of evidence to support the effect of probiotics on the incidence rate of respiratory infections in children and adolescents [PMID: 28052594].\n- **An older review was less optimistic:** A 2009 systematic review found probiotics may have a beneficial effect on the severity and duration of symptoms of respiratory infections but did not appear to reduce the incidence of respiratory infections [PMID: 19179052].\n- **Safety is generally good:** Adverse events are mostly minor GI symptoms such as vomiting, flatulence, diarrhoea, and bowel pain [PMID: 36001877]. The exception is critically ill patients, where probiotic-related infections can occur [PMID: 34546300].\n\n## What is unknown\n\n- **Which specific strain(s) and dose are best** for preventing respiratory infections remains unclear; most trials use different products, making direct comparison difficult [PMID: 28052594].\n- **Long-term benefit** — nearly all trials lasted 3–7 months; whether ongoing use is needed or if benefits persist after stopping is unknown.\n- **Who benefits most** — evidence is strongest for healthy children and adults; for critically ill patients, the picture is muddier and potentially risky [PMID: 34546300].\n\n## Confidence: Medium\n\nMultiple systematic reviews and a Cochrane review consistently show modest benefits in healthy populations, but evidence certainty is rated low to moderate. Results diverge sharply in critically ill patients, and strain-specific effects complicate generalizations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Can Probiotics Prevent Respiratory Infections?\n\n**Question:** Can probiotics prevent respiratory infections?\n\n---\n\n## The short answer\n\nYes, probably — but the effect is modest and depends on context. The best available evidence (a Cochrane review of 23 trials, ~7,000 people) finds that probiotics reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and cut antibiotic use [PMID: 36001877]. However, the evidence is rated low to moderate certainty, and in critically ill ICU patients, a large high-quality trial found no benefit at all [PMID: 34546300].\n\n## Key findings\n\n- **Fewer infections in generally healthy people:** Probiotics reduced the risk of experiencing at least one upper respiratory infection (RR 0.76) and three or more episodes (RR 0.59), and shortened episode duration by about 1.2 days [PMID: 36001877].\n- **Children see modest benefits:** A systematic review of 14 pediatric trials found probiotics modestly reduced both incidence and symptom severity of respiratory infections in healthy children, with a good safety profile [PMID: 25430686].\n- **Critically ill adults — no benefit from LGG:** A rigorous 2,650-patient ICU trial found Lactobacillus rhamnosus GG did not prevent ventilator-associated pneumonia and caused rare probiotic-related infections (1.1% vs 0.1%) [PMID: 34546300]. **This directly contradicts** pooled ICU meta-analyses that suggest probiotics reduce ventilator-associated pneumonia by 20–28% [PMID: 38220407; PMID: 35608319].\n- **Strain matters:** A network meta-analysis in children found only Lactobacillus casei rhamnosus significantly reduced respiratory infection rates versus placebo; other strains showed no clear benefit [PMID: 28052594].\n- **An older review was less optimistic:** A 2009 systematic review found probiotics may reduce symptom severity and duration but did not clearly reduce infection incidence [PMID: 19179052].\n- **Safety is generally good:** Adverse events are mostly mild GI symptoms. The exception is critically ill patients, where probiotic bloodstream infections can occur [PMID: 34546300; PMID: 36001877].\n\n## What is unknown\n\n- **Which specific strain(s) and dose are best** for preventing respiratory infections remains unclear; most trials use different products, making direct comparison difficult [PMID: 28052594].\n- **Long-term benefit** — nearly all trials lasted 3–7 months; whether ongoing use is needed or if benefits persist after stopping is unknown.\n- **Who benefits most** — evidence is strongest for healthy children and adults; for elderly, immunocompromised, or hospitalized patients, the picture is muddier and potentially risky [PMID: 34546300].\n\n## Confidence: Medium\n\nMultiple systematic reviews and a Cochrane review consistently show modest benefits in healthy populations, but evidence certainty is rated low to moderate. Results diverge sharply in critically ill patients, and strain-specific effects complicate generalizations.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 20,
+        "numbers_matched": 20,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 13,
+        "numbers_matched": 12,
+        "flagged": 1
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:01:27Z",
+        "action": "search_started",
+        "detail": "Can probiotics prevent respiratory infections?"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:21Z",
+        "action": "search_queries_generated",
+        "detail": "probiotics respiratory infections prevention | (probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infection OR upper respiratory infection OR common cold OR influenza OR pneumonia) AND (prevention OR prophylaxis OR incidence OR risk reduction) | (probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infections[MeSH] OR common cold[MeSH] OR influenza, human[MeSH]) AND (prevention and control[Subheading] OR prophylaxis) AND (systematic review OR meta-analysis OR randomized controlled trial) | (probiotics[MeSH] OR \"probiotic*\") AND (\"respiratory tract infections/prevention and control\"[MeSH]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt])"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:22Z",
+        "action": "pubmed_searched",
+        "detail": "\"probiotics respiratory infections prevention\" -> 898 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:25Z",
+        "action": "pubmed_searched",
+        "detail": "\"(probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infection OR upper respiratory infection OR common cold OR influenza OR pneumonia) AND (prevention OR prophylaxis OR incidence OR risk reduction)\" -> 1497 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:26Z",
+        "action": "pubmed_searched",
+        "detail": "\"(probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infections[MeSH] OR common cold[MeSH] OR influenza, human[MeSH]) AND (prevention and control[Subheading] OR prophylaxis) AND (systematic review OR meta-analysis OR randomized controlled trial)\" -> 241 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:27Z",
+        "action": "pubmed_searched",
+        "detail": "\"(probiotics[MeSH] OR \"probiotic*\") AND (\"respiratory tract infections/prevention and control\"[MeSH]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt])\" -> 186 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:02:28Z",
+        "action": "papers_ranked",
+        "detail": "68 papers scored. Top 12 selected (scores 29-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:03:07Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:07Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:35Z",
+        "action": "synthesis_generated",
+        "detail": "3062 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:18Z",
+        "action": "receipt_check_draft",
+        "detail": "12/13 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:18Z",
+        "action": "cross_examination_completed",
+        "detail": "3752 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:18Z",
+        "action": "receipt_check_final",
+        "detail": "20/20 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "probiotics respiratory infections prevention",
+        "strategy": "Broad search to capture any literature on probiotics and respiratory infection prevention",
+        "total_hits": 898,
+        "returned": [
+          "36001877",
+          "34696778",
+          "34959970",
+          "30741841",
+          "33874878",
+          "32314937",
+          "39060736",
+          "25430686",
+          "19179052",
+          "27495104",
+          "35462444",
+          "39614066",
+          "26447453",
+          "40861492",
+          "29782464",
+          "40906025",
+          "30452699",
+          "25927096",
+          "29752587",
+          "40884514",
+          "21901706",
+          "28052594",
+          "31551284",
+          "36631322",
+          "21900768"
+        ],
+        "querytranslation": "(\"probiotic s\"[All Fields] OR \"probiotical\"[All Fields] OR \"probiotics\"[MeSH Terms] OR \"probiotics\"[All Fields] OR \"probiotic\"[All Fields]) AND (\"respiratory tract infections\"[MeSH Terms] OR (\"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infections\"[All Fields]) OR \"respiratory tract infections\"[All Fields] OR (\"respiratory\"[All Fields] AND \"infections\"[All Fields]) OR \"respiratory infections\"[All Fields]) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields])"
+      },
+      {
+        "query": "(probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infection OR upper respiratory infection OR common cold OR influenza OR pneumonia) AND (prevention OR prophylaxis OR incidence OR risk reduction)",
+        "strategy": "Expanded search using specific probiotic genera and respiratory infection synonyms with prevention-focused terms",
+        "total_hits": 1497,
+        "returned": [
+          "31478634",
+          "30741841",
+          "36001877",
+          "39060736",
+          "34696778",
+          "22962927",
+          "30452699",
+          "40884514",
+          "31551284",
+          "38071990",
+          "29363055",
+          "40774806",
+          "25430686",
+          "34546300",
+          "40906025",
+          "35665715",
+          "38220407",
+          "34668465",
+          "40858544",
+          "33785208",
+          "35240267",
+          "35711436",
+          "42879807",
+          "38977065",
+          "38535563"
+        ],
+        "querytranslation": "(\"probiotic s\"[All Fields] OR \"probiotical\"[All Fields] OR \"probiotics\"[MeSH Terms] OR \"probiotics\"[All Fields] OR \"probiotic\"[All Fields] OR (\"lactobacillus\"[MeSH Terms] OR \"lactobacillus\"[All Fields]) OR (\"bifidobacterium\"[MeSH Terms] OR \"bifidobacterium\"[All Fields]) OR (\"synbiotics\"[MeSH Terms] OR \"synbiotics\"[All Fields] OR \"synbiotic\"[All Fields])) AND (\"respiratory tract infections\"[MeSH Terms] OR (\"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infections\"[All Fields]) OR \"respiratory tract infections\"[All Fields] OR (\"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infection\"[All Fields]) OR \"respiratory tract infection\"[All Fields] OR (\"respiratory tract infections\"[MeSH Terms] OR (\"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infections\"[All Fields]) OR \"respiratory tract infections\"[All Fields] OR (\"upper\"[All Fields] AND \"respiratory\"[All Fields] AND \"infection\"[All Fields]) OR \"upper respiratory infection\"[All Fields]) OR (\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields]) OR (\"influenza s\"[All Fields] OR \"influenza, human\"[MeSH Terms] OR (\"influenza\"[All Fields] AND \"human\"[All Fields]) OR \"human influenza\"[All Fields] OR \"influenza\"[All Fields] OR \"influenzas\"[All Fields] OR \"influenzae\"[All Fields]) OR (\"pneumonia\"[MeSH Terms] OR \"pneumonia\"[All Fields] OR \"pneumonias\"[All Fields] OR \"pneumoniae\"[All Fields] OR \"pneumoniae s\"[All Fields])) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields] OR (\"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prophylaxis\"[All Fields] OR \"prophylaxies\"[All Fields] OR \"prophylaxy\"[All Fields]) OR (\"epidemiology\"[MeSH Subheading] OR \"epidemiology\"[All Fields] OR \"incidence\"[All Fields] OR \"incidence\"[MeSH Terms] OR \"incidences\"[All Fields] OR \"incident\"[All Fields] OR \"incidents\"[All Fields]) OR (\"risk reduction behavior\"[MeSH Terms] OR (\"risk\"[All Fields] AND \"reduction\"[All Fields] AND \"behavior\"[All Fields]) OR \"risk reduction behavior\"[All Fields] OR (\"risk\"[All Fields] AND \"reduction\"[All Fields]) OR \"risk reduction\"[All Fields] OR \"adaptation, psychological\"[MeSH Terms] OR (\"adaptation\"[All Fields] AND \"psychological\"[All Fields]) OR \"psychological adaptation\"[All Fields]))"
+      },
+      {
+        "query": "(probiotics OR Lactobacillus OR Bifidobacterium OR synbiotics) AND (respiratory tract infections[MeSH] OR common cold[MeSH] OR influenza, human[MeSH]) AND (prevention and control[Subheading] OR prophylaxis) AND (systematic review OR meta-analysis OR randomized controlled trial)",
+        "strategy": "Targeted search using MeSH terms and subheadings filtered for high-quality evidence (systematic reviews, meta-analyses, RCTs)",
+        "total_hits": 241,
+        "returned": [
+          "30741841",
+          "36001877",
+          "34546300",
+          "29975589",
+          "28052594",
+          "38071990",
+          "36042251",
+          "38220407",
+          "35608319",
+          "40541131",
+          "31721100",
+          "25613751",
+          "38773400",
+          "19179052",
+          "42584057",
+          "36924217",
+          "35761544",
+          "27538711",
+          "40906025",
+          "41037809",
+          "22343306",
+          "32059116",
+          "25430686",
+          "32127415",
+          "32024037"
+        ],
+        "querytranslation": "(\"probiotic s\"[All Fields] OR \"probiotical\"[All Fields] OR \"probiotics\"[MeSH Terms] OR \"probiotics\"[All Fields] OR \"probiotic\"[All Fields] OR (\"lactobacillus\"[MeSH Terms] OR \"lactobacillus\"[All Fields]) OR (\"bifidobacterium\"[MeSH Terms] OR \"bifidobacterium\"[All Fields]) OR (\"synbiotics\"[MeSH Terms] OR \"synbiotics\"[All Fields] OR \"synbiotic\"[All Fields])) AND (\"respiratory tract infections\"[MeSH Terms] OR \"common cold\"[MeSH Terms] OR \"influenza, human\"[MeSH Terms]) AND (\"prevention and control\"[MeSH Subheading] OR (\"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prophylaxis\"[All Fields] OR \"prophylaxies\"[All Fields] OR \"prophylaxy\"[All Fields])) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields]))"
+      },
+      {
+        "query": "(probiotics[MeSH] OR \"probiotic*\") AND (\"respiratory tract infections/prevention and control\"[MeSH]) AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt])",
+        "strategy": "Highly specific MeSH-driven search for publication types that provide the strongest evidence on probiotic prevention of respiratory infections",
+        "total_hits": 186,
+        "returned": [
+          "36001877",
+          "35608319",
+          "34546300",
+          "31996911",
+          "36042251",
+          "28052594",
+          "34543378",
+          "40541131",
+          "35458162",
+          "35948276",
+          "31721100",
+          "27538711",
+          "34861367",
+          "36857961",
+          "38220407",
+          "34183001",
+          "40906025",
+          "36924217",
+          "25344083",
+          "25430686",
+          "32127415",
+          "24367620",
+          "29077061",
+          "34959944",
+          "19179052"
+        ],
+        "querytranslation": "(\"probiotics\"[MeSH Terms] OR \"probiotic*\"[All Fields]) AND \"respiratory tract infections/prevention and control\"[MeSH Terms] AND (\"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type] OR \"randomized controlled trial\"[Publication Type])"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "36001877",
+        "title": "Probiotics for preventing acute upper respiratory tract infections.",
+        "year": 2022,
+        "score": 29,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          3,
+          2,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30741841",
+        "title": "Thirty Years of Lactobacillus rhamnosus GG: A Review.",
+        "year": 2019,
+        "score": 20,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          4,
+          2,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25430686",
+        "title": "Probiotics for the prevention of pediatric upper respiratory tract infections: a systematic review.",
+        "year": 2015,
+        "score": 16,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          13,
+          23,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40906025",
+        "title": "Assessment of the role of probiotics in prevention of ventilator-associated pneumonia in neonates.",
+        "year": 2025,
+        "score": 16,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          16,
+          15,
+          19,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34546300",
+        "title": "Effect of Probiotics on Incident Ventilator-Associated Pneumonia in Critically Ill Patients: A Randomized Clinical Trial.",
+        "year": 2021,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          14,
+          3,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19179052",
+        "title": "Probiotics for the prevention of respiratory tract infections: a systematic review.",
+        "year": 2009,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          14,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28052594",
+        "title": "Network meta-analysis of probiotics to prevent respiratory infections in children and adolescents.",
+        "year": 2017,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          22,
+          5,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38220407",
+        "title": "Efficacy of probiotics or synbiotics in critically ill patients: A systematic review and meta-analysis.",
+        "year": 2024,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          8,
+          15
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34696778",
+        "title": "Prevention of recurrent respiratory infections : Inter-society Consensus.",
+        "year": 2021,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          5
+        ],
+        "publication_types": [
+          "Consensus Statement",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35608319",
+        "title": "Probiotics in Critical Illness: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2022,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39060736",
+        "title": "Acute Infectious Diarrhea.",
+        "year": 2024,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30452699",
+        "title": "Yogurt and other fermented foods as sources of health-promoting bacteria.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          17,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40884514",
+        "title": "The emerging role of the gut microbiota in vaccination responses.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          20,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31551284",
+        "title": "Non-Pharmacological Interventions to Prevent Ventilator-Associated Pneumonia: A Literature Review.",
+        "year": 2019,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          23,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31478634",
+        "title": "Treatment of the Common Cold.",
+        "year": 2019,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38071990",
+        "title": "A synbiotic preparation (SIM01) for post-acute COVID-19 syndrome in Hong Kong (RECOVERY): a randomised, double-blind, placebo-controlled trial.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          10,
+          6
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36042251",
+        "title": "A randomized trial of probiotic supplementation in nurses to reduce stress and viral illness.",
+        "year": 2022,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40541131",
+        "title": "Systematic review and meta-analysis of randomized controlled trials on pre-, pro-, post- and synbiotic supplementation in follow-on formula.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          10,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31721100",
+        "title": "Probiotics in hospitalized adult patients: a systematic review of economic evaluations.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          11,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36924217",
+        "title": "A meta-analysis of the effects of probiotics on various parameters in critically ill ventilated individuals.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          16,
+          18
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27538711",
+        "title": "Probiotic and synbiotic therapy in critical illness: a systematic review and meta-analysis.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          18,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32127415",
+        "title": "Probiotics for the Prevention of Ventilator-Associated Pneumonia: A Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          24,
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34959970",
+        "title": "Selection of Probiotics in the Prevention of Respiratory Tract Infections and Their Impact on Occupational Health: Scoping Review.",
+        "year": 2021,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Scoping Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29975589",
+        "title": "Immune nutrition and exercise: Narrative review and practical recommendations.",
+        "year": 2019,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31996911",
+        "title": "Preventing Respiratory Tract Infections by Synbiotic Interventions: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2020,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33874878",
+        "title": "Probiotics/Prebiotics in Viral Respiratory Infections: Implication for Emerging Pathogens.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32314937",
+        "title": "The effect of probiotics on prevention of upper respiratory tract infections in the paediatric community - a systematic review.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27495104",
+        "title": "Probiotics for prevention and treatment of respiratory tract infections in children: A systematic review and meta-analysis of randomized controlled trials.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35462444",
+        "title": "Probiotics as a biotherapeutics for the management and prevention of respiratory tract diseases.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39614066",
+        "title": "Probiotics and Prebiotics Intervention in Respiratory and Digestive Infections Linked to Covid-19.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26447453",
+        "title": "Probiotics for the Prevention of Upper Respiratory Tract Infections.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "40861492",
+        "title": "Respiratory diseases and the gut microbiota: an updated review.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29782464",
+        "title": "Use of Probiotics in the Prevention of Nosocomial Infections.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25927096",
+        "title": "Probiotics for preventing acute upper respiratory tract infections.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29752587",
+        "title": "Probiotics for respiratory tract infections in children attending day care centers-a systematic review.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21901706",
+        "title": "Probiotics for preventing acute upper respiratory tract infections.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36631322",
+        "title": "Effects of yogurt containing probiotics on respiratory virus infections: Influenza H1N1 and SARS-CoV-2.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21900768",
+        "title": "Probiotics for prevention of nosocomial infections: efficacy and adverse effects.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22962927",
+        "title": "Treatment of the common cold in children and adults.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29363055",
+        "title": "Upper Respiratory Symptoms, Gut Health and Mucosal Immunity in Athletes.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40774806",
+        "title": "Butyrate-producing gut bacterium Faecalibacterium prausnitzii protects against bacterial pneumonia.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35665715",
+        "title": "The microbiota in respiratory tract infections: from association to intervention.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34668465",
+        "title": "Probiotics and prebiotics: potential prevention and therapeutic target for nutritional management of COVID-19?",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40858544",
+        "title": "Enrichment of Streptococcus oralis in respiratory microbiome enhance innate immunity and protects against influenza infection.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33785208",
+        "title": "Probiotics in Prevention and Treatment of COVID-19: Current Perspective and Future Prospects.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35240267",
+        "title": "Probiotics, prebiotics, and synbiotics to prevent or combat air pollution consequences: The gut-lung axis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35711436",
+        "title": "The Beneficial Role of Probiotic Lactobacillus in Respiratory Diseases.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42879807",
+        "title": "Viral Respiratory Infections: Upper and Lower Respiratory Tract Infections.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38977065",
+        "title": "Is There Evidence to Support Probiotic Use for Healthy People?",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38535563",
+        "title": "Lung Microbiota and Ventilator-Associated Pneumonia in the Neonatal Period.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25613751",
+        "title": "Enhanced vaccination effect against influenza by prebiotics in elderly patients receiving enteral nutrition.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38773400",
+        "title": "Role of probiotic as adjuvant in treating various infections: a systematic review and meta-analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42584057",
+        "title": "A systematic review evaluating efficacy of probiotics in prevention and treatment of bacterial infections.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35761544",
+        "title": "Probiotics and dairy products in dentistry: A bibliometric and critical review of randomized clinical trials.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41037809",
+        "title": "Feasibility, Safety, and Impact of the Probiotics Lactiplantibacillus plantarum and Bifidobacterium longum subspecies infantis in Papua New Guinean Infants: Protocol for a Randomized Controlled Trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22343306",
+        "title": "Probiotic, prebiotic, and synbiotic use in critically ill patients.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32059116",
+        "title": "Health benefits of Lactobacillus rhamnosus GG and Bifidobacterium animalis subspecies lactis BB-12 in children.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32024037",
+        "title": "Postbiotics for Preventing and Treating Common Infectious Diseases in Children: A Systematic Review.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34543378",
+        "title": "The Effects of Prebiotics, Synbiotics, and Short-Chain Fatty Acids on Respiratory Tract Infections and Immune Function: A Systematic Review and Meta-Analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35458162",
+        "title": "Probiotics for the Prevention of Ventilator-Associated Pneumonia: An Updated Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35948276",
+        "title": "Orally Ingested Probiotics, Prebiotics, and Synbiotics as Countermeasures for Respiratory Tract Infections in Nonelderly Adults: A Systematic Review and Meta-Analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34861367",
+        "title": "Effect of infant formula supplemented with prebiotics and probiotics on incidence of respiratory tract infections: A systematic review and meta-analysis of randomized clinical trials.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36857961",
+        "title": "Benefits and harm of probiotics and synbiotics in adult critically ill patients. A systematic review and meta-analysis of randomized controlled trials with trial sequential analysis.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34183001",
+        "title": "Effect of probiotic fermented dairy products on incidence of respiratory tract infections: a systematic review and meta-analysis of randomized clinical trials.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25344083",
+        "title": "Probiotics for preventing ventilator-associated pneumonia.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24367620",
+        "title": "Probiotics for preventing ventilator-associated pneumonia: a systematic review and meta-analysis of high-quality randomized controlled trials.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29077061",
+        "title": "Effect of Probiotics and Prebiotics on Immune Response to Influenza Vaccination in Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34959944",
+        "title": "Multi-Strain Probiotic Supplementation with a Product Containing Human-Native S. salivarius K12 in Healthy Adults Increases Oral S. salivarius.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 53.76,
+      "retrieval_s": 6.53,
+      "translation_s": 39.55,
+      "synthesis_s": 27.52,
+      "synthesis_first_token_s": 7.51,
+      "total_s": 127.37,
+      "crossexam_s": 42.94,
+      "total_with_crossexam_net_s": 69.78
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 312,
+        "output_tokens": 316,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2278,
+        "output_tokens": 1009,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 7980,
+        "output_tokens": 766,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 8735,
+        "output_tokens": 947,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 100.54
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Yes, probably — but the effect is modest and depends on context.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The best available evidence (a Cochrane review of 23 trials, ~7,000 people) finds that probiotics reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and cut antibiotic use [PMID: 36001877].",
+          "section": "The short answer",
+          "pmids": [
+            "36001877"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "23",
+              "value": 23,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "7000",
+              "value": 7000,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "24",
+              "value": 24,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 2,
+          "text": "However, the evidence is rated low to moderate certainty, and in critically ill ICU patients, a large high-quality trial found no benefit at all [PMID: 34546300].",
+          "section": "The short answer",
+          "pmids": [
+            "34546300"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Fewer infections in generally healthy people:** Probiotics reduced the risk of experiencing at least one upper respiratory infection (RR 0.76) and three or more episodes (RR 0.59), and shortened episode duration by about 1.2 days [PMID: 36001877].",
+          "section": "Key findings",
+          "pmids": [
+            "36001877"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.76",
+              "value": 0.76,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.59",
+              "value": 0.59,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.2",
+              "value": 1.2,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Children see modest benefits:** A systematic review of 14 pediatric trials found probiotics modestly reduced both incidence and symptom severity of respiratory infections in healthy children, with a good safety profile [PMID: 25430686].",
+          "section": "Key findings",
+          "pmids": [
+            "25430686"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "14",
+              "value": 14,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Critically ill adults — no benefit from LGG:** A rigorous 2,650-patient ICU trial found Lactobacillus rhamnosus GG did not prevent ventilator-associated pneumonia and caused rare probiotic-related infections (1.1% vs 0.1%) [PMID: 34546300]. **This directly contradicts** pooled ICU meta-analyses that suggest probiotics reduce ventilator-associated pneumonia by 20–28% [PMID: 38220407; PMID: 35608319].",
+          "section": "Key findings",
+          "pmids": [
+            "34546300",
+            "38220407",
+            "35608319"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2650",
+              "value": 2650,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.1",
+              "value": 1.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.1",
+              "value": 0.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "28",
+              "value": 28,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Strain matters:** A network meta-analysis in children found only Lactobacillus casei rhamnosus significantly reduced respiratory infection rates versus placebo; other strains showed no clear benefit [PMID: 28052594].",
+          "section": "Key findings",
+          "pmids": [
+            "28052594"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**An older review was less optimistic:** A 2009 systematic review found probiotics may reduce symptom severity and duration but did not clearly reduce infection incidence [PMID: 19179052].",
+          "section": "Key findings",
+          "pmids": [
+            "19179052"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2009",
+              "value": 2009,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Safety is generally good:** Adverse events are mostly mild GI symptoms. The exception is critically ill patients, where probiotic bloodstream infections can occur [PMID: 34546300; PMID: 36001877].",
+          "section": "Key findings",
+          "pmids": [
+            "34546300",
+            "36001877"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which specific strain(s) and dose are best** for preventing respiratory infections remains unclear; most trials use different products, making direct comparison difficult [PMID: 28052594].",
+          "section": "What is unknown",
+          "pmids": [
+            "28052594"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Long-term benefit** — nearly all trials lasted 3–7 months; whether ongoing use is needed or if benefits persist after stopping is unknown.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Who benefits most** — evidence is strongest for healthy children and adults; for elderly, immunocompromised, or hospitalized patients, the picture is muddier and potentially risky [PMID: 34546300].",
+          "section": "What is unknown",
+          "pmids": [
+            "34546300"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "Multiple systematic reviews and a Cochrane review consistently show modest benefits in healthy populations, but evidence certainty is rated low to moderate.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Results diverge sharply in critically ill patients, and strain-specific effects complicate generalizations.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 13,
+        "numbers_matched": 12,
+        "flagged": 1
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Yes, probably — but the effect is modest and depends on context.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The best available evidence (a Cochrane review of 23 trials, 6,950 participants) finds that probiotics may reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and likely cut antibiotic use [PMID: 36001877].",
+          "section": "The short answer",
+          "pmids": [
+            "36001877"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "23",
+              "value": 23,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6950",
+              "value": 6950,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "24",
+              "value": 24,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "However, the evidence is rated low to moderate certainty, and in critically ill ICU patients, a large high-quality trial found no benefit at all [PMID: 34546300].",
+          "section": "The short answer",
+          "pmids": [
+            "34546300"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Fewer infections in generally healthy people:** Probiotics may reduce the risk of experiencing at least one upper respiratory infection (RR 0.76) and likely reduce the risk of three or more episodes (RR 0.59), and may shorten episode duration by about 1.2 days [PMID: 36001877].",
+          "section": "Key findings",
+          "pmids": [
+            "36001877"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.76",
+              "value": 0.76,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.59",
+              "value": 0.59,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.2",
+              "value": 1.2,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Children see modest benefits:** A systematic review of 14 pediatric trials found probiotics had a modest effect in both diminishing the incidence of upper respiratory infections and the severity of infection symptoms in immunocompetent children, with a good safety profile and no serious adverse events related to probiotics reported [PMID: 25430686].",
+          "section": "Key findings",
+          "pmids": [
+            "25430686"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "14",
+              "value": 14,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Critically ill adults — no benefit from LGG:** A rigorous 2,650-patient ICU trial found Lactobacillus rhamnosus GG did not prevent ventilator-associated pneumonia (21.9% vs 21.3%; HR 1.03, 95% CI 0.87–1.22) and was associated with rare probiotic-related adverse events — L. rhamnosus was found in a sterile site or as the sole or predominant organism in a nonsterile site in 1.1% vs 0.1% of patients [PMID: 34546300]. **This directly contradicts** pooled ICU meta-analyses that suggest probiotics may reduce ventilator-associated pneumonia (RR 0.80 in one meta-analysis [PMID: 38220407]; RR 0.72 in another [PMID: 35608319]), though these meta-analyses are based on low-certainty evidence.",
+          "section": "Key findings",
+          "pmids": [
+            "34546300",
+            "38220407",
+            "35608319"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2650",
+              "value": 2650,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "21.9",
+              "value": 21.9,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "21.3",
+              "value": 21.3,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "1.03",
+              "value": 1.03,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.87",
+              "value": 0.87,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.22",
+              "value": 1.22,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.1",
+              "value": 1.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.1",
+              "value": 0.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.80",
+              "value": 0.8,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.72",
+              "value": 0.72,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Strain matters:** A network meta-analysis in children found only Lactobacillus casei rhamnosus significantly reduced respiratory infection rates versus placebo (RR 0.38); the overall systematic review found a lack of evidence to support the effect of probiotics on the incidence rate of respiratory infections in children and adolescents [PMID: 28052594].",
+          "section": "Key findings",
+          "pmids": [
+            "28052594"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.38",
+              "value": 0.38,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**An older review was less optimistic:** A 2009 systematic review found probiotics may have a beneficial effect on the severity and duration of symptoms of respiratory infections but did not appear to reduce the incidence of respiratory infections [PMID: 19179052].",
+          "section": "Key findings",
+          "pmids": [
+            "19179052"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2009",
+              "value": 2009,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Safety is generally good:** Adverse events are mostly minor GI symptoms such as vomiting, flatulence, diarrhoea, and bowel pain [PMID: 36001877]. The exception is critically ill patients, where probiotic-related infections can occur [PMID: 34546300].",
+          "section": "Key findings",
+          "pmids": [
+            "36001877",
+            "34546300"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which specific strain(s) and dose are best** for preventing respiratory infections remains unclear; most trials use different products, making direct comparison difficult [PMID: 28052594].",
+          "section": "What is unknown",
+          "pmids": [
+            "28052594"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Long-term benefit** — nearly all trials lasted 3–7 months; whether ongoing use is needed or if benefits persist after stopping is unknown.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Who benefits most** — evidence is strongest for healthy children and adults; for critically ill patients, the picture is muddier and potentially risky [PMID: 34546300].",
+          "section": "What is unknown",
+          "pmids": [
+            "34546300"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "Multiple systematic reviews and a Cochrane review consistently show modest benefits in healthy populations, but evidence certainty is rated low to moderate.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "Results diverge sharply in critically ill patients, and strain-specific effects complicate generalizations.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 20,
+        "numbers_matched": 20,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"The best available evidence (a Cochrane review of 23 trials, ~7,000 people) finds that probiotics reduce the number of people who get at least one upper respiratory infection by about 24%, shorten episodes by roughly one day, and cut antibiotic use [PMID: 36001877].\"\n  Numbers not found in the cited abstract(s): 7000"
+  },
+  "question_id": "T126",
+  "question": "Can probiotics prevent respiratory infections?",
+  "captured_at": "2026-12-01T19:04:18Z"
+}

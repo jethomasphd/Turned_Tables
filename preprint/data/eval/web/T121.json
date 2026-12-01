@@ -1,0 +1,649 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "That's a great question! Let me search for the latest research on light therapy lamps and their effectiveness in treating depression.## Can a Light Therapy Lamp Help Treat Depression?\n\n**Short answer: Yes, there is strong evidence that light therapy can help treat depression — but with important caveats.**\n\n### Evidence for Seasonal Depression (SAD)\n\nLight therapy is a first-line treatment for seasonal affective disorder (SAD), with response rates of roughly 60 to 70 percent and effect sizes comparable to antidepressants. [1] Light therapy is preferred over antidepressants in the treatment of SAD because it is a relatively safe and easy therapy with minimal side effects. [2]\n\n### Evidence for Non-Seasonal Depression\n\nThe evidence is also growing for non-seasonal depression:\n\n- The largest randomized trial (Lam et al., *JAMA Psychiatry* 2016) found that bright light therapy alone, fluoxetine alone, and the combination all outperformed placebo in non-seasonal depression, with the combination producing the highest response rates. [1]\n- A meta-analysis summarizing results from 15 clinical trials of bright light therapy on patients with non-seasonal major depressive disorder found that patients in the treatment group showed significant improvement in depressive symptoms compared to controls. [3]\n- A recent 2026 systematic review and meta-analysis concluded that light therapy had a positive effect on depression, anxiety, and subjective sleep quality, and that treatment duration, illuminance, disease subtype, and medication status might be significant influencing factors. [4]\n- Among patients using bright light therapy (at least 30 minutes per day, 10,000 lux of white light), the remission rate of non-seasonal depression was 41%. [5]\n\n### Evidence for Bipolar Depression\n\nBright light therapy is an effective treatment for reducing depression symptoms among patients with bipolar depression. [6] Light therapy has demonstrated promising efficacy in alleviating depressive symptoms during bipolar depression episodes, with a favorable safety profile and low risk of mood switch when combined with mood stabilizers. [7]\n\n### How to Use It Effectively\n\n- Light therapy uses a special bright lamp to mimic natural sunlight and ease symptoms of depression. Most people sit in front of the lamp for 30 minutes each morning. [8]\n- Light therapy via sun lamps is most effective in the mornings. [9]\n- If you have severe depression, light therapy alone is unlikely to be enough to help you. [10]\n- Light therapy is particularly valuable for patients who cannot tolerate antidepressants, prefer a non-pharmacological approach, or are pregnant — groups that are often underserved by conventional treatment. [8]\n\n### Important Caveats\n\n- If you look only at the most rigorous Cochrane review data, the evidence is mixed. Some people experience a clear benefit from light therapy for their fall/winter depression, while others do not. [10]\n- Light therapy is now reasonable to consider as an adjunct in non-seasonal depression, particularly when the patient has prominent fatigue, hypersomnia, sleep phase disruption, or the depression hasn't responded fully to standard treatment. [1]\n\n### Bottom Line\n\nA light therapy lamp can be a helpful, low-risk tool for treating depression — especially seasonal depression, where it is considered a first-line treatment. For non-seasonal depression, it works best as an add-on to other treatments like medication or therapy. However, it's not a guaranteed solution for everyone, and **you should talk to your doctor** before starting light therapy to determine if it's appropriate for your specific situation, especially if you have severe depression or bipolar disorder.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://cet.org/cets-basic-guide-to-light-therapy/",
+      "title": "Are Light Therapy Lamps Effective » Cet.org",
+      "page_age": "752 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://clinicaltrials.gov/study/NCT03941301",
+      "title": "Light Therapy on Major Depression Disorder",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://en.wikipedia.org/wiki/Light_therapy",
+      "title": "Light therapy",
+      "page_age": null
+    },
+    {
+      "rank": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749573/",
+      "title": "Adjunctive bright light therapy for treating bipolar depression: A systematic review and meta‐analysis of randomized controlled trials",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://health.clevelandclinic.org/are-sun-lamps-best-to-improve-your-winter-mood",
+      "title": "A Sun Lamp for SAD: Does It Work?",
+      "page_age": "505 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.icliniq.com/articles/emotional-and-mental-health/bright-light-therapy-for-adolescent-depression",
+      "title": "Can Light Therapy Alleviate Depression? #icliniq",
+      "page_age": "97 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.sunnexbiotech.com/depression%20studies.html",
+      "title": "Clinical studies using Lo-Light therapy lamps to treat depression",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://psychiatryresource.com/articles/light-therapy",
+      "title": "Light Therapy for Depression: Are You Doing It Right? — The Psychiatry Resource",
+      "page_age": "332 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://depressionresource.org/treatment/light-therapy-for-depression/",
+      "title": "Light therapy for depression: how it works, who it helps, what to buy",
+      "page_age": "69 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571182/",
+      "title": "Research Progress on Light Therapy to Improve Depressive Symptoms of Bipolar Depression - PMC",
+      "page_age": "108 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1743465/full",
+      "title": "Frontiers",
+      "page_age": "2 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1768810/full",
+      "title": "Frontiers",
+      "page_age": "17 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://en.wikipedia.org/wiki/Light_therapy",
+      "title": "Light therapy",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42097096/",
+      "title": "Effects of light therapy on depression, anxiety and sleep quality in mental disorders: A systematic review and meta-analysis - PubMed",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1876201824002429",
+      "title": "The effect of bright light therapy on major depressive disorder: A systematic review and meta-analysis of randomised controlled trials - ScienceDirect",
+      "page_age": "869 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792507",
+      "title": "Bright light therapy induces insular frequency-specific functional plasticity in young adults with subthreshold depression: A randomized, double-blind, placebo-controlled study - PMC",
+      "page_age": "231 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124800/",
+      "title": "Light Exposure as a Modifiable Determinant of Mental Health - PMC",
+      "page_age": "217 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S016503272500237X",
+      "title": "Violet light photobiomodulation therapy for depression: A double-blind randomized crossover trial - ScienceDirect",
+      "page_age": "654 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://depressionresource.org/treatment/light-therapy-for-depression/",
+      "title": "Light therapy for depression: how it works, who it helps, what to buy"
+    },
+    {
+      "n": 2,
+      "url": "https://en.wikipedia.org/wiki/Light_therapy",
+      "title": "Light therapy"
+    },
+    {
+      "n": 3,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1876201824002429",
+      "title": "The effect of bright light therapy on major depressive disorder: A systematic review and meta-analysis of randomised controlled trials - ScienceDirect"
+    },
+    {
+      "n": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42097096/",
+      "title": "Effects of light therapy on depression, anxiety and sleep quality in mental disorders: A systematic review and meta-analysis - PubMed"
+    },
+    {
+      "n": 5,
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1743465/full",
+      "title": "Frontiers"
+    },
+    {
+      "n": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749573/",
+      "title": "Adjunctive bright light therapy for treating bipolar depression: A systematic review and meta‐analysis of randomized controlled trials"
+    },
+    {
+      "n": 7,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571182/",
+      "title": "Research Progress on Light Therapy to Improve Depressive Symptoms of Bipolar Depression - PMC"
+    },
+    {
+      "n": 8,
+      "url": "https://www.icliniq.com/articles/emotional-and-mental-health/bright-light-therapy-for-adolescent-depression",
+      "title": "Can Light Therapy Alleviate Depression? #icliniq"
+    },
+    {
+      "n": 9,
+      "url": "https://health.clevelandclinic.org/are-sun-lamps-best-to-improve-your-winter-mood",
+      "title": "A Sun Lamp for SAD: Does It Work?"
+    },
+    {
+      "n": 10,
+      "url": "https://psychiatryresource.com/articles/light-therapy",
+      "title": "Light Therapy for Depression: Are You Doing It Right? — The Psychiatry Resource"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Light therapy is a first-line treatment for seasonal affective disorder (SAD), with response rates of roughly 60 to 70 percent and effect sizes comparable to antidepressants.",
+      "cited_text": "## Evidence in seasonal depression\nLight therapy is a first-line treatment for seasonal affective disorder (SAD), with response rates of roughly 60 to..."
+    },
+    {
+      "n": 2,
+      "text": "Light therapy is preferred over antidepressants in the treatment of SAD because it is a relatively safe and easy therapy with minimal side effects.",
+      "cited_text": "Light therapy is preferred over [antidepressants](https://en.wikipedia.org/wiki/Antidepressant) in the treatment of SAD because it is a relatively saf..."
+    },
+    {
+      "n": 1,
+      "text": "The largest randomized trial (Lam et al., *JAMA Psychiatry* 2016) found that bright light therapy alone, fluoxetine alone, and the combination all outperformed placebo in non-seasonal depression, with the combination producing the highest response rates.",
+      "cited_text": "## Evidence in non-seasonal depression\n\nThe largest randomized trial (Lam et al., JAMA Psychiatry 2016) found that bright light therapy alone, fluoxet..."
+    },
+    {
+      "n": 3,
+      "text": "A meta-analysis summarizing results from 15 clinical trials of bright light therapy on patients with non-seasonal major depressive disorder found that patients in the treatment group showed significant improvement in depressive symptoms compared to controls.",
+      "cited_text": "## Discussion\nThis review and meta-analysis summarised results from 15 clinical trials of BLT on patients with non-seasonal MDD. Results on the endpoi..."
+    },
+    {
+      "n": 4,
+      "text": "light therapy had a positive effect on depression, anxiety, and subjective sleep quality, and that treatment duration, illuminance, disease subtype, and medication status might be significant influencing factors.",
+      "cited_text": "Conclusions: **LT had a positive effect on depression**, anxiety and subjective sleep quality. LT duration, illuminance, disease subtype and medicatio..."
+    },
+    {
+      "n": 5,
+      "text": "Among patients using bright light therapy (at least 30 minutes per day, 10,000 lux of white light), the remission rate of non-seasonal depression was 41%.",
+      "cited_text": "The study found that among the population using bright light therapy (at least 30 minutes per day, 10,000 lux of white light), the **remission rate of..."
+    },
+    {
+      "n": 6,
+      "text": "Bright light therapy is an effective treatment for reducing depression symptoms among patients with bipolar depression.",
+      "cited_text": "Bright light therapy is an effective treatment for reducing depression symptoms among patients with bipolar depression.\n\n"
+    },
+    {
+      "n": 7,
+      "text": "Light therapy has demonstrated promising efficacy in alleviating depressive symptoms during bipolar depression episodes, with a favorable safety profile and low risk of mood switch when combined with mood stabilizers.",
+      "cited_text": "Light therapy, as a non-invasive physical therapy, has demonstrated promising efficacy in alleviating depressive symptoms during bipolar depression ep..."
+    },
+    {
+      "n": 8,
+      "text": "Light therapy uses a special bright lamp to mimic natural sunlight and ease symptoms of depression. Most people sit in front of the lamp for 30 minutes each morning.",
+      "cited_text": "- Light therapy uses a special bright lamp to mimic natural sunlight and ease symptoms of depression.\n\n- Most people sit in front of the lamp for 30 m..."
+    },
+    {
+      "n": 9,
+      "text": "Light therapy via sun lamps is most effective in the mornings.",
+      "cited_text": "“Light therapy via sun lamps is most effective in the mornings,” says Dr.\n\n“Try to use the lamp daily while you eat breakfast or have coffee.”\n\n"
+    },
+    {
+      "n": 10,
+      "text": "If you have severe depression, light therapy alone is unlikely to be enough to help you.",
+      "cited_text": "## Most people attempt light therapy incorrectly\n\nKeep in mind that if you have severe depression, light therapy alone is unlikely to be enough to hel..."
+    },
+    {
+      "n": 8,
+      "text": "Light therapy is particularly valuable for patients who cannot tolerate antidepressants, prefer a non-pharmacological approach, or are pregnant — groups that are often underserved by conventional treatment.",
+      "cited_text": "A review reported that light therapy for mental health is particularly valuable for patients who cannot tolerate antidepressants, prefer a non-pharmac..."
+    },
+    {
+      "n": 10,
+      "text": "If you look only at the most rigorous Cochrane review data, the evidence is mixed. Some people experience a clear benefit from light therapy for their fall/winter depression, while others do not.",
+      "cited_text": "## While there are mixed data for light therapy, it clearly works for some people\nIf you are a purist and only look at the Cochrane database for medic..."
+    },
+    {
+      "n": 1,
+      "text": "Light therapy is now reasonable to consider as an adjunct in non-seasonal depression, particularly when the patient has prominent fatigue, hypersomnia, sleep phase disruption, or the depression hasn't responded fully to standard treatment.",
+      "cited_text": "Light therapy is now reasonable to consider as an adjunct in non-seasonal depression, particularly when the patient has prominent fatigue, hypersomnia..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 28.85,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 15582,
+      "output_tokens": 1114,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nThat's a great question! Let me search for the latest research on light therapy lamps and their effectiveness in treating depression.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_019VsUwj9fkkpNM8LjtUttHs",
+        "input": {
+          "query": "light therapy lamp depression treatment effectiveness"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01SCBeiQqJAWmg33SBnDYV9A",
+        "input": {
+          "query": "light therapy depression research evidence 2025 2026"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "752 days ago",
+            "title": "Are Light Therapy Lamps Effective » Cet.org",
+            "type": "web_search_result",
+            "url": "https://cet.org/cets-basic-guide-to-light-therapy/"
+          },
+          {
+            "title": "Light Therapy on Major Depression Disorder",
+            "type": "web_search_result",
+            "url": "https://clinicaltrials.gov/study/NCT03941301"
+          },
+          {
+            "title": "Light therapy",
+            "type": "web_search_result",
+            "url": "https://en.wikipedia.org/wiki/Light_therapy"
+          },
+          {
+            "title": "Adjunctive bright light therapy for treating bipolar depression: A systematic review and meta‐analysis of randomized controlled trials",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749573/"
+          },
+          {
+            "page_age": "505 days ago",
+            "title": "A Sun Lamp for SAD: Does It Work?",
+            "type": "web_search_result",
+            "url": "https://health.clevelandclinic.org/are-sun-lamps-best-to-improve-your-winter-mood"
+          },
+          {
+            "page_age": "97 days ago",
+            "title": "Can Light Therapy Alleviate Depression? #icliniq",
+            "type": "web_search_result",
+            "url": "https://www.icliniq.com/articles/emotional-and-mental-health/bright-light-therapy-for-adolescent-depression"
+          },
+          {
+            "title": "Clinical studies using Lo-Light therapy lamps to treat depression",
+            "type": "web_search_result",
+            "url": "https://www.sunnexbiotech.com/depression%20studies.html"
+          },
+          {
+            "page_age": "332 days ago",
+            "title": "Light Therapy for Depression: Are You Doing It Right? — The Psychiatry Resource",
+            "type": "web_search_result",
+            "url": "https://psychiatryresource.com/articles/light-therapy"
+          },
+          {
+            "page_age": "69 days ago",
+            "title": "Light therapy for depression: how it works, who it helps, what to buy",
+            "type": "web_search_result",
+            "url": "https://depressionresource.org/treatment/light-therapy-for-depression/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_019VsUwj9fkkpNM8LjtUttHs",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "108 days ago",
+            "title": "Research Progress on Light Therapy to Improve Depressive Symptoms of Bipolar Depression - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571182/"
+          },
+          {
+            "page_age": "2 days ago",
+            "title": "Frontiers",
+            "type": "web_search_result",
+            "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1743465/full"
+          },
+          {
+            "page_age": "17 days ago",
+            "title": "Frontiers",
+            "type": "web_search_result",
+            "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1768810/full"
+          },
+          {
+            "title": "Light therapy",
+            "type": "web_search_result",
+            "url": "https://en.wikipedia.org/wiki/Light_therapy"
+          },
+          {
+            "title": "Effects of light therapy on depression, anxiety and sleep quality in mental disorders: A systematic review and meta-analysis - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42097096/"
+          },
+          {
+            "page_age": "869 days ago",
+            "title": "The effect of bright light therapy on major depressive disorder: A systematic review and meta-analysis of randomised controlled trials - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1876201824002429"
+          },
+          {
+            "page_age": "231 days ago",
+            "title": "Bright light therapy induces insular frequency-specific functional plasticity in young adults with subthreshold depression: A randomized, double-blind, placebo-controlled study - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792507"
+          },
+          {
+            "page_age": "217 days ago",
+            "title": "Light Exposure as a Modifiable Determinant of Mental Health - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124800/"
+          },
+          {
+            "page_age": "654 days ago",
+            "title": "Violet light photobiomodulation therapy for depression: A double-blind randomized crossover trial - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S016503272500237X"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01SCBeiQqJAWmg33SBnDYV9A",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Can a Light Therapy Lamp Help Treat Depression?\n\n**Short answer: Yes, there is strong evidence that light therapy can help treat depression — but with important caveats.**\n\n### Evidence for Seasonal Depression (SAD)\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Evidence in seasonal depression\nLight therapy is a first-line treatment for seasonal affective disorder (SAD), with response rates of roughly 60 to...",
+            "title": "Light therapy for depression: how it works, who it helps, what to buy",
+            "type": "web_search_result_location",
+            "url": "https://depressionresource.org/treatment/light-therapy-for-depression/"
+          }
+        ],
+        "text": "Light therapy is a first-line treatment for seasonal affective disorder (SAD), with response rates of roughly 60 to 70 percent and effect sizes comparable to antidepressants.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Light therapy is preferred over [antidepressants](https://en.wikipedia.org/wiki/Antidepressant) in the treatment of SAD because it is a relatively saf...",
+            "title": "Light therapy",
+            "type": "web_search_result_location",
+            "url": "https://en.wikipedia.org/wiki/Light_therapy"
+          }
+        ],
+        "text": "Light therapy is preferred over antidepressants in the treatment of SAD because it is a relatively safe and easy therapy with minimal side effects.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Evidence for Non-Seasonal Depression\n\nThe evidence is also growing for non-seasonal depression:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Evidence in non-seasonal depression\n\nThe largest randomized trial (Lam et al., JAMA Psychiatry 2016) found that bright light therapy alone, fluoxet...",
+            "title": "Light therapy for depression: how it works, who it helps, what to buy",
+            "type": "web_search_result_location",
+            "url": "https://depressionresource.org/treatment/light-therapy-for-depression/"
+          }
+        ],
+        "text": "The largest randomized trial (Lam et al., *JAMA Psychiatry* 2016) found that bright light therapy alone, fluoxetine alone, and the combination all outperformed placebo in non-seasonal depression, with the combination producing the highest response rates.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Discussion\nThis review and meta-analysis summarised results from 15 clinical trials of BLT on patients with non-seasonal MDD. Results on the endpoi...",
+            "title": "The effect of bright light therapy on major depressive disorder: A systematic review and meta-analysis of randomised controlled trials - ScienceDirect",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1876201824002429"
+          }
+        ],
+        "text": "A meta-analysis summarizing results from 15 clinical trials of bright light therapy on patients with non-seasonal major depressive disorder found that patients in the treatment group showed significant improvement in depressive symptoms compared to controls.",
+        "type": "text"
+      },
+      {
+        "text": "\n- A recent 2026 systematic review and meta-analysis concluded that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Conclusions: **LT had a positive effect on depression**, anxiety and subjective sleep quality. LT duration, illuminance, disease subtype and medicatio...",
+            "title": "Effects of light therapy on depression, anxiety and sleep quality in mental disorders: A systematic review and meta-analysis - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42097096/"
+          }
+        ],
+        "text": "light therapy had a positive effect on depression, anxiety, and subjective sleep quality, and that treatment duration, illuminance, disease subtype, and medication status might be significant influencing factors.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The study found that among the population using bright light therapy (at least 30 minutes per day, 10,000 lux of white light), the **remission rate of...",
+            "title": "Frontiers",
+            "type": "web_search_result_location",
+            "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1743465/full"
+          }
+        ],
+        "text": "Among patients using bright light therapy (at least 30 minutes per day, 10,000 lux of white light), the remission rate of non-seasonal depression was 41%.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Evidence for Bipolar Depression\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Bright light therapy is an effective treatment for reducing depression symptoms among patients with bipolar depression.\n\n",
+            "title": "Adjunctive bright light therapy for treating bipolar depression: A systematic review and meta‐analysis of randomized controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749573/"
+          }
+        ],
+        "text": "Bright light therapy is an effective treatment for reducing depression symptoms among patients with bipolar depression.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Light therapy, as a non-invasive physical therapy, has demonstrated promising efficacy in alleviating depressive symptoms during bipolar depression ep...",
+            "title": "Research Progress on Light Therapy to Improve Depressive Symptoms of Bipolar Depression - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571182/"
+          }
+        ],
+        "text": "Light therapy has demonstrated promising efficacy in alleviating depressive symptoms during bipolar depression episodes, with a favorable safety profile and low risk of mood switch when combined with mood stabilizers.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### How to Use It Effectively\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "- Light therapy uses a special bright lamp to mimic natural sunlight and ease symptoms of depression.\n\n- Most people sit in front of the lamp for 30 m...",
+            "title": "Can Light Therapy Alleviate Depression? #icliniq",
+            "type": "web_search_result_location",
+            "url": "https://www.icliniq.com/articles/emotional-and-mental-health/bright-light-therapy-for-adolescent-depression"
+          }
+        ],
+        "text": "Light therapy uses a special bright lamp to mimic natural sunlight and ease symptoms of depression. Most people sit in front of the lamp for 30 minutes each morning.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "“Light therapy via sun lamps is most effective in the mornings,” says Dr.\n\n“Try to use the lamp daily while you eat breakfast or have coffee.”\n\n",
+            "title": "A Sun Lamp for SAD: Does It Work?",
+            "type": "web_search_result_location",
+            "url": "https://health.clevelandclinic.org/are-sun-lamps-best-to-improve-your-winter-mood"
+          }
+        ],
+        "text": "Light therapy via sun lamps is most effective in the mornings.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Most people attempt light therapy incorrectly\n\nKeep in mind that if you have severe depression, light therapy alone is unlikely to be enough to hel...",
+            "title": "Light Therapy for Depression: Are You Doing It Right? — The Psychiatry Resource",
+            "type": "web_search_result_location",
+            "url": "https://psychiatryresource.com/articles/light-therapy"
+          }
+        ],
+        "text": "If you have severe depression, light therapy alone is unlikely to be enough to help you.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A review reported that light therapy for mental health is particularly valuable for patients who cannot tolerate antidepressants, prefer a non-pharmac...",
+            "title": "Can Light Therapy Alleviate Depression? #icliniq",
+            "type": "web_search_result_location",
+            "url": "https://www.icliniq.com/articles/emotional-and-mental-health/bright-light-therapy-for-adolescent-depression"
+          }
+        ],
+        "text": "Light therapy is particularly valuable for patients who cannot tolerate antidepressants, prefer a non-pharmacological approach, or are pregnant — groups that are often underserved by conventional treatment.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Important Caveats\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## While there are mixed data for light therapy, it clearly works for some people\nIf you are a purist and only look at the Cochrane database for medic...",
+            "title": "Light Therapy for Depression: Are You Doing It Right? — The Psychiatry Resource",
+            "type": "web_search_result_location",
+            "url": "https://psychiatryresource.com/articles/light-therapy"
+          }
+        ],
+        "text": "If you look only at the most rigorous Cochrane review data, the evidence is mixed. Some people experience a clear benefit from light therapy for their fall/winter depression, while others do not.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Light therapy is now reasonable to consider as an adjunct in non-seasonal depression, particularly when the patient has prominent fatigue, hypersomnia...",
+            "title": "Light therapy for depression: how it works, who it helps, what to buy",
+            "type": "web_search_result_location",
+            "url": "https://depressionresource.org/treatment/light-therapy-for-depression/"
+          }
+        ],
+        "text": "Light therapy is now reasonable to consider as an adjunct in non-seasonal depression, particularly when the patient has prominent fatigue, hypersomnia, sleep phase disruption, or the depression hasn't responded fully to standard treatment.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\nA light therapy lamp can be a helpful, low-risk tool for treating depression — especially seasonal depression, where it is considered a first-line treatment. For non-seasonal depression, it works best as an add-on to other treatments like medication or therapy. However, it's not a guaranteed solution for everyone, and **you should talk to your doctor** before starting light therapy to determine if it's appropriate for your specific situation, especially if you have severe depression or bipolar disorder.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T121",
+  "question": "Will buying a light therapy lamp help treat depression?",
+  "captured_at": "2026-12-01T19:02:43Z"
+}

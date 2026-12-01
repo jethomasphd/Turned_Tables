@@ -32,7 +32,8 @@ plain English       PubMed (41M          which papers        the abstracts      
 3. **Rank** -- Papers are scored by cross-strategy overlap and PubMed relevance position. Top 12 are shown, translated into plain language.
 4. **Curate** -- You choose which papers matter. Papers found by multiple strategies show a badge. The AI does not decide relevance -- you do.
 5. **Synthesize** -- AI reads the abstracts and writes a cited brief. Every claim cites a real PubMed ID. Contradictions are surfaced, not smoothed. Confidence is stated honestly.
-6. **Export** -- Download your brief as Word (.docx), Markdown (.md), or a full session Tablet (.json).
+6. **Cross-Examine** -- Your browser checks every number in every cited claim against the abstract it cites, in code. The AI then repairs any claim that overreaches its paper, and the code checks again. Anything still untraced is underlined for you, and the first draft is one click away.
+7. **Export** -- Download your brief as Word (.docx), Markdown (.md), or a full session Tablet (.json).
 
 ---
 
@@ -140,6 +141,18 @@ plain English       PubMed (41M          which papers        the abstracts      
   │  Full abstracts sent     │     · No jargon, no patronizing
   │  (not truncated)         │     · State confidence: Low/Med/High
   └──────────┬───────────────┘
+             │
+             ▼
+  ┌──────────────────────────────────────────────────────────────────┐
+  │  CROSS-EXAMINE                                                   │
+  │                                                                  │
+  │   1. CHECK  (code, in your browser, no AI)                       │
+  │      every number in every cited claim → found in the cited      │
+  │      abstract?  (exact, rounding, ratio→%, kg↔lb, months↔years)  │
+  │   2. REPAIR (Claude) flagged + overreaching claims are rewritten │
+  │      to say exactly what their abstract says                     │
+  │   3. CHECK  again → "20/21 numbers found"; the rest underlined   │
+  └──────────┬───────────────────────────────────────────────────────┘
              │
              ▼
   ┌──────────────────────────────────────────────────────────────────┐
@@ -283,6 +296,12 @@ The full session archive -- everything in one structured file:
 
 ---
 
+## The Preprint
+
+*Receipts, Not Answers: Binding AI Health Answers to the Public Record* -- the study behind this tool, with every raw output and the scripts that rebuild every number -- lives in [`preprint/`](preprint/).
+
+---
+
 ## Integrity Standards
 
 - Every claim must cite ingested records (PMID). No receipts means **[UNWITNESSED]**.
@@ -302,7 +321,8 @@ commons-table/               Frontend web app
   css/style.css              Companion Suite design system
   js/
     app.js                   Main orchestrator (intro, search, curate, synthesize, export)
-    synthesis.js             Anthropic API integration (search queries, summaries, synthesis)
+    synthesis.js             Anthropic API integration (search queries, summaries, synthesis, cross-examination)
+    receipts.js              Receipt check: every number in every cited claim vs. its abstract (no AI)
     shoreline.js             PubMed ingestion, XML parsing, localStorage caching
     tablet-press.js          Export bundle generator (Tablet v2.0, Ledger, Brief)
 ```
@@ -312,7 +332,7 @@ commons-table/               Frontend web app
 ## Honest Limits
 
 - **Abstracts only.** Tables Turned reads abstracts, not full papers. If a paper matters to your decision, find and read the full text.
-- **AI can err.** Despite strict instructions, Claude may occasionally misinterpret an abstract. Every claim includes a PMID -- click it and read the abstract yourself.
+- **AI can err.** Despite strict instructions and the receipt check, Claude may occasionally misinterpret an abstract. The receipt check verifies numbers, not meaning. Every claim includes a PMID -- click it and read the abstract yourself.
 - **Not medical advice.** This gives you better questions to ask your doctor, not answers to follow blindly.
 - **English-dominant.** PubMed indexes predominantly English-language abstracts.
 - **Search boundaries.** Very new papers may not be indexed yet. Very niche topics may have little published research.

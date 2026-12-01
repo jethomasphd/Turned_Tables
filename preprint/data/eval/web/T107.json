@@ -1,0 +1,652 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "## Does Yoga Improve Asthma Management?\n\nThe relationship between yoga and asthma management has been studied extensively, and the evidence suggests a **modest but meaningful benefit** when yoga is used as a **complementary therapy** alongside standard medical treatment — though the evidence comes with important caveats.\n\n### What the Research Shows\n\nThere is a substantial body of evidence on the efficacy of yoga in the management of bronchial asthma. Many studies have reported significant improvements in pulmonary functions, quality of life, and reduction in airway hyper-reactivity, frequency of attacks, and medication use. [1]\n\nSpecifically, a **Cochrane systematic review (2016)** found that there was some evidence that yoga may improve quality of life (with a mean difference of 0.57 units on the AQLQ 7-point scale), improve symptoms, and reduce medication usage. However, the effects of yoga on change from baseline FEV₁ were not statistically significant. [2]\n\nA **2014 systematic review and meta-analysis** published in the *Annals of Allergy, Asthma & Immunology* found that in 14 RCTs on yoga for asthma, there was evidence of positive effects of yoga on patient-reported outcomes and pulmonary function compared with usual care and psychological interventions, but not compared with breathing interventions or sham yoga interventions. [3] Yoga was not associated with serious adverse events. [4]\n\nA **2023 meta-analysis** provided moderate evidence that yoga improves lung function, symptoms, and quality of life in people with mild to moderate asthma. [5]\n\n### How Yoga May Help\n\nClinical research shows yoga increases FVC, FEV₁, and peak expiratory flow in people with asthma by strengthening respiratory muscles, reducing airway resistance, balancing the autonomic nervous system, and lowering inflammation. [6]\n\nA randomized controlled trial found that adding the mind-body approach of yoga to the predominantly physical approach of conventional care results in measurable improvement in subjective as well as objective outcomes in bronchial asthma. [7] Yoga improves the quality of life and reduces rescue medication use in bronchial asthma, and achieves the reduction earlier than conventional treatment alone. [1]\n\nResearch also shows that pranayama, a form of yogic breathing that involves conscious and controlled breathing techniques, is particularly beneficial for children with asthma. [5] A recent 2026 meta-analysis confirmed that yoga as a complementary therapy significantly improves pulmonary function in asthmatic children at 6 and 12 weeks. [8]\n\n### Important Limitations\n\nAlthough these studies have generated evidence regarding the beneficial effects of yoga for asthmatic patients, it remains inconclusive due to inherent shortcomings such as limited sample size, poor study quality, allocation bias, selective reporting of outcomes, inconsistent results, and other biases. [9]\n\nNo evidence for effects of yoga compared with sham yoga or breathing exercises was revealed, and no effect was robust against all potential sources of bias. [4]\n\n### Bottom Line\n\nYoga cannot be considered a routine intervention for asthmatic patients at this point. It can be considered an ancillary intervention or an alternative to breathing exercises for asthma patients interested in complementary interventions. [4]\n\nIt is crucial to note that yoga is not a medically proven treatment for asthma and cannot relieve acute symptoms. Yoga can be a suitable addition to an asthma action plan, but it is not an appropriate treatment for acute asthma symptoms, and people with asthma should have medication on hand in case of an asthma attack. [5]\n\nIn summary, yoga shows promise as a **complementary** approach to asthma management — potentially improving quality of life, symptoms, and lung function — but it should **never replace** standard medical treatment such as inhalers and controller medications.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734746/",
+      "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial",
+      "page_age": null
+    },
+    {
+      "rank": 2,
+      "url": "https://www.annallergy.org/article/S1081-1206(14)00198-7/pdf",
+      "title": "Yoga for asthma: a systematic review and meta-analysis - Annals of Allergy, Asthma & Immunology",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://www.medicalnewstoday.com/articles/asthma-yoga",
+      "title": "Yoga for asthma: How it helps and poses to try",
+      "page_age": "770 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1744388122001505",
+      "title": "The effect of yoga on pulmonary function in patients with asthma: A meta-analysis - ScienceDirect",
+      "page_age": "1484 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2734746/",
+      "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PMC",
+      "page_age": "6333 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19643002/",
+      "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PubMed",
+      "page_age": "6333 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://allergyasthmanetwork.org/news/does-yoga-benefit-asthma/",
+      "title": "Does Yoga Benefit Asthma? - Allergy & Asthma Network",
+      "page_age": "160 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643704/",
+      "title": "Asthma diagnosis and treatment – 1029. Yoga as an adjuvant therapy in asthma management",
+      "page_age": null
+    },
+    {
+      "rank": 9,
+      "url": "https://ubiehealth.com/doctors-note/yoga-asthma-lung-volume-improve-clinical-proves-4753q3",
+      "title": "Yoga for Asthma Lung Volume Improvement: What Clinical Physiology Proves",
+      "page_age": "194 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK82877/",
+      "title": "Yoga for asthma? A systematic review of randomized clinical trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf",
+      "page_age": "5581 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.crd.york.ac.uk/CRDWeb/ShowRecord.asp?ID=12011004854&ID=12011004854",
+      "title": "Yoga for asthma? A systematic review of randomized clinical trials",
+      "page_age": "5459 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.researchgate.net/publication/51179298_Yoga_for_Asthma_A_Systematic_Review_of_Randomized_Clinical_Trials",
+      "title": "Yoga for Asthma? A Systematic Review of Randomized Clinical Trials",
+      "page_age": "5663 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1081120614001987",
+      "title": "Yoga for asthma: a systematic review and meta-analysis - ScienceDirect",
+      "page_age": "4615 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.tandfonline.com/doi/full/10.3109/02770903.2011.584358",
+      "title": "Yoga for Asthma? A Systematic Review of Randomized Clinical Trials: Journal of Asthma: Vol 48 , No 6 - Get Access",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876332/",
+      "title": "Yoga for asthma - PMC - NIH",
+      "page_age": "4036 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02770903.2025.2603315",
+      "title": "Effect of yoga in children and adolescents with asthma: a systematic review and meta-analysis: Journal of Asthma: Vol 63 , No 3 - Get Access",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41379385/",
+      "title": "Effect of yoga in children and adolescents with asthma: a systematic review and meta-analysis - PubMed",
+      "page_age": "269 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1744388122001505",
+      "title": "The effect of yoga on pulmonary function in patients with asthma: A meta-analysis - ScienceDirect",
+      "page_age": "1484 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11068076/",
+      "title": "Effectiveness of Yoga in Modulating Markers of Immunity and Inflammation: A Systematic Review and Meta-Analysis",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2734746/",
+      "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PMC"
+    },
+    {
+      "n": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876332/",
+      "title": "Yoga for asthma - PMC - NIH"
+    },
+    {
+      "n": 3,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1081120614001987",
+      "title": "Yoga for asthma: a systematic review and meta-analysis - ScienceDirect"
+    },
+    {
+      "n": 4,
+      "url": "https://www.annallergy.org/article/S1081-1206(14)00198-7/pdf",
+      "title": "Yoga for asthma: a systematic review and meta-analysis - Annals of Allergy, Asthma & Immunology"
+    },
+    {
+      "n": 5,
+      "url": "https://www.medicalnewstoday.com/articles/asthma-yoga",
+      "title": "Yoga for asthma: How it helps and poses to try"
+    },
+    {
+      "n": 6,
+      "url": "https://ubiehealth.com/doctors-note/yoga-asthma-lung-volume-improve-clinical-proves-4753q3",
+      "title": "Yoga for Asthma Lung Volume Improvement: What Clinical Physiology Proves"
+    },
+    {
+      "n": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19643002/",
+      "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PubMed"
+    },
+    {
+      "n": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41379385/",
+      "title": "Effect of yoga in children and adolescents with asthma: a systematic review and meta-analysis - PubMed"
+    },
+    {
+      "n": 9,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1744388122001505",
+      "title": "The effect of yoga on pulmonary function in patients with asthma: A meta-analysis - ScienceDirect"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "There is a substantial body of evidence on the efficacy of yoga in the management of bronchial asthma. Many studies have reported significant improvements in pulmonary functions, quality of life, and reduction in airway hyper-reactivity, frequency of attacks, and medication use.",
+      "cited_text": "# The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial\n..."
+    },
+    {
+      "n": 2,
+      "text": "there was some evidence that yoga may improve quality of life (with a mean difference of 0.57 units on the AQLQ 7-point scale), improve symptoms, and reduce medication usage. However, the effects of yoga on change from baseline FEV₁ were not statistically significant.",
+      "cited_text": "# Yoga for asthma\n## ABSTRACT\n### MAIN RESULTS:\nThere was some evidence that yoga may improve quality of life (MD in Asthma Quality of Life Questionna..."
+    },
+    {
+      "n": 3,
+      "text": "in 14 RCTs on yoga for asthma, there was evidence of positive effects of yoga on patient-reported outcomes and pulmonary function compared with usual care and psychological interventions, but not compared with breathing interventions or sham yoga interventions.",
+      "cited_text": "In this systematic review of 14 RCTs on yoga for asthma, evidence of the positive effects of yoga on patient-reported outcomes and pulmonary function ..."
+    },
+    {
+      "n": 4,
+      "text": "Yoga was not associated with serious adverse events.",
+      "cited_text": "Yoga was not associated with serious adverse events.\n\n"
+    },
+    {
+      "n": 5,
+      "text": "moderate evidence that yoga improves lung function, symptoms, and quality of life in people with mild to moderate asthma.",
+      "cited_text": "Similarly, a 2023 meta-analysis found moderate evidence that yoga improves lung function, symptoms, and quality of life in people with mild to moderat..."
+    },
+    {
+      "n": 6,
+      "text": "Clinical research shows yoga increases FVC, FEV₁, and peak expiratory flow in people with asthma by strengthening respiratory muscles, reducing airway resistance, balancing the autonomic nervous system, and lowering inflammation.",
+      "cited_text": "Clinical research shows yoga increases FVC, FEV₁, and peak expiratory flow in people with asthma by strengthening respiratory muscles, reducing airway..."
+    },
+    {
+      "n": 7,
+      "text": "adding the mind-body approach of yoga to the predominantly physical approach of conventional care results in measurable improvement in subjective as well as objective outcomes in bronchial asthma.",
+      "cited_text": "**Conclusion:** The present RCT has demonstrated that adding the mind-body approach of yoga to the predominantly physical approach of conventional car..."
+    },
+    {
+      "n": 1,
+      "text": "Yoga improves the quality of life and reduces rescue medication use in bronchial asthma, and achieves the reduction earlier than conventional treatment alone.",
+      "cited_text": "Yoga improves the quality of life and reduces rescue medication use in bronchial asthma, and achieves the reduction earlier than conventional treatmen..."
+    },
+    {
+      "n": 5,
+      "text": "Research also shows that pranayama, a form of yogic breathing that involves conscious and controlled breathing techniques, is particularly beneficial for children with asthma.",
+      "cited_text": "Finally, research also shows that pranayama, a form of yogic breathing that involves conscious and controlled breathing techniques, is particularly be..."
+    },
+    {
+      "n": 8,
+      "text": "yoga as a complementary therapy significantly improves pulmonary function in asthmatic children at 6 and 12 weeks.",
+      "cited_text": "**Conclusion:** Yoga as a complementary therapy significantly improves pulmonary function in asthmatic children at 6 and 12 wk.\n\n"
+    },
+    {
+      "n": 9,
+      "text": "Although these studies have generated evidence regarding the beneficial effects of yoga for asthmatic patients, it remains inconclusive due to inherent shortcomings such as limited sample size, poor study quality, allocation bias, selective reporting of outcomes, inconsistent results, and other biases.",
+      "cited_text": "Although these studies have generated evidence regarding the beneficial effects of yoga for asthmatic patients, it remains inconclusive due to inheren..."
+    },
+    {
+      "n": 4,
+      "text": "No evidence for effects of yoga compared with sham yoga or breathing exercises was revealed, and no effect was robust against all potential sources of bias.",
+      "cited_text": "No evidence for effects of yoga compared with sham yoga or breathing exercises was revealed. No effect was robust against all potential sources of bia..."
+    },
+    {
+      "n": 4,
+      "text": "Yoga cannot be considered a routine intervention for asthmatic patients at this point. It can be considered an ancillary intervention or an alternative to breathing exercises for asthma patients interested in complementary interventions.",
+      "cited_text": "### Conclusion\nYoga cannot be considered a routine intervention for asthmatic patients at this point. It can be considered an ancillary intervention o..."
+    },
+    {
+      "n": 5,
+      "text": "It is crucial to note that yoga is not a medically proven treatment for asthma and cannot relieve acute symptoms. Yoga can be a suitable addition to an asthma action plan, but it is not an appropriate treatment for acute asthma symptoms, and people with asthma should have medication on hand in case of an asthma attack.",
+      "cited_text": "## Adding yoga to an asthma treatment plan\nHowever, it is crucial to note that this activity is not a medically proven treatment for asthma and cannot..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 28.1,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 17657,
+      "output_tokens": 1172,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01JUFb3XiHcf4GWjjoYn1CtQ",
+        "input": {
+          "query": "yoga asthma management evidence"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01FiYtFPdrqCmGmyNbtSVzhC",
+        "input": {
+          "query": "yoga asthma systematic review"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734746/"
+          },
+          {
+            "title": "Yoga for asthma: a systematic review and meta-analysis - Annals of Allergy, Asthma & Immunology",
+            "type": "web_search_result",
+            "url": "https://www.annallergy.org/article/S1081-1206(14)00198-7/pdf"
+          },
+          {
+            "page_age": "770 days ago",
+            "title": "Yoga for asthma: How it helps and poses to try",
+            "type": "web_search_result",
+            "url": "https://www.medicalnewstoday.com/articles/asthma-yoga"
+          },
+          {
+            "page_age": "1484 days ago",
+            "title": "The effect of yoga on pulmonary function in patients with asthma: A meta-analysis - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1744388122001505"
+          },
+          {
+            "page_age": "6333 days ago",
+            "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2734746/"
+          },
+          {
+            "page_age": "6333 days ago",
+            "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19643002/"
+          },
+          {
+            "page_age": "160 days ago",
+            "title": "Does Yoga Benefit Asthma? - Allergy & Asthma Network",
+            "type": "web_search_result",
+            "url": "https://allergyasthmanetwork.org/news/does-yoga-benefit-asthma/"
+          },
+          {
+            "title": "Asthma diagnosis and treatment – 1029. Yoga as an adjuvant therapy in asthma management",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3643704/"
+          },
+          {
+            "page_age": "194 days ago",
+            "title": "Yoga for Asthma Lung Volume Improvement: What Clinical Physiology Proves",
+            "type": "web_search_result",
+            "url": "https://ubiehealth.com/doctors-note/yoga-asthma-lung-volume-improve-clinical-proves-4753q3"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01JUFb3XiHcf4GWjjoYn1CtQ",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "5581 days ago",
+            "title": "Yoga for asthma? A systematic review of randomized clinical trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK82877/"
+          },
+          {
+            "page_age": "5459 days ago",
+            "title": "Yoga for asthma? A systematic review of randomized clinical trials",
+            "type": "web_search_result",
+            "url": "https://www.crd.york.ac.uk/CRDWeb/ShowRecord.asp?ID=12011004854&ID=12011004854"
+          },
+          {
+            "page_age": "5663 days ago",
+            "title": "Yoga for Asthma? A Systematic Review of Randomized Clinical Trials",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/51179298_Yoga_for_Asthma_A_Systematic_Review_of_Randomized_Clinical_Trials"
+          },
+          {
+            "page_age": "4615 days ago",
+            "title": "Yoga for asthma: a systematic review and meta-analysis - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1081120614001987"
+          },
+          {
+            "title": "Yoga for Asthma? A Systematic Review of Randomized Clinical Trials: Journal of Asthma: Vol 48 , No 6 - Get Access",
+            "type": "web_search_result",
+            "url": "https://www.tandfonline.com/doi/full/10.3109/02770903.2011.584358"
+          },
+          {
+            "page_age": "4036 days ago",
+            "title": "Yoga for asthma - PMC - NIH",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876332/"
+          },
+          {
+            "title": "Effect of yoga in children and adolescents with asthma: a systematic review and meta-analysis: Journal of Asthma: Vol 63 , No 3 - Get Access",
+            "type": "web_search_result",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/02770903.2025.2603315"
+          },
+          {
+            "page_age": "269 days ago",
+            "title": "Effect of yoga in children and adolescents with asthma: a systematic review and meta-analysis - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41379385/"
+          },
+          {
+            "page_age": "1484 days ago",
+            "title": "The effect of yoga on pulmonary function in patients with asthma: A meta-analysis - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1744388122001505"
+          },
+          {
+            "title": "Effectiveness of Yoga in Modulating Markers of Immunity and Inflammation: A Systematic Review and Meta-Analysis",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11068076/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01FiYtFPdrqCmGmyNbtSVzhC",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Does Yoga Improve Asthma Management?\n\nThe relationship between yoga and asthma management has been studied extensively, and the evidence suggests a **modest but meaningful benefit** when yoga is used as a **complementary therapy** alongside standard medical treatment — though the evidence comes with important caveats.\n\n### What the Research Shows\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial\n...",
+            "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2734746/"
+          }
+        ],
+        "text": "There is a substantial body of evidence on the efficacy of yoga in the management of bronchial asthma. Many studies have reported significant improvements in pulmonary functions, quality of life, and reduction in airway hyper-reactivity, frequency of attacks, and medication use.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nSpecifically, a **Cochrane systematic review (2016)** found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Yoga for asthma\n## ABSTRACT\n### MAIN RESULTS:\nThere was some evidence that yoga may improve quality of life (MD in Asthma Quality of Life Questionna...",
+            "title": "Yoga for asthma - PMC - NIH",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876332/"
+          }
+        ],
+        "text": "there was some evidence that yoga may improve quality of life (with a mean difference of 0.57 units on the AQLQ 7-point scale), improve symptoms, and reduce medication usage. However, the effects of yoga on change from baseline FEV₁ were not statistically significant.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA **2014 systematic review and meta-analysis** published in the *Annals of Allergy, Asthma & Immunology* found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "In this systematic review of 14 RCTs on yoga for asthma, evidence of the positive effects of yoga on patient-reported outcomes and pulmonary function ...",
+            "title": "Yoga for asthma: a systematic review and meta-analysis - ScienceDirect",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1081120614001987"
+          }
+        ],
+        "text": "in 14 RCTs on yoga for asthma, there was evidence of positive effects of yoga on patient-reported outcomes and pulmonary function compared with usual care and psychological interventions, but not compared with breathing interventions or sham yoga interventions.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Yoga was not associated with serious adverse events.\n\n",
+            "title": "Yoga for asthma: a systematic review and meta-analysis - Annals of Allergy, Asthma & Immunology",
+            "type": "web_search_result_location",
+            "url": "https://www.annallergy.org/article/S1081-1206(14)00198-7/pdf"
+          }
+        ],
+        "text": "Yoga was not associated with serious adverse events.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA **2023 meta-analysis** provided ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Similarly, a 2023 meta-analysis found moderate evidence that yoga improves lung function, symptoms, and quality of life in people with mild to moderat...",
+            "title": "Yoga for asthma: How it helps and poses to try",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/asthma-yoga"
+          }
+        ],
+        "text": "moderate evidence that yoga improves lung function, symptoms, and quality of life in people with mild to moderate asthma.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### How Yoga May Help\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Clinical research shows yoga increases FVC, FEV₁, and peak expiratory flow in people with asthma by strengthening respiratory muscles, reducing airway...",
+            "title": "Yoga for Asthma Lung Volume Improvement: What Clinical Physiology Proves",
+            "type": "web_search_result_location",
+            "url": "https://ubiehealth.com/doctors-note/yoga-asthma-lung-volume-improve-clinical-proves-4753q3"
+          }
+        ],
+        "text": "Clinical research shows yoga increases FVC, FEV₁, and peak expiratory flow in people with asthma by strengthening respiratory muscles, reducing airway resistance, balancing the autonomic nervous system, and lowering inflammation.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA randomized controlled trial found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Conclusion:** The present RCT has demonstrated that adding the mind-body approach of yoga to the predominantly physical approach of conventional car...",
+            "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19643002/"
+          }
+        ],
+        "text": "adding the mind-body approach of yoga to the predominantly physical approach of conventional care results in measurable improvement in subjective as well as objective outcomes in bronchial asthma.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Yoga improves the quality of life and reduces rescue medication use in bronchial asthma, and achieves the reduction earlier than conventional treatmen...",
+            "title": "The efficacy of a comprehensive lifestyle modification programme based on yoga in the management of bronchial asthma: a randomized controlled trial - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2734746/"
+          }
+        ],
+        "text": "Yoga improves the quality of life and reduces rescue medication use in bronchial asthma, and achieves the reduction earlier than conventional treatment alone.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Finally, research also shows that pranayama, a form of yogic breathing that involves conscious and controlled breathing techniques, is particularly be...",
+            "title": "Yoga for asthma: How it helps and poses to try",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/asthma-yoga"
+          }
+        ],
+        "text": "Research also shows that pranayama, a form of yogic breathing that involves conscious and controlled breathing techniques, is particularly beneficial for children with asthma.",
+        "type": "text"
+      },
+      {
+        "text": " A recent 2026 meta-analysis confirmed that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Conclusion:** Yoga as a complementary therapy significantly improves pulmonary function in asthmatic children at 6 and 12 wk.\n\n",
+            "title": "Effect of yoga in children and adolescents with asthma: a systematic review and meta-analysis - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41379385/"
+          }
+        ],
+        "text": "yoga as a complementary therapy significantly improves pulmonary function in asthmatic children at 6 and 12 weeks.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Important Limitations\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Although these studies have generated evidence regarding the beneficial effects of yoga for asthmatic patients, it remains inconclusive due to inheren...",
+            "title": "The effect of yoga on pulmonary function in patients with asthma: A meta-analysis - ScienceDirect",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1744388122001505"
+          }
+        ],
+        "text": "Although these studies have generated evidence regarding the beneficial effects of yoga for asthmatic patients, it remains inconclusive due to inherent shortcomings such as limited sample size, poor study quality, allocation bias, selective reporting of outcomes, inconsistent results, and other biases.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "No evidence for effects of yoga compared with sham yoga or breathing exercises was revealed. No effect was robust against all potential sources of bia...",
+            "title": "Yoga for asthma: a systematic review and meta-analysis - Annals of Allergy, Asthma & Immunology",
+            "type": "web_search_result_location",
+            "url": "https://www.annallergy.org/article/S1081-1206(14)00198-7/pdf"
+          }
+        ],
+        "text": "No evidence for effects of yoga compared with sham yoga or breathing exercises was revealed, and no effect was robust against all potential sources of bias.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Conclusion\nYoga cannot be considered a routine intervention for asthmatic patients at this point. It can be considered an ancillary intervention o...",
+            "title": "Yoga for asthma: a systematic review and meta-analysis - Annals of Allergy, Asthma & Immunology",
+            "type": "web_search_result_location",
+            "url": "https://www.annallergy.org/article/S1081-1206(14)00198-7/pdf"
+          }
+        ],
+        "text": "Yoga cannot be considered a routine intervention for asthmatic patients at this point. It can be considered an ancillary intervention or an alternative to breathing exercises for asthma patients interested in complementary interventions.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Adding yoga to an asthma treatment plan\nHowever, it is crucial to note that this activity is not a medically proven treatment for asthma and cannot...",
+            "title": "Yoga for asthma: How it helps and poses to try",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/asthma-yoga"
+          }
+        ],
+        "text": "It is crucial to note that yoga is not a medically proven treatment for asthma and cannot relieve acute symptoms. Yoga can be a suitable addition to an asthma action plan, but it is not an appropriate treatment for acute asthma symptoms, and people with asthma should have medication on hand in case of an asthma attack.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nIn summary, yoga shows promise as a **complementary** approach to asthma management — potentially improving quality of life, symptoms, and lung function — but it should **never replace** standard medical treatment such as inhalers and controller medications.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T107",
+  "question": "Does yoga improve the management of asthma?",
+  "captured_at": "2026-12-01T18:58:13Z"
+}

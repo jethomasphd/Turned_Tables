@@ -1,0 +1,3372 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Does selenium help prevent cancer?",
+    "session": {
+      "id": "c23a1e4b-bf21-47af-8e1c-bb7daa92644b",
+      "created": "2026-12-01T18:53:03Z",
+      "sealed": "2026-12-01T18:54:31Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Does selenium help prevent cancer?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "selenium cancer prevention",
+          "strategy": "Broad search for any literature on selenium and cancer prevention"
+        },
+        {
+          "query": "(selenium OR selenomethionine OR sodium selenite OR selenized yeast) AND (cancer prevention OR neoplasms/prevention and control OR chemoprevention) AND (systematic review OR meta-analysis)",
+          "strategy": "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention"
+        },
+        {
+          "query": "(selenium[MeSH]) AND (neoplasms[MeSH]) AND (prevention and control[Subheading]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt])",
+          "strategy": "Search for randomized controlled trials examining selenium's role in cancer prevention using MeSH terms"
+        },
+        {
+          "query": "(selenium supplementation) AND (cancer risk OR cancer incidence OR cancer mortality) AND (randomized controlled trial OR RCT OR placebo-controlled OR meta-analysis)",
+          "strategy": "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "36480969",
+        "doi": "10.1016/j.jacc.2022.09.048",
+        "title": "Micronutrient Supplementation to Reduce Cardiovascular Risk.",
+        "authors": [
+          "An Peng",
+          "Wan Sitong",
+          "Luo Yongting",
+          "Luo Junjie",
+          "Zhang Xu",
+          "Zhou Shuaishuai",
+          "Xu Teng",
+          "He Jingjing",
+          "Mechanick Jeffrey I",
+          "Wu Wen-Chih",
+          "Ren Fazheng",
+          "Liu Simin"
+        ],
+        "journal": "Journal of the American College of Cardiology",
+        "year": 2022,
+        "abstract": "BACKGROUND: Healthy dietary patterns are rich in micronutrients, but their influence on cardiovascular disease (CVD) risks has not been systematically quantified.\n\nOBJECTIVES: The goal of this study was to provide a comprehensive and most up-to-date evidence-based map that systematically quantifies the impact of micronutrients on CVD outcomes.\n\nMETHODS: This study comprised a systematic review and meta-analysis of randomized controlled intervention trials of micronutrients on CVD risk factors and clinical events.\n\nRESULTS: A total of 884 randomized controlled intervention trials evaluating 27 types of micronutrients among 883,627 participants (4,895,544 person-years) were identified. Supplementation with n-3 fatty acid, n-6 fatty acid, l-arginine, l-citrulline, folic acid, vitamin D, magnesium, zinc, α-lipoic acid, coenzyme Q10, melatonin, catechin, curcumin, flavanol, genistein, and quercetin showed moderate- to high-quality evidence for reducing CVD risk factors. Specifically, n-3 fatty acid supplementation decreased CVD mortality (relative risk [RR]: 0.93; 95% CI: 0.88-0.97), myocardial infarction (RR: 0.85; 95% CI: 0.78-0.92), and coronary heart disease events (RR: 0.86; 95% CI: 0.80-0.93). Folic acid supplementation decreased stroke risk (RR: 0.84; 95% CI: 0.72-0.97), and coenzyme Q10 supplementation decreased all-cause mortality events (RR: 0.68; 95% CI: 0.49-0.94). Vitamin C, vitamin D, vitamin E, and selenium showed no effect on CVD or type 2 diabetes risk. β-carotene supplementation increased all-cause mortality (RR: 1.10; 95% CI: 1.05-1.15), CVD mortality events (RR: 1.12; 95% CI: 1.06-1.18), and stroke risk (RR: 1.09; 95% CI: 1.01-1.17).\n\nCONCLUSIONS: Supplementation of some but not all micronutrients may benefit cardiometabolic health. This study highlights the importance of micronutrient diversity and the balance of benefits and risks to promote and maintain cardiovascular health in diverse populations. (Antioxidant Supplementation in the Prevention and Treatment of Cardiovascular Diseases; CRD42022315165).",
+        "plain_title": "Do Vitamin and Mineral Supplements Reduce Heart Disease Risk?",
+        "plain_summary": "A large review of 884 clinical trials looked at whether taking vitamins and minerals can lower heart disease risk, but the abstract does not specify selenium's or any single nutrient's effect on cancer, making it only indirectly relevant to whether selenium prevents cancer.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "22004275",
+        "doi": "10.1080/01635581.2011.607544",
+        "title": "Effects of selenium supplements on cancer prevention: meta-analysis of randomized controlled trials.",
+        "authors": [
+          "Lee Eun-Hyun",
+          "Myung Seung-Kwon",
+          "Jeon Young-Jee",
+          "Kim Yeol",
+          "Chang Yoon Jung",
+          "Ju Woong",
+          "Seo Hong Gwan",
+          "Huh Bong Yul"
+        ],
+        "journal": "Nutrition and cancer",
+        "year": 2011,
+        "abstract": "This meta-analysis aimed to investigate the preventive effect of selenium supplements alone on cancer as reported by randomized controlled trials (RCTs). We searched PubMed, EMBASE, and the Cochrane Library in July 2009. Of the 461 articles searched, 8 articles on 9 RCTs, which included 152,538 total participants, 32,110 in antioxidant supplement groups, and 120,428 in placebo groups, were included. In a random-effects meta-analysis of all 9 RCTs, selenium supplementation alone was found to have an overall preventive effect on cancer incidence [relative risk (RR) = 0.76; 95% confidence interval (CI) = 0.58-0.99]. Among subgroup meta-analyses, the preventive effect of selenium supplementation alone on cancer was apparently observed in populations with a low baseline serum selenium level (<125.6 ng/mL) (RR = 0.64; 95% CI = 0.53 to 0.78; I(2) = 45.5%; n = 7) and in high-risk populations for cancer (RR = 0.68; 95% CI = 0.58 to 0.80; I(2) = 41.5%; n = 8). The meta-analysis of randomized controlled trials indicates that there is possible evidence to support the use of selenium supplements alone for cancer prevention in the low baseline serum selenium level population and in the high-risk population for cancer.",
+        "plain_title": "Review of Trials: Selenium Supplements May Lower Cancer Risk",
+        "plain_summary": "A combined analysis of 9 clinical trials with over 152,000 people found that taking selenium supplements alone reduced the chance of developing cancer by about 24%, suggesting a possible protective effect.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on selenium and cancer prevention",
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          4,
+          8
+        ]
+      },
+      {
+        "pmid": "21990298",
+        "doi": "10.1001/jama.2011.1437",
+        "title": "Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).",
+        "authors": [
+          "Klein Eric A",
+          "Thompson Ian M",
+          "Tangen Catherine M",
+          "Crowley John J",
+          "Lucia M Scott",
+          "Goodman Phyllis J",
+          "Minasian Lori M",
+          "Ford Leslie G",
+          "Parnes Howard L",
+          "Gaziano J Michael",
+          "Karp Daniel D",
+          "Lieber Michael M",
+          "Walther Philip J",
+          "Klotz Laurence",
+          "Parsons J Kellogg",
+          "Chin Joseph L",
+          "Darke Amy K",
+          "Lippman Scott M",
+          "Goodman Gary E",
+          "Meyskens Frank L",
+          "Baker Laurence H"
+        ],
+        "journal": "JAMA",
+        "year": 2011,
+        "abstract": "CONTEXT: The initial report of the Selenium and Vitamin E Cancer Prevention Trial (SELECT) found no reduction in risk of prostate cancer with either selenium or vitamin E supplements but a statistically nonsignificant increase in prostate cancer risk with vitamin E. Longer follow-up and more prostate cancer events provide further insight into the relationship of vitamin E and prostate cancer.\n\nOBJECTIVE: To determine the long-term effect of vitamin E and selenium on risk of prostate cancer in relatively healthy men.\n\nDESIGN, SETTING, AND PARTICIPANTS: A total of 35,533 men from 427 study sites in the United States, Canada, and Puerto Rico were randomized between August 22, 2001, and June 24, 2004. Eligibility criteria included a prostate-specific antigen (PSA) of 4.0 ng/mL or less, a digital rectal examination not suspicious for prostate cancer, and age 50 years or older for black men and 55 years or older for all others. The primary analysis included 34,887 men who were randomly assigned to 1 of 4 treatment groups: 8752 to receive selenium; 8737, vitamin E; 8702, both agents, and 8696, placebo. Analysis reflect the final data collected by the study sites on their participants through July 5, 2011.\n\nINTERVENTIONS: Oral selenium (200 μg/d from L-selenomethionine) with matched vitamin E placebo, vitamin E (400 IU/d of all rac-α-tocopheryl acetate) with matched selenium placebo, both agents, or both matched placebos for a planned follow-up of a minimum of 7 and maximum of 12 years.\n\nMAIN OUTCOME MEASURES: Prostate cancer incidence.\n\nRESULTS: This report includes 54,464 additional person-years of follow-up and 521 additional cases of prostate cancer since the primary report. Compared with the placebo (referent group) in which 529 men developed prostate cancer, 620 men in the vitamin E group developed prostate cancer (hazard ratio [HR], 1.17; 99% CI, 1.004-1.36, P = .008); as did 575 in the selenium group (HR, 1.09; 99% CI, 0.93-1.27; P = .18), and 555 in the selenium plus vitamin E group (HR, 1.05; 99% CI, 0.89-1.22, P = .46). Compared with placebo, the absolute increase in risk of prostate cancer per 1000 person-years was 1.6 for vitamin E, 0.8 for selenium, and 0.4 for the combination.\n\nCONCLUSION: Dietary supplementation with vitamin E significantly increased the risk of prostate cancer among healthy men.\n\nTRIAL REGISTRATION: Clinicaltrials.gov Identifier: NCT00006392.",
+        "plain_title": "Large Trial Found Selenium Did Not Prevent Prostate Cancer",
+        "plain_summary": "In the SELECT trial involving 35,533 men, taking selenium supplements did not reduce prostate cancer risk, and vitamin E actually increased prostate cancer risk by a notable amount over long-term follow-up.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 2,
+          "strategies_matched": [
+            "Search for randomized controlled trials examining selenium's role in cancer prevention using MeSH terms",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          5
+        ]
+      },
+      {
+        "pmid": "23552052",
+        "doi": "10.3390/nu5041122",
+        "title": "Selenium and prostate cancer prevention: insights from the selenium and vitamin E cancer prevention trial (SELECT).",
+        "authors": [
+          "Nicastro Holly L",
+          "Dunn Barbara K"
+        ],
+        "journal": "Nutrients",
+        "year": 2013,
+        "abstract": "The Selenium and Vitamin E Cancer Prevention Trial (SELECT) was conducted to assess the efficacy of selenium and vitamin E alone, and in combination, on the incidence of prostate cancer. This randomized, double-blind, placebo-controlled, 2 × 2 factorial design clinical trial found that neither selenium nor vitamin E reduced the incidence of prostate cancer after seven years and that vitamin E was associated with a 17% increased risk of prostate cancer compared to placebo. The null result was surprising given the strong preclinical and clinical evidence suggesting chemopreventive activity of selenium. Potential explanations for the null findings include the agent formulation and dose, the characteristics of the cohort, and the study design. It is likely that only specific subpopulations may benefit from selenium supplementation; therefore, future studies should consider the baseline selenium status of the participants, age of the cohort, and genotype of specific selenoproteins, among other characteristics, in order to determine the activity of selenium in cancer prevention.",
+        "plain_title": "Major Trial Shows Selenium Does Not Prevent Prostate Cancer",
+        "plain_summary": "The large SELECT clinical trial found that after seven years, selenium supplements did not reduce prostate cancer rates, despite earlier smaller studies suggesting it might help — and vitamin E increased prostate cancer risk by 17%.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on selenium and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          15,
+          4
+        ]
+      },
+      {
+        "pmid": "16313696",
+        "doi": "10.1079/pns2005467",
+        "title": "Selenium in cancer prevention: a review of the evidence and mechanism of action.",
+        "authors": [
+          "Rayman Margaret P"
+        ],
+        "journal": "The Proceedings of the Nutrition Society",
+        "year": 2005,
+        "abstract": "Se is an unusual trace element in having its own codon in mRNA that specifies its insertion into selenoproteins as selenocysteine (SeCys), by means of a mechanism requiring a large SeCys-insertion complex. This exacting insertion machinery for selenoprotein production has implications for the Se requirements for cancer prevention. If Se may protect against cancer, an adequate intake of Se is desirable. However, the level of intake in Europe and some parts of the world is not adequate for full expression of protective selenoproteins. The evidence for Se as a cancer preventive agent includes that from geographic, animal, prospective and intervention studies. Newly-published prospective studies on oesophageal, gastric-cardia and lung cancer have reinforced previous evidence, which is particularly strong for prostate cancer. Interventions with Se have shown benefit in reducing the risk of cancer incidence and mortality in all cancers combined, and specifically in liver, prostate, colo-rectal and lung cancers. The effect seems to be strongest in those individuals with the lowest Se status. As the level of Se that appears to be required for optimal effect is higher than that previously understood to be required to maximise the activity of selenoenzymes, the question has been raised as to whether selenoproteins are involved in the anti-cancer process. However, recent evidence showing an association between Se, reduction of DNA damage and oxidative stress together with data showing an effect of selenoprotein genotype on cancer risk implies that selenoproteins are indeed implicated. The likelihood of simultaneous and consecutive effects at different cancer stages still allows an important role for anti-cancer Se metabolites such as methyl selenol formed from gamma-glutamyl-selenomethyl-SeCys and selenomethyl-SeCys, components identified in certain plants and Se-enriched yeast that have anti-cancer effects. There is some evidence that Se may affect not only cancer risk but also progression and metastasis. Current primary and secondary prevention trials of Se are underway in the USA, including the Selenium and Vitamin E Cancer Prevention Trial (SELECT) relating to prostate cancer, although a large European trial is still desirable given the likelihood of a stronger effect in populations of lower Se status.",
+        "plain_title": "Review of Evidence for Selenium as Cancer Preventer",
+        "plain_summary": "This review explains how selenium works in the body and notes that while some evidence supports its cancer-preventing potential, many people in Europe and elsewhere don't get enough selenium for its protective proteins to work fully.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any literature on selenium and cancer prevention"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "16184479",
+        "doi": "10.1007/s10552-005-0334-2",
+        "title": "Intake of selenium in the prevention of prostate cancer: a systematic review and meta-analysis.",
+        "authors": [
+          "Etminan Mahyar",
+          "FitzGerald J Mark",
+          "Gleave Martin",
+          "Chambers Keith"
+        ],
+        "journal": "Cancer causes & control : CCC",
+        "year": 2005,
+        "abstract": "BACKGROUND: Recent studies have suggested that selenium intake may prevent the risk of developing prostate cancer. Results from some of these studies have given conflicting results. Because of these discrepant results we sought to explore the association between selenium intake and prostate cancer by conducting a systematic review and meta-analysis of the literature.\n\nMETHODS: We systematically searched MEDLINE, EMBASE and Cochrane Library between 1966 and May 2005 for articles that examined the association between intake of selenium and the risk of prostate cancer. We abstracted the data from relevant studies. A random effects model was used to estimate pooled relative risks for both cohort and case-control studies. Heterogeneity was assessed graphically using a Funnel Plot.\n\nRESULTS: Sixteen studies (eleven cohort studies and five case-control studies) were included in the final analysis. The pooled relative risk of prostate cancer for any intake of selenium was 0.72 (0.61-0.84) for cohort studies and 0.74 (0.61-1.39) for case-control studies. The pooled relative risk of moderate intake was 0.74 (0.61-0.90) for cohort studies and 0.74 (0.39-1.39) for case-control studies. A dose-response trend was observed when we stratified the studies by disease severity.\n\nCONCLUSION: The results of our systematic review suggest that selenium intake may reduce the risk of prostate cancer. The results confirm the need for large randomized controlled trials, which are ongoing, to answer this question.",
+        "plain_title": "Can Selenium Intake Help Prevent Prostate Cancer?",
+        "plain_summary": "A combined analysis of studies published through 2005 examined whether higher selenium intake lowers prostate cancer risk, addressing the fact that earlier individual studies had given mixed and conflicting results.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on selenium and cancer prevention",
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          16
+        ]
+      },
+      {
+        "pmid": "27000312",
+        "doi": "10.1007/s10654-016-0138-6",
+        "title": "Modifiable risk factors for the prevention of bladder cancer: a systematic review of meta-analyses.",
+        "authors": [
+          "Al-Zalabani Abdulmohsen H",
+          "Stewart Kelly F J",
+          "Wesselius Anke",
+          "Schols Annemie M W J",
+          "Zeegers Maurice P"
+        ],
+        "journal": "European journal of epidemiology",
+        "year": 2016,
+        "abstract": "Each year, 430,000 people are diagnosed with bladder cancer. Due to the high recurrence rate of the disease, primary prevention is paramount. Therefore, we reviewed all meta-analyses on modifiable risk factors of primary bladder cancer. PubMed, Embase and Cochrane database were systematically searched for meta-analyses on modifiable risk factors published between 1995 and 2015. When appropriate, meta-analyses (MA) were combined in meta-meta-analysis (MMA). If not, the most comprehensive MA was selected based on the number of primary studies included. Probability of causation was calculated for individual factors and a subset of lifestyle factors combined. Of 1496 articles identified, 5 were combined in MMA and 21 were most comprehensive on a single risk factor. Statistically significant associations were found for current (RR 3.14) or former (RR 1.83) cigarette smoking, pipe (RR 1.9) or cigar (RR 2.3) smoking, antioxidant supplementation (RR 1.52), obesity (RR 1.10), higher physical activity levels (RR 0.86), higher body levels of selenium (RR 0.61) and vitamin D (RR 0.75), and higher intakes of: processed meat (RR 1.22), vitamin A (RR 0.82), vitamin E (RR 0.82), folate (RR 0.84), fruit (RR 0.77), vegetables (RR 0.83), citrus fruit (RR 0.85), and cruciferous vegetables (RR 0.84). Finally, three occupations with the highest risk were tobacco workers (RR 1.72), dye workers (RR 1.58), and chimney sweeps (RR 1.53). The probability of causation for individual factors ranged from 4 to 68 %. The combined probability of causation was 81.8 %. Modification of lifestyle and occupational exposures can considerably reduce the bladder cancer burden. While smoking remains one of the key risk factors, also several diet-related and occupational factors are very relevant.",
+        "plain_title": "What Lifestyle Factors Can Help Prevent Bladder Cancer?",
+        "plain_summary": "This review of combined analyses looked at changeable risk factors — potentially including selenium and other nutrients — that might help prevent bladder cancer, which affects 430,000 people per year worldwide.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          22
+        ]
+      },
+      {
+        "pmid": "22073154",
+        "doi": "10.1371/journal.pone.0026259",
+        "title": "Selenium and lung cancer: a systematic review and meta analysis.",
+        "authors": [
+          "Fritz Heidi",
+          "Kennedy Deborah",
+          "Fergusson Dean",
+          "Fernandes Rochelle",
+          "Cooley Kieran",
+          "Seely Andrew",
+          "Sagar Stephen",
+          "Wong Raimond",
+          "Seely Dugald"
+        ],
+        "journal": "PloS one",
+        "year": 2011,
+        "abstract": "BACKGROUND: Selenium is a natural health product widely used in the treatment and prevention of lung cancers, but large chemoprevention trials have yielded conflicting results. We conducted a systematic review of selenium for lung cancers, and assessed potential interactions with conventional therapies.\n\nMETHODS AND FINDINGS: Two independent reviewers searched six databases from inception to March 2009 for evidence pertaining to the safety and efficacy of selenium for lung cancers. Pubmed and EMBASE were searched to October 2009 for evidence on interactions with chemo- or radiation-therapy. In the efficacy analysis there were nine reports of five RCTs and two biomarker-based studies, 29 reports of 26 observational studies, and 41 preclinical studies. Fifteen human studies, one case report, and 36 preclinical studies were included in the interactions analysis. Based on available evidence, there appears to be a different chemopreventive effect dependent on baseline selenium status, such that selenium supplementation may reduce risk of lung cancers in populations with lower baseline selenium status (serum<106 ng/mL), but increase risk of lung cancers in those with higher selenium (≥ 121.6 ng/mL). Pooling data from two trials yielded no impact to odds of lung cancer, OR 0.93 (95% confidence interval 0.61-1.43); other cancers that were the primary endpoints of these trials, OR 1.51 (95%CI 0.70-3.24); and all-cause-death, OR 0.93 (95%CI 0.79-1.10). In the treatment of lung cancers, selenium may reduce cisplatin-induced nephrotoxicity and side effects associated with radiation therapy.\n\nCONCLUSIONS: Selenium may be effective for lung cancer prevention among individuals with lower selenium status, but at present should not be used as a general strategy for lung cancer prevention. Although promising, more evidence on the ability of selenium to reduce cisplatin and radiation therapy toxicity is required to ensure that therapeutic efficacy is maintained before any broad clinical recommendations can be made in this context.",
+        "plain_title": "Does Selenium Help Prevent or Treat Lung Cancer?",
+        "plain_summary": "A thorough review of selenium for lung cancer found that large prevention trials have produced conflicting results, meaning it remains unclear whether selenium supplements are effective against lung cancer.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          7
+        ]
+      },
+      {
+        "pmid": "29936712",
+        "doi": "10.22034/APJCP.2018.19.6.1431",
+        "title": "The association between Selenium and Prostate Cancer: a Systematic Review and Meta-Analysis.",
+        "authors": [
+          "Sayehmiri Kourosh",
+          "Azami Milad",
+          "Mohammadi Younes",
+          "Soleymani Ali",
+          "Tardeh Zainab"
+        ],
+        "journal": "Asian Pacific journal of cancer prevention : APJCP",
+        "year": 2018,
+        "abstract": "Background: Evidence of relationship between selenium and prostate cancer has been inconsistent. The present metaanalysis was conducted to determine relationship between selenium and prostate cancer. Methods: A systematic review and meta-analysis was carried out using preferred reporting items for systematic reviews and meta-analysis (PRISMA). We searched PubMed, Scopus, Web of Science, ScienceDirect, Embase, CINAHL, Cochrane Library, EBSCO and Google scholar search engines and the reference lists of the retrieved papers for relevant data, without any limitation regarding language or time until 2016. Heterogeneity among studies was evaluated using Q test and I2 Index. Finally, a random effects model was used for combining results using STATA software version 11.1. P<0.05 was considered significant. Results: Thirty-eight studies including 36,419 cases and 105,293 controls were included in the final analysis. The pooled relative risk (RR) of relation between selenium and prostate cancer was 0.86 (95% Confidence Interval [CI]:0.78-0.94). Sub-group analyses based on case-control, cohort, and RCT studies gave values of 0.89 (95% CI: 0.80-1.00), 0.77 (95% CI: 0.52-1.14) and 0.90 (95% CI: 0.74-1.09), respectively. RRs based on serum, plasma and nail samples were 0.69 (95% CI: 0.51-0.95), 0.85 (95% CI: 0.61-1.17), 0.66 (95% CI: 0.41-1.05), respectively. According to 10 studies, investigated the relation between advanced prostate cancer and selenium in which the RR was 0.67 (95% CI: 0.52-0.87). Conclusions: This meta-analysis indicated that selenium most probably has a protective role against development of prostate cancer and its progression to advanced stages. Therefore, selenium supplementation can be proposed for prevention of prostate cancer.",
+        "plain_title": "Combined Studies Show Mixed Selenium-Prostate Cancer Link",
+        "plain_summary": "This large combined analysis of many studies found inconsistent evidence on whether selenium is linked to prostate cancer risk, meaning the research so far does not clearly support or rule out a protective effect.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          13,
+          10
+        ]
+      },
+      {
+        "pmid": "29788239",
+        "doi": "10.1093/jnci/djy081",
+        "title": "Circulating Selenium and Prostate Cancer Risk: A Mendelian Randomization Analysis.",
+        "authors": [
+          "Yarmolinsky James",
+          "Bonilla Carolina",
+          "Haycock Philip C",
+          "Langdon Ryan J Q",
+          "Lotta Luca A",
+          "Langenberg Claudia",
+          "Relton Caroline L",
+          "Lewis Sarah J",
+          "Evans David M",
+          "Davey Smith George",
+          "Martin Richard M"
+        ],
+        "journal": "Journal of the National Cancer Institute",
+        "year": 2018,
+        "abstract": "In the Selenium and Vitamin E Cancer Prevention Trial (SELECT), selenium supplementation (causing a median 114 μg/L increase in circulating selenium) did not lower overall prostate cancer risk, but increased risk of high-grade prostate cancer and type 2 diabetes. Mendelian randomization analysis uses genetic variants to proxy modifiable risk factors and can strengthen causal inference in observational studies. We constructed a genetic instrument comprising 11 single nucleotide polymorphisms robustly (P < 5 × 10-8) associated with circulating selenium in genome-wide association studies. In a Mendelian randomization analysis of 72 729 men in the PRACTICAL Consortium (44 825 case subjects, 27 904 control subjects), 114 μg/L higher genetically elevated circulating selenium was not associated with prostate cancer (odds ratio [OR] = 1.01, 95% confidence interval [CI] = 0.89 to 1.13). In concordance with findings from SELECT, selenium was weakly associated with advanced (including high-grade) prostate cancer (OR = 1.21, 95% CI = 0.98 to 1.49) and type 2 diabetes (OR = 1.18, 95% CI = 0.97 to 1.43; in a type 2 diabetes genome-wide association study meta-analysis with up to 49 266 case subjects and 249 906 control subjects). Our Mendelian randomization analyses do not support a role for selenium supplementation in prostate cancer prevention and suggest that supplementation could have adverse effects on risks of advanced prostate cancer and type 2 diabetes.",
+        "plain_title": "Genetic Study Finds Selenium Doesn't Lower Prostate Cancer Risk",
+        "plain_summary": "Using a method that analyzes people's genes to estimate the effect of naturally higher selenium levels, researchers found no evidence that higher selenium in the blood lowers prostate cancer risk, and it may even increase the risk of aggressive prostate cancer and type 2 diabetes.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          23,
+          17
+        ]
+      },
+      {
+        "pmid": "29268101",
+        "doi": "10.1016/j.ecoenv.2017.11.056",
+        "title": "Developmental selenium exposure and health risk in daily foodstuffs: A systematic review and meta-analysis.",
+        "authors": [
+          "Ullah Habib",
+          "Liu Guijian",
+          "Yousaf Balal",
+          "Ali Muhammad Ubaid",
+          "Abbas Qumber",
+          "Munir Mehr Ahmed Mujtaba",
+          "Mian Md Manik"
+        ],
+        "journal": "Ecotoxicology and environmental safety",
+        "year": 2018,
+        "abstract": "Selenium (Se) is a trace mineral and an essential nutrient of vital importance to human health in trace amounts. It acts as an antioxidant in both humans and animals, immunomodulator and also involved in the control of specific endocrine pathways. The aim of this work is to provide a brief knowledge on selenium content in daily used various foodstuffs, nutritional requirement and its various health consequences. In general, fruits and vegetables contain low content of selenium, with some exceptions. Selenium level in meat, eggs, poultry and seafood is usually high. For most countries, cereals, legumes, and derivatives are the major donors to the dietary selenium intake. Low level of selenium has been related with higher mortality risk, dysfunction of an immune system, and mental failure. Selenium supplementation or higher selenium content has antiviral outcomes and is necessary for effective reproduction of male and female, also decreases the threat of chronic disease (autoimmune thyroid). Generally, some advantages of higher content of selenium have been shown in various potential studies regarding lung, colorectal, prostate and bladder cancers risk, nevertheless results depicted from different trials have been diverse, which perhaps indicates the evidence that supplementation will merely grant advantage if the intakes of a nutrient is deficient. In conclusion, the over-all people should be advised against the usage of Se supplements for prevention of cardiovascular, hepatopathies, or cancer diseases, as advantages of Se supplements are still ambiguous, and their haphazard usage could result in an increased Se toxicity risk. The associations among Se intake/status and health, or disease risk, are complicated and need exposition to notify medical practice, to improve dietary recommendations, and to develop adequate communal health guidelines.",
+        "plain_title": "Selenium in Everyday Foods and Its Health Effects",
+        "plain_summary": "This review describes how much selenium is found in common foods — noting that meat, eggs, and seafood are high in selenium while most fruits and vegetables are low — and discusses how much people need for good health.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+            "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          24,
+          12
+        ]
+      },
+      {
+        "pmid": "12756490",
+        "doi": "10.1007/s00345-002-0314-z",
+        "title": "The selenium and vitamin E cancer prevention trial.",
+        "authors": [
+          "Klein Eric A",
+          "Lippman Scott M",
+          "Thompson Ian M",
+          "Goodman Phyllis J",
+          "Albanes Demetrius",
+          "Taylor Philip R",
+          "Coltman Charles"
+        ],
+        "journal": "World journal of urology",
+        "year": 2003,
+        "abstract": "BACKGROUND: Evidence suggests that both selenium and vitamin E reduce the risk of prostate cancer. The Selenium and Vitamin E Cancer Prevention Trial (SELECT) is a randomized, prospective, double-blind study designed to determine whether selenium and vitamin E alone and in combination can reduce the risk of prostate cancer among healthy men.\n\nMATERIALS AND METHODS: The preclinical and epidemiological evidence supporting a role for selenium and vitamin E as chemopreventive agents in prostate cancer are reviewed, and details of the trial design are presented. RESULTS. Preclinical, epidemiological, and phase III data from randomized, placebo-controlled clinical trials suggest that both selenium and vitamin E have potential efficacy in prostate cancer prevention. SELECT is a 2x2 factorial study with an accrual goal of 32,400 men with nonsuspicious DRE and serum PSA of 4 ng/ml or lower.\n\nCONCLUSIONS: SELECT is the second large-scale study of chemoprevention for prostate cancer. Enrollment began in 2001 with final results anticipated in 2013.",
+        "plain_title": "Design of a Major Trial Testing Selenium Against Prostate Cancer",
+        "plain_summary": "This paper describes the design of the SELECT trial, a large study of healthy men testing whether selenium and vitamin E supplements could prevent prostate cancer, based on earlier promising evidence from smaller studies.",
+        "selected": true,
+        "ranking": {
+          "score": 7,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any literature on selenium and cancer prevention"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Does selenium help prevent cancer?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 36480969\n**Title:** Micronutrient Supplementation to Reduce Cardiovascular Risk.\n**Authors:** An Peng, Wan Sitong, Luo Yongting, Luo Junjie, Zhang Xu et al.\n**Journal:** Journal of the American College of Cardiology (2022)\n**Abstract:**\nBACKGROUND: Healthy dietary patterns are rich in micronutrients, but their influence on cardiovascular disease (CVD) risks has not been systematically quantified.\n\nOBJECTIVES: The goal of this study was to provide a comprehensive and most up-to-date evidence-based map that systematically quantifies the impact of micronutrients on CVD outcomes.\n\nMETHODS: This study comprised a systematic review and meta-analysis of randomized controlled intervention trials of micronutrients on CVD risk factors and clinical events.\n\nRESULTS: A total of 884 randomized controlled intervention trials evaluating 27 types of micronutrients among 883,627 participants (4,895,544 person-years) were identified. Supplementation with n-3 fatty acid, n-6 fatty acid, l-arginine, l-citrulline, folic acid, vitamin D, magnesium, zinc, α-lipoic acid, coenzyme Q10, melatonin, catechin, curcumin, flavanol, genistein, and quercetin showed moderate- to high-quality evidence for reducing CVD risk factors. Specifically, n-3 fatty acid supplementation decreased CVD mortality (relative risk [RR]: 0.93; 95% CI: 0.88-0.97), myocardial infarction (RR: 0.85; 95% CI: 0.78-0.92), and coronary heart disease events (RR: 0.86; 95% CI: 0.80-0.93). Folic acid supplementation decreased stroke risk (RR: 0.84; 95% CI: 0.72-0.97), and coenzyme Q10 supplementation decreased all-cause mortality events (RR: 0.68; 95% CI: 0.49-0.94). Vitamin C, vitamin D, vitamin E, and selenium showed no effect on CVD or type 2 diabetes risk. β-carotene supplementation increased all-cause mortality (RR: 1.10; 95% CI: 1.05-1.15), CVD mortality events (RR: 1.12; 95% CI: 1.06-1.18), and stroke risk (RR: 1.09; 95% CI: 1.01-1.17).\n\nCONCLUSIONS: Supplementation of some but not all micronutrients may benefit cardiometabolic health. This study highlights the importance of micronutrient diversity and the balance of benefits and risks to promote and maintain cardiovascular health in diverse populations. (Antioxidant Supplementation in the Prevention and Treatment of Cardiovascular Diseases; CRD42022315165).\n\n---\n\n### PMID: 22004275\n**Title:** Effects of selenium supplements on cancer prevention: meta-analysis of randomized controlled trials.\n**Authors:** Lee Eun-Hyun, Myung Seung-Kwon, Jeon Young-Jee, Kim Yeol, Chang Yoon Jung et al.\n**Journal:** Nutrition and cancer (2011)\n**Abstract:**\nThis meta-analysis aimed to investigate the preventive effect of selenium supplements alone on cancer as reported by randomized controlled trials (RCTs). We searched PubMed, EMBASE, and the Cochrane Library in July 2009. Of the 461 articles searched, 8 articles on 9 RCTs, which included 152,538 total participants, 32,110 in antioxidant supplement groups, and 120,428 in placebo groups, were included. In a random-effects meta-analysis of all 9 RCTs, selenium supplementation alone was found to have an overall preventive effect on cancer incidence [relative risk (RR) = 0.76; 95% confidence interval (CI) = 0.58-0.99]. Among subgroup meta-analyses, the preventive effect of selenium supplementation alone on cancer was apparently observed in populations with a low baseline serum selenium level (<125.6 ng/mL) (RR = 0.64; 95% CI = 0.53 to 0.78; I(2) = 45.5%; n = 7) and in high-risk populations for cancer (RR = 0.68; 95% CI = 0.58 to 0.80; I(2) = 41.5%; n = 8). The meta-analysis of randomized controlled trials indicates that there is possible evidence to support the use of selenium supplements alone for cancer prevention in the low baseline serum selenium level population and in the high-risk population for cancer.\n\n---\n\n### PMID: 21990298\n**Title:** Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).\n**Authors:** Klein Eric A, Thompson Ian M, Tangen Catherine M, Crowley John J, Lucia M Scott et al.\n**Journal:** JAMA (2011)\n**Abstract:**\nCONTEXT: The initial report of the Selenium and Vitamin E Cancer Prevention Trial (SELECT) found no reduction in risk of prostate cancer with either selenium or vitamin E supplements but a statistically nonsignificant increase in prostate cancer risk with vitamin E. Longer follow-up and more prostate cancer events provide further insight into the relationship of vitamin E and prostate cancer.\n\nOBJECTIVE: To determine the long-term effect of vitamin E and selenium on risk of prostate cancer in relatively healthy men.\n\nDESIGN, SETTING, AND PARTICIPANTS: A total of 35,533 men from 427 study sites in the United States, Canada, and Puerto Rico were randomized between August 22, 2001, and June 24, 2004. Eligibility criteria included a prostate-specific antigen (PSA) of 4.0 ng/mL or less, a digital rectal examination not suspicious for prostate cancer, and age 50 years or older for black men and 55 years or older for all others. The primary analysis included 34,887 men who were randomly assigned to 1 of 4 treatment groups: 8752 to receive selenium; 8737, vitamin E; 8702, both agents, and 8696, placebo. Analysis reflect the final data collected by the study sites on their participants through July 5, 2011.\n\nINTERVENTIONS: Oral selenium (200 μg/d from L-selenomethionine) with matched vitamin E placebo, vitamin E (400 IU/d of all rac-α-tocopheryl acetate) with matched selenium placebo, both agents, or both matched placebos for a planned follow-up of a minimum of 7 and maximum of 12 years.\n\nMAIN OUTCOME MEASURES: Prostate cancer incidence.\n\nRESULTS: This report includes 54,464 additional person-years of follow-up and 521 additional cases of prostate cancer since the primary report. Compared with the placebo (referent group) in which 529 men developed prostate cancer, 620 men in the vitamin E group developed prostate cancer (hazard ratio [HR], 1.17; 99% CI, 1.004-1.36, P = .008); as did 575 in the selenium group (HR, 1.09; 99% CI, 0.93-1.27; P = .18), and 555 in the selenium plus vitamin E group (HR, 1.05; 99% CI, 0.89-1.22, P = .46). Compared with placebo, the absolute increase in risk of prostate cancer per 1000 person-years was 1.6 for vitamin E, 0.8 for selenium, and 0.4 for the combination.\n\nCONCLUSION: Dietary supplementation with vitamin E significantly increased the risk of prostate cancer among healthy men.\n\nTRIAL REGISTRATION: Clinicaltrials.gov Identifier: NCT00006392.\n\n---\n\n### PMID: 23552052\n**Title:** Selenium and prostate cancer prevention: insights from the selenium and vitamin E cancer prevention trial (SELECT).\n**Authors:** Nicastro Holly L, Dunn Barbara K\n**Journal:** Nutrients (2013)\n**Abstract:**\nThe Selenium and Vitamin E Cancer Prevention Trial (SELECT) was conducted to assess the efficacy of selenium and vitamin E alone, and in combination, on the incidence of prostate cancer. This randomized, double-blind, placebo-controlled, 2 × 2 factorial design clinical trial found that neither selenium nor vitamin E reduced the incidence of prostate cancer after seven years and that vitamin E was associated with a 17% increased risk of prostate cancer compared to placebo. The null result was surprising given the strong preclinical and clinical evidence suggesting chemopreventive activity of selenium. Potential explanations for the null findings include the agent formulation and dose, the characteristics of the cohort, and the study design. It is likely that only specific subpopulations may benefit from selenium supplementation; therefore, future studies should consider the baseline selenium status of the participants, age of the cohort, and genotype of specific selenoproteins, among other characteristics, in order to determine the activity of selenium in cancer prevention.\n\n---\n\n### PMID: 16313696\n**Title:** Selenium in cancer prevention: a review of the evidence and mechanism of action.\n**Authors:** Rayman Margaret P\n**Journal:** The Proceedings of the Nutrition Society (2005)\n**Abstract:**\nSe is an unusual trace element in having its own codon in mRNA that specifies its insertion into selenoproteins as selenocysteine (SeCys), by means of a mechanism requiring a large SeCys-insertion complex. This exacting insertion machinery for selenoprotein production has implications for the Se requirements for cancer prevention. If Se may protect against cancer, an adequate intake of Se is desirable. However, the level of intake in Europe and some parts of the world is not adequate for full expression of protective selenoproteins. The evidence for Se as a cancer preventive agent includes that from geographic, animal, prospective and intervention studies. Newly-published prospective studies on oesophageal, gastric-cardia and lung cancer have reinforced previous evidence, which is particularly strong for prostate cancer. Interventions with Se have shown benefit in reducing the risk of cancer incidence and mortality in all cancers combined, and specifically in liver, prostate, colo-rectal and lung cancers. The effect seems to be strongest in those individuals with the lowest Se status. As the level of Se that appears to be required for optimal effect is higher than that previously understood to be required to maximise the activity of selenoenzymes, the question has been raised as to whether selenoproteins are involved in the anti-cancer process. However, recent evidence showing an association between Se, reduction of DNA damage and oxidative stress together with data showing an effect of selenoprotein genotype on cancer risk implies that selenoproteins are indeed implicated. The likelihood of simultaneous and consecutive effects at different cancer stages still allows an important role for anti-cancer Se metabolites such as methyl selenol formed from gamma-glutamyl-selenomethyl-SeCys and selenomethyl-SeCys, components identified in certain plants and Se-enriched yeast that have anti-cancer effects. There is some evidence that Se may affect not only cancer risk but also progression and metastasis. Current primary and secondary prevention trials of Se are underway in the USA, including the Selenium and Vitamin E Cancer Prevention Trial (SELECT) relating to prostate cancer, although a large European trial is still desirable given the likelihood of a stronger effect in populations of lower Se status.\n\n---\n\n### PMID: 16184479\n**Title:** Intake of selenium in the prevention of prostate cancer: a systematic review and meta-analysis.\n**Authors:** Etminan Mahyar, FitzGerald J Mark, Gleave Martin, Chambers Keith\n**Journal:** Cancer causes & control : CCC (2005)\n**Abstract:**\nBACKGROUND: Recent studies have suggested that selenium intake may prevent the risk of developing prostate cancer. Results from some of these studies have given conflicting results. Because of these discrepant results we sought to explore the association between selenium intake and prostate cancer by conducting a systematic review and meta-analysis of the literature.\n\nMETHODS: We systematically searched MEDLINE, EMBASE and Cochrane Library between 1966 and May 2005 for articles that examined the association between intake of selenium and the risk of prostate cancer. We abstracted the data from relevant studies. A random effects model was used to estimate pooled relative risks for both cohort and case-control studies. Heterogeneity was assessed graphically using a Funnel Plot.\n\nRESULTS: Sixteen studies (eleven cohort studies and five case-control studies) were included in the final analysis. The pooled relative risk of prostate cancer for any intake of selenium was 0.72 (0.61-0.84) for cohort studies and 0.74 (0.61-1.39) for case-control studies. The pooled relative risk of moderate intake was 0.74 (0.61-0.90) for cohort studies and 0.74 (0.39-1.39) for case-control studies. A dose-response trend was observed when we stratified the studies by disease severity.\n\nCONCLUSION: The results of our systematic review suggest that selenium intake may reduce the risk of prostate cancer. The results confirm the need for large randomized controlled trials, which are ongoing, to answer this question.\n\n---\n\n### PMID: 27000312\n**Title:** Modifiable risk factors for the prevention of bladder cancer: a systematic review of meta-analyses.\n**Authors:** Al-Zalabani Abdulmohsen H, Stewart Kelly F J, Wesselius Anke, Schols Annemie M W J, Zeegers Maurice P\n**Journal:** European journal of epidemiology (2016)\n**Abstract:**\nEach year, 430,000 people are diagnosed with bladder cancer. Due to the high recurrence rate of the disease, primary prevention is paramount. Therefore, we reviewed all meta-analyses on modifiable risk factors of primary bladder cancer. PubMed, Embase and Cochrane database were systematically searched for meta-analyses on modifiable risk factors published between 1995 and 2015. When appropriate, meta-analyses (MA) were combined in meta-meta-analysis (MMA). If not, the most comprehensive MA was selected based on the number of primary studies included. Probability of causation was calculated for individual factors and a subset of lifestyle factors combined. Of 1496 articles identified, 5 were combined in MMA and 21 were most comprehensive on a single risk factor. Statistically significant associations were found for current (RR 3.14) or former (RR 1.83) cigarette smoking, pipe (RR 1.9) or cigar (RR 2.3) smoking, antioxidant supplementation (RR 1.52), obesity (RR 1.10), higher physical activity levels (RR 0.86), higher body levels of selenium (RR 0.61) and vitamin D (RR 0.75), and higher intakes of: processed meat (RR 1.22), vitamin A (RR 0.82), vitamin E (RR 0.82), folate (RR 0.84), fruit (RR 0.77), vegetables (RR 0.83), citrus fruit (RR 0.85), and cruciferous vegetables (RR 0.84). Finally, three occupations with the highest risk were tobacco workers (RR 1.72), dye workers (RR 1.58), and chimney sweeps (RR 1.53). The probability of causation for individual factors ranged from 4 to 68 %. The combined probability of causation was 81.8 %. Modification of lifestyle and occupational exposures can considerably reduce the bladder cancer burden. While smoking remains one of the key risk factors, also several diet-related and occupational factors are very relevant.\n\n---\n\n### PMID: 22073154\n**Title:** Selenium and lung cancer: a systematic review and meta analysis.\n**Authors:** Fritz Heidi, Kennedy Deborah, Fergusson Dean, Fernandes Rochelle, Cooley Kieran et al.\n**Journal:** PloS one (2011)\n**Abstract:**\nBACKGROUND: Selenium is a natural health product widely used in the treatment and prevention of lung cancers, but large chemoprevention trials have yielded conflicting results. We conducted a systematic review of selenium for lung cancers, and assessed potential interactions with conventional therapies.\n\nMETHODS AND FINDINGS: Two independent reviewers searched six databases from inception to March 2009 for evidence pertaining to the safety and efficacy of selenium for lung cancers. Pubmed and EMBASE were searched to October 2009 for evidence on interactions with chemo- or radiation-therapy. In the efficacy analysis there were nine reports of five RCTs and two biomarker-based studies, 29 reports of 26 observational studies, and 41 preclinical studies. Fifteen human studies, one case report, and 36 preclinical studies were included in the interactions analysis. Based on available evidence, there appears to be a different chemopreventive effect dependent on baseline selenium status, such that selenium supplementation may reduce risk of lung cancers in populations with lower baseline selenium status (serum<106 ng/mL), but increase risk of lung cancers in those with higher selenium (≥ 121.6 ng/mL). Pooling data from two trials yielded no impact to odds of lung cancer, OR 0.93 (95% confidence interval 0.61-1.43); other cancers that were the primary endpoints of these trials, OR 1.51 (95%CI 0.70-3.24); and all-cause-death, OR 0.93 (95%CI 0.79-1.10). In the treatment of lung cancers, selenium may reduce cisplatin-induced nephrotoxicity and side effects associated with radiation therapy.\n\nCONCLUSIONS: Selenium may be effective for lung cancer prevention among individuals with lower selenium status, but at present should not be used as a general strategy for lung cancer prevention. Although promising, more evidence on the ability of selenium to reduce cisplatin and radiation therapy toxicity is required to ensure that therapeutic efficacy is maintained before any broad clinical recommendations can be made in this context.\n\n---\n\n### PMID: 29936712\n**Title:** The association between Selenium and Prostate Cancer: a Systematic Review and Meta-Analysis.\n**Authors:** Sayehmiri Kourosh, Azami Milad, Mohammadi Younes, Soleymani Ali, Tardeh Zainab\n**Journal:** Asian Pacific journal of cancer prevention : APJCP (2018)\n**Abstract:**\nBackground: Evidence of relationship between selenium and prostate cancer has been inconsistent. The present metaanalysis was conducted to determine relationship between selenium and prostate cancer. Methods: A systematic review and meta-analysis was carried out using preferred reporting items for systematic reviews and meta-analysis (PRISMA). We searched PubMed, Scopus, Web of Science, ScienceDirect, Embase, CINAHL, Cochrane Library, EBSCO and Google scholar search engines and the reference lists of the retrieved papers for relevant data, without any limitation regarding language or time until 2016. Heterogeneity among studies was evaluated using Q test and I2 Index. Finally, a random effects model was used for combining results using STATA software version 11.1. P<0.05 was considered significant. Results: Thirty-eight studies including 36,419 cases and 105,293 controls were included in the final analysis. The pooled relative risk (RR) of relation between selenium and prostate cancer was 0.86 (95% Confidence Interval [CI]:0.78-0.94). Sub-group analyses based on case-control, cohort, and RCT studies gave values of 0.89 (95% CI: 0.80-1.00), 0.77 (95% CI: 0.52-1.14) and 0.90 (95% CI: 0.74-1.09), respectively. RRs based on serum, plasma and nail samples were 0.69 (95% CI: 0.51-0.95), 0.85 (95% CI: 0.61-1.17), 0.66 (95% CI: 0.41-1.05), respectively. According to 10 studies, investigated the relation between advanced prostate cancer and selenium in which the RR was 0.67 (95% CI: 0.52-0.87). Conclusions: This meta-analysis indicated that selenium most probably has a protective role against development of prostate cancer and its progression to advanced stages. Therefore, selenium supplementation can be proposed for prevention of prostate cancer.\n\n---\n\n### PMID: 29788239\n**Title:** Circulating Selenium and Prostate Cancer Risk: A Mendelian Randomization Analysis.\n**Authors:** Yarmolinsky James, Bonilla Carolina, Haycock Philip C, Langdon Ryan J Q, Lotta Luca A et al.\n**Journal:** Journal of the National Cancer Institute (2018)\n**Abstract:**\nIn the Selenium and Vitamin E Cancer Prevention Trial (SELECT), selenium supplementation (causing a median 114 μg/L increase in circulating selenium) did not lower overall prostate cancer risk, but increased risk of high-grade prostate cancer and type 2 diabetes. Mendelian randomization analysis uses genetic variants to proxy modifiable risk factors and can strengthen causal inference in observational studies. We constructed a genetic instrument comprising 11 single nucleotide polymorphisms robustly (P < 5 × 10-8) associated with circulating selenium in genome-wide association studies. In a Mendelian randomization analysis of 72 729 men in the PRACTICAL Consortium (44 825 case subjects, 27 904 control subjects), 114 μg/L higher genetically elevated circulating selenium was not associated with prostate cancer (odds ratio [OR] = 1.01, 95% confidence interval [CI] = 0.89 to 1.13). In concordance with findings from SELECT, selenium was weakly associated with advanced (including high-grade) prostate cancer (OR = 1.21, 95% CI = 0.98 to 1.49) and type 2 diabetes (OR = 1.18, 95% CI = 0.97 to 1.43; in a type 2 diabetes genome-wide association study meta-analysis with up to 49 266 case subjects and 249 906 control subjects). Our Mendelian randomization analyses do not support a role for selenium supplementation in prostate cancer prevention and suggest that supplementation could have adverse effects on risks of advanced prostate cancer and type 2 diabetes.\n\n---\n\n### PMID: 29268101\n**Title:** Developmental selenium exposure and health risk in daily foodstuffs: A systematic review and meta-analysis.\n**Authors:** Ullah Habib, Liu Guijian, Yousaf Balal, Ali Muhammad Ubaid, Abbas Qumber et al.\n**Journal:** Ecotoxicology and environmental safety (2018)\n**Abstract:**\nSelenium (Se) is a trace mineral and an essential nutrient of vital importance to human health in trace amounts. It acts as an antioxidant in both humans and animals, immunomodulator and also involved in the control of specific endocrine pathways. The aim of this work is to provide a brief knowledge on selenium content in daily used various foodstuffs, nutritional requirement and its various health consequences. In general, fruits and vegetables contain low content of selenium, with some exceptions. Selenium level in meat, eggs, poultry and seafood is usually high. For most countries, cereals, legumes, and derivatives are the major donors to the dietary selenium intake. Low level of selenium has been related with higher mortality risk, dysfunction of an immune system, and mental failure. Selenium supplementation or higher selenium content has antiviral outcomes and is necessary for effective reproduction of male and female, also decreases the threat of chronic disease (autoimmune thyroid). Generally, some advantages of higher content of selenium have been shown in various potential studies regarding lung, colorectal, prostate and bladder cancers risk, nevertheless results depicted from different trials have been diverse, which perhaps indicates the evidence that supplementation will merely grant advantage if the intakes of a nutrient is deficient. In conclusion, the over-all people should be advised against the usage of Se supplements for prevention of cardiovascular, hepatopathies, or cancer diseases, as advantages of Se supplements are still ambiguous, and their haphazard usage could result in an increased Se toxicity risk. The associations among Se intake/status and health, or disease risk, are complicated and need exposition to notify medical practice, to improve dietary recommendations, and to develop adequate communal health guidelines.\n\n---\n\n### PMID: 12756490\n**Title:** The selenium and vitamin E cancer prevention trial.\n**Authors:** Klein Eric A, Lippman Scott M, Thompson Ian M, Goodman Phyllis J, Albanes Demetrius et al.\n**Journal:** World journal of urology (2003)\n**Abstract:**\nBACKGROUND: Evidence suggests that both selenium and vitamin E reduce the risk of prostate cancer. The Selenium and Vitamin E Cancer Prevention Trial (SELECT) is a randomized, prospective, double-blind study designed to determine whether selenium and vitamin E alone and in combination can reduce the risk of prostate cancer among healthy men.\n\nMATERIALS AND METHODS: The preclinical and epidemiological evidence supporting a role for selenium and vitamin E as chemopreventive agents in prostate cancer are reviewed, and details of the trial design are presented. RESULTS. Preclinical, epidemiological, and phase III data from randomized, placebo-controlled clinical trials suggest that both selenium and vitamin E have potential efficacy in prostate cancer prevention. SELECT is a 2x2 factorial study with an accrual goal of 32,400 men with nonsuspicious DRE and serum PSA of 4 ng/ml or lower.\n\nCONCLUSIONS: SELECT is the second large-scale study of chemoprevention for prostate cancer. Enrollment began in 2001 with final results anticipated in 2013.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Does selenium help prevent cancer?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 36480969\n**Title:** Micronutrient Supplementation to Reduce Cardiovascular Risk.\n**Authors:** An Peng, Wan Sitong, Luo Yongting, Luo Junjie, Zhang Xu et al.\n**Journal:** Journal of the American College of Cardiology (2022)\n**Abstract:**\nBACKGROUND: Healthy dietary patterns are rich in micronutrients, but their influence on cardiovascular disease (CVD) risks has not been systematically quantified.\n\nOBJECTIVES: The goal of this study was to provide a comprehensive and most up-to-date evidence-based map that systematically quantifies the impact of micronutrients on CVD outcomes.\n\nMETHODS: This study comprised a systematic review and meta-analysis of randomized controlled intervention trials of micronutrients on CVD risk factors and clinical events.\n\nRESULTS: A total of 884 randomized controlled intervention trials evaluating 27 types of micronutrients among 883,627 participants (4,895,544 person-years) were identified. Supplementation with n-3 fatty acid, n-6 fatty acid, l-arginine, l-citrulline, folic acid, vitamin D, magnesium, zinc, α-lipoic acid, coenzyme Q10, melatonin, catechin, curcumin, flavanol, genistein, and quercetin showed moderate- to high-quality evidence for reducing CVD risk factors. Specifically, n-3 fatty acid supplementation decreased CVD mortality (relative risk [RR]: 0.93; 95% CI: 0.88-0.97), myocardial infarction (RR: 0.85; 95% CI: 0.78-0.92), and coronary heart disease events (RR: 0.86; 95% CI: 0.80-0.93). Folic acid supplementation decreased stroke risk (RR: 0.84; 95% CI: 0.72-0.97), and coenzyme Q10 supplementation decreased all-cause mortality events (RR: 0.68; 95% CI: 0.49-0.94). Vitamin C, vitamin D, vitamin E, and selenium showed no effect on CVD or type 2 diabetes risk. β-carotene supplementation increased all-cause mortality (RR: 1.10; 95% CI: 1.05-1.15), CVD mortality events (RR: 1.12; 95% CI: 1.06-1.18), and stroke risk (RR: 1.09; 95% CI: 1.01-1.17).\n\nCONCLUSIONS: Supplementation of some but not all micronutrients may benefit cardiometabolic health. This study highlights the importance of micronutrient diversity and the balance of benefits and risks to promote and maintain cardiovascular health in diverse populations. (Antioxidant Supplementation in the Prevention and Treatment of Cardiovascular Diseases; CRD42022315165).\n\n---\n\n### PMID: 22004275\n**Title:** Effects of selenium supplements on cancer prevention: meta-analysis of randomized controlled trials.\n**Authors:** Lee Eun-Hyun, Myung Seung-Kwon, Jeon Young-Jee, Kim Yeol, Chang Yoon Jung et al.\n**Journal:** Nutrition and cancer (2011)\n**Abstract:**\nThis meta-analysis aimed to investigate the preventive effect of selenium supplements alone on cancer as reported by randomized controlled trials (RCTs). We searched PubMed, EMBASE, and the Cochrane Library in July 2009. Of the 461 articles searched, 8 articles on 9 RCTs, which included 152,538 total participants, 32,110 in antioxidant supplement groups, and 120,428 in placebo groups, were included. In a random-effects meta-analysis of all 9 RCTs, selenium supplementation alone was found to have an overall preventive effect on cancer incidence [relative risk (RR) = 0.76; 95% confidence interval (CI) = 0.58-0.99]. Among subgroup meta-analyses, the preventive effect of selenium supplementation alone on cancer was apparently observed in populations with a low baseline serum selenium level (<125.6 ng/mL) (RR = 0.64; 95% CI = 0.53 to 0.78; I(2) = 45.5%; n = 7) and in high-risk populations for cancer (RR = 0.68; 95% CI = 0.58 to 0.80; I(2) = 41.5%; n = 8). The meta-analysis of randomized controlled trials indicates that there is possible evidence to support the use of selenium supplements alone for cancer prevention in the low baseline serum selenium level population and in the high-risk population for cancer.\n\n---\n\n### PMID: 21990298\n**Title:** Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).\n**Authors:** Klein Eric A, Thompson Ian M, Tangen Catherine M, Crowley John J, Lucia M Scott et al.\n**Journal:** JAMA (2011)\n**Abstract:**\nCONTEXT: The initial report of the Selenium and Vitamin E Cancer Prevention Trial (SELECT) found no reduction in risk of prostate cancer with either selenium or vitamin E supplements but a statistically nonsignificant increase in prostate cancer risk with vitamin E. Longer follow-up and more prostate cancer events provide further insight into the relationship of vitamin E and prostate cancer.\n\nOBJECTIVE: To determine the long-term effect of vitamin E and selenium on risk of prostate cancer in relatively healthy men.\n\nDESIGN, SETTING, AND PARTICIPANTS: A total of 35,533 men from 427 study sites in the United States, Canada, and Puerto Rico were randomized between August 22, 2001, and June 24, 2004. Eligibility criteria included a prostate-specific antigen (PSA) of 4.0 ng/mL or less, a digital rectal examination not suspicious for prostate cancer, and age 50 years or older for black men and 55 years or older for all others. The primary analysis included 34,887 men who were randomly assigned to 1 of 4 treatment groups: 8752 to receive selenium; 8737, vitamin E; 8702, both agents, and 8696, placebo. Analysis reflect the final data collected by the study sites on their participants through July 5, 2011.\n\nINTERVENTIONS: Oral selenium (200 μg/d from L-selenomethionine) with matched vitamin E placebo, vitamin E (400 IU/d of all rac-α-tocopheryl acetate) with matched selenium placebo, both agents, or both matched placebos for a planned follow-up of a minimum of 7 and maximum of 12 years.\n\nMAIN OUTCOME MEASURES: Prostate cancer incidence.\n\nRESULTS: This report includes 54,464 additional person-years of follow-up and 521 additional cases of prostate cancer since the primary report. Compared with the placebo (referent group) in which 529 men developed prostate cancer, 620 men in the vitamin E group developed prostate cancer (hazard ratio [HR], 1.17; 99% CI, 1.004-1.36, P = .008); as did 575 in the selenium group (HR, 1.09; 99% CI, 0.93-1.27; P = .18), and 555 in the selenium plus vitamin E group (HR, 1.05; 99% CI, 0.89-1.22, P = .46). Compared with placebo, the absolute increase in risk of prostate cancer per 1000 person-years was 1.6 for vitamin E, 0.8 for selenium, and 0.4 for the combination.\n\nCONCLUSION: Dietary supplementation with vitamin E significantly increased the risk of prostate cancer among healthy men.\n\nTRIAL REGISTRATION: Clinicaltrials.gov Identifier: NCT00006392.\n\n---\n\n### PMID: 23552052\n**Title:** Selenium and prostate cancer prevention: insights from the selenium and vitamin E cancer prevention trial (SELECT).\n**Authors:** Nicastro Holly L, Dunn Barbara K\n**Journal:** Nutrients (2013)\n**Abstract:**\nThe Selenium and Vitamin E Cancer Prevention Trial (SELECT) was conducted to assess the efficacy of selenium and vitamin E alone, and in combination, on the incidence of prostate cancer. This randomized, double-blind, placebo-controlled, 2 × 2 factorial design clinical trial found that neither selenium nor vitamin E reduced the incidence of prostate cancer after seven years and that vitamin E was associated with a 17% increased risk of prostate cancer compared to placebo. The null result was surprising given the strong preclinical and clinical evidence suggesting chemopreventive activity of selenium. Potential explanations for the null findings include the agent formulation and dose, the characteristics of the cohort, and the study design. It is likely that only specific subpopulations may benefit from selenium supplementation; therefore, future studies should consider the baseline selenium status of the participants, age of the cohort, and genotype of specific selenoproteins, among other characteristics, in order to determine the activity of selenium in cancer prevention.\n\n---\n\n### PMID: 16313696\n**Title:** Selenium in cancer prevention: a review of the evidence and mechanism of action.\n**Authors:** Rayman Margaret P\n**Journal:** The Proceedings of the Nutrition Society (2005)\n**Abstract:**\nSe is an unusual trace element in having its own codon in mRNA that specifies its insertion into selenoproteins as selenocysteine (SeCys), by means of a mechanism requiring a large SeCys-insertion complex. This exacting insertion machinery for selenoprotein production has implications for the Se requirements for cancer prevention. If Se may protect against cancer, an adequate intake of Se is desirable. However, the level of intake in Europe and some parts of the world is not adequate for full expression of protective selenoproteins. The evidence for Se as a cancer preventive agent includes that from geographic, animal, prospective and intervention studies. Newly-published prospective studies on oesophageal, gastric-cardia and lung cancer have reinforced previous evidence, which is particularly strong for prostate cancer. Interventions with Se have shown benefit in reducing the risk of cancer incidence and mortality in all cancers combined, and specifically in liver, prostate, colo-rectal and lung cancers. The effect seems to be strongest in those individuals with the lowest Se status. As the level of Se that appears to be required for optimal effect is higher than that previously understood to be required to maximise the activity of selenoenzymes, the question has been raised as to whether selenoproteins are involved in the anti-cancer process. However, recent evidence showing an association between Se, reduction of DNA damage and oxidative stress together with data showing an effect of selenoprotein genotype on cancer risk implies that selenoproteins are indeed implicated. The likelihood of simultaneous and consecutive effects at different cancer stages still allows an important role for anti-cancer Se metabolites such as methyl selenol formed from gamma-glutamyl-selenomethyl-SeCys and selenomethyl-SeCys, components identified in certain plants and Se-enriched yeast that have anti-cancer effects. There is some evidence that Se may affect not only cancer risk but also progression and metastasis. Current primary and secondary prevention trials of Se are underway in the USA, including the Selenium and Vitamin E Cancer Prevention Trial (SELECT) relating to prostate cancer, although a large European trial is still desirable given the likelihood of a stronger effect in populations of lower Se status.\n\n---\n\n### PMID: 16184479\n**Title:** Intake of selenium in the prevention of prostate cancer: a systematic review and meta-analysis.\n**Authors:** Etminan Mahyar, FitzGerald J Mark, Gleave Martin, Chambers Keith\n**Journal:** Cancer causes & control : CCC (2005)\n**Abstract:**\nBACKGROUND: Recent studies have suggested that selenium intake may prevent the risk of developing prostate cancer. Results from some of these studies have given conflicting results. Because of these discrepant results we sought to explore the association between selenium intake and prostate cancer by conducting a systematic review and meta-analysis of the literature.\n\nMETHODS: We systematically searched MEDLINE, EMBASE and Cochrane Library between 1966 and May 2005 for articles that examined the association between intake of selenium and the risk of prostate cancer. We abstracted the data from relevant studies. A random effects model was used to estimate pooled relative risks for both cohort and case-control studies. Heterogeneity was assessed graphically using a Funnel Plot.\n\nRESULTS: Sixteen studies (eleven cohort studies and five case-control studies) were included in the final analysis. The pooled relative risk of prostate cancer for any intake of selenium was 0.72 (0.61-0.84) for cohort studies and 0.74 (0.61-1.39) for case-control studies. The pooled relative risk of moderate intake was 0.74 (0.61-0.90) for cohort studies and 0.74 (0.39-1.39) for case-control studies. A dose-response trend was observed when we stratified the studies by disease severity.\n\nCONCLUSION: The results of our systematic review suggest that selenium intake may reduce the risk of prostate cancer. The results confirm the need for large randomized controlled trials, which are ongoing, to answer this question.\n\n---\n\n### PMID: 27000312\n**Title:** Modifiable risk factors for the prevention of bladder cancer: a systematic review of meta-analyses.\n**Authors:** Al-Zalabani Abdulmohsen H, Stewart Kelly F J, Wesselius Anke, Schols Annemie M W J, Zeegers Maurice P\n**Journal:** European journal of epidemiology (2016)\n**Abstract:**\nEach year, 430,000 people are diagnosed with bladder cancer. Due to the high recurrence rate of the disease, primary prevention is paramount. Therefore, we reviewed all meta-analyses on modifiable risk factors of primary bladder cancer. PubMed, Embase and Cochrane database were systematically searched for meta-analyses on modifiable risk factors published between 1995 and 2015. When appropriate, meta-analyses (MA) were combined in meta-meta-analysis (MMA). If not, the most comprehensive MA was selected based on the number of primary studies included. Probability of causation was calculated for individual factors and a subset of lifestyle factors combined. Of 1496 articles identified, 5 were combined in MMA and 21 were most comprehensive on a single risk factor. Statistically significant associations were found for current (RR 3.14) or former (RR 1.83) cigarette smoking, pipe (RR 1.9) or cigar (RR 2.3) smoking, antioxidant supplementation (RR 1.52), obesity (RR 1.10), higher physical activity levels (RR 0.86), higher body levels of selenium (RR 0.61) and vitamin D (RR 0.75), and higher intakes of: processed meat (RR 1.22), vitamin A (RR 0.82), vitamin E (RR 0.82), folate (RR 0.84), fruit (RR 0.77), vegetables (RR 0.83), citrus fruit (RR 0.85), and cruciferous vegetables (RR 0.84). Finally, three occupations with the highest risk were tobacco workers (RR 1.72), dye workers (RR 1.58), and chimney sweeps (RR 1.53). The probability of causation for individual factors ranged from 4 to 68 %. The combined probability of causation was 81.8 %. Modification of lifestyle and occupational exposures can considerably reduce the bladder cancer burden. While smoking remains one of the key risk factors, also several diet-related and occupational factors are very relevant.\n\n---\n\n### PMID: 22073154\n**Title:** Selenium and lung cancer: a systematic review and meta analysis.\n**Authors:** Fritz Heidi, Kennedy Deborah, Fergusson Dean, Fernandes Rochelle, Cooley Kieran et al.\n**Journal:** PloS one (2011)\n**Abstract:**\nBACKGROUND: Selenium is a natural health product widely used in the treatment and prevention of lung cancers, but large chemoprevention trials have yielded conflicting results. We conducted a systematic review of selenium for lung cancers, and assessed potential interactions with conventional therapies.\n\nMETHODS AND FINDINGS: Two independent reviewers searched six databases from inception to March 2009 for evidence pertaining to the safety and efficacy of selenium for lung cancers. Pubmed and EMBASE were searched to October 2009 for evidence on interactions with chemo- or radiation-therapy. In the efficacy analysis there were nine reports of five RCTs and two biomarker-based studies, 29 reports of 26 observational studies, and 41 preclinical studies. Fifteen human studies, one case report, and 36 preclinical studies were included in the interactions analysis. Based on available evidence, there appears to be a different chemopreventive effect dependent on baseline selenium status, such that selenium supplementation may reduce risk of lung cancers in populations with lower baseline selenium status (serum<106 ng/mL), but increase risk of lung cancers in those with higher selenium (≥ 121.6 ng/mL). Pooling data from two trials yielded no impact to odds of lung cancer, OR 0.93 (95% confidence interval 0.61-1.43); other cancers that were the primary endpoints of these trials, OR 1.51 (95%CI 0.70-3.24); and all-cause-death, OR 0.93 (95%CI 0.79-1.10). In the treatment of lung cancers, selenium may reduce cisplatin-induced nephrotoxicity and side effects associated with radiation therapy.\n\nCONCLUSIONS: Selenium may be effective for lung cancer prevention among individuals with lower selenium status, but at present should not be used as a general strategy for lung cancer prevention. Although promising, more evidence on the ability of selenium to reduce cisplatin and radiation therapy toxicity is required to ensure that therapeutic efficacy is maintained before any broad clinical recommendations can be made in this context.\n\n---\n\n### PMID: 29936712\n**Title:** The association between Selenium and Prostate Cancer: a Systematic Review and Meta-Analysis.\n**Authors:** Sayehmiri Kourosh, Azami Milad, Mohammadi Younes, Soleymani Ali, Tardeh Zainab\n**Journal:** Asian Pacific journal of cancer prevention : APJCP (2018)\n**Abstract:**\nBackground: Evidence of relationship between selenium and prostate cancer has been inconsistent. The present metaanalysis was conducted to determine relationship between selenium and prostate cancer. Methods: A systematic review and meta-analysis was carried out using preferred reporting items for systematic reviews and meta-analysis (PRISMA). We searched PubMed, Scopus, Web of Science, ScienceDirect, Embase, CINAHL, Cochrane Library, EBSCO and Google scholar search engines and the reference lists of the retrieved papers for relevant data, without any limitation regarding language or time until 2016. Heterogeneity among studies was evaluated using Q test and I2 Index. Finally, a random effects model was used for combining results using STATA software version 11.1. P<0.05 was considered significant. Results: Thirty-eight studies including 36,419 cases and 105,293 controls were included in the final analysis. The pooled relative risk (RR) of relation between selenium and prostate cancer was 0.86 (95% Confidence Interval [CI]:0.78-0.94). Sub-group analyses based on case-control, cohort, and RCT studies gave values of 0.89 (95% CI: 0.80-1.00), 0.77 (95% CI: 0.52-1.14) and 0.90 (95% CI: 0.74-1.09), respectively. RRs based on serum, plasma and nail samples were 0.69 (95% CI: 0.51-0.95), 0.85 (95% CI: 0.61-1.17), 0.66 (95% CI: 0.41-1.05), respectively. According to 10 studies, investigated the relation between advanced prostate cancer and selenium in which the RR was 0.67 (95% CI: 0.52-0.87). Conclusions: This meta-analysis indicated that selenium most probably has a protective role against development of prostate cancer and its progression to advanced stages. Therefore, selenium supplementation can be proposed for prevention of prostate cancer.\n\n---\n\n### PMID: 29788239\n**Title:** Circulating Selenium and Prostate Cancer Risk: A Mendelian Randomization Analysis.\n**Authors:** Yarmolinsky James, Bonilla Carolina, Haycock Philip C, Langdon Ryan J Q, Lotta Luca A et al.\n**Journal:** Journal of the National Cancer Institute (2018)\n**Abstract:**\nIn the Selenium and Vitamin E Cancer Prevention Trial (SELECT), selenium supplementation (causing a median 114 μg/L increase in circulating selenium) did not lower overall prostate cancer risk, but increased risk of high-grade prostate cancer and type 2 diabetes. Mendelian randomization analysis uses genetic variants to proxy modifiable risk factors and can strengthen causal inference in observational studies. We constructed a genetic instrument comprising 11 single nucleotide polymorphisms robustly (P < 5 × 10-8) associated with circulating selenium in genome-wide association studies. In a Mendelian randomization analysis of 72 729 men in the PRACTICAL Consortium (44 825 case subjects, 27 904 control subjects), 114 μg/L higher genetically elevated circulating selenium was not associated with prostate cancer (odds ratio [OR] = 1.01, 95% confidence interval [CI] = 0.89 to 1.13). In concordance with findings from SELECT, selenium was weakly associated with advanced (including high-grade) prostate cancer (OR = 1.21, 95% CI = 0.98 to 1.49) and type 2 diabetes (OR = 1.18, 95% CI = 0.97 to 1.43; in a type 2 diabetes genome-wide association study meta-analysis with up to 49 266 case subjects and 249 906 control subjects). Our Mendelian randomization analyses do not support a role for selenium supplementation in prostate cancer prevention and suggest that supplementation could have adverse effects on risks of advanced prostate cancer and type 2 diabetes.\n\n---\n\n### PMID: 29268101\n**Title:** Developmental selenium exposure and health risk in daily foodstuffs: A systematic review and meta-analysis.\n**Authors:** Ullah Habib, Liu Guijian, Yousaf Balal, Ali Muhammad Ubaid, Abbas Qumber et al.\n**Journal:** Ecotoxicology and environmental safety (2018)\n**Abstract:**\nSelenium (Se) is a trace mineral and an essential nutrient of vital importance to human health in trace amounts. It acts as an antioxidant in both humans and animals, immunomodulator and also involved in the control of specific endocrine pathways. The aim of this work is to provide a brief knowledge on selenium content in daily used various foodstuffs, nutritional requirement and its various health consequences. In general, fruits and vegetables contain low content of selenium, with some exceptions. Selenium level in meat, eggs, poultry and seafood is usually high. For most countries, cereals, legumes, and derivatives are the major donors to the dietary selenium intake. Low level of selenium has been related with higher mortality risk, dysfunction of an immune system, and mental failure. Selenium supplementation or higher selenium content has antiviral outcomes and is necessary for effective reproduction of male and female, also decreases the threat of chronic disease (autoimmune thyroid). Generally, some advantages of higher content of selenium have been shown in various potential studies regarding lung, colorectal, prostate and bladder cancers risk, nevertheless results depicted from different trials have been diverse, which perhaps indicates the evidence that supplementation will merely grant advantage if the intakes of a nutrient is deficient. In conclusion, the over-all people should be advised against the usage of Se supplements for prevention of cardiovascular, hepatopathies, or cancer diseases, as advantages of Se supplements are still ambiguous, and their haphazard usage could result in an increased Se toxicity risk. The associations among Se intake/status and health, or disease risk, are complicated and need exposition to notify medical practice, to improve dietary recommendations, and to develop adequate communal health guidelines.\n\n---\n\n### PMID: 12756490\n**Title:** The selenium and vitamin E cancer prevention trial.\n**Authors:** Klein Eric A, Lippman Scott M, Thompson Ian M, Goodman Phyllis J, Albanes Demetrius et al.\n**Journal:** World journal of urology (2003)\n**Abstract:**\nBACKGROUND: Evidence suggests that both selenium and vitamin E reduce the risk of prostate cancer. The Selenium and Vitamin E Cancer Prevention Trial (SELECT) is a randomized, prospective, double-blind study designed to determine whether selenium and vitamin E alone and in combination can reduce the risk of prostate cancer among healthy men.\n\nMATERIALS AND METHODS: The preclinical and epidemiological evidence supporting a role for selenium and vitamin E as chemopreventive agents in prostate cancer are reviewed, and details of the trial design are presented. RESULTS. Preclinical, epidemiological, and phase III data from randomized, placebo-controlled clinical trials suggest that both selenium and vitamin E have potential efficacy in prostate cancer prevention. SELECT is a 2x2 factorial study with an accrual goal of 32,400 men with nonsuspicious DRE and serum PSA of 4 ng/ml or lower.\n\nCONCLUSIONS: SELECT is the second large-scale study of chemoprevention for prostate cancer. Enrollment began in 2001 with final results anticipated in 2013.\n\n---\n\n## Draft brief\n\n# Does Selenium Help Prevent Cancer?\n\n**Question:** Does selenium help prevent cancer?\n\n---\n\n## The short answer\n\nProbably not for most people. The largest and most rigorous trial (SELECT, 35,000+ men) found selenium supplements did **not** reduce prostate cancer risk and may have slightly increased it [PMID: 21990298]. However, there is consistent evidence that people who already have **low** selenium levels may see some benefit — meaning supplements might help if you're deficient, but could be useless or harmful if you're not [PMID: 22004275, PMID: 22073154].\n\n## Key findings\n\n- **The SELECT trial** (the gold-standard study) found selenium did not prevent prostate cancer. After extended follow-up, there was even a non-significant trend toward *increased* risk (HR 1.09) [PMID: 21990298].\n- **A Mendelian randomization study** (using genetics to simulate lifelong selenium exposure) found no protective effect for prostate cancer and suggested selenium might *increase* risk of advanced prostate cancer and type 2 diabetes [PMID: 29788239].\n- **A meta-analysis of 9 RCTs** (152,000+ participants) found selenium reduced overall cancer incidence — but only in people with **low baseline selenium** (<125.6 ng/mL) and in high-risk populations [PMID: 22004275].\n- **For lung cancer**, selenium may reduce risk in populations with low selenium status (serum <106 ng/mL) but may *increase* risk in those with higher levels (≥121.6 ng/mL) [PMID: 22073154].\n- **For bladder cancer**, higher body selenium levels were associated with lower risk (RR 0.61), though this comes from observational data, not trials [PMID: 27000312].\n- **A large prostate cancer meta-analysis** (38 studies) found a modest protective association (RR 0.86), particularly for advanced disease — but this contradicts the SELECT trial's null result, likely because observational studies captured people with low baseline selenium [PMID: 29936712].\n\n## What is unknown\n\n- **What selenium level is \"low enough\" to benefit from supplementation?** The threshold varies across studies and by cancer type. No clear clinical cutoff exists for recommending supplements.\n- **Does the form of selenium matter?** SELECT used L-selenomethionine; earlier positive trials used selenium-enriched yeast. This difference may partly explain conflicting results [PMID: 23552052].\n- **Are certain genetic profiles more responsive?** Selenoprotein gene variants may determine who benefits, but this hasn't been tested in large trials [PMID: 23552052, PMID: 16313696].\n\n## Confidence: Medium\n\nMultiple large studies and meta-analyses exist, but they point in different directions. The contradiction is likely explained by baseline selenium status: supplements help the deficient but not the replete. For people eating a typical Western diet (generally selenium-adequate), the best evidence says selenium supplements do not prevent cancer and may cause harm.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"The largest and most rigorous trial (SELECT, 35,000+ men) found selenium supplements did **not** reduce prostate cancer risk and may have slightly increased it [PMID: 21990298].\"\n  Numbers not found in the cited abstract(s): 35000\n- \"**A meta-analysis of 9 RCTs** (152,000+ participants) found selenium reduced overall cancer incidence — but only in people with **low baseline selenium** (<125.6 ng/mL) and in high-risk populations [PMID: 22004275].\"\n  Numbers not found in the cited abstract(s): 152000\n- \"**A large prostate cancer meta-analysis** (38 studies) found a modest protective association (RR 0.86), particularly for advanced disease — but this contradicts the SELECT trial's null result, likely because observational studies captured people with low baseline selenium [PMID: 29936712].\"\n  Numbers not found in the cited abstract(s): 38\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Does Selenium Help Prevent Cancer?\n\n**Question:** Does selenium help prevent cancer?\n\n---\n\n## The short answer\n\nProbably not for most people. The largest and most rigorous trial (SELECT, 34,887 randomized men) found selenium supplements did **not** reduce prostate cancer risk and showed a non-significant increase [PMID: 21990298]. However, there is consistent evidence that people who already have **low** selenium levels may see some benefit — meaning supplements might help if you're deficient, but could be useless or harmful if you're not [PMID: 22004275, PMID: 22073154].\n\n## Key findings\n\n- **The SELECT trial** (the gold-standard study) found selenium did not prevent prostate cancer. After extended follow-up, there was a non-significant trend toward *increased* risk (HR 1.09; 99% CI 0.93–1.27; P = .18) [PMID: 21990298].\n- **A Mendelian randomization study** (using genetics to simulate lifelong selenium exposure) found no association with overall prostate cancer risk (OR 1.01; 95% CI 0.89–1.13) and suggested selenium might be weakly associated with increased risk of advanced prostate cancer (OR 1.21; 95% CI 0.98–1.49) and type 2 diabetes (OR 1.18; 95% CI 0.97–1.43) [PMID: 29788239].\n- **A meta-analysis of 9 RCTs** (152,538 total participants) found selenium reduced overall cancer incidence (RR 0.76; 95% CI 0.58–0.99) — but the effect was apparent only in people with **low baseline serum selenium** (<125.6 ng/mL) (RR 0.64; 95% CI 0.53–0.78) and in high-risk populations for cancer (RR 0.68; 95% CI 0.58–0.80) [PMID: 22004275].\n- **For lung cancer**, selenium may reduce risk in populations with lower baseline selenium status (serum <106 ng/mL) but may *increase* risk in those with higher selenium (≥121.6 ng/mL). Pooling data from two trials showed no overall impact on lung cancer odds (OR 0.93; 95% CI 0.61–1.43) [PMID: 22073154].\n- **For bladder cancer**, higher body levels of selenium were associated with lower risk (RR 0.61), though this comes from observational data reviewed in meta-analyses, not trials [PMID: 27000312].\n- **A prostate cancer meta-analysis** (38 studies, 36,419 cases and 105,293 controls) found a modest protective association (pooled RR 0.86; 95% CI 0.78–0.94), particularly for advanced disease (RR 0.67; 95% CI 0.52–0.87) — but this included observational studies and RCTs combined, and the sub-group analysis of RCTs alone was not statistically significant (RR 0.90; 95% CI 0.74–1.09) [PMID: 29936712].\n\n## What is unknown\n\n- **What selenium level is \"low enough\" to benefit from supplementation?** The threshold varies across studies and by cancer type. No clear clinical cutoff exists for recommending supplements.\n- **Does the form of selenium matter?** SELECT used L-selenomethionine; the trial design review noted that preclinical and epidemiological evidence had supported selenium's potential efficacy, but the form and dose may partly explain conflicting results [PMID: 23552052].\n- **Are certain genetic profiles more responsive?** The SELECT review noted that selenoprotein genotype and baseline selenium status of participants should be considered in future studies [PMID: 23552052]. Earlier evidence suggested an association between selenoprotein genotype and cancer risk [PMID: 16313696].\n\n## Confidence: Medium\n\nMultiple large studies and meta-analyses exist, but they point in different directions. The contradiction is likely explained by baseline selenium status: supplements appear to benefit those with low selenium levels but not those who are already replete. For people eating a typical Western diet (generally selenium-adequate), the best evidence says selenium supplements do not prevent cancer and may cause harm.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Does Selenium Help Prevent Cancer?\n\n**Question:** Does selenium help prevent cancer?\n\n---\n\n## The short answer\n\nProbably not for most people. The largest and most rigorous trial (SELECT, 35,000+ men) found selenium supplements did **not** reduce prostate cancer risk and may have slightly increased it [PMID: 21990298]. However, there is consistent evidence that people who already have **low** selenium levels may see some benefit — meaning supplements might help if you're deficient, but could be useless or harmful if you're not [PMID: 22004275, PMID: 22073154].\n\n## Key findings\n\n- **The SELECT trial** (the gold-standard study) found selenium did not prevent prostate cancer. After extended follow-up, there was even a non-significant trend toward *increased* risk (HR 1.09) [PMID: 21990298].\n- **A Mendelian randomization study** (using genetics to simulate lifelong selenium exposure) found no protective effect for prostate cancer and suggested selenium might *increase* risk of advanced prostate cancer and type 2 diabetes [PMID: 29788239].\n- **A meta-analysis of 9 RCTs** (152,000+ participants) found selenium reduced overall cancer incidence — but only in people with **low baseline selenium** (<125.6 ng/mL) and in high-risk populations [PMID: 22004275].\n- **For lung cancer**, selenium may reduce risk in populations with low selenium status (serum <106 ng/mL) but may *increase* risk in those with higher levels (≥121.6 ng/mL) [PMID: 22073154].\n- **For bladder cancer**, higher body selenium levels were associated with lower risk (RR 0.61), though this comes from observational data, not trials [PMID: 27000312].\n- **A large prostate cancer meta-analysis** (38 studies) found a modest protective association (RR 0.86), particularly for advanced disease — but this contradicts the SELECT trial's null result, likely because observational studies captured people with low baseline selenium [PMID: 29936712].\n\n## What is unknown\n\n- **What selenium level is \"low enough\" to benefit from supplementation?** The threshold varies across studies and by cancer type. No clear clinical cutoff exists for recommending supplements.\n- **Does the form of selenium matter?** SELECT used L-selenomethionine; earlier positive trials used selenium-enriched yeast. This difference may partly explain conflicting results [PMID: 23552052].\n- **Are certain genetic profiles more responsive?** Selenoprotein gene variants may determine who benefits, but this hasn't been tested in large trials [PMID: 23552052, PMID: 16313696].\n\n## Confidence: Medium\n\nMultiple large studies and meta-analyses exist, but they point in different directions. The contradiction is likely explained by baseline selenium status: supplements help the deficient but not the replete. For people eating a typical Western diet (generally selenium-adequate), the best evidence says selenium supplements do not prevent cancer and may cause harm.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 56,
+        "numbers_matched": 55,
+        "flagged": 1
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 8,
+        "flagged": 3
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:53:03Z",
+        "action": "search_started",
+        "detail": "Does selenium help prevent cancer?"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:09Z",
+        "action": "search_queries_generated",
+        "detail": "selenium cancer prevention | (selenium OR selenomethionine OR sodium selenite OR selenized yeast) AND (cancer prevention OR neoplasms/prevention and control OR chemoprevention) AND (systematic review OR meta-analysis) | (selenium[MeSH]) AND (neoplasms[MeSH]) AND (prevention and control[Subheading]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt]) | (selenium supplementation) AND (cancer risk OR cancer incidence OR cancer mortality) AND (randomized controlled trial OR RCT OR placebo-controlled OR meta-analysis)"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:10Z",
+        "action": "pubmed_searched",
+        "detail": "\"selenium cancer prevention\" -> 2409 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:19Z",
+        "action": "pubmed_searched",
+        "detail": "\"(selenium OR selenomethionine OR sodium selenite OR selenized yeast) AND (cancer prevention OR neoplasms/prevention and control OR chemoprevention) AND (systematic review OR meta-analysis)\" -> 94 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:32Z",
+        "action": "pubmed_searched",
+        "detail": "\"(selenium[MeSH]) AND (neoplasms[MeSH]) AND (prevention and control[Subheading]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt])\" -> 85 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:43Z",
+        "action": "pubmed_searched",
+        "detail": "\"(selenium supplementation) AND (cancer risk OR cancer incidence OR cancer mortality) AND (randomized controlled trial OR RCT OR placebo-controlled OR meta-analysis)\" -> 172 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:48Z",
+        "action": "papers_ranked",
+        "detail": "89 papers scored. Top 12 selected (scores 16-7). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:54:10Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:10Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:31Z",
+        "action": "synthesis_generated",
+        "detail": "2962 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:19Z",
+        "action": "receipt_check_draft",
+        "detail": "8/11 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:19Z",
+        "action": "cross_examination_completed",
+        "detail": "3748 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:19Z",
+        "action": "receipt_check_final",
+        "detail": "55/56 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "selenium cancer prevention",
+        "strategy": "Broad search for any literature on selenium and cancer prevention",
+        "total_hits": 2409,
+        "returned": [
+          "16313696",
+          "12756490",
+          "22381456",
+          "12684129",
+          "30189735",
+          "16935405",
+          "39970692",
+          "22004275",
+          "16325529",
+          "19514899",
+          "15753149",
+          "15213714",
+          "11799925",
+          "23725109",
+          "23552052",
+          "16184479",
+          "11568452",
+          "21717786",
+          "10332922",
+          "18763256",
+          "6364357",
+          "11458820",
+          "21567081",
+          "11799923",
+          "19769465"
+        ],
+        "querytranslation": "(\"selenium\"[Supplementary Concept] OR \"selenium\"[All Fields] OR \"selenium\"[MeSH Terms] OR \"selenium s\"[All Fields] OR \"seleniums\"[All Fields]) AND (\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields]) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields])"
+      },
+      {
+        "query": "(selenium OR selenomethionine OR sodium selenite OR selenized yeast) AND (cancer prevention OR neoplasms/prevention and control OR chemoprevention) AND (systematic review OR meta-analysis)",
+        "strategy": "Targeted search for systematic reviews and meta-analyses on selenium supplementation and cancer prevention",
+        "total_hits": 94,
+        "returned": [
+          "36480969",
+          "26786590",
+          "20594533",
+          "22004275",
+          "27000312",
+          "26354897",
+          "30288994",
+          "24217421",
+          "28415774",
+          "21765007",
+          "28631307",
+          "22073154",
+          "29936712",
+          "39584095",
+          "27885969",
+          "16184479",
+          "26225683",
+          "39090615",
+          "35267927",
+          "41148594",
+          "38608596",
+          "33562028",
+          "29788239",
+          "29268101",
+          "30570346"
+        ],
+        "querytranslation": "(\"selenium\"[Supplementary Concept] OR \"selenium\"[All Fields] OR \"selenium\"[MeSH Terms] OR \"selenium s\"[All Fields] OR \"seleniums\"[All Fields] OR (\"selenomethionine\"[Supplementary Concept] OR \"selenomethionine\"[All Fields] OR \"selenomethionine\"[MeSH Terms] OR \"selenomethionines\"[All Fields]) OR (\"sodium selenite\"[Supplementary Concept] OR \"sodium selenite\"[All Fields] OR \"sodium selenite\"[MeSH Terms] OR (\"sodium\"[All Fields] AND \"selenite\"[All Fields])) OR ((\"selenates\"[All Fields] OR \"selenic acid\"[Supplementary Concept] OR \"selenic acid\"[All Fields] OR \"selenate\"[All Fields] OR \"selenic acid\"[MeSH Terms] OR (\"selenic\"[All Fields] AND \"acid\"[All Fields]) OR \"selenic\"[All Fields] OR \"selenized\"[All Fields]) AND (\"yeast s\"[All Fields] OR \"yeasts\"[MeSH Terms] OR \"yeasts\"[All Fields] OR \"yeast\"[All Fields] OR \"yeast, dried\"[MeSH Terms] OR (\"yeast\"[All Fields] AND \"dried\"[All Fields]) OR \"dried yeast\"[All Fields] OR \"saccharomyces cerevisiae\"[MeSH Terms] OR (\"saccharomyces\"[All Fields] AND \"cerevisiae\"[All Fields]) OR \"saccharomyces cerevisiae\"[All Fields]))) AND (((\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields]) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields])) OR \"neoplasms/prevention and control\"[MeSH Terms] OR (\"chemopreventers\"[All Fields] OR \"chemoprevention\"[MeSH Terms] OR \"chemoprevention\"[All Fields] OR \"chemopreventive\"[All Fields] OR \"chemopreventives\"[All Fields])) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]))"
+      },
+      {
+        "query": "(selenium[MeSH]) AND (neoplasms[MeSH]) AND (prevention and control[Subheading]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt])",
+        "strategy": "Search for randomized controlled trials examining selenium's role in cancer prevention using MeSH terms",
+        "total_hits": 85,
+        "returned": [
+          "21990298",
+          "19066370",
+          "24942646",
+          "35762420",
+          "37847504",
+          "14641992",
+          "29924331",
+          "27519183",
+          "14663472",
+          "23625906",
+          "25242051",
+          "1462677",
+          "16115341",
+          "25474530",
+          "16896036",
+          "29698447",
+          "27530657",
+          "25015649",
+          "34836131",
+          "28952237",
+          "28315910",
+          "8137333",
+          "20647337",
+          "14501380",
+          "1873448"
+        ],
+        "querytranslation": "\"selenium\"[MeSH Terms] AND \"neoplasms\"[MeSH Terms] AND \"prevention and control\"[MeSH Subheading] AND (\"randomized controlled trial\"[Publication Type] OR \"controlled clinical trial\"[Publication Type])"
+      },
+      {
+        "query": "(selenium supplementation) AND (cancer risk OR cancer incidence OR cancer mortality) AND (randomized controlled trial OR RCT OR placebo-controlled OR meta-analysis)",
+        "strategy": "Focused search for high-quality evidence on whether selenium supplementation reduces cancer risk, incidence, or mortality",
+        "total_hits": 172,
+        "returned": [
+          "36480969",
+          "33003518",
+          "37781125",
+          "23552052",
+          "21990298",
+          "40674897",
+          "22073154",
+          "22004275",
+          "31511230",
+          "29936712",
+          "33053149",
+          "29268101",
+          "38734077",
+          "20661819",
+          "18173999",
+          "8015747",
+          "29788239",
+          "30899530",
+          "15142129",
+          "42909097",
+          "22524186",
+          "27000312",
+          "36672557",
+          "16842454",
+          "29376219"
+        ],
+        "querytranslation": "(\"selenium\"[Supplementary Concept] OR \"selenium\"[All Fields] OR \"selenium\"[MeSH Terms] OR \"selenium s\"[All Fields] OR \"seleniums\"[All Fields]) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields]) AND (((\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields]) AND (\"risk\"[MeSH Terms] OR \"risk\"[All Fields])) OR ((\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields]) AND (\"epidemiology\"[MeSH Subheading] OR \"epidemiology\"[All Fields] OR \"incidence\"[All Fields] OR \"incidence\"[MeSH Terms] OR \"incidences\"[All Fields] OR \"incident\"[All Fields] OR \"incidents\"[All Fields])) OR ((\"cancer s\"[All Fields] OR \"cancerated\"[All Fields] OR \"canceration\"[All Fields] OR \"cancerization\"[All Fields] OR \"cancerized\"[All Fields] OR \"cancerous\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"cancer\"[All Fields] OR \"cancers\"[All Fields]) AND (\"mortality\"[MeSH Terms] OR \"mortality\"[All Fields] OR \"mortalities\"[All Fields] OR \"mortality\"[MeSH Subheading]))) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR \"RCT\"[All Fields] OR \"placebo-controlled\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "36480969",
+        "title": "Micronutrient Supplementation to Reduce Cardiovascular Risk.",
+        "year": 2022,
+        "score": 16,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          1
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22004275",
+        "title": "Effects of selenium supplements on cancer prevention: meta-analysis of randomized controlled trials.",
+        "year": 2011,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          4,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21990298",
+        "title": "Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).",
+        "year": 2011,
+        "score": 12,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23552052",
+        "title": "Selenium and prostate cancer prevention: insights from the selenium and vitamin E cancer prevention trial (SELECT).",
+        "year": 2013,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          15,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16313696",
+        "title": "Selenium in cancer prevention: a review of the evidence and mechanism of action.",
+        "year": 2005,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16184479",
+        "title": "Intake of selenium in the prevention of prostate cancer: a systematic review and meta-analysis.",
+        "year": 2005,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27000312",
+        "title": "Modifiable risk factors for the prevention of bladder cancer: a systematic review of meta-analyses.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22073154",
+        "title": "Selenium and lung cancer: a systematic review and meta analysis.",
+        "year": 2011,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29936712",
+        "title": "The association between Selenium and Prostate Cancer: a Systematic Review and Meta-Analysis.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          13,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29788239",
+        "title": "Circulating Selenium and Prostate Cancer Risk: A Mendelian Randomization Analysis.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          23,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29268101",
+        "title": "Developmental selenium exposure and health risk in daily foodstuffs: A systematic review and meta-analysis.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          24,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12756490",
+        "title": "The selenium and vitamin E cancer prevention trial.",
+        "year": 2003,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26786590",
+        "title": "Selenium Exposure and Cancer Risk: an Updated Meta-analysis and Meta-regression.",
+        "year": 2016,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19066370",
+        "title": "Effect of selenium and vitamin E on risk of prostate cancer and other cancers: the Selenium and Vitamin E Cancer Prevention Trial (SELECT).",
+        "year": 2009,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33003518",
+        "title": "Dietary Factors and Supplements Influencing Prostate Specific-Antigen (PSA) Concentrations in Men with Prostate Cancer and Increased Cancer Risk: An Evidence Analysis Review Based on Randomized Controlled Trials.",
+        "year": 2020,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22381456",
+        "title": "Selenium and human health.",
+        "year": 2012,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20594533",
+        "title": "Chemoprevention of colorectal cancer: systematic review and economic evaluation.",
+        "year": 2010,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24942646",
+        "title": "Selenium supplementation in patients undergoing hematopoietic stem cell transplantation: effects on pro-inflammatory cytokines levels.",
+        "year": 2014,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37781125",
+        "title": "Selenium intake and multiple health-related outcomes: an umbrella review of meta-analyses.",
+        "year": 2023,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12684129",
+        "title": "SELECT: the selenium and vitamin E cancer prevention trial.",
+        "year": 2003,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35762420",
+        "title": "Effect of Dietary Methylseleninic Acid and Se-Methylselenocysteine on Carcinogen-Induced, Androgen-Promoted Prostate Carcinogenesis in Rats.",
+        "year": 2022,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30189735",
+        "title": "Selenium in the prevention and subsidiary therapy of cancer of soft tissues.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16935405",
+        "title": "Selenium: from cancer prevention to DNA damage.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39970692",
+        "title": "Selenium-containing compounds, selenium nanoparticles and selenoproteins in the prevention and treatment of lung cancer.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16325529",
+        "title": "Chemical forms of selenium for cancer prevention.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19514899",
+        "title": "Selenium and selenium-antagonistic elements in nutritional cancer prevention.",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15753149",
+        "title": "Selenium and vitamin E cancer prevention trial.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15213714",
+        "title": "Status of selenium in prostate cancer prevention.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11799925",
+        "title": "Impact of selenium and cancer-prevention findings on the nutrition-health paradigm.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23725109",
+        "title": "Review of selenium and prostate cancer prevention.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11568452",
+        "title": "An analysis of cancer prevention by selenium.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21717786",
+        "title": "[Selenium and cancer: from prevention to treatment].",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10332922",
+        "title": "Selenium and prostate cancer prevention.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18763256",
+        "title": "Selenium and the prevention of prostate and colorectal cancer.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6364357",
+        "title": "Selenium and cancer prevention.",
+        "year": 1983,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "11458820",
+        "title": "Selenium in cancer prevention: clinical issues and implications.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "21567081",
+        "title": "Molecular targets of selenium in prostate cancer prevention (Review).",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11799923",
+        "title": "Molecular targets for selenium in cancer prevention.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19769465",
+        "title": "Selenium and the selenoprotein thioredoxin reductase in the prevention, treatment and diagnostics of cancer.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26354897",
+        "title": "A systematic review of dietary, nutritional, and physical activity interventions for the prevention of prostate cancer progression and mortality.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30288994",
+        "title": "Micronutrient Intake and Risk of Hematological Malignancies in Adults: A Systematic Review and Meta-analysis of Cohort Studies.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24217421",
+        "title": "Vitamin and mineral supplements in the primary prevention of cardiovascular disease and cancer: An updated systematic evidence review for the U.S. Preventive Services Task Force.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28415774",
+        "title": "Chemoprevention of prostate cancer in men with high-grade prostatic intraepithelial neoplasia (HGPIN): a systematic review and adjusted indirect treatment comparison.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21765007",
+        "title": "Serum selenium, genetic variation in selenoenzymes, and risk of colorectal cancer: primary analysis from the Women's Health Initiative Observational Study and meta-analysis.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28631307",
+        "title": "Interventions for the prevention of recurrent erysipelas and cellulitis.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39584095",
+        "title": "Selenium deficiency in inflammatory bowel disease: A comprehensive meta-analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27885969",
+        "title": "36th International Symposium on Intensive Care and Emergency Medicine : Brussels, Belgium. 15-18 March 2016.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Conference Proceedings"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26225683",
+        "title": "Diet and Colorectal Cancer Risk in Asia--a Systematic Review.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39090615",
+        "title": "The preventive and carcinogenic effect of metals on cancer: a systematic review.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35267927",
+        "title": "Selenium Status in Patients with Chronic Liver Disease: A Systematic Review and Meta-Analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41148594",
+        "title": "The Association Between Selenium Levels and Risk of Prostate Cancer: A Systematic Review and Meta-analysis of 16,964 Participants (1980-2024).",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38608596",
+        "title": "Effects of natural extract interventions in prostate cancer: A systematic review and network meta-analysis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33562028",
+        "title": "Selenium and Dogs: A Systematic Review.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30570346",
+        "title": "Does dietary intake of selenium protect against cancer? A systematic review and meta-analysis of population-based prospective studies.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37847504",
+        "title": "Selenium and Vitamin E for Prevention of Non-Muscle-Invasive Bladder Cancer Recurrence and Progression: A Randomized Clinical Trial.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14641992",
+        "title": "Adjuvant systemic therapies in early-stage non-small-cell lung cancer.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29924331",
+        "title": "Higher Plasma Selenium Concentrations Are Associated with Increased Odds of Prevalent Type 2 Diabetes.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27519183",
+        "title": "Opportunities and challenges in incorporating ancillary studies into a cancer prevention randomized clinical trial.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14663472",
+        "title": "Is low-grade prostatic intraepithelial neoplasia a risk factor for cancer?",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23625906",
+        "title": "Studying the effect of antioxidants on cytogenetic manifestations of solvent exposure in the paint industry.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25242051",
+        "title": "Retention of black and white participants in the selenium and vitamin E cancer prevention trial (SWOG-coordinated intergroup study S0000).",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1462677",
+        "title": "[Protection from uv-light-induced oxidative stress by nutritional radical scavengers].",
+        "year": 1992,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16115341",
+        "title": "Antioxidant status and risk of cancer in the SU.VI.MAX study: is the effect of supplementation dependent on baseline levels?",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25474530",
+        "title": "Mediation analysis demonstrates that trans-eQTLs are often explained by cis-mediation: a genome-wide analysis among 1,800 South Asians.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16896036",
+        "title": "Design and progress of a trial of selenium to prevent prostate cancer among men with high-grade prostatic intraepithelial neoplasia.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29698447",
+        "title": "Celecoxib use and circulating oxylipins in a colon polyp prevention trial.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27530657",
+        "title": "Selenium Supplementation for Prevention of Colorectal Adenomas and Risk of Associated Type 2 Diabetes.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25015649",
+        "title": "Multicenter, phase III trial comparing selenium supplementation with observation in gynecologic radiation oncology: follow-up analysis of the survival data 6 years after cessation of randomization.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34836131",
+        "title": "A Protective Role for Arachidonic Acid Metabolites against Advanced Colorectal Adenoma in a Phase III Trial of Selenium.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28952237",
+        "title": "The role of nutrition in the prevention of prostatic adenocarcinoma.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "28315910",
+        "title": "Effect of selenium supplementation for protection of salivary glands from iodine-131 radiation damage in patients with differentiated thyroid cancer.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8137333",
+        "title": "Prevention of esophageal cancer: the nutrition intervention trials in Linxian, China. Linxian Nutrition Intervention Trials Study Group.",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20647337",
+        "title": "Oral selenium supplementation has no effect on prostate-specific antigen velocity in men undergoing active surveillance for localized prostate cancer.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase II",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14501380",
+        "title": "Selenium and prevention of prostate cancer in high-risk men: the Negative Biopsy Study.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1873448",
+        "title": "Feasibility of conducting a lung-cancer chemoprevention trial among tin miners in Yunnan, P. R. China.",
+        "year": 1991,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40674897",
+        "title": "Selenium exposure and risk of skin cancer: A systematic review and dose-response meta-analysis of epidemiologic evidence.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31511230",
+        "title": "Effects of Helicobacter pylori treatment and vitamin and garlic supplementation on gastric cancer incidence and mortality: follow-up of a randomized intervention trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33053149",
+        "title": "Selenium, antioxidants, cardiovascular disease, and all-cause mortality: a systematic review and meta-analysis of randomized controlled trials.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38734077",
+        "title": "Different Roles of Tocopherols and Tocotrienols in Chemoprevention and Treatment of Prostate Cancer.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20661819",
+        "title": "Efficacy of antioxidant vitamins and selenium supplement in prostate cancer prevention: a meta-analysis of randomized controlled trials.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18173999",
+        "title": "Efficacy of antioxidant supplementation in reducing primary cancer incidence and mortality: systematic review and meta-analysis.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8015747",
+        "title": "Micronutrient supplementation trials and the reduction of cancer and cerebrovascular incidence and mortality.",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30899530",
+        "title": "Selenium supplementation and insulin resistance in a randomized, clinical trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15142129",
+        "title": "Diet, anthropometric measures and prostate cancer risk: a review of prospective cohort and intervention studies.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42909097",
+        "title": "Selenium supplementation for preventing cancer therapy-related toxicities: a systematic review and meta-analysis of clinical trials.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22524186",
+        "title": "Lessons learned from randomized clinical trials of micronutrient supplementation for cancer prevention.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36672557",
+        "title": "A Randomized, Double-Blind, Placebo-Controlled Investigation of Selenium Supplementation in Women at Elevated Risk for Breast Cancer: Lessons for Re-Emergent Interest in Selenium and Cancer.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16842454",
+        "title": "Meta-analysis: antioxidant supplements for primary and secondary prevention of colorectal adenoma.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29376219",
+        "title": "Selenium for preventing cancer.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 5.61,
+      "retrieval_s": 38.83,
+      "translation_s": 21.82,
+      "synthesis_s": 21.2,
+      "synthesis_first_token_s": 1.31,
+      "total_s": 87.47,
+      "crossexam_s": 48.19,
+      "total_with_crossexam_net_s": 103.05
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 311,
+        "output_tokens": 232,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2237,
+        "output_tokens": 948,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6761,
+        "output_tokens": 736,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 7628,
+        "output_tokens": 1049,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 32.62
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Probably not for most people.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The largest and most rigorous trial (SELECT, 35,000+ men) found selenium supplements did **not** reduce prostate cancer risk and may have slightly increased it [PMID: 21990298].",
+          "section": "The short answer",
+          "pmids": [
+            "21990298"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "35000",
+              "value": 35000,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 2,
+          "text": "However, there is consistent evidence that people who already have **low** selenium levels may see some benefit — meaning supplements might help if you're deficient, but could be useless or harmful if you're not [PMID: 22004275, PMID: 22073154].",
+          "section": "The short answer",
+          "pmids": [
+            "22004275",
+            "22073154"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**The SELECT trial** (the gold-standard study) found selenium did not prevent prostate cancer. After extended follow-up, there was even a non-significant trend toward *increased* risk (HR 1.09) [PMID: 21990298].",
+          "section": "Key findings",
+          "pmids": [
+            "21990298"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1.09",
+              "value": 1.09,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**A Mendelian randomization study** (using genetics to simulate lifelong selenium exposure) found no protective effect for prostate cancer and suggested selenium might *increase* risk of advanced prostate cancer and type 2 diabetes [PMID: 29788239].",
+          "section": "Key findings",
+          "pmids": [
+            "29788239"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A meta-analysis of 9 RCTs** (152,000+ participants) found selenium reduced overall cancer incidence — but only in people with **low baseline selenium** (<125.6 ng/mL) and in high-risk populations [PMID: 22004275].",
+          "section": "Key findings",
+          "pmids": [
+            "22004275"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "9",
+              "value": 9,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "152000",
+              "value": 152000,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "125.6",
+              "value": 125.6,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 6,
+          "text": "**For lung cancer**, selenium may reduce risk in populations with low selenium status (serum <106 ng/mL) but may *increase* risk in those with higher levels (≥121.6 ng/mL) [PMID: 22073154].",
+          "section": "Key findings",
+          "pmids": [
+            "22073154"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "106",
+              "value": 106,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "121.6",
+              "value": 121.6,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**For bladder cancer**, higher body selenium levels were associated with lower risk (RR 0.61), though this comes from observational data, not trials [PMID: 27000312].",
+          "section": "Key findings",
+          "pmids": [
+            "27000312"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.61",
+              "value": 0.61,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**A large prostate cancer meta-analysis** (38 studies) found a modest protective association (RR 0.86), particularly for advanced disease — but this contradicts the SELECT trial's null result, likely because observational studies captured people with low baseline selenium [PMID: 29936712].",
+          "section": "Key findings",
+          "pmids": [
+            "29936712"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "38",
+              "value": 38,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "0.86",
+              "value": 0.86,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 9,
+          "text": "**What selenium level is \"low enough\" to benefit from supplementation?** The threshold varies across studies and by cancer type. No clear clinical cutoff exists for recommending supplements.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Does the form of selenium matter?** SELECT used L-selenomethionine; earlier positive trials used selenium-enriched yeast. This difference may partly explain conflicting results [PMID: 23552052].",
+          "section": "What is unknown",
+          "pmids": [
+            "23552052"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Are certain genetic profiles more responsive?** Selenoprotein gene variants may determine who benefits, but this hasn't been tested in large trials [PMID: 23552052, PMID: 16313696].",
+          "section": "What is unknown",
+          "pmids": [
+            "23552052",
+            "16313696"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "Multiple large studies and meta-analyses exist, but they point in different directions.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The contradiction is likely explained by baseline selenium status: supplements help the deficient but not the replete.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "For people eating a typical Western diet (generally selenium-adequate), the best evidence says selenium supplements do not prevent cancer and may cause harm.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 11,
+        "numbers_matched": 8,
+        "flagged": 3
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Probably not for most people.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The largest and most rigorous trial (SELECT, 34,887 randomized men) found selenium supplements did **not** reduce prostate cancer risk and showed a non-significant increase [PMID: 21990298].",
+          "section": "The short answer",
+          "pmids": [
+            "21990298"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "34887",
+              "value": 34887,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "However, there is consistent evidence that people who already have **low** selenium levels may see some benefit — meaning supplements might help if you're deficient, but could be useless or harmful if you're not [PMID: 22004275, PMID: 22073154].",
+          "section": "The short answer",
+          "pmids": [
+            "22004275",
+            "22073154"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**The SELECT trial** (the gold-standard study) found selenium did not prevent prostate cancer. After extended follow-up, there was a non-significant trend toward *increased* risk (HR 1.09; 99% CI 0.93–1.27; P = .18) [PMID: 21990298].",
+          "section": "Key findings",
+          "pmids": [
+            "21990298"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1.09",
+              "value": 1.09,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "99",
+              "value": 99,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.93",
+              "value": 0.93,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.27",
+              "value": 1.27,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": ".18",
+              "value": 0.18,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**A Mendelian randomization study** (using genetics to simulate lifelong selenium exposure) found no association with overall prostate cancer risk (OR 1.01; 95% CI 0.89–1.13) and suggested selenium might be weakly associated with increased risk of advanced prostate cancer (OR 1.21; 95% CI 0.98–1.49) and type 2 diabetes (OR 1.18; 95% CI 0.97–1.43) [PMID: 29788239].",
+          "section": "Key findings",
+          "pmids": [
+            "29788239"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1.01",
+              "value": 1.01,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.89",
+              "value": 0.89,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.13",
+              "value": 1.13,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.21",
+              "value": 1.21,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.98",
+              "value": 0.98,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.49",
+              "value": 1.49,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.18",
+              "value": 1.18,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.97",
+              "value": 0.97,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.43",
+              "value": 1.43,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A meta-analysis of 9 RCTs** (152,538 total participants) found selenium reduced overall cancer incidence (RR 0.76; 95% CI 0.58–0.99) — but the effect was apparent only in people with **low baseline serum selenium** (<125.6 ng/mL) (RR 0.64; 95% CI 0.53–0.78) and in high-risk populations for cancer (RR 0.68; 95% CI 0.58–0.80) [PMID: 22004275].",
+          "section": "Key findings",
+          "pmids": [
+            "22004275"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "9",
+              "value": 9,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "152538",
+              "value": 152538,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.76",
+              "value": 0.76,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.58",
+              "value": 0.58,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.99",
+              "value": 0.99,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "125.6",
+              "value": 125.6,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.64",
+              "value": 0.64,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.53",
+              "value": 0.53,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.78",
+              "value": 0.78,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.68",
+              "value": 0.68,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.58",
+              "value": 0.58,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.80",
+              "value": 0.8,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**For lung cancer**, selenium may reduce risk in populations with lower baseline selenium status (serum <106 ng/mL) but may *increase* risk in those with higher selenium (≥121.6 ng/mL). Pooling data from two trials showed no overall impact on lung cancer odds (OR 0.93; 95% CI 0.61–1.43) [PMID: 22073154].",
+          "section": "Key findings",
+          "pmids": [
+            "22073154"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "106",
+              "value": 106,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "121.6",
+              "value": 121.6,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "0.93",
+              "value": 0.93,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.61",
+              "value": 0.61,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.43",
+              "value": 1.43,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**For bladder cancer**, higher body levels of selenium were associated with lower risk (RR 0.61), though this comes from observational data reviewed in meta-analyses, not trials [PMID: 27000312].",
+          "section": "Key findings",
+          "pmids": [
+            "27000312"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "0.61",
+              "value": 0.61,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**A prostate cancer meta-analysis** (38 studies, 36,419 cases and 105,293 controls) found a modest protective association (pooled RR 0.86; 95% CI 0.78–0.94), particularly for advanced disease (RR 0.67; 95% CI 0.52–0.87) — but this included observational studies and RCTs combined, and the sub-group analysis of RCTs alone was not statistically significant (RR 0.90; 95% CI 0.74–1.09) [PMID: 29936712].",
+          "section": "Key findings",
+          "pmids": [
+            "29936712"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "38",
+              "value": 38,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "36419",
+              "value": 36419,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "105293",
+              "value": 105293,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.86",
+              "value": 0.86,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.78",
+              "value": 0.78,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.94",
+              "value": 0.94,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.67",
+              "value": 0.67,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.52",
+              "value": 0.52,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.87",
+              "value": 0.87,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.90",
+              "value": 0.9,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.74",
+              "value": 0.74,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.09",
+              "value": 1.09,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 9,
+          "text": "**What selenium level is \"low enough\" to benefit from supplementation?** The threshold varies across studies and by cancer type. No clear clinical cutoff exists for recommending supplements.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Does the form of selenium matter?** SELECT used L-selenomethionine; the trial design review noted that preclinical and epidemiological evidence had supported selenium's potential efficacy, but the form and dose may partly explain conflicting results [PMID: 23552052].",
+          "section": "What is unknown",
+          "pmids": [
+            "23552052"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Are certain genetic profiles more responsive?** The SELECT review noted that selenoprotein genotype and baseline selenium status of participants should be considered in future studies [PMID: 23552052]. Earlier evidence suggested an association between selenoprotein genotype and cancer risk [PMID: 16313696].",
+          "section": "What is unknown",
+          "pmids": [
+            "23552052",
+            "16313696"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "Multiple large studies and meta-analyses exist, but they point in different directions.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The contradiction is likely explained by baseline selenium status: supplements appear to benefit those with low selenium levels but not those who are already replete.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "For people eating a typical Western diet (generally selenium-adequate), the best evidence says selenium supplements do not prevent cancer and may cause harm.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 56,
+        "numbers_matched": 55,
+        "flagged": 1
+      }
+    },
+    "flagged_text": "- \"The largest and most rigorous trial (SELECT, 35,000+ men) found selenium supplements did **not** reduce prostate cancer risk and may have slightly increased it [PMID: 21990298].\"\n  Numbers not found in the cited abstract(s): 35000\n- \"**A meta-analysis of 9 RCTs** (152,000+ participants) found selenium reduced overall cancer incidence — but only in people with **low baseline selenium** (<125.6 ng/mL) and in high-risk populations [PMID: 22004275].\"\n  Numbers not found in the cited abstract(s): 152000\n- \"**A large prostate cancer meta-analysis** (38 studies) found a modest protective association (RR 0.86), particularly for advanced disease — but this contradicts the SELECT trial's null result, likely because observational studies captured people with low baseline selenium [PMID: 29936712].\"\n  Numbers not found in the cited abstract(s): 38"
+  },
+  "question_id": "T109",
+  "question": "Does selenium help prevent cancer?",
+  "captured_at": "2026-12-01T18:55:19Z"
+}

@@ -1,0 +1,692 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Great question! Let me search for the latest evidence on chitosan and weight loss.## Does Chitosan Help with Weight Loss?\n\nThe evidence on chitosan for weight loss is mixed, but the overall scientific consensus from multiple meta-analyses suggests that **chitosan may produce a small, statistically significant reduction in body weight**, though the clinical significance of this effect is debated.\n\n### How Chitosan Works\n\nChitosan is a dietary fiber which acts by reducing fat absorption and thus is used as a means for controlling weight. [1] It is derived from chitin and is available as an over-the-counter dietary supplement.\n\n### What the Evidence Shows\n\n**Multiple meta-analyses have found a modest effect:**\n\n- A **2024 systematic review and meta-analysis** (19 RCTs) found that chitosan supplementation significantly reduced body weight (WMD = −0.79 kg) and body-fat percentage (WMD = −0.41%) [2]. However, no significant impact of chitosan on BMI or waist circumference was found. [3]\n\n- A **2018 meta-analysis** of 14 RCTs reported that the usage of chitosan as a dietary supplement up to 52 weeks seems to slightly reduce the body weight (−1.01 kg) [4]. This meta-analysis concluded that chitosan supplementation leads to a slight short- and medium-term effect on weight loss, and also improves plasma lipid profile and cardiovascular outcomes. [5]\n\n- A **2019 meta-analysis** found a significant reduction in body weight (WMD, -0.89 kg), BMI (WMD, -0.39 kg/m²), and body fat (WMD, -0.69%) with chitosan supplementation [6]. The authors concluded that chitosan consumption might be a useful adjunctive pharmacological therapeutic tool for body weight management, particularly in overweight/obese participants. [6]\n\n- A **2021 meta-analysis** found statistically significant weight differences compared to placebo for chitosan (-1.84 kg) [7].\n\n- Earlier meta-analyses showed varying results: the meta-analysis of Ernst suggested a 3.3 kg greater weight loss with chitosan compared with placebo, while two more recent meta-analyses suggested only a 1.7 kg weight loss. [5]\n\n### Important Caveats\n\n- **Study quality matters a lot.** An earlier systematic review found that analyses restricted to high-quality studies showed that reductions in weight (−0.6 kg, P = 0.11) were less than in lower quality studies (−2.3 kg, P < 0.00001) [8]. Results obtained from high-quality trials indicate that the effect of chitosan on body weight is minimal and unlikely to be of clinical significance. [8]\n\n- A well-designed **24-week RCT with 250 participants** concluded that chitosan treatment did not result in a clinically significant loss of body weight compared with placebo [9], with the chitosan group losing only −0.4 kg versus a 0.2 kg gain in the placebo group — effects that were small. [9]\n\n- Weight loss clinical trial outcomes have had contradictory results regarding chitosan's efficacy. [1]\n\n### Bottom Line\n\nThe best available evidence suggests that chitosan may lead to a **small reduction in body weight** (roughly 0.5–1.8 kg more than placebo), but this effect is modest and **unlikely to be clinically meaningful on its own**. The overall finding from meta-analyses is that chitosan may be effective as an adjuvant treatment in weight loss programs [5] — meaning it could serve as a minor complement to diet and exercise, but should not be relied upon as a primary weight loss strategy. If you are considering chitosan supplements, it's best to consult a healthcare provider.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/",
+      "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+      "page_age": "2911 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://link.springer.com/article/10.1186/s12937-016-0122-8",
+      "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+      "page_age": "3980 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://nutritionj.biomedcentral.com/articles/10.1186/s12937-016-0122-8",
+      "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+      "page_age": "3980 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706713/",
+      "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26747458/",
+      "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction - PubMed",
+      "page_age": "3980 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15655037/",
+      "title": "Effect of chitosan on weight loss in overweight and obese individuals: a systematic review of randomized controlled trials - PubMed",
+      "page_age": "7947 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15311218/?dopt=Abstract",
+      "title": "The effect of the dietary supplement, Chitosan, on body weight: a randomised controlled trial in 250 overweight and obese adults - PubMed",
+      "page_age": "8123 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666918/",
+      "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PMC",
+      "page_age": "742 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.researchgate.net/publication/8400520_The_effect_of_the_dietary_supplement_Chitosan_on_body_weight_A_randomised_controlled_trial_in_250_overweight_and_obese_adults",
+      "title": "(PDF) The effect of the dietary supplement, Chitosan, on body weight: A randomised controlled trial in 250 overweight and obese adults",
+      "page_age": "8096 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.mdpi.com/1648-9144/54/6/109",
+      "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure",
+      "page_age": "2911 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11666918/",
+      "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators",
+      "page_age": null
+    },
+    {
+      "rank": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666918/",
+      "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PMC",
+      "page_age": "742 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/fsn3.4596",
+      "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - Kholdebarin - 2024 - Food Science & Nutrition - Wiley Online Library",
+      "page_age": "742 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/",
+      "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+      "page_age": "2911 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39723066/",
+      "title": "A Systematic Review and Meta-Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PubMed",
+      "page_age": "742 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.mdpi.com/1648-9144/54/6/109",
+      "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure",
+      "page_age": "2911 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2212619817300207",
+      "title": "The impact of supplementation with dietary fibers on weight loss: A systematic review of randomised controlled trials - ScienceDirect",
+      "page_age": "3414 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30990059/",
+      "title": "The effects of chitosan supplementation on body weight and body composition: a systematic review and meta-analysis of randomized controlled trials - PubMed",
+      "page_age": "2309 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33976376/",
+      "title": "Efficacy of dietary supplements containing isolated organic compounds for weight loss: a systematic review and meta-analysis of randomised placebo-controlled trials - PubMed",
+      "page_age": "1920 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7468765/",
+      "title": "Effect of Polyglucosamine on Weight Loss and Metabolic Parameters in Overweight and Obesity: A Systematic Review and Meta-Analysis",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706713/",
+      "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction"
+    },
+    {
+      "n": 2,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11666918/",
+      "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators"
+    },
+    {
+      "n": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39723066/",
+      "title": "A Systematic Review and Meta-Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PubMed"
+    },
+    {
+      "n": 4,
+      "url": "https://www.mdpi.com/1648-9144/54/6/109",
+      "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure"
+    },
+    {
+      "n": 5,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/",
+      "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC"
+    },
+    {
+      "n": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30990059/",
+      "title": "The effects of chitosan supplementation on body weight and body composition: a systematic review and meta-analysis of randomized controlled trials - PubMed"
+    },
+    {
+      "n": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33976376/",
+      "title": "Efficacy of dietary supplements containing isolated organic compounds for weight loss: a systematic review and meta-analysis of randomised placebo-controlled trials - PubMed"
+    },
+    {
+      "n": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15655037/",
+      "title": "Effect of chitosan on weight loss in overweight and obese individuals: a systematic review of randomized controlled trials - PubMed"
+    },
+    {
+      "n": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15311218/?dopt=Abstract",
+      "title": "The effect of the dietary supplement, Chitosan, on body weight: a randomised controlled trial in 250 overweight and obese adults - PubMed"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Chitosan is a dietary fiber which acts by reducing fat absorption and thus is used as a means for controlling weight.",
+      "cited_text": "# Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction\n\n**Keywords:** Chitosan, Obesity, Randomised, Body ..."
+    },
+    {
+      "n": 2,
+      "text": "chitosan supplementation significantly reduced body weight (WMD = −0.79 kg) and body-fat percentage (WMD = −0.41%)",
+      "cited_text": "The combined analysis showed that chitosan supplementation significantly reduced body weight (WMD = −0.79 kg; 95% CI, −1.30 to −0.29; *p* = 0.002) and..."
+    },
+    {
+      "n": 3,
+      "text": "However, no significant impact of chitosan on BMI or waist circumference was found.",
+      "cited_text": "However, no significant impact of chitosan on body mass index (BMI) (WMD = -0.35 kg/m^2, 95% CI: -0.71, 0.00; *p* = 0.054) and waist circumference (WC..."
+    },
+    {
+      "n": 4,
+      "text": "the usage of chitosan as a dietary supplement up to 52 weeks seems to slightly reduce the body weight (−1.01 kg)",
+      "cited_text": "Results: The usage of chitosan as a dietary supplement up to 52 weeks seems to slightly reduce the body weight (−1.01 kg, 95% CI: −1.67 to −0.34).\n\n"
+    },
+    {
+      "n": 5,
+      "text": "This meta-analysis concluded that chitosan supplementation leads to a slight short- and medium-term effect on weight loss, and also improves plasma lipid profile and cardiovascular outcomes.",
+      "cited_text": "This meta-analysis of data from 14 RCT provided comprehensive evidence that compared with the placebo, chitosan supplementation leads to a slight shor..."
+    },
+    {
+      "n": 6,
+      "text": "a significant reduction in body weight (WMD, -0.89 kg), BMI (WMD, -0.39 kg/m²), and body fat (WMD, -0.69%) with chitosan supplementation",
+      "cited_text": "The pooled analyses revealed a significant reduction in body weight (WMD, -0.89 kg; 95% CI, -1.41 to -0.38; *P* = 0.0006), BMI (WMD, -0.39 kg/m^2; 95%..."
+    },
+    {
+      "n": 6,
+      "text": "The authors concluded that chitosan consumption might be a useful adjunctive pharmacological therapeutic tool for body weight management, particularly in overweight/obese participants.",
+      "cited_text": "Our findings provided evidence that chitosan consumption might be a useful adjunctive pharmacological therapeutic tool for body weight management part..."
+    },
+    {
+      "n": 7,
+      "text": "statistically significant weight differences compared to placebo for chitosan (-1.84 kg)",
+      "cited_text": "**Results:** Statistically significant weight differences compared to placebo were observed for chitosan (-1.84 kg; 95% confidence interval [CI] -2.79..."
+    },
+    {
+      "n": 5,
+      "text": "the meta-analysis of Ernst suggested a 3.3 kg greater weight loss with chitosan compared with placebo, while two more recent meta-analyses suggested only a 1.7 kg weight loss.",
+      "cited_text": "The meta-analysis of Ernst [47] suggested a 3.3 kg greater weight loss with chitosan compared with placebo, while two more recent meta-analyses [34,48..."
+    },
+    {
+      "n": 8,
+      "text": "analyses restricted to high-quality studies showed that reductions in weight (−0.6 kg, P = 0.11) were less than in lower quality studies (−2.3 kg, P < 0.00001)",
+      "cited_text": "Analyses restricted to high-quality studies showed that reductions in weight [-0.6 (-1.2, 0.1) kg, P = 0.11] were less than in lower quality studies [..."
+    },
+    {
+      "n": 8,
+      "text": "Results obtained from high-quality trials indicate that the effect of chitosan on body weight is minimal and unlikely to be of clinical significance.",
+      "cited_text": "Results obtained from high-quality trials indicate that the effect of chitosan on body weight is minimal and unlikely to be of clinical significance."
+    },
+    {
+      "n": 9,
+      "text": "chitosan treatment did not result in a clinically significant loss of body weight compared with placebo",
+      "cited_text": "Conclusion: In this 24-week trial, chitosan treatment did not result in a clinically significant loss of body weight compared with placebo.\n\n"
+    },
+    {
+      "n": 9,
+      "text": "with the chitosan group losing only −0.4 kg versus a 0.2 kg gain in the placebo group — effects that were small.",
+      "cited_text": "**Results:** In an intention-to-treat analysis with the last observation carried forward, the chitosan group lost more body weight than the placebo gr..."
+    },
+    {
+      "n": 1,
+      "text": "Weight loss clinical trial outcomes have had contradictory results regarding chitosan's efficacy.",
+      "cited_text": "Weight loss clinical trial outcomes, however, have contradictory results regarding its efficacy. "
+    },
+    {
+      "n": 5,
+      "text": "The overall finding from meta-analyses is that chitosan may be effective as an adjuvant treatment in weight loss programs",
+      "cited_text": "The overall finding of this meta-analysis is that chitosan may be effective as an adjuvant treatment in weight loss programs.\n\n"
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 28.35,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 17679,
+      "output_tokens": 1175,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nGreat question! Let me search for the latest evidence on chitosan and weight loss.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_01UgDJq3d9QjZnbXnJP855MH",
+        "input": {
+          "query": "chitosan body weight loss evidence"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01GuzLgPobth7dVQqJHiYkGA",
+        "input": {
+          "query": "chitosan weight loss systematic review meta-analysis"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "2911 days ago",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/"
+          },
+          {
+            "page_age": "3980 days ago",
+            "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+            "type": "web_search_result",
+            "url": "https://link.springer.com/article/10.1186/s12937-016-0122-8"
+          },
+          {
+            "page_age": "3980 days ago",
+            "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+            "type": "web_search_result",
+            "url": "https://nutritionj.biomedcentral.com/articles/10.1186/s12937-016-0122-8"
+          },
+          {
+            "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706713/"
+          },
+          {
+            "page_age": "3980 days ago",
+            "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26747458/"
+          },
+          {
+            "page_age": "7947 days ago",
+            "title": "Effect of chitosan on weight loss in overweight and obese individuals: a systematic review of randomized controlled trials - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15655037/"
+          },
+          {
+            "page_age": "8123 days ago",
+            "title": "The effect of the dietary supplement, Chitosan, on body weight: a randomised controlled trial in 250 overweight and obese adults - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15311218/?dopt=Abstract"
+          },
+          {
+            "page_age": "742 days ago",
+            "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666918/"
+          },
+          {
+            "page_age": "8096 days ago",
+            "title": "(PDF) The effect of the dietary supplement, Chitosan, on body weight: A randomised controlled trial in 250 overweight and obese adults",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/8400520_The_effect_of_the_dietary_supplement_Chitosan_on_body_weight_A_randomised_controlled_trial_in_250_overweight_and_obese_adults"
+          },
+          {
+            "page_age": "2911 days ago",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure",
+            "type": "web_search_result",
+            "url": "https://www.mdpi.com/1648-9144/54/6/109"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01UgDJq3d9QjZnbXnJP855MH",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11666918/"
+          },
+          {
+            "page_age": "742 days ago",
+            "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666918/"
+          },
+          {
+            "page_age": "742 days ago",
+            "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - Kholdebarin - 2024 - Food Science & Nutrition - Wiley Online Library",
+            "type": "web_search_result",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/fsn3.4596"
+          },
+          {
+            "page_age": "2911 days ago",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/"
+          },
+          {
+            "page_age": "742 days ago",
+            "title": "A Systematic Review and Meta-Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39723066/"
+          },
+          {
+            "page_age": "2911 days ago",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure",
+            "type": "web_search_result",
+            "url": "https://www.mdpi.com/1648-9144/54/6/109"
+          },
+          {
+            "page_age": "3414 days ago",
+            "title": "The impact of supplementation with dietary fibers on weight loss: A systematic review of randomised controlled trials - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S2212619817300207"
+          },
+          {
+            "page_age": "2309 days ago",
+            "title": "The effects of chitosan supplementation on body weight and body composition: a systematic review and meta-analysis of randomized controlled trials - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30990059/"
+          },
+          {
+            "page_age": "1920 days ago",
+            "title": "Efficacy of dietary supplements containing isolated organic compounds for weight loss: a systematic review and meta-analysis of randomised placebo-controlled trials - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33976376/"
+          },
+          {
+            "title": "Effect of Polyglucosamine on Weight Loss and Metabolic Parameters in Overweight and Obesity: A Systematic Review and Meta-Analysis",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7468765/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01GuzLgPobth7dVQqJHiYkGA",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Does Chitosan Help with Weight Loss?\n\nThe evidence on chitosan for weight loss is mixed, but the overall scientific consensus from multiple meta-analyses suggests that **chitosan may produce a small, statistically significant reduction in body weight**, though the clinical significance of this effect is debated.\n\n### How Chitosan Works\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction\n\n**Keywords:** Chitosan, Obesity, Randomised, Body ...",
+            "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706713/"
+          }
+        ],
+        "text": "Chitosan is a dietary fiber which acts by reducing fat absorption and thus is used as a means for controlling weight.",
+        "type": "text"
+      },
+      {
+        "text": " It is derived from chitin and is available as an over-the-counter dietary supplement.\n\n### What the Evidence Shows\n\n**Multiple meta-analyses have found a modest effect:**\n\n- A **2024 systematic review and meta-analysis** (19 RCTs) found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The combined analysis showed that chitosan supplementation significantly reduced body weight (WMD = −0.79 kg; 95% CI, −1.30 to −0.29; *p* = 0.002) and...",
+            "title": "A Systematic Review and Meta‐Analysis to Evaluate the Effects of Chitosan on Obesity Indicators",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11666918/"
+          }
+        ],
+        "text": "chitosan supplementation significantly reduced body weight (WMD = −0.79 kg) and body-fat percentage (WMD = −0.41%)",
+        "type": "text"
+      },
+      {
+        "text": ". ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "However, no significant impact of chitosan on body mass index (BMI) (WMD = -0.35 kg/m^2, 95% CI: -0.71, 0.00; *p* = 0.054) and waist circumference (WC...",
+            "title": "A Systematic Review and Meta-Analysis to Evaluate the Effects of Chitosan on Obesity Indicators - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39723066/"
+          }
+        ],
+        "text": "However, no significant impact of chitosan on BMI or waist circumference was found.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- A **2018 meta-analysis** of 14 RCTs reported that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Results: The usage of chitosan as a dietary supplement up to 52 weeks seems to slightly reduce the body weight (−1.01 kg, 95% CI: −1.67 to −0.34).\n\n",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure",
+            "type": "web_search_result_location",
+            "url": "https://www.mdpi.com/1648-9144/54/6/109"
+          }
+        ],
+        "text": "the usage of chitosan as a dietary supplement up to 52 weeks seems to slightly reduce the body weight (−1.01 kg)",
+        "type": "text"
+      },
+      {
+        "text": ". ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "This meta-analysis of data from 14 RCT provided comprehensive evidence that compared with the placebo, chitosan supplementation leads to a slight shor...",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/"
+          }
+        ],
+        "text": "This meta-analysis concluded that chitosan supplementation leads to a slight short- and medium-term effect on weight loss, and also improves plasma lipid profile and cardiovascular outcomes.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- A **2019 meta-analysis** found ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The pooled analyses revealed a significant reduction in body weight (WMD, -0.89 kg; 95% CI, -1.41 to -0.38; *P* = 0.0006), BMI (WMD, -0.39 kg/m^2; 95%...",
+            "title": "The effects of chitosan supplementation on body weight and body composition: a systematic review and meta-analysis of randomized controlled trials - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30990059/"
+          }
+        ],
+        "text": "a significant reduction in body weight (WMD, -0.89 kg), BMI (WMD, -0.39 kg/m²), and body fat (WMD, -0.69%) with chitosan supplementation",
+        "type": "text"
+      },
+      {
+        "text": ". ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Our findings provided evidence that chitosan consumption might be a useful adjunctive pharmacological therapeutic tool for body weight management part...",
+            "title": "The effects of chitosan supplementation on body weight and body composition: a systematic review and meta-analysis of randomized controlled trials - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30990059/"
+          }
+        ],
+        "text": "The authors concluded that chitosan consumption might be a useful adjunctive pharmacological therapeutic tool for body weight management, particularly in overweight/obese participants.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- A **2021 meta-analysis** found ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Results:** Statistically significant weight differences compared to placebo were observed for chitosan (-1.84 kg; 95% confidence interval [CI] -2.79...",
+            "title": "Efficacy of dietary supplements containing isolated organic compounds for weight loss: a systematic review and meta-analysis of randomised placebo-controlled trials - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33976376/"
+          }
+        ],
+        "text": "statistically significant weight differences compared to placebo for chitosan (-1.84 kg)",
+        "type": "text"
+      },
+      {
+        "text": ".\n\n- Earlier meta-analyses showed varying results: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The meta-analysis of Ernst [47] suggested a 3.3 kg greater weight loss with chitosan compared with placebo, while two more recent meta-analyses [34,48...",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/"
+          }
+        ],
+        "text": "the meta-analysis of Ernst suggested a 3.3 kg greater weight loss with chitosan compared with placebo, while two more recent meta-analyses suggested only a 1.7 kg weight loss.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Important Caveats\n\n- **Study quality matters a lot.** An earlier systematic review found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Analyses restricted to high-quality studies showed that reductions in weight [-0.6 (-1.2, 0.1) kg, P = 0.11] were less than in lower quality studies [...",
+            "title": "Effect of chitosan on weight loss in overweight and obese individuals: a systematic review of randomized controlled trials - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15655037/"
+          }
+        ],
+        "text": "analyses restricted to high-quality studies showed that reductions in weight (−0.6 kg, P = 0.11) were less than in lower quality studies (−2.3 kg, P < 0.00001)",
+        "type": "text"
+      },
+      {
+        "text": ". ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Results obtained from high-quality trials indicate that the effect of chitosan on body weight is minimal and unlikely to be of clinical significance.",
+            "title": "Effect of chitosan on weight loss in overweight and obese individuals: a systematic review of randomized controlled trials - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15655037/"
+          }
+        ],
+        "text": "Results obtained from high-quality trials indicate that the effect of chitosan on body weight is minimal and unlikely to be of clinical significance.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- A well-designed **24-week RCT with 250 participants** concluded that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Conclusion: In this 24-week trial, chitosan treatment did not result in a clinically significant loss of body weight compared with placebo.\n\n",
+            "title": "The effect of the dietary supplement, Chitosan, on body weight: a randomised controlled trial in 250 overweight and obese adults - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15311218/?dopt=Abstract"
+          }
+        ],
+        "text": "chitosan treatment did not result in a clinically significant loss of body weight compared with placebo",
+        "type": "text"
+      },
+      {
+        "text": ", ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Results:** In an intention-to-treat analysis with the last observation carried forward, the chitosan group lost more body weight than the placebo gr...",
+            "title": "The effect of the dietary supplement, Chitosan, on body weight: a randomised controlled trial in 250 overweight and obese adults - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15311218/?dopt=Abstract"
+          }
+        ],
+        "text": "with the chitosan group losing only −0.4 kg versus a 0.2 kg gain in the placebo group — effects that were small.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Weight loss clinical trial outcomes, however, have contradictory results regarding its efficacy. ",
+            "title": "Single-blind, placebo controlled randomised clinical study of chitosan for body weight reduction",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706713/"
+          }
+        ],
+        "text": "Weight loss clinical trial outcomes have had contradictory results regarding chitosan's efficacy.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\nThe best available evidence suggests that chitosan may lead to a **small reduction in body weight** (roughly 0.5–1.8 kg more than placebo), but this effect is modest and **unlikely to be clinically meaningful on its own**. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The overall finding of this meta-analysis is that chitosan may be effective as an adjuvant treatment in weight loss programs.\n\n",
+            "title": "A Meta-Analysis on Randomised Controlled Clinical Trials Evaluating the Effect of the Dietary Supplement Chitosan on Weight Loss, Lipid Parameters and Blood Pressure - PMC",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306953/"
+          }
+        ],
+        "text": "The overall finding from meta-analyses is that chitosan may be effective as an adjuvant treatment in weight loss programs",
+        "type": "text"
+      },
+      {
+        "text": " — meaning it could serve as a minor complement to diet and exercise, but should not be relied upon as a primary weight loss strategy. If you are considering chitosan supplements, it's best to consult a healthcare provider.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T148",
+  "question": "Does chitosan help lose body weight?",
+  "captured_at": "2026-12-01T19:15:33Z"
+}

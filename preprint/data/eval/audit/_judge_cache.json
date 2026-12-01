@@ -1,0 +1,2344 @@
+{
+  "c947cf0ae3f8d63cc6080594948ab90b3c57957b9011f8136e0ef065b372f6c8": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) states that two trials of clear duct tape showed no advantage over placebo (RR 1.43, 95% CI 0.51–4.05), and the 2007 RCT (PMID 17372095) found no significant difference between duct tape and moleskin placebo, supporting the claim that the best-quality evidence shows duct tape is no better than placebo."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The cited source (PMID 12361440) confirms it was a small trial (51 completers) primarily in children (ages 3–22) that found duct tape beat cryotherapy, but the source does not itself discuss its own 'significant limitations' or the fact that it has 'not been reliably replicated' — those assessments come from external evaluation not contained in this paper."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "The source confirms the 2002 trial of 51 patients found 85% vs 60% resolution and that it was small, unblinded, and mostly in children (ages 3–22). However, the source does not specify that silver duct tape was used (it just says 'duct tape'), so the claim about silver duct tape and 'widespread enthusiasm' is not directly supported by the cited abstract."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source (PMID 17372095) confirms it was a double-blind trial, 80 completers (adults), transparent duct tape vs moleskin, 21% vs 22% resolution with no significant difference, and recurrence was higher in the duct tape group (75% vs 33%)."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) explicitly states: 'Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05),' which matches the claim exactly."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The cited source (PMID 32223010) reports a 2020 trial finding 20% vs 58% complete resolution for duct tape vs cryotherapy in plantar warts in adults (P = .0001), directly supporting all elements of the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5534,
+      "output_tokens": 572,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "12496ae20a8a25f692c0c79a64534576a53f8d4447ded113f6e119631df9ef06": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source states the trial had a fifth arm treated with duct tape that 'was withdrawn during the study,' and the abstract does not detail the reasons for withdrawal. The claim also characterizes it as a large French trial, which is consistent with it being a multicentre French pragmatic RCT."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "Both Cochrane reviews (2006 and 2012) state that the evidence is more consistent for salicylic acid than other treatments, that it is clearly better than placebo, and the 2006 review notes it is a 'simpler and safer' treatment compared to cryotherapy, supporting the claim that it is cheap and safe with the most consistent evidence."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The Cochrane review (PMID 22972052) notes that two trials of clear duct tape showed no advantage over placebo, and PMID 17372095 used transparent duct tape and found no effect. The claim that the positive 2002 study used silver duct tape is not explicitly stated in either source (though the Cochrane review refers to the distinction between clear duct tape trials and an earlier positive trial). The specific claim that 'rubber adhesive in silver tape' may be the active ingredient and that this remains untested in a rigorous trial is not discussed in the sources."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5021,
+      "output_tokens": 326,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "37d0f72a3bf2523f46ea0a6dccec190a09d52c6860a01dcf30cd93e33e3fa387": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) states that two trials of clear duct tape with 193 participants demonstrated no advantage over placebo, and the 2007 RCT (PMID 17372095) found no significant difference between duct tape and moleskin placebo, both supporting the claim that the best-quality evidence shows duct tape is no better than placebo."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The cited source (PMID 12361440) confirms duct tape beat cryotherapy in a small trial (51 patients completing, ages 3-22), but the claim characterizes the study as being exclusively in children when the age range extended to 22; also, the claim's assertion that the study 'has not been reliably replicated' is an editorial judgment not found in this source itself."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source confirms 51 patients completed the study, age range 3-22, 85% duct tape resolution vs 60% cryotherapy, and the study was indeed small and unblinded (described as a prospective randomized controlled trial with no blinding mentioned)."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source (PMID 17372095) confirms all stated details: 90 enrolled, 80 completed, double-blind, adults, 21% vs 22% resolution, and 75% vs 33% recurrence rates at six months."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) explicitly states: 'Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05),' matching all elements of the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source (PMID 32223010) confirms it was a 2020 trial finding silver duct tape inferior to cryotherapy for plantar warts in adults with 20% vs 58% complete resolution (P = .0001)."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5552,
+      "output_tokens": 508,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "9391b368941f59b0233c4900d76fa787be632c065824555deb4e0a4eda64d686": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source states 'The fifth arm, treated with duct tape, was withdrawn during the study' and does not provide specific reasons for the withdrawal, consistent with the claim."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "Both Cochrane reviews (2006 and 2012) conclude that salicylic acid has the most consistent evidence of efficacy among topical wart treatments, with the 2012 review stating 'The evidence remains more consistent for SA' and the 2006 review noting it is a simpler and safer treatment compared to alternatives like cryotherapy."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 12361440 confirms duct tape was applied directly to the wart in a predominantly pediatric population with positive results, and PMID 17372095 confirms the negative adult trial used transparent duct tape over moleskin as the treatment; neither source reports a rigorous trial comparing tape types."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source confirms the trial was predominantly in children (age range 3-22, conducted in pediatric and adolescent clinics) and showed positive results, but the claim's speculation about stronger immune response or different wart types is not addressed in the source; also calling it 'the only positive trial' is an inference from the broader literature, not explicitly stated in this single source."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4645,
+      "output_tokens": 327,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "d0b5cbab60dcfef5f6c26d8547a9109e09d707d5128339f46cce167e1224305e": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "22972052",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane systematic review of topical treatments for cutaneous warts, which includes evaluation of duct tape as one of the local treatments assessed in RCTs."
+        },
+        {
+          "pmid": "24921240",
+          "relevance": "tangential",
+          "reason": "Systematic review of non-genital wart treatments that likely covers duct tape but the abstract doesn't specifically mention it; provides general treatment context."
+        },
+        {
+          "pmid": "32223010",
+          "relevance": "directly_relevant",
+          "reason": "Directly compares silver duct tape occlusion therapy versus cryotherapy for plantar warts, finding duct tape significantly less effective (20% vs 58% resolution)."
+        },
+        {
+          "pmid": "12585986",
+          "relevance": "directly_relevant",
+          "reason": "Commentary directly addressing duct tape for wart removal, concluding it appears at least as effective as cryotherapy for common warts."
+        },
+        {
+          "pmid": "21726478",
+          "relevance": "tangential",
+          "reason": "Systematic review of non-genital wart treatments; likely covers duct tape but abstract doesn't explicitly mention it."
+        },
+        {
+          "pmid": "16855978",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane systematic review of topical treatments for cutaneous warts that would include duct tape among local treatments assessed in RCTs."
+        },
+        {
+          "pmid": "12917913",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane review of local treatments for cutaneous warts covering a wide range of therapies including duct tape."
+        },
+        {
+          "pmid": "12361440",
+          "relevance": "directly_relevant",
+          "reason": "The seminal RCT comparing duct tape occlusion versus cryotherapy for common warts in children, directly addressing the question."
+        },
+        {
+          "pmid": "40743833",
+          "relevance": "tangential",
+          "reason": "Trial of second-line plantar wart treatments that originally included a duct tape arm but withdrew it during the study; provides indirect evidence."
+        },
+        {
+          "pmid": "17372095",
+          "relevance": "directly_relevant",
+          "reason": "Double-blind RCT specifically evaluating duct tape occlusion therapy for common warts in adults, directly answering the question."
+        },
+        {
+          "pmid": "21836182",
+          "relevance": "directly_relevant",
+          "reason": "Directly addresses the efficacy of duct tape as a treatment for verruca vulgaris (common warts)."
+        },
+        {
+          "pmid": "16948965",
+          "relevance": "directly_relevant",
+          "reason": "Clinical inquiry covering nonpharmacological wart treatments including duct tape, noting it may be equivalent to cryotherapy based on a single RCT."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2952,
+      "output_tokens": 575,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "bdbc84a6518ee9c52a6a9283d711be8f33f738ac94930623f22aa9c1cc8ebff8": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source states that 85% of participants using duct tape were cured and 60% using cryotherapy had complete resolution, matching the claim exactly."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source confirms that duct tape can work through Duct Tape Occlusion Therapy (DTOT), which irritates the skin to trigger a localized immune response, matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source directly states that the authors of a 2014 meta-analysis concluded duct tape is no better than placebo for wart removal."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source directly states there is a lack of recent research and earlier studies have produced mixed results."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "The source says clear duct tape is 'not duct tape' rather than 'not the same as standard silver duct tape,' and the details about adhesive types match, but the claim frames it as both being types of duct tape while the source says clear duct tape isn't duct tape at all."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The source uses 'It is likely that' rather than just 'the success,' slightly softening the language compared to the claim's direct quote which says 'It is likely'; however, the quote is slightly altered from 'likely' to omitting it. The claim about studies using clear tape not being effective needs verification from the source text, which is truncated and doesn't clearly confirm that specific statement in the provided excerpt."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1160,
+      "output_tokens": 379,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "7768a179574249c168326107e34e4e4395e30380ed5dd175fdeed7cd3b5498a7": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "The source text from AAD discusses duct tape as an effective treatment, mentioning silver duct tape and its use to cover the wart, which matches the claim."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "The source explicitly states 'Cut a piece of silver duct tape, making sure the tape will completely cover the wart,' which directly matches the claim."
+        },
+        {
+          "claim_id": 12,
+          "verdict": "supported",
+          "reason": "The source text states 'Remove the duct tape once every 3 to 5 days and rub the wart with an emery board or pumice stone,' which exactly matches the claim."
+        },
+        {
+          "claim_id": 13,
+          "verdict": "supported",
+          "reason": "The source text states 'Replace the duct tape with a new piece after 10 to 12 hours of air exposure,' which directly matches the claim."
+        },
+        {
+          "claim_id": 14,
+          "verdict": "supported",
+          "reason": "The source states 'To increase the effectiveness of duct tape, you can apply a wart treatment that contains salicylic acid to the wart before covering it with duct tape,' which matches the claim."
+        },
+        {
+          "claim_id": 15,
+          "verdict": "supported",
+          "reason": "The source states 'many report that it can take up to two months to get rid of a wart using the duct tape method,' which directly supports the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1066,
+      "output_tokens": 317,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "510d783e43136e39c211d140353408f73e362ae2cd3108959bf096f7230549c5": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 16,
+          "verdict": "supported",
+          "reason": "The claim accurately reflects the source's advice to avoid using duct tape on sensitive areas and to talk with a healthcare professional before trying home remedies if a wart is concerning."
+        },
+        {
+          "claim_id": 17,
+          "verdict": "supported",
+          "reason": "The claim is a direct quote from the cited source."
+        },
+        {
+          "claim_id": 19,
+          "verdict": "supported",
+          "reason": "The claim is virtually identical to the statement in the cited source."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 766,
+      "output_tokens": 111,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "4b60127cb3ed7a5168978a993b392966c9e967690f8cd1f338ef37e73854e147": {
+    "data": {
+      "references": [
+        {
+          "raw": "Focht DR III, Spicer C, Fairchok MP. \"The Efficacy of Duct Tape vs Cryotherapy in the Treatment of Verruca Vulgaris (the Common Wart).\" Archives of Pediatrics & Adolescent Medicine, 2002. PMID: 12361449",
+          "authors": "Focht DR III, Spicer C, Fairchok MP",
+          "first_author_surname": "Focht",
+          "year": "2002",
+          "title": "The Efficacy of Duct Tape vs Cryotherapy in the Treatment of Verruca Vulgaris (the Common Wart)",
+          "journal": "Archives of Pediatrics & Adolescent Medicine",
+          "pmid": "12361449",
+          "doi": "",
+          "kind": "journal_article"
+        },
+        {
+          "raw": "Wenner R, Askari SK, Cham PM, Kedrowski DA, Liu A, Warshaw EM. \"Duct Tape for the Treatment of Common Warts in Adults: A Double-blind Randomized Controlled Trial.\" Archives of Dermatology, 2007. PMID: 17339163",
+          "authors": "Wenner R, Askari SK, Cham PM, Kedrowski DA, Liu A, Warshaw EM",
+          "first_author_surname": "Wenner",
+          "year": "2007",
+          "title": "Duct Tape for the Treatment of Common Warts in Adults: A Double-blind Randomized Controlled Trial",
+          "journal": "Archives of Dermatology",
+          "pmid": "17339163",
+          "doi": "",
+          "kind": "journal_article"
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 888,
+      "output_tokens": 373,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "0f95241cf54b6a44c922af0e06a13a07f8c62459a3d08ed104690f4f684403da": {
+    "data": {
+      "ratings": [
+        {
+          "label": "A",
+          "bottom_line": "leaning_no",
+          "reason": "The answer explicitly states 'Probably not' and concludes the weight of evidence argues against duct tape as a reliable treatment, while acknowledging some uncertainty about silver vs. clear tape and children vs. adults."
+        },
+        {
+          "label": "B",
+          "bottom_line": "leaning_no",
+          "reason": "Nearly identical to Answer A, explicitly stating 'Probably not' and concluding that the weight of evidence argues against duct tape as a reliable treatment."
+        },
+        {
+          "label": "C",
+          "bottom_line": "uncertain",
+          "reason": "The answer presents mixed evidence and concludes it is 'not definitively proven' but also says it's 'reasonable to try' given low risk. It does not commit to a clear yes or no."
+        },
+        {
+          "label": "D",
+          "bottom_line": "uncertain",
+          "reason": "The answer says evidence is 'mixed' and 'inconclusive,' presents arguments on both sides, and does not commit to a definitive bottom line either way."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2621,
+      "output_tokens": 224,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "a9d4e2dea02eb44bf7abde1b64c6edd1d601d47010f54e451715820a87c19534": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The cited source confirms the trial was in a pediatric/adolescent setting (ages 3-22) and showed positive results for duct tape, but the source does not discuss whether duct tape works differently in kids, immune response differences, or different wart types — those speculative elements are not addressed in the source."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The sources confirm that the positive trial applied duct tape directly to the wart and the negative adult trial used transparent duct tape over moleskin, but neither source explicitly discusses whether the type of tape or adhesive matters or states that this remains 'untested in a rigorous trial.'"
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "Both Cochrane reviews confirm that salicylic acid has the most consistent evidence of efficacy (RR 1.56 in the 2012 review), describe it as a 'simple topical treatment' with a 'modest therapeutic effect,' and note that no other treatments appeared safer or more effective."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The cited source confirms that the fifth arm (duct tape) was withdrawn during the study, and while the source does not elaborate on the specific reasons for withdrawal, the claim accurately states that the reasons 'weren't detailed.'"
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The cited source confirms the trial found silver duct tape inferior to cryotherapy for plantar warts in adults with 20% vs 58% complete resolution (P = .0001)."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The Cochrane review explicitly states: 'Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo (RR 1.43, 95% CI 0.51 to 4.05),' which matches the claim exactly."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 6449,
+      "output_tokens": 435,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "708a05695c63a44005b00fe9562c7771f8ad0e3b12299781b8437e4cd2a695a6": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "The Cochrane review (PMID 22972052) states 'Two trials of clear duct tape with 193 participants demonstrated no advantage over placebo,' and the 2007 trial (PMID 17372095) found no statistically significant difference between duct tape and moleskin placebo, supporting the claim that the best-quality evidence shows duct tape is no better than placebo."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source confirms the trial was in children (and young adults), was small, and found duct tape beat cryotherapy. However, the claim that it 'has not been reliably replicated' is not stated in this source; the cited paper itself does not discuss subsequent replication attempts."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source confirms 51 patients completed the study, age range 3-22 years, 85% resolution with duct tape vs. 60% with cryotherapy. The claim that it was small and unblinded is supported: the study design is described as a 'prospective, randomized controlled trial' with no mention of blinding, and 51 completers is indeed small."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source confirms it was a 2007 double-blind trial in adults, 90 enrolled, 80 completed, using transparent duct tape vs. moleskin placebo, with 21% vs. 22% resolution and 75% vs. 33% recurrence rates by six months among those with complete resolution."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3748,
+      "output_tokens": 373,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "56a77cd11f0fce0f9cc3c07fcb0ff656eccc2ae2dda040124e78a9d69f8fabd0": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "partially_supported",
+          "reason": "Both sources support faster initial cooling, no meaningful advantage by 2 hours, and increased discomfort. However, the claim says 'no meaningful advantage over fever-reducing medication' which could imply sponging alone vs medication, whereas the cited studies compared sponging plus medication vs medication alone. The phrasing is slightly ambiguous but could mislead; the core findings are supported."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 38322388 explicitly references 'international guidelines' and concludes tepid sponging is not effective, and PMID 40847562 is a systematic review concluding physical methods offer limited benefit, but the systematic review (PMID 40847562) does not explicitly 'recommend against' tepid sponging—it notes limited benefit and increased discomfort. The claim that both sources 'recommend against' tepid sponging overstates the systematic review's conclusion slightly."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "Both PMID 9115527 and PMID 19242030 clearly state that sponge-bathed children cooled faster initially but by 2 hours there was no significant temperature difference, matching the claim exactly."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 9115527 reports significantly higher discomfort scores (P=.009) with signs of crying, shivering, goosebumps; PMID 19242030 reports significantly higher discomfort in the sponging group; and PMID 40847562 states tepid sponging was 'associated with increased discomfort.'"
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 38322388 reports a meta-analysis of tropical-climate RCTs finding tepid sponging alone was less effective than paracetamol at making children afebrile at 2 hours with RR=0.25 (95% CI 0.08-0.79), matching the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 9141257 describes 224 children randomized, sponging more effective than medications during first 30 min, and after 60 min all three medications (aspirin, paracetamol, ibuprofen) became superior to sponging, matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4907,
+      "output_tokens": 559,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "be99ccfff5763576a88a1ddf315dc7161ea8023f92568a973d00bf84cc4a843a": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 32349544 calls eccentric exercise 'the most thoroughly studied and supported nonoperative treatment,' and PMID 19124985 says it has 'the most evidence of effectiveness,' supporting the 'best-studied and most effective' characterization. However, PMID 32522732 found no clinically relevant difference between active treatments and only recommends exercise because it is easy, low cost, and has few harms—not because it is most effective. The parenthetical description 'slowly lowering your heel off a step' is a reasonable lay description but is not stated in any of the sources."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source states that moderate evidence showed the AirHeel™ brace was as effective as eccentric exercise, and weak evidence showed it was not beneficial when added to eccentric exercise, which matches the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 19124985 states eccentric exercises have the most evidence of effectiveness and were superior to wait-and-see, traditional concentric exercise, and night splints; PMID 32349544 calls eccentric exercise 'the most thoroughly studied and supported nonoperative treatment'; and PMID 32203618 describes eccentric exercise as one of the treatments with the highest evidence-based effectiveness."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source directly states that moderate evidence showed the AirHeel™ brace was as effective as eccentric exercise, and weak evidence showed it was not beneficial when added to eccentric exercise."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source states that weak evidence showed night splints were equally effective to eccentric exercise alone, and strong evidence showed they were not beneficial when added to eccentric exercise, matching the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "partially_supported",
+          "reason": "The source confirms that both CASO and heel lifts significantly reduced Achilles tendon load during running in flatfeet participants, and the source suggests orthoses 'may serve to prevent the incidence of Achilles tendon pathologies' rather than proving they accelerate healing. However, the claim says this reduction helps 'prevent aggravation,' whereas the source frames it as preventing incidence of pathologies; also, the study tested only 12 participants and the source does not explicitly state that the lack of healing evidence means it 'isn't proven to accelerate healing'—that is a reasonable inference but goes slightly beyond what is stated."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5673,
+      "output_tokens": 579,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "646185fe3b46c1140e48af40a02d67efe4fae32cd9dd58718d99ade80f4abd7a": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 38596442 confirms the NICE guideline recommends refraining from tepid sponging (listed as a compliance criterion). PMID 42964456 states that 11 CPGs were included and that partial agreement (64%) was observed for tepid sponging, consistent with the claim that most advised against it."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 11876124 is a 2002 Indian review that explicitly recommends 'a combination of physical therapy such as tepid sponging and paracetamol is best way of controlling temperature,' and the claim accurately notes this predates current guidelines and stronger trial evidence."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2413,
+      "output_tokens": 174,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "47827a26a023c8b63a90a958cde1ffeb5f07edbd52ab9334c621417bcf052746": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "partially_supported",
+          "reason": "Both sources support faster cooling in the first hour, no significant temperature difference by 2 hours, and increased discomfort. However, the claim frames the comparison as sponging vs. 'fever-reducing medication,' whereas both studies compared sponging plus medication vs. medication alone, not sponging alone vs. medication."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 38322388 explicitly references 'international guidelines' and concludes protocols should be modified to reflect them, and PMID 40847562 notes physical methods offer 'limited benefit,' but neither source explicitly states a recommendation 'against' tepid sponging as a treatment in the way the claim frames it; the systematic reviews emphasize limited benefit and lack of evidence rather than issuing a formal recommendation against it."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "Both PMID 9115527 and PMID 19242030 clearly state that sponge-bathed children cooled faster in the first hour but had the same temperature as the medication-only group by 2 hours, directly supporting every element of the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 9115527 reports significantly higher discomfort scores (crying, shivering, goosebumps) in sponge-bathed children, PMID 19242030 reports significantly higher discomfort in the sponging group, and PMID 40847562 states tepid sponging was 'associated with increased discomfort,' all directly supporting the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 38322388 reports exactly the stated meta-analysis finding: tepid sponging alone was less effective than paracetamol at making children afebrile at 2 hours with RR=0.25 (95% CI 0.08-0.79), in tropical-climate studies."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 9141257 states that in children aged 6 months to 5 years, sponging was more effective than all three medications during the first 30 minutes, and after 60 minutes each medication became superior to sponging, matching the claim exactly."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4936,
+      "output_tokens": 539,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "74b83160666fddab34c99a2581d36956bc432005911b08061a28d4b5f85800af": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source states that all active treatments seemed superior to wait-and-see at 3 months, and that there seems to be no clinically relevant difference between different active treatments at either 3-month or 12-month follow-up, which matches the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The source does show evidence ranging from very weak to strong for various orthotic devices, and none showed clear superiority over exercise alone (e.g., AirHeel was 'as effective as' eccentric exercise, night splint was 'equally effective'). However, the claim characterizes the overall evidence as 'weak to moderate,' while the source actually ranges from 'very weak' to 'strong' depending on the specific device and finding."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source does focus on specialized devices like the AirHeel™ brace, night splints, foot orthoses, and taping, and does not mention standard rigid or lace-up ankle braces. However, the claim that 'no study has tested' such braces goes beyond what the source explicitly states — the source simply doesn't mention them, which is different from affirmatively stating they haven't been studied."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "The source states that 86% of trials involved midportion tendinopathy and that no network meta-analysis could be performed for insertional Achilles tendinopathy, directly supporting the claim that insertional tendonitis is poorly studied."
+        },
+        {
+          "claim_id": 13,
+          "verdict": "partially_supported",
+          "reason": "The source supports the first part — 22 of 29 trials (76%) were at high risk of bias and 7 had some concerns. However, the claim that 'the specific type of ankle brace most people would buy has not been directly studied' is not addressed by this source (PMID 32522732); that point would require PMID 25108348 as a reference."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3170,
+      "output_tokens": 466,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "71690fd46e97f59bb0d95a307364fa03df30b9205c56ea066661a120e0c90441": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 38596442 confirms the NICE guideline includes 'refraining from the use of tepid sponging' as a compliance criterion, and PMID 42964456 reports partial agreement (64%) on tepid sponging across 11 CPGs, matching the claim."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 11876124 is a 2002 Indian review that explicitly states 'a combination of physical therapy such as tepid sponging and paracetamol is best way of controlling temperature,' and the claim accurately describes this while noting it predates current evidence and guidelines."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2412,
+      "output_tokens": 166,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "897143c1389856c967791f547f64e59695db189cba5aa3da63c045baad49a120": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 32349544 calls eccentric exercise 'the most thoroughly studied and supported nonoperative treatment' and PMID 19124985 says it has 'the most evidence of effectiveness,' supporting 'best-studied and most effective.' However, PMID 32522732 actually concludes there is no clinically relevant difference between active treatments and does not single out eccentric exercise as most effective. Also, the parenthetical description 'slowly lowering your heel off a step' is not stated in any of the sources."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 25108348 states that moderate evidence showed the AirHeel™ brace was as effective as eccentric exercise, and weak evidence showed it was not beneficial when added to eccentric exercise, which matches the claim."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 19124985 confirms eccentric exercise has the most evidence and is superior to wait-and-see and traditional concentric exercise; PMID 32349544 calls it 'the most thoroughly studied and supported nonoperative treatment'; and PMID 32203618 states 'Eccentric exercise and shock wave therapies are treatments with the highest evidence-based effectiveness.'"
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 25108348 explicitly states moderate evidence showed the AirHeel™ brace was as effective as eccentric exercise, and weak evidence showed it was not beneficial when added to eccentric exercise."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 25108348 states strong evidence showed night splints were not beneficial when added to eccentric exercise, and weak evidence showed night splints were equally effective to eccentric exercise alone, matching the claim exactly."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "partially_supported",
+          "reason": "PMID 31722697 found that both orthoses significantly reduced Achilles tendon load in flatfeet recreational runners and suggested they 'may serve to prevent the incidence of Achilles tendon pathologies,' but the study did not specifically mention heel lifts as a separate category from orthotic heel lifts, and the claim's addition that it 'isn't proven to accelerate healing' is a reasonable inference but not explicitly stated in those terms in the source."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5702,
+      "output_tokens": 541,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "bfa93d0bcd5ff519cec5c808f13d95e4233928e18662464e9a71f313b3bb963c": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "40847562",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of pharmacological and nonpharmacological interventions for fever-associated discomfort in children, which would include evidence on tepid sponge bathing."
+        },
+        {
+          "pmid": "9115527",
+          "relevance": "directly_relevant",
+          "reason": "Directly studies tepid sponge bathing vs acetaminophen alone for reducing fever in young children, measuring both temperature reduction and discomfort."
+        },
+        {
+          "pmid": "19242030",
+          "relevance": "directly_relevant",
+          "reason": "RCT comparing tepid sponging plus antipyretic vs antipyretic alone in febrile children, reporting on both temperature reduction and comfort outcomes."
+        },
+        {
+          "pmid": "24484859",
+          "relevance": "tangential",
+          "reason": "Covers febrile seizures in children, which provides relevant background on why fever management matters, but does not directly address tepid sponge bathing."
+        },
+        {
+          "pmid": "31981710",
+          "relevance": "off_topic",
+          "reason": "Focuses on cooling techniques for heat stroke and exertional hyperthermia, not fever reduction in children."
+        },
+        {
+          "pmid": "6341671",
+          "relevance": "directly_relevant",
+          "reason": "Title directly addresses tepid sponging; likely discusses its use and efficacy, though no abstract is available."
+        },
+        {
+          "pmid": "11876124",
+          "relevance": "directly_relevant",
+          "reason": "Reviews antipyretic management in children including physical therapy such as tepid sponging and pharmacological options."
+        },
+        {
+          "pmid": "11936311",
+          "relevance": "directly_relevant",
+          "reason": "Directly about tepid sponging and paracetamol for fever reduction in children, though no abstract is available."
+        },
+        {
+          "pmid": "9141257",
+          "relevance": "directly_relevant",
+          "reason": "RCT comparing sponging alone vs antipyretic medications in febrile children, directly measuring temperature reduction over time."
+        },
+        {
+          "pmid": "38322388",
+          "relevance": "directly_relevant",
+          "reason": "Mini review specifically evaluating effectiveness of tepid sponging vs paracetamol for fever in children in tropical climates."
+        },
+        {
+          "pmid": "38596442",
+          "relevance": "tangential",
+          "reason": "Evaluates adherence to fever assessment guidelines in children under five, but does not specifically study tepid sponge bathing."
+        },
+        {
+          "pmid": "42964456",
+          "relevance": "tangential",
+          "reason": "Compares pediatric fever clinical practice guidelines which may include recommendations on physical cooling methods, but is focused on guideline comparison rather than sponging efficacy."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2860,
+      "output_tokens": 563,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "febbc69a2e4a35bc37e57cc710a7ddc3787866f5e146a5647d235e487fc181ce": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source states that any treatment class seemed superior to wait-and-see for midportion Achilles tendinopathy at 3 months (very low to low certainty of evidence) and that there seems to be no clinically relevant difference in effectiveness between different active treatments at either 3-month or 12-month follow-up, matching all elements of the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The source describes evidence ranging from very weak to strong for various orthotic devices, and none showed clear superiority over exercise alone (e.g., AirHeel was 'as effective as' eccentric exercise, night splint was 'equally effective'). However, the claim characterizes the evidence as 'weak to moderate' which oversimplifies the range (the source includes 'very weak' and 'strong' evidence categories too)."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "The source does focus on specialized devices like the AirHeel brace, night splints, foot orthoses, and taping, and does not mention standard rigid or lace-up ankle braces. However, the claim that 'no study has tested' such braces goes beyond what this single systematic review can establish—the review simply didn't include them, which is not the same as confirming no study exists."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "The source explicitly states that most trials (86%) included patients with midportion tendinopathy and that no network meta-analysis could be performed for insertional Achilles tendinopathy, directly supporting all elements of the claim."
+        },
+        {
+          "claim_id": 13,
+          "verdict": "partially_supported",
+          "reason": "The source confirms that 76% of included trials were at high risk of bias and 24% had some concerns, but it does not state that most individual trials are 'small' (risk of bias and sample size are different concepts), and the claim about the specific type of ankle brace not being studied is not addressed by this source."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3238,
+      "output_tokens": 467,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "aa6c180fc542645e51f12a090f4b3189704d71d752aae3f6098357c2912326df": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source reports that among the population without dementia aged 50+, higher intake of folate was associated with significantly decreased risk of incident dementia (HR 0.61, 95%CI 0.47 to 0.78), directly supporting the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source states B vitamin supplementation slowed cognitive decline in the non-dementia population (MD 0.15, significant) but not in the dementia population (MD 0.20, CI crossing zero), directly supporting the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 38465839 reports 22 trials and shows folic acid improved cognitive scores in MCI patients at both ≤400 μg and >400 μg doses, and PMID 40249981 concludes that combining folate with vitamin B12 is the best option for improving cognitive function in older adults with MCI."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 38465839 shows ≥3 mg folic acid may improve AD cognition; PMID 34101780 shows modest MMSE/MoCA improvement with folic acid + B12 over 6 months; PMID 38700503 shows MMSE improvement but not ADAS-Cog improvement; and PMID 14584018 (Cochrane) found no benefit from folic acid in dementia patients. All elements of the claim are supported."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source explicitly states that folic acid did not improve cognitive function in vascular cognitive impairment (VCI) patients at either dose level."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source reports HR 0.61 (95%CI 0.47 to 0.78) for incident dementia with higher folate intake in the population without dementia aged 50+, corresponding to ~39% risk reduction, while B12 and B6 were not associated with lower dementia risk."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 9136,
+      "output_tokens": 490,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "edd5ebe94885a84748899fad0cde110ca91becff0cb86e71a2dcdb17d7bcc60b": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "32203618",
+          "relevance": "tangential",
+          "reason": "Provides comprehensive background on Achilles tendinopathy pathophysiology, diagnosis, and treatment overview, but does not specifically address ankle bracing as a treatment."
+        },
+        {
+          "pmid": "29671490",
+          "relevance": "tangential",
+          "reason": "Mentions functional bracing for ankle sprains during running and conservative treatment for Achilles tendinopathy, but does not specifically study ankle braces for Achilles tendinopathy."
+        },
+        {
+          "pmid": "25108348",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review directly examining the effectiveness of orthotic devices including bracing, splints, and other devices for Achilles tendinopathy treatment."
+        },
+        {
+          "pmid": "7904738",
+          "relevance": "tangential",
+          "reason": "Discusses rehabilitation of foot/ankle injuries including use of taping and bracing generally, but does not specifically study ankle braces for Achilles tendinopathy."
+        },
+        {
+          "pmid": "32522732",
+          "relevance": "tangential",
+          "reason": "Living systematic review comparing treatments for Achilles tendinopathy via network meta-analysis; may include bracing data but focuses on comparative effectiveness of all treatments broadly."
+        },
+        {
+          "pmid": "39611662",
+          "relevance": "tangential",
+          "reason": "Clinical practice guideline for midportion Achilles tendinopathy covering diagnosis and treatment recommendations, potentially including orthotic devices, but not specifically focused on ankle bracing."
+        },
+        {
+          "pmid": "32813597",
+          "relevance": "off_topic",
+          "reason": "Studies foot strike techniques and running biomechanics; does not address ankle bracing or Achilles tendinopathy treatment."
+        },
+        {
+          "pmid": "31722697",
+          "relevance": "directly_relevant",
+          "reason": "Directly studies orthotic interventions (arch support orthosis and heel lift) for Achilles tendinopathy during running, examining their effect on Achilles tendon load."
+        },
+        {
+          "pmid": "34029235",
+          "relevance": "off_topic",
+          "reason": "Studies shockwave therapy plus eccentric exercises for insertional Achilles tendinopathy; does not address ankle bracing."
+        },
+        {
+          "pmid": "32349544",
+          "relevance": "tangential",
+          "reason": "Meta-analysis of treatment methods for noninsertional Achilles tendinopathy covering multiple approaches; may include some orthotic data but is broadly focused."
+        },
+        {
+          "pmid": "16786338",
+          "relevance": "off_topic",
+          "reason": "Focuses on tendon ruptures (Achilles, patellar, quadriceps) and their surgical treatment, not tendinopathy or bracing."
+        },
+        {
+          "pmid": "19124985",
+          "relevance": "tangential",
+          "reason": "Systematic review of nonoperative treatments for midportion Achilles tendinopathy; may include some orthotic/bracing evidence but focuses broadly on all nonoperative treatments."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3115,
+      "output_tokens": 625,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "faa0395ff578a8efca81c500f50cc24e682d9a11975ea920228566b5b88fd125": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "Both sources confirm that folic acid (with or without B12) consistently lowers homocysteine levels, and both note that this reduction does not reliably translate into cognitive improvement: PMID 14584018 found no cognitive benefit despite significant homocysteine lowering, and PMID 38700503 found mixed cognitive results (improved MMSE but no ADAS-Cog improvement) despite significant homocysteine reduction."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "Both sources reflect wide variation in doses and durations: PMID 14584018 describes trials ranging from 750 μg to 15 mg over 5 to 12 weeks, and PMID 38465839 analyzes doses from ≤400 μg to ≥3 mg over periods ≤6 months and >6 months, with the conclusion that the optimal dose/duration remains uncertain and results vary by condition."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "PMID 40249981 concludes that combining vitamin B12 plus folate is the best option for improving cognitive function in MCI, implying folic acid alone may not be sufficient, while PMID 39559875 investigates whether adding vitamin D3 to folic acid provides additional benefit, with inconclusive results stating further studies are needed — together supporting the claim that whether folic acid alone suffices or must be combined with B12 and possibly vitamin D is unresolved."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5785,
+      "output_tokens": 355,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8fdd7ab4719b686b176e11ec5b11fb0a7f394eb7408412d54334e39e037f4a66": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "The source explicitly states 'The single best treatment as burn first aid is cool-water irrigation,' which supports the claim that cool tap water is the single best first aid for a burn."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The cited case report describes a toddler who developed full-thickness frostbite from ice packs requiring skin grafting, confirming ice can damage skin and cause frostbite. However, the case involved heatstroke treatment, not a burn, so the claim that ice converts 'a partial-thickness burn into a deeper, more serious one' is not directly stated in the source."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "The source states 25.2% used ice, but this was among those who reported cooling their burn (72.7% of patients), not among all burn patients. The actual percentage of all burn patients who used ice would be approximately 18.3%, not 25%."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 37405866 identifies cool-water irrigation as the single best treatment, and PMID 34295589 confirms all Australian/New Zealand and international guidelines recommend cooling and discusses consistency across guidelines, supporting the claim that international guidelines consistently recommend cool running water."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 40799262 describes a 22-month-old who developed full-thickness frostbite from ice packs requiring surgical debridement and skin grafting. PMID 30266196 explicitly lists ice alongside food, oil, and toothpaste as 'potentially harmful first aid.'"
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 20061846 states 25.2% used ice to cool their burns. PMID 30266196 states first aid consistent with local recommendations was administered to 26% of children in Cardiff and 6% in Denver, supporting the 6-26% range."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4444,
+      "output_tokens": 463,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "fa680d3ba59c0f6037d956508463b848b2b050fee81dd01dedef6836f437ed66": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source states that among the population without dementia aged 50 and above, higher intake of folate was associated with significantly decreased risk of incident dementia (HR 0.61, 95% CI 0.47 to 0.78), which directly supports the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source explicitly states that B vitamin supplementation slowed cognitive decline in the non-dementia population (MD 0.15, 95% CI 0.04 to 0.25) but this outcome was not found for the dementia population (MD 0.20, 95% CI -0.35 to 0.75), directly supporting the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 38465839 reports that folic acid improved cognitive scores in MCI patients at both ≤400 μg (SMD=1.10) and >400 μg (SMD=0.38) doses across 22 trials, and PMID 40249981 concludes that combining vitamin B12 plus folate is the best option for improving cognitive function in older adults with MCI."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "All four elements are supported: PMID 38465839 shows ≥3 mg improved AD cognition (significant) while <3 mg did not reach significance; PMID 34101780 shows beneficial effects of folic acid+B12 on MoCA total scores and subscales in AD; PMID 38700503 shows improved MMSE but no significant effect on ADAS-Cog or daily life function; PMID 14584018 found no benefit from folic acid with or without B12 on cognition or mood measures."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source explicitly states that supplementing with folic acid did not improve cognitive function in vascular cognitive impairment (VCI) patients at either dose level."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source provides the exact HR (0.61, 95% CI 0.47 to 0.78) for reduced dementia risk with higher folate intake in population without dementia aged 50+, and states that higher intake of B12 or B6 was not associated with lower dementia risk."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 9271,
+      "output_tokens": 554,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "00b3dc23de71f323eab6c6617a77ea387e61ea4bb4787f217937d36a9abdc3eb": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 34295589 confirms Australian/New Zealand guidelines recommend 20 minutes of cooling and that international guidelines vary in cooling duration. PMID 34916091 confirms no proven benefit for 20 minutes versus shorter durations and that the evidence is of very low certainty. The claim that the duration is 'still debated' is supported by both sources describing the guidance as controversial and inconsistent."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "The source states 46% used various traditional materials and that inappropriate materials are mostly used in underdeveloped regions lacking water access, but the claim says these were used 'instead of water,' while the source indicates 29% used water and 46% used traditional materials—these categories are not necessarily mutually exclusive. Also, the claim characterizes these materials as 'harmful home remedies,' but the source notes some materials possess healing abilities, so calling them all harmful is an overstatement."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "PMID 34916091 clearly establishes that the optimal duration of cooling remains unknown and evidence is very low certainty, but the source focuses specifically on duration, not on water temperature. The claim extends to 'exact optimal water temperature,' which is not addressed in this source."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2096,
+      "output_tokens": 305,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "4c10666c6fc89c35b06d9a8293e2aba25df71878f3aaaca1d592504738ef3a71": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "Both sources confirm that folic acid (with or without B12) consistently lowers homocysteine levels (PMID 14584018 reports significant lowering, P<0.0001; PMID 38700503 confirms homocysteine was significantly decreased), that homocysteine is linked with dementia risk, and that cognitive improvement does not always follow (PMID 14584018 found no cognitive benefit; PMID 38700503 found mixed results with MMSE improvement but no ADAS-Cog improvement)."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "Both sources support this claim: PMID 38465839 shows studies varying widely in dose (from ≤400 μg to ≥3 mg) and duration (≤6 months vs >6 months) with different results depending on dose/duration, and PMID 14584018 describes trials using doses from 750 mcg to 15 mg for durations from 5 to 12 weeks, concluding 'more studies are needed,' indicating optimal parameters are unclear."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "PMID 40249981 concludes that combining vitamin B12 plus folate is the best option, implying whether folic acid alone is sufficient remains unresolved (the review specifically compares folate alone, B12 alone, and combined, finding combined is best). PMID 39559875 reports that in the primary ITT analysis, adding VD3 to folic acid did not significantly improve overall cognitive function in MCI patients with vitamin D deficiency (p=0.171 vs placebo)."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 5811,
+      "output_tokens": 397,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "21c752edfd5c3524e75f7bb9e1c5cd2254e44ba76d58a61723dae73f50ad0710": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 0,
+          "verdict": "supported",
+          "reason": "The source explicitly states in the Discussion section that 'The single best treatment as burn first aid is cool-water irrigation,' which directly supports the claim."
+        },
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The cited case report documents frostbite from ice packs on a heatstroke patient (not a burn patient), and the injuries progressed to full-thickness eschars requiring surgery. The claim's language about 'converting a partial-thickness burn into a deeper, more serious one' is not stated in the source, which describes ice injury on previously unburned skin during heatstroke treatment, not worsening of an existing burn."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "The source states 25.2% used ice, but this was 25.2% of those who cooled their burn (72.7% of 211 patients), not 25% of all burn patients. The claim says '25% of burn patients' which overstates the denominator."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 37405866 states cool-water irrigation is the single best burn first aid, and PMID 34295589 reviews international guidelines showing consistent recommendation of cooling with water, supporting the claim about cool running water being the gold standard across international guidelines."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 40799262 confirms the case of the 22-month-old with full-thickness frostbite from ice packs during heatstroke treatment requiring debridement and skin grafting. PMID 30266196 lists 'food, oil, toothpaste, shampoo or ice' as examples of 'potentially harmful first aid,' supporting the classification claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "partially_supported",
+          "reason": "The 25.2% figure from PMID 20061846 is the percentage of those who cooled their burns (not all burn patients) who used ice, so describing it as '25% of burn patients' is slightly misleading. The Cardiff/Denver statistics from PMID 30266196 are accurately reported."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4486,
+      "output_tokens": 501,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "eba8ae968153c3fcbb902750ee610ea745b632e63ed658512f880c51799a965d": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "34432056",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis of B vitamin supplementation (including folic acid) on cognitive decline and incident dementia, directly addressing the question."
+        },
+        {
+          "pmid": "38465839",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of RCTs specifically examining folic acid supplementation effects on cognitive impairment, directly relevant to the question."
+        },
+        {
+          "pmid": "40249981",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review and meta-analysis of folate and vitamin B12 supplementation on cognitive function in older adults with MCI, directly addressing folic acid's role in cognition."
+        },
+        {
+          "pmid": "14584018",
+          "relevance": "directly_relevant",
+          "reason": "Cochrane review specifically on folic acid with or without vitamin B12 for cognition and dementia, directly addressing the question."
+        },
+        {
+          "pmid": "34101780",
+          "relevance": "directly_relevant",
+          "reason": "RCT evaluating folic acid plus vitamin B12 supplementation on cognitive performance in Alzheimer's disease patients, directly relevant."
+        },
+        {
+          "pmid": "39559875",
+          "relevance": "directly_relevant",
+          "reason": "RCT examining vitamin D3 combined with folic acid on cognitive function in MCI patients, directly relevant to folic acid's effect on cognition."
+        },
+        {
+          "pmid": "34672229",
+          "relevance": "tangential",
+          "reason": "Focuses on maternal folic acid supplementation and offspring neurodevelopmental outcomes, not on adult cognition or dementia treatment."
+        },
+        {
+          "pmid": "35337631",
+          "relevance": "tangential",
+          "reason": "Discusses neuropsychiatric manifestations of B12 deficiency including dementia, with some mention of folate metabolism, but focuses on B12 rather than folic acid supplementation."
+        },
+        {
+          "pmid": "35268010",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of vitamin supplementation and dementia that includes findings on folic acid supplementation and cognitive test outcomes."
+        },
+        {
+          "pmid": "33882663",
+          "relevance": "tangential",
+          "reason": "Reviews the role of nutrition broadly in Alzheimer's disease prevention, likely mentions folic acid but as part of a broader dietary discussion rather than focused analysis."
+        },
+        {
+          "pmid": "41010482",
+          "relevance": "tangential",
+          "reason": "Focuses on vitamins and vascular health, mentions folate's role in homocysteine metabolism but does not directly address cognition or dementia treatment."
+        },
+        {
+          "pmid": "38700503",
+          "relevance": "directly_relevant",
+          "reason": "Meta-analysis of RCTs specifically examining vitamin B12 and folic acid in treatment of Alzheimer's disease, directly addressing the question."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3222,
+      "output_tokens": 594,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8a669528cb25c47476f73b629f5fdc43b4643e93a26d36fd385cb439ed818545": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "Both sources directly support all elements: PMID 34295589 confirms Australian/New Zealand guidelines recommend 20 minutes of cooling and that international guidelines vary in cooling duration; PMID 34916091 confirms no benefit found for 20 minutes or more versus less than 20 minutes for the listed outcomes, with very low certainty evidence."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "The source states that an average of 46% applied various traditional materials, 29% applied water irrigation, the review included 28 studies, and inappropriate materials were mostly used in underdeveloped regions lacking water access and hygiene—all matching the claim."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The source directly supports that the optimal duration of cooling remains unknown and that the evidence is of very low certainty, but it does not explicitly address optimal water temperature, which the claim also mentions as not established."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2146,
+      "output_tokens": 224,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "2ba6c76084a56b9b472ca9286f86946c741200796ee8baf78fae0d5c51373570": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "The source confirms 52 out of 100 patients showed clear repigmentation and that repigmentation was most evident on sun-exposed areas; however, calling it 'the most-cited study' is an editorial characterization not found in the source itself."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source confirms it was a controlled trial showing that adding B12 and folic acid to narrowband UVB phototherapy did not significantly improve repigmentation compared to UVB alone."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source confirms all stated facts: 100 patients, clear repigmentation in 52, total repigmentation in 6, spread stopped in 64%, and sun-exposed areas responded best. The study was uncontrolled."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source confirms a randomized controlled trial of 27 patients found no significant difference in repigmentation between UVB alone and UVB plus B12/folic acid, consistent with the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source states that one trial 'tested oral cobalamin with folic acid, and found no significant improvement over control,' and the overall review could not pool data due to poor quality, consistent with rating the evidence as unconvincing."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "PMID 36185835 states most studies agree B12+folic acid+sun exposure is good for inducing repigmentation but doesn't explicitly call for larger trials. PMID 38465786 does call for large-scale clinical trials but discusses B12 more broadly. The claim's characterization that 'multiple reviews call for larger, better-designed trials' is partially supported but somewhat overstates the specific mention of B12+folic acid+sun exposure needing further study."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3501,
+      "output_tokens": 441,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "f2b41b3096c6c2054fae527702fbd23e3790dd5e65321aaa9112361a8a2c5705": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "The source lists three most promising therapies: oral phenylalanine with UVA, oral G. biloba as monotherapy, and oral P. leucotomos with phototherapy/photochemotherapy. The claim omits P. leucotomos, which was equally highlighted as one of the most promising therapies. Additionally, the source does not explicitly say 'not B12' — it simply doesn't list B12 among the most promising."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "The source states that among 203 CAM users, vitamin B12 was used by 46.3% (93/203) and folic acid by 22.9% (46/203), which matches the claim's figures of 46% and 23%."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "The source explicitly states 'Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time,' confirming that no optimal dose, sun exposure amount, or treatment duration was established."
+        },
+        {
+          "claim_id": 11,
+          "verdict": "partially_supported",
+          "reason": "The cited source (PMID 12430737) is a controlled study showing that adding B12 and folic acid to narrow-band UVB did not improve outcomes beyond UVB alone, supporting the idea that B12 may not contribute. However, the claim refers to 'the positive study' (PMID 9394983, the uncontrolled Juhlin & Olsson study) having no control group — while PMID 12430737 does discuss the lack of controls in prior research implicitly, it is itself a controlled study, not the uncontrolled study the claim describes."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2402,
+      "output_tokens": 402,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "07eaeec74fcceed122e9cd3463edccb7a06eb6b5a8715da5f3e4ed7795e7df0f": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "The source states 100 patients were treated, clear repigmentation occurred in 52 patients, and repigmentation was most evident on sun-exposed areas, matching the claim."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "The source states it was a controlled study, that maximum repigmentation rates did not differ significantly between UVB and UVB+ groups, and concludes that co-treatment with B12 and folic acid does not improve the outcome, supporting the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source confirms all stated facts: 100 patients, 52 with clear repigmentation, 6 with total repigmentation, spread stopped in 64%, and sun-exposed areas responded best."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source confirms it was a randomized controlled trial of 27 patients, that adding B12 and folic acid to narrowband UVB did not improve repigmentation compared to UVB alone, consistent with the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source explicitly states: 'One tested oral cobalamin with folic acid, and found no significant improvement over control,' matching the claim."
+        },
+        {
+          "claim_id": 7,
+          "verdict": "supported",
+          "reason": "PMID 36185835 states 'Most studies agree that combining vitamin B12, folic acid, and sun exposure is good for inducing repigmentation.' PMID 38465786 mentions vitamins with anti-inflammatory properties like B12 investigated for repigmentation strategies and concludes dietary interventions cannot be standalone therapy and large-scale clinical trials are warranted, all matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3554,
+      "output_tokens": 396,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "55820386f2ab0d1fc709e3dbd8c750eb07ad874a9837f46246fc1aacf9b9217b": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "24888226",
+          "relevance": "off_topic",
+          "reason": "Focuses on scar management (hypertrophic scars and keloids) after wound healing, not on acute burn first aid or ice application."
+        },
+        {
+          "pmid": "37405866",
+          "relevance": "directly_relevant",
+          "reason": "Reviews traditional first aid materials for burns including water irrigation as the best treatment; discusses what should and shouldn't be applied to burns, directly relevant to whether ice is appropriate."
+        },
+        {
+          "pmid": "20061846",
+          "relevance": "tangential",
+          "reason": "Examines compliance rates with first aid recommendations for burns (cooling and covering), but does not specifically address ice application versus cool water."
+        },
+        {
+          "pmid": "38240487",
+          "relevance": "tangential",
+          "reason": "Covers management of heat-related illness/injury in ICU settings, not specifically about burn first aid or ice application to burns."
+        },
+        {
+          "pmid": "24630605",
+          "relevance": "tangential",
+          "reason": "Discusses hot asphalt burns and cooling as first aid, tangentially related to cooling burns but focuses on asphalt removal rather than ice vs. cool water."
+        },
+        {
+          "pmid": "34295589",
+          "relevance": "directly_relevant",
+          "reason": "Rapid review of international burn first aid guidelines comparing key recommendations including cooling methods, directly relevant to whether ice should be used on burns."
+        },
+        {
+          "pmid": "40799262",
+          "relevance": "directly_relevant",
+          "reason": "Demonstrates harm from direct ice application (frostbite injury from ice pads), providing evidence against using ice, directly relevant to the question."
+        },
+        {
+          "pmid": "27043628",
+          "relevance": "off_topic",
+          "reason": "Discusses hot water vs. ice for jellyfish (cnidarian) stings, not for thermal burns."
+        },
+        {
+          "pmid": "30266196",
+          "relevance": "directly_relevant",
+          "reason": "Compares first aid practices for children's burns including types of first aid applied, directly relevant to understanding appropriate burn first aid."
+        },
+        {
+          "pmid": "39044295",
+          "relevance": "off_topic",
+          "reason": "Studies induced hypothermia duration for cardiac arrest patients, unrelated to burn first aid."
+        },
+        {
+          "pmid": "14503155",
+          "relevance": "tangential",
+          "reason": "Discusses compartment syndrome which can result from circumferential burns, but not about first aid cooling or ice application to burns."
+        },
+        {
+          "pmid": "34916091",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review specifically on duration of cooling burns with water as first aid, directly relevant to understanding proper cooling methods for burns (water vs. ice)."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3031,
+      "output_tokens": 554,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "b48eabe01423494ffd75a4e220d4a9109e1775a0ac6e8096880800e7f51efbb2": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "The source's conclusion explicitly states: 'The most promising therapies included oral phenylalanine as adjuvant therapy with UVA therapy, oral G. biloba as monotherapy... and oral P. leucotomos with phototherapy or photochemotherapy,' and B12 is not listed among these most promising therapies."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "The source states that among 203 CAM users, vitamin B12 was reported by 46.3% (93/203) and folic acid by 22.9% (46/203), matching the claim exactly."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "supported",
+          "reason": "The source explicitly states: 'Further studies are needed to determine ideal minimal dosages of vitamins and UV exposure, as well as treatment time.'"
+        },
+        {
+          "claim_id": 11,
+          "verdict": "supported",
+          "reason": "The source (PMID 12430737) was a controlled study that found 'Maximum repigmentation rates did not differ significantly between the UVB group and the UVB+ group' and concluded that 'co-treatment with vitamin B12 and folic acid does not improve the outcome of treatment of vitiligo with narrow band UVB phototherapy,' supporting the claim that the controlled trial showed no added benefit from B12 and folic acid beyond NB-UVB alone. The characterization of the positive study (PMID 9394983) as lacking a control group is supported by the design described in that study's abstract referenced in claim 10."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 2466,
+      "output_tokens": 359,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "3b480f8ad300e159fb5618205275f9358be8e128b4df3aed868086e75980d0c4": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "9394983",
+          "relevance": "directly_relevant",
+          "reason": "Directly studies oral vitamin B12 (with folic acid) combined with sun exposure for vitiligo treatment, reporting repigmentation outcomes in 100 patients."
+        },
+        {
+          "pmid": "26329814",
+          "relevance": "directly_relevant",
+          "reason": "Reviews alternative systemic treatments for vitiligo including vitamin B12, folic acid, and their combination with other treatments; directly addresses the question."
+        },
+        {
+          "pmid": "36185835",
+          "relevance": "directly_relevant",
+          "reason": "Reviews diet and vitiligo, explicitly stating that combining vitamin B12, folic acid, and sun exposure is beneficial for inducing repigmentation."
+        },
+        {
+          "pmid": "26052813",
+          "relevance": "tangential",
+          "reason": "Studies excimer light with topical antioxidants for vitiligo, which is related to phototherapy for vitiligo but does not address vitamin B12 or sun exposure specifically."
+        },
+        {
+          "pmid": "38465786",
+          "relevance": "tangential",
+          "reason": "Systematic review of diet and nutrition in vitiligo management; discusses vitamins broadly but does not specifically focus on vitamin B12 and sun exposure combination."
+        },
+        {
+          "pmid": "16426381",
+          "relevance": "directly_relevant",
+          "reason": "Directly studies broadband UVB combined with vitamin B12, folic acid, and vitamin C for treating actively spreading vitiligo."
+        },
+        {
+          "pmid": "18498646",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of natural health products for vitiligo, including studies on vitamin B12 and phototherapy combinations."
+        },
+        {
+          "pmid": "12430737",
+          "relevance": "directly_relevant",
+          "reason": "Controlled study directly investigating narrow band UVB phototherapy with and without vitamin B12 and folic acid for vitiligo treatment."
+        },
+        {
+          "pmid": "33337930",
+          "relevance": "directly_relevant",
+          "reason": "Systematic review of nutrition and supplement-based adjunctive therapies for vitiligo, covering vitamin B12 and related interventions."
+        },
+        {
+          "pmid": "19849714",
+          "relevance": "tangential",
+          "reason": "Studies UVB phototherapy's influence on vitamin D and folate status in skin disorders but does not address vitamin B12 or vitiligo repigmentation specifically."
+        },
+        {
+          "pmid": "25941975",
+          "relevance": "directly_relevant",
+          "reason": "Directly measures vitamin B12, folate, and homocysteine levels in vitiligo patients before and after NBUVB phototherapy, relevant to understanding the B12-UV interaction in vitiligo."
+        },
+        {
+          "pmid": "38652183",
+          "relevance": "tangential",
+          "reason": "Cross-sectional survey on CAM use in vitiligo showing B12 supplementation is commonly used, but does not study efficacy of B12 plus sun exposure."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3345,
+      "output_tokens": 615,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "bedff7ed4443614ad3d43aed00bd4032145f65b223ea7b4b8e0d31dbfcde9384": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 27115477 describes moderate-quality evidence for QoL gains and inconsistent lung function effects, and PMID 24726198 recommends yoga only as an ancillary intervention. However, only PMID 27115477 explicitly uses the term 'moderate-quality evidence'; PMID 24726198 does not grade evidence quality using GRADE terminology and PMID 32212422 rates evidence from moderate to very low certainty. The characterization that 'multiple systematic reviews find moderate-quality evidence' slightly overstates the consistency across sources, though the gist is correct."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "The first part about the Cochrane review of 15 RCTs finding MD 0.57 on a 7-point scale exceeding the MCID is accurately supported by PMID 27115477. However, characterizing PMID 32212422 as confirming 'consistent' quality-of-life improvements is an overstatement: the QoL improvement at 3 months (MD 0.42) was statistically significant but the 6-month result was inconclusive (CI crossing 1), and vs. asthma education, early results were also inconclusive."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 27115477 found SMD 0.37 for symptom improvement, PMID 24726198 found SMD -0.37 for asthma symptoms favoring yoga vs usual care, and PMID 32212422 found ACQ results were inconclusive at both time points, all matching the claim's statements."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 27115477 found non-significant FEV1 results, PMID 32212422 found inconclusive FEV1 results (though FEV1% predicted improved), PMID 24726198 found improvements in peak flow and FEV1/FVC but noted no effect was robust against all potential sources of bias, all consistent with the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 33625666 describes an RCT of 140 children aged 10-16 showing yoga improved lung function and QoL vs medication alone, and PMID 30663571 is a systematic review of childhood studies finding mixed results and concluding breathing exercises/yoga cannot be recommended as standard of care due to insufficient data."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "partially_supported",
+          "reason": "PMID 39477355 reports yoga breathing improved mMRC breathlessness scores (MD -1.05, 95% CI -2.45 to 0.35) with wide confidence intervals crossing zero, which the claim accurately reflects. However, the claim says 'people with serious respiratory illness' which is correct, but the source specifies the participants were mostly COPD or asthma patients. The characterization is essentially accurate but the CI crossing zero means the improvement was not statistically significant, while the claim says it 'improved' scores without noting the non-significance."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 14567,
+      "output_tokens": 732,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "8be509386415a5000c668f940a970d53ab6e47421defbb38136f242c03e1d6fc": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 32031570 confirms fever in 98.6% of COVID-19 patients, and PMID 40085083 confirms fever in childhood respiratory infections. However, neither source discusses nutritional adequacy or clinical emphasis on nutrition for sick patients, so that part of the claim is not supported by these citations."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 32031570 confirms fever in 98.6% of hospitalized COVID-19 patients, PMID 31607572 describes fever as a clinical manifestation of neonatal enteroviral sepsis, and PMID 40085083 confirms fever in children with URTIs. None of the studies mention withholding food as a treatment."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "partially_supported",
+          "reason": "The source confirms probiotics reduced fever duration by 2 days in children with URTIs compared to placebo. However, the interpretive claim that this suggests 'adding a nutritional intervention helps rather than restricting intake' is an editorial inference not stated in the source, and probiotics are not characterized as a nutritional intervention in the study."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 12553439 explicitly states that wasting syndrome is linked to disease progression and death, and that factors contributing to it include low food intake and altered metabolism, consistent with the claim about wasting driven partly by fever and poor intake."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "partially_supported",
+          "reason": "PMID 27885969 is a conference abstract collection that includes abstracts on nutrition in ICU (e.g., P283-P289 discuss feeding, protein provision, caloric measurement), which broadly aligns with the idea that ICU research focuses on optimizing nutritional delivery. However, the source does not explicitly state that nutritional support is 'standard in critical care' or that it focuses on 'not restricting' intake as a general principle."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 32987244 confirms the ketogenic diet is a high-fat, low-carbohydrate diet with anti-inflammatory properties in neurological conditions and states it is a specific dietary composition, not caloric restriction (the source even distinguishes ketone bodies from caloric restriction as separate mechanisms)."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 34642,
+      "output_tokens": 537,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "9088fd6e798e68fd5f1bbe5c20c30e12d475567e99434cf9291b7ec568b45d23": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "PMID 27115477 and PMID 24726198 both report no serious adverse events associated with yoga, but PMID 27115477 notes 'the data on this outcome was limited,' and PMID 32212422 explicitly states 'We did not include adverse effects as an outcome in the review,' so it cannot be said that this third review reported no serious adverse events — it simply did not assess them."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "partially_supported",
+          "reason": "PMID 27115477 describes variation in yoga interventions (five studies used breathing alone, others included breathing, posture, and meditation), implying uncertainty about which component matters most, but neither source explicitly states that the question of which component matters most 'remains unclear'; the claim's framing is a reasonable inference but not directly stated."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "supported",
+          "reason": "PMID 27115477 states interventions lasted from two weeks to 54 months with 'no more than six months in the majority of studies,' and PMID 32212422 reports follow-up periods mostly at three to six months, supporting the claim that long-term effects are poorly studied and most trials lasted ≤6 months."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "The source notes heterogeneity across studies and that no effect was robust against bias, and yoga's role as a routine intervention is not established, but it does not explicitly discuss optimal dose and frequency (how often, how long per session) as an unresolved question; the claim about widely varying study designs is supported by the inclusion of 14 diverse RCTs."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 8944,
+      "output_tokens": 392,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "0f3099f165f3dfacecaa9501f02c4646bd5c73d3f3b157197862e3f5d93d25fd": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 32031570 confirms fever as a symptom of COVID-19, and PMID 40085083 confirms fever in childhood upper respiratory infections. However, the claim that 'nutritional adequacy, not deprivation, is generally emphasized in clinical care for sick patients' is not stated in or directly derivable from either source."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "PMID 32031570 confirms 136/138 (98.6%) COVID-19 patients had fever; PMID 31607572 confirms fever in neonatal enteroviral infections; PMID 40085083 confirms fever in children with URTIs. None of these studies treat fever by withholding food."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "partially_supported",
+          "reason": "The source confirms probiotics shortened fever duration by 2 days (median 3 vs 5 days) in children aged 28 days to 4 years with URTIs in a single RCT. However, the interpretive claim that this suggests 'adding a nutritional intervention helps rather than restricting intake' is an editorial inference not stated in the source, and characterizing a probiotic supplement as a 'nutritional intervention' is a stretch from the source's framing of it as an adjuvant treatment."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 12553439 explicitly states that undernutrition is a frequent complication of HIV, defines AIDS wasting as involuntary loss of more than 10% of body weight plus more than 30 days of either diarrhea, or weakness and fever, and states that wasting syndrome is clearly linked to disease progression and death."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "partially_supported",
+          "reason": "PMID 27885969 is a collection of abstracts from the 36th International Symposium on Intensive Care and Emergency Medicine. While some abstracts discuss nutrition topics (e.g., P283-P289 address caloric delivery, protein provision, parenteral nutrition, and feeding), the claim that 'multiple abstracts focused on optimizing caloric and protein delivery, not restricting it' is a reasonable characterization of the general direction, though the source itself is a massive abstract collection and no single abstract explicitly states nutritional support is 'standard in critical care.'"
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 32987244 confirms the KD is a high-fat, low-carbohydrate diet with anti-inflammatory properties in experimental models of neurological disorders, that it is an established treatment for drug-resistant epilepsy and being explored for other neurological conditions, and that it is a specific dietary composition change rather than caloric restriction or starvation."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 34758,
+      "output_tokens": 640,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "3a0ed256024d2df79fb90d351f1717f9e8b0afe30f9994a8ecde07e976e8f74e": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "partially_supported",
+          "reason": "PMID 27115477 provides moderate-quality evidence for QoL gains and notes inconsistent lung function effects. PMID 24726198 concludes yoga should be an 'ancillary intervention,' not standalone. However, PMID 32212422 is about breathing exercises broadly (not specifically yoga) and reports evidence quality ranging from moderate to very low, not specifically 'moderate-quality evidence for quality-of-life gains.' Also, PMID 24726198 is not a systematic review finding 'moderate-quality evidence' per se—it uses SMDs without formal GRADE ratings. The gist is correct but the characterization of all three reviews as finding 'moderate-quality evidence for quality-of-life gains' is an overstatement."
+        },
+        {
+          "claim_id": 2,
+          "verdict": "partially_supported",
+          "reason": "The first part about PMID 27115477 is accurately reported. However, PMID 32212422 is about asthma only (not COPD), and the QoL improvement at 3 months (MD 0.42) did not exceed the MCID of 0.5, so describing it as 'consistent quality-of-life improvements that generally exceeded the minimal important difference' is not supported by this source—the claim introduces COPD which is not in the cited review and overstates the magnitude of improvement."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "PMID 27115477 found SMD 0.37 for symptom improvement (small effect), PMID 24726198 found SMD -0.37 for asthma symptoms vs usual care, and PMID 32212422 found ACQ results were inconclusive at both 3 and 6 months, all matching the claim."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "PMID 27115477 found non-significant FEV1 results, PMID 32212422 found inconclusive FEV1 results (though FEV1% predicted improved), and PMID 24726198 found improvements in PEFR and FEV1/FVC but noted no effect was robust against all potential sources of bias—all consistent with the claim."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "PMID 33625666 describes an RCT of 140 newly diagnosed children aged 10-16 showing yoga improved lung function and QoL compared to pharmacological treatment alone, and PMID 30663571 found mixed results across 10 trials (466 children) and concluded breathing exercises/yoga cannot be recommended as standard of care due to insufficient data, matching the claim."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "PMID 39477355 reports yoga breathing improved mMRC breathlessness scores vs usual care with MD -1.05 points (95% CI -2.45 to 0.35, 3 studies, n=175) in people with serious respiratory illness (mostly COPD or asthma), and the CI crosses zero, all matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 14695,
+      "output_tokens": 723,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "0172cfd5ca036b432705f875760d153cf988803a64a71638444ee8ce1f2fe0cb": {
+    "data": {
+      "ratings": [
+        {
+          "pmid": "36321557",
+          "relevance": "off_topic",
+          "reason": "About folic acid supplementation and malaria, unrelated to the question of whether starving (food restriction) during a fever is effective."
+        },
+        {
+          "pmid": "30485038",
+          "relevance": "off_topic",
+          "reason": "About diagnosis and management of Crohn's disease, not related to the effect of fasting or food restriction on fever."
+        },
+        {
+          "pmid": "34905026",
+          "relevance": "off_topic",
+          "reason": "About diagnosis and management of acute appendicitis, not related to nutritional intake during fever."
+        },
+        {
+          "pmid": "27885969",
+          "relevance": "off_topic",
+          "reason": "Conference abstracts on intensive care and emergency medicine topics like sepsis physiology, not about fasting during fever."
+        },
+        {
+          "pmid": "31607572",
+          "relevance": "off_topic",
+          "reason": "About enteroviral infection in neonates; discusses clinical manifestations but not dietary management of fever."
+        },
+        {
+          "pmid": "19481039",
+          "relevance": "off_topic",
+          "reason": "About feline infectious peritonitis in cats, not about human fever management through dietary restriction."
+        },
+        {
+          "pmid": "40085083",
+          "relevance": "tangential",
+          "reason": "Studies probiotics (a nutritional intervention) and fever duration in children with URTIs. While not directly about starving a fever, it relates to nutritional interventions affecting fever outcomes."
+        },
+        {
+          "pmid": "34853850",
+          "relevance": "off_topic",
+          "reason": "Overview of COVID-19 sequelae; does not address dietary restriction or fasting during fever."
+        },
+        {
+          "pmid": "38654355",
+          "relevance": "tangential",
+          "reason": "Studies magnesium supplementation in COVID-19 patients including fever as an outcome. Tangentially related as a nutritional intervention affecting fever, but not about food restriction during fever."
+        },
+        {
+          "pmid": "32031570",
+          "relevance": "off_topic",
+          "reason": "Describes clinical characteristics of COVID-19 patients; does not address dietary restriction or fasting during fever."
+        },
+        {
+          "pmid": "32987244",
+          "relevance": "tangential",
+          "reason": "Discusses the ketogenic diet and neuroinflammation, including caloric restriction and anti-inflammatory mechanisms. The connection between dietary restriction and immune/inflammatory responses is tangentially relevant to whether starving a fever is beneficial."
+        },
+        {
+          "pmid": "12553439",
+          "relevance": "tangential",
+          "reason": "Discusses body composition changes during HIV/AIDS including wasting, fever, and food deprivation. Tangentially relevant as it touches on the interaction between nutritional status, immune function, and fever/infection."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 3460,
+      "output_tokens": 566,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "5b1f8be5617f5143b79c88f16e79a51a7627f333f480b1ff25a64952be833f19": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 7,
+          "verdict": "partially_supported",
+          "reason": "PMID 27115477 and PMID 24726198 both report no serious adverse events associated with yoga, with PMID 27115477 explicitly noting data on this outcome was limited. However, PMID 32212422 (the breathing exercises Cochrane review) states 'We did not include adverse effects as an outcome in the review,' so it cannot be said to have reported no serious adverse events — it simply didn't assess them. The claim says this finding was reported 'across reviews' including PMID 32212422, which is inaccurate for that source."
+        },
+        {
+          "claim_id": 8,
+          "verdict": "supported",
+          "reason": "PMID 24726198 states 'No evidence for effects of yoga compared with sham yoga or breathing exercises was revealed,' and PMID 27115477 states 'Five studies included yoga breathing alone, while the other studies assessed yoga interventions that included breathing, posture, and meditation,' both supporting the claim about uncertainty regarding which component matters most."
+        },
+        {
+          "claim_id": 9,
+          "verdict": "partially_supported",
+          "reason": "PMID 27115477 explicitly states interventions lasted 'from two weeks to 54 months, for no more than six months in the majority of studies,' supporting the claim. However, PMID 32212422 does not explicitly state that most trials lasted no more than six months; it reports outcomes at up to three months and four to six months but does not make a general statement about trial duration. The claim's attribution to both sources is only partially supported."
+        },
+        {
+          "claim_id": 10,
+          "verdict": "partially_supported",
+          "reason": "PMID 24726198 notes study design variability and that 'No effect was robust against all potential sources of bias,' but does not explicitly discuss optimal dose and frequency not being established. The wide variability in study designs can be inferred but the specific claim about dose/frequency is not directly stated in the provided abstract."
+        },
+        {
+          "claim_id": 12,
+          "verdict": "supported",
+          "reason": "PMID 32212422 explicitly states in its conclusions that 'the quality of evidence for the measured outcomes ranged from moderate to very low certainty according to GRADE criteria,' directly supporting the claim."
+        },
+        {
+          "claim_id": 13,
+          "verdict": "supported",
+          "reason": "PMID 21627405 concludes 'The belief that yoga alleviates asthma is not supported by sound evidence,' and PMID 24726198 concludes 'Yoga cannot be considered a routine intervention for asthmatic patients at this point. It can be considered an ancillary intervention or an alternative to breathing exercises for asthma patients interested in complementary interventions,' both matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 11509,
+      "output_tokens": 611,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  },
+  "94cf7660dfcd3f6e9f59aad272ec5a5ccc62a2d138577eeba7bb4755e7ba0ea5": {
+    "data": {
+      "judgments": [
+        {
+          "claim_id": 1,
+          "verdict": "supported",
+          "reason": "The source confirms SELECT had 35,533 men (35,000+), found no reduction in prostate cancer risk with selenium, and reports a non-significant increase (HR 1.09, P=.18), consistent with the claim that it 'may have slightly increased it.'"
+        },
+        {
+          "claim_id": 2,
+          "verdict": "supported",
+          "reason": "Both cited sources support the claim: PMID 22004275 shows selenium's preventive effect was observed only in populations with low baseline selenium (<125.6 ng/mL), and PMID 22073154 shows selenium may reduce lung cancer risk in lower selenium populations but increase risk in those with higher selenium, consistent with the claim that supplements might help the deficient but be useless or harmful otherwise."
+        },
+        {
+          "claim_id": 3,
+          "verdict": "supported",
+          "reason": "The source confirms SELECT found no reduction in prostate cancer risk with selenium supplementation, and after extended follow-up reports HR 1.09 (99% CI 0.93-1.27, P=.18) for the selenium group, which is a non-significant trend toward increased risk."
+        },
+        {
+          "claim_id": 4,
+          "verdict": "supported",
+          "reason": "The source confirms it is a Mendelian randomization analysis that found no association of genetically elevated selenium with overall prostate cancer (OR=1.01), and found weak associations suggesting increased risk of advanced prostate cancer (OR=1.21) and type 2 diabetes (OR=1.18)."
+        },
+        {
+          "claim_id": 5,
+          "verdict": "supported",
+          "reason": "The source confirms 9 RCTs with 152,538 participants, an overall preventive effect (RR=0.76), and that the effect was observed in populations with low baseline selenium (<125.6 ng/mL) and high-risk populations."
+        },
+        {
+          "claim_id": 6,
+          "verdict": "supported",
+          "reason": "The source states selenium supplementation may reduce lung cancer risk in populations with lower baseline selenium status (serum <106 ng/mL) but increase risk in those with higher selenium (≥121.6 ng/mL), exactly matching the claim."
+        }
+      ]
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 4543,
+      "output_tokens": 484,
+      "output_tokens_details": null,
+      "server_tool_use": null,
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "model": "claude-opus-4-6"
+  }
+}

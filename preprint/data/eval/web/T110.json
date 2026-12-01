@@ -1,0 +1,382 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "That's a great question. Let me look up the current medical understanding on this topic.Based on the medical evidence, **no — birth control pills will not treat or shrink an existing ovarian cyst.** Here's what the research shows:\n\n## Birth Control Pills Do NOT Treat Existing Cysts\n\nHormonal contraceptives, such as birth control pills, keep you from ovulating, which may keep you from getting more ovarian cysts. But birth control pills won't shrink an existing cyst. [1]\n\nA major Cochrane systematic review examined this question thoroughly. Researchers identified eight randomized controlled trials from four countries, including a total of 686 women. Treatment with combined oral contraceptives did not hasten the resolution of functional ovarian cysts in any trial — this held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. [2]\n\nThus, birth control pills should not be used for this purpose. [3]\n\n## Most Cysts Resolve on Their Own\n\nMost cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological. [2] A better approach is waiting two or three months for the cysts to go away on their own. [2]\n\n## Birth Control Pills *Can* Help Prevent **New** Cysts\n\nWhile they don't treat existing cysts, combined hormonal birth control pills work by preventing ovulation, which reduces the chance of forming the most common type of functional cyst. [4] They are commonly prescribed for individuals with a history of recurring functional cysts as a preventive measure. [5]\n\n## Important Notes by Cyst Type\n\nFor a functional cyst you already have, birth control usually has no effect. For an endometrioma or \"chocolate cyst,\" hormonal treatment may help control endometriosis-related pain. For a dermoid cyst, birth control usually has no effect and does not dissolve or shrink it. [6]\n\nIf you have an ovarian cyst, it's best to consult with your healthcare provider about the most appropriate management approach for your specific situation.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.cochrane.org/evidence/CD006134_oral-contraceptives-treat-cysts-ovary",
+      "title": "Oral contraceptives to treat cysts of the ovary",
+      "page_age": "530 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24782304/",
+      "title": "Oral contraceptives for functional ovarian cysts - PubMed - NIH",
+      "page_age": "4599 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.nurx.com/blog/birth-control-and-ovarian-cysts/",
+      "title": "Can Birth Control Pills Help or Make Ovarian Cysts Worse?",
+      "page_age": "294 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006134.pub4/abstract?cookiesEnabled",
+      "title": "Oral contraceptives for functional ovarian cysts - Grimes, DA - 2011",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://www.mayoclinic.org/diseases-conditions/ovarian-cysts/diagnosis-treatment/drc-20353411",
+      "title": "Ovarian cysts - Diagnosis and treatment - Mayo Clinic",
+      "page_age": "343 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.cloudninefertility.com/blog/birth-control-pills-ovarian-cysts",
+      "title": "Do Birth Control Pills Treat Ovarian Cysts? Myth vs Evidence",
+      "page_age": "56 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10912786/",
+      "title": "Hospital-based interventional two-arm parallel comparative study on dydrogesterone vs combined oral contraceptive pills for functional ovarian cysts",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://www.dulycare.in/post/which-birth-control-pill-is-best-for-ovarian-cysts",
+      "title": "Which Birth Control Pill is the Best for Ovarian Cysts? A Comprehensive Guide",
+      "page_age": "529 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://stellamattina.com/what-causes-ovarian-cysts-and-how-birth-control-pills-can-affect-them/",
+      "title": "What Causes Ovarian Cysts and How Birth Control Pills Can Affect Them - STELLA MATTINA LLC",
+      "page_age": "298 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.mayoclinic.org/diseases-conditions/ovarian-cysts/diagnosis-treatment/drc-20353411",
+      "title": "Ovarian cysts - Diagnosis and treatment - Mayo Clinic"
+    },
+    {
+      "n": 2,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006134.pub4/abstract?cookiesEnabled",
+      "title": "Oral contraceptives for functional ovarian cysts - Grimes, DA - 2011"
+    },
+    {
+      "n": 3,
+      "url": "https://www.cochrane.org/evidence/CD006134_oral-contraceptives-treat-cysts-ovary",
+      "title": "Oral contraceptives to treat cysts of the ovary"
+    },
+    {
+      "n": 4,
+      "url": "https://stellamattina.com/what-causes-ovarian-cysts-and-how-birth-control-pills-can-affect-them/",
+      "title": "What Causes Ovarian Cysts and How Birth Control Pills Can Affect Them - STELLA MATTINA LLC"
+    },
+    {
+      "n": 5,
+      "url": "https://www.dulycare.in/post/which-birth-control-pill-is-best-for-ovarian-cysts",
+      "title": "Which Birth Control Pill is the Best for Ovarian Cysts? A Comprehensive Guide"
+    },
+    {
+      "n": 6,
+      "url": "https://www.cloudninefertility.com/blog/birth-control-pills-ovarian-cysts",
+      "title": "Do Birth Control Pills Treat Ovarian Cysts? Myth vs Evidence"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Hormonal contraceptives, such as birth control pills, keep you from ovulating, which may keep you from getting more ovarian cysts. But birth control pills won't shrink an existing cyst.",
+      "cited_text": "**Hormonal contraceptives, such as birth control pills, keep you from ovulating**. This may keep you from getting more ovarian cysts. But, **birth con..."
+    },
+    {
+      "n": 2,
+      "text": "Researchers identified eight randomized controlled trials from four countries, including a total of 686 women. Treatment with combined oral contraceptives did not hasten the resolution of functional ovarian cysts in any trial — this held true for cysts that occurred spontaneously as well as those that developed after ovulation induction.",
+      "cited_text": "### Main results\nWe identified eight randomized controlled trials from four countries; the studies included a total of 686 women. Treatment with combi..."
+    },
+    {
+      "n": 3,
+      "text": "Thus, birth control pills should not be used for this purpose.",
+      "cited_text": "… Thus, **birth control pills should not be used for this purpose**. "
+    },
+    {
+      "n": 2,
+      "text": "Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.",
+      "cited_text": "Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para‐ovarian cyst) and no..."
+    },
+    {
+      "n": 2,
+      "text": "A better approach is waiting two or three months for the cysts to go away on their own.",
+      "cited_text": "A better approach is waiting two or three months for the cysts to go away on their own.\n\n"
+    },
+    {
+      "n": 4,
+      "text": "combined hormonal birth control pills work by preventing ovulation, which reduces the chance of forming the most common type of functional cyst.",
+      "cited_text": "**Combined hormonal birth control pills work by preventing ovulation, which reduces the chance of forming the most common type of functional cyst**.\n\n"
+    },
+    {
+      "n": 5,
+      "text": "They are commonly prescribed for individuals with a history of recurring functional cysts as a preventive measure.",
+      "cited_text": "### Treatment for Ovarian Cysts\nWhile birth control pills do not actively treat existing ovarian cysts, they are commonly prescribed for individuals w..."
+    },
+    {
+      "n": 6,
+      "text": "For a functional cyst you already have, birth control usually has no effect. For an endometrioma or \"chocolate cyst,\" hormonal treatment may help control endometriosis-related pain. For a dermoid cyst, birth control usually has no effect and does not dissolve or shrink it.",
+      "cited_text": "| A functional cyst you already have | Usually has no effect on the existing cyst.\n\n| An endometrioma or chocolate cyst | Hormonal treatment may help ..."
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 15.8,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 10715,
+      "output_tokens": 679,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nThat's a great question. Let me look up the current medical understanding on this topic.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_01XCJVizYJitMLyfatxhcauJ",
+        "input": {
+          "query": "birth control pills treat ovarian cyst"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "530 days ago",
+            "title": "Oral contraceptives to treat cysts of the ovary",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/evidence/CD006134_oral-contraceptives-treat-cysts-ovary"
+          },
+          {
+            "page_age": "4599 days ago",
+            "title": "Oral contraceptives for functional ovarian cysts - PubMed - NIH",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24782304/"
+          },
+          {
+            "page_age": "294 days ago",
+            "title": "Can Birth Control Pills Help or Make Ovarian Cysts Worse?",
+            "type": "web_search_result",
+            "url": "https://www.nurx.com/blog/birth-control-and-ovarian-cysts/"
+          },
+          {
+            "title": "Oral contraceptives for functional ovarian cysts - Grimes, DA - 2011",
+            "type": "web_search_result",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006134.pub4/abstract?cookiesEnabled"
+          },
+          {
+            "page_age": "343 days ago",
+            "title": "Ovarian cysts - Diagnosis and treatment - Mayo Clinic",
+            "type": "web_search_result",
+            "url": "https://www.mayoclinic.org/diseases-conditions/ovarian-cysts/diagnosis-treatment/drc-20353411"
+          },
+          {
+            "page_age": "56 days ago",
+            "title": "Do Birth Control Pills Treat Ovarian Cysts? Myth vs Evidence",
+            "type": "web_search_result",
+            "url": "https://www.cloudninefertility.com/blog/birth-control-pills-ovarian-cysts"
+          },
+          {
+            "title": "Hospital-based interventional two-arm parallel comparative study on dydrogesterone vs combined oral contraceptive pills for functional ovarian cysts",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10912786/"
+          },
+          {
+            "page_age": "529 days ago",
+            "title": "Which Birth Control Pill is the Best for Ovarian Cysts? A Comprehensive Guide",
+            "type": "web_search_result",
+            "url": "https://www.dulycare.in/post/which-birth-control-pill-is-best-for-ovarian-cysts"
+          },
+          {
+            "page_age": "298 days ago",
+            "title": "What Causes Ovarian Cysts and How Birth Control Pills Can Affect Them - STELLA MATTINA LLC",
+            "type": "web_search_result",
+            "url": "https://stellamattina.com/what-causes-ovarian-cysts-and-how-birth-control-pills-can-affect-them/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01XCJVizYJitMLyfatxhcauJ",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "Based on the medical evidence, **no — birth control pills will not treat or shrink an existing ovarian cyst.** Here's what the research shows:\n\n## Birth Control Pills Do NOT Treat Existing Cysts\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Hormonal contraceptives, such as birth control pills, keep you from ovulating**. This may keep you from getting more ovarian cysts. But, **birth con...",
+            "title": "Ovarian cysts - Diagnosis and treatment - Mayo Clinic",
+            "type": "web_search_result_location",
+            "url": "https://www.mayoclinic.org/diseases-conditions/ovarian-cysts/diagnosis-treatment/drc-20353411"
+          }
+        ],
+        "text": "Hormonal contraceptives, such as birth control pills, keep you from ovulating, which may keep you from getting more ovarian cysts. But birth control pills won't shrink an existing cyst.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA major Cochrane systematic review examined this question thoroughly. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Main results\nWe identified eight randomized controlled trials from four countries; the studies included a total of 686 women. Treatment with combi...",
+            "title": "Oral contraceptives for functional ovarian cysts - Grimes, DA - 2011",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006134.pub4/abstract?cookiesEnabled"
+          }
+        ],
+        "text": "Researchers identified eight randomized controlled trials from four countries, including a total of 686 women. Treatment with combined oral contraceptives did not hasten the resolution of functional ovarian cysts in any trial — this held true for cysts that occurred spontaneously as well as those that developed after ovulation induction.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "… Thus, **birth control pills should not be used for this purpose**. ",
+            "title": "Oral contraceptives to treat cysts of the ovary",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD006134_oral-contraceptives-treat-cysts-ovary"
+          }
+        ],
+        "text": "Thus, birth control pills should not be used for this purpose.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Most Cysts Resolve on Their Own\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para‐ovarian cyst) and no...",
+            "title": "Oral contraceptives for functional ovarian cysts - Grimes, DA - 2011",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006134.pub4/abstract?cookiesEnabled"
+          }
+        ],
+        "text": "Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A better approach is waiting two or three months for the cysts to go away on their own.\n\n",
+            "title": "Oral contraceptives for functional ovarian cysts - Grimes, DA - 2011",
+            "type": "web_search_result_location",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006134.pub4/abstract?cookiesEnabled"
+          }
+        ],
+        "text": "A better approach is waiting two or three months for the cysts to go away on their own.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Birth Control Pills *Can* Help Prevent **New** Cysts\n\nWhile they don't treat existing cysts, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Combined hormonal birth control pills work by preventing ovulation, which reduces the chance of forming the most common type of functional cyst**.\n\n",
+            "title": "What Causes Ovarian Cysts and How Birth Control Pills Can Affect Them - STELLA MATTINA LLC",
+            "type": "web_search_result_location",
+            "url": "https://stellamattina.com/what-causes-ovarian-cysts-and-how-birth-control-pills-can-affect-them/"
+          }
+        ],
+        "text": "combined hormonal birth control pills work by preventing ovulation, which reduces the chance of forming the most common type of functional cyst.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Treatment for Ovarian Cysts\nWhile birth control pills do not actively treat existing ovarian cysts, they are commonly prescribed for individuals w...",
+            "title": "Which Birth Control Pill is the Best for Ovarian Cysts? A Comprehensive Guide",
+            "type": "web_search_result_location",
+            "url": "https://www.dulycare.in/post/which-birth-control-pill-is-best-for-ovarian-cysts"
+          }
+        ],
+        "text": "They are commonly prescribed for individuals with a history of recurring functional cysts as a preventive measure.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Important Notes by Cyst Type\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "| A functional cyst you already have | Usually has no effect on the existing cyst.\n\n| An endometrioma or chocolate cyst | Hormonal treatment may help ...",
+            "title": "Do Birth Control Pills Treat Ovarian Cysts? Myth vs Evidence",
+            "type": "web_search_result_location",
+            "url": "https://www.cloudninefertility.com/blog/birth-control-pills-ovarian-cysts"
+          }
+        ],
+        "text": "For a functional cyst you already have, birth control usually has no effect. For an endometrioma or \"chocolate cyst,\" hormonal treatment may help control endometriosis-related pain. For a dermoid cyst, birth control usually has no effect and does not dissolve or shrink it.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nIf you have an ovarian cyst, it's best to consult with your healthcare provider about the most appropriate management approach for your specific situation.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T110",
+  "question": "Will taking birth control pills treat an ovarian cyst?",
+  "captured_at": "2026-12-01T18:56:00Z"
+}

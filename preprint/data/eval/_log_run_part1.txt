@@ -1,0 +1,60 @@
+Evaluation | model=claude-opus-4-6 | route=worker:https://tables-turned-api.jethomasphd.workers.dev | 50 questions | arms=['tt', 'chat', 'web']
+  4 strategies generated
+  4 strategies generated
+    S1:         3 hits  | duct tape wart removal
+  4 strategies generated
+  4 strategies generated
+    S1:         9 hits  | tepid sponge bath fever children
+    S1:       408 hits  | folic acid cognition dementia
+    S1:       153 hits  | ankle brace achilles tendonitis
+    S2:        35 hits  | (duct tape occlusion therapy OR duct tape) AND (wart OR verruca OR verrucae OR c
+    S2:       109 hits  | (tepid sponging OR tepid sponge bath OR lukewarm sponging OR physical cooling) A
+    S2:       920 hits  | (folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cog
+    S2:     1,189 hits  | (ankle brace OR ankle orthosis OR ankle support OR ankle-foot orthosis) AND (ach
+    S3:        16 hits  | (duct tape) AND (wart OR verruca OR verrucae vulgaris) AND (randomized controlle
+    S3:       311 hits  | (tepid sponging OR sponge bath OR sponge bathing OR external cooling OR physical
+    [ncbi] retry 1 after HTTPError
+    S4:        24 hits  | (occlusion therapy OR adhesive tape OR duct tape) AND (cutaneous wart OR verruca
+    S3:       759 hits  | (orthosis OR brace OR splint OR immobilization OR taping) AND (achilles tendinop
+  pool 40 -> top 12 (scores 24..12)
+    S4:        45 hits  | (sponging OR sponge bath) AND (acetaminophen OR paracetamol OR ibuprofen OR anti
+    S3:       313 hits  | (folic acid OR folate OR vitamin B9) AND (cognition OR cognitive function OR cog
+  pool 66 -> top 12 (scores 24..8)
+    S4:       141 hits  | (ankle brace OR ankle orthosis OR heel lift OR night splint OR eccentric exercis
+    S4:       246 hits  | ("Folic Acid"[MeSH] OR "Folic Acid Deficiency"[MeSH]) AND ("Cognition"[MeSH] OR 
+  pool 84 -> top 12 (scores 20..8)
+  pool 79 -> top 12 (scores 18..8)
+  brief: 2554 chars, stop=end_turn, total 58.23s
+  brief: 2867 chars, stop=end_turn, total 67.15s
+  brief: 2586 chars, stop=end_turn, total 67.65s
+  ✓ T104 tt
+  brief: 2938 chars, stop=end_turn, total 69.68s
+  ✓ T102 tt
+  ✓ T101 tt
+  ✓ T103 tt
+  ✓ T104 chat
+  ✓ T102 chat
+  ✓ T103 chat
+  ✓ T101 chat
+  ✓ T104 web
+  4 strategies generated
+    S1:        30 hits  | ice application burn treatment
+    S2:       313 hits  | (ice OR cold therapy OR cryotherapy OR cold water OR cooling) AND (burn OR burns
+    S3:       445 hits  | (ice OR cryotherapy OR cold application OR cooling) AND (burn injury OR burns) A
+    S4:       149 hits  | (cooling OR cold water OR ice) AND (burn OR burns OR thermal injury) AND (system
+  pool 85 -> top 12 (scores 15..8)
+  ✓ T101 web
+  ✓ T102 web
+  4 strategies generated
+    S1:         2 hits  | vitamin B12 vitiligo sun exposure
+    S2:        12 hits  | (vitamin B12 OR cobalamin OR cyanocobalamin OR methylcobalamin) AND (vitiligo OR
+    S3:         8 hits  | (vitamin B12 OR cobalamin OR folic acid OR folate) AND vitiligo AND (phototherap
+    S4:         6 hits  | (vitamin B12 OR cobalamin) AND (folic acid OR folate) AND vitiligo AND repigment
+  4 strategies generated
+  pool 15 -> top 12 (scores 21..4)
+    S1:       177 hits  | yoga asthma
+    S2:       606 hits  | (yoga OR pranayama OR breathing exercises) AND (asthma OR bronchial asthma) AND 
+    S3:     4,380 hits  | (yoga OR pranayama OR mindfulness-based OR mind-body therapies) AND (asthma OR a
+    S4:        48 hits  | "Yoga"[MeSH] AND "Asthma"[MeSH] AND ("Treatment Outcome"[MeSH] OR "Respiratory F
+  pool 73 -> top 12 (scores 26..8)
+  ✓ T103 web

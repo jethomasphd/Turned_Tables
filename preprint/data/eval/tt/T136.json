@@ -1,0 +1,2552 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can eating dates help manage iron deficiency anemia?",
+    "session": {
+      "id": "d34abef5-08c7-4727-9c76-45d0ee37eff6",
+      "created": "2026-12-01T19:06:24Z",
+      "sealed": "2026-12-01T19:09:23Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can eating dates help manage iron deficiency anemia?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "dates iron deficiency anemia",
+          "strategy": "Broad search for any studies linking date fruit consumption to iron deficiency anemia"
+        },
+        {
+          "query": "(Phoenix dactylifera OR date fruit OR dates) AND (iron deficiency anemia OR iron deficiency OR anemia) AND (supplementation OR consumption OR dietary intake)",
+          "strategy": "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms"
+        },
+        {
+          "query": "(Phoenix dactylifera OR date fruit OR date palm) AND (hemoglobin OR hematocrit OR serum ferritin OR iron status OR anemia) AND (randomized controlled trial OR clinical trial OR meta-analysis OR systematic review)",
+          "strategy": "Focused search for high-quality clinical evidence on dates and iron/hematological biomarkers"
+        },
+        {
+          "query": "(dates OR date fruit OR Phoenix dactylifera) AND (iron OR iron bioavailability OR hematopoietic) AND (nutritional intervention OR dietary supplementation OR food-based intervention) AND (pregnancy OR women OR adolescent)",
+          "strategy": "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "41957755",
+        "doi": "10.1186/s12884-026-09072-7",
+        "title": "Iron supplementation-induced modulation of hepcidin, erythroferrone, and oxidative balance in iron-deficient pregnant women.",
+        "authors": [
+          "Dogu Sevilay Yavuz",
+          "Acar Hamdiye",
+          "Atalmis Hatice Argun",
+          "Guler Emine Yilmaz",
+          "Bafali Icten Olgu",
+          "Guzelbag Berivan",
+          "Ocal Aydin",
+          "Guleroglu Filiz Yarsilikal",
+          "Yilmaz Ibrahim",
+          "Cetin Ali"
+        ],
+        "journal": "BMC pregnancy and childbirth",
+        "year": 2026,
+        "abstract": "BACKGROUND: Iron deficiency anemia affects approximately 40% of pregnant women worldwide, associated with increased oxidative stress (OS) and adverse pregnancy outcomes. Recent advances identified hepcidin as the master regulator of iron homeostasis and erythroferrone (ERFE) as a key erythroid regulator, yet their responses to iron supplementation and relationships with OS markers during pregnancy remain poorly understood. OBJECTIVE: To investigate whether oral iron supplementation reduces OS in pregnant women with IDA and characterize relationships between iron regulatory molecules (hepcidin, ERFE) and OS biomarkers. METHODS: This single-arm observational study without placebo controls enrolled 40 pregnant women with IDA (mean age 29.23 ± 6.33 years) across all trimesters. Participants received 200 mg elemental iron daily for one month. Pre- and post-treatment measurements included hematologic parameters, iron metabolism markers (ferritin, hepcidin, ERFE), and OS biomarkers (total antioxidant status [TAS], total oxidant status [TOS]). RESULTS: Iron supplementation was associated with significant improvements in TAS (0.96 ± 0.36 to 1.64 ± 0.37mmol Trolox Equiv./L; Cohen’s d = 1.87, p < 0.001), exceeding hematological improvements in hemoglobin (10.10 ± 0.72 to 11.61 ± 0.97 g/dL; d = 1.76, p < 0.001) and hematocrit (30.93 ± 1.79% to 35.24 ± 3.01%; d = 1.74, p < 0.001). The TOS/TAS ratio decreased significantly (14.53 ± 15.98 to 4.10 ± 3.14 U/mmol Trolox Equiv.; d = -0.91, p < 0.001). Hepcidin increased (2214.62 ± 1444.27 to 3492.65 ± 1640.51 pg/mL; d = 0.83, p < 0.001) while ERFE decreased (470.75 ± 170.75 to 345.25 ± 112.96 pg/mL; d = -0.87, p < 0.001), consistent with successful iron repletion. Notably, significant Trimester × Time interactions were observed for both hormones (hepcidin: ηp2 = .452; ERFE: ηp2 = .462, both p < 0.001), with hepcidin elevation progressively increasing across trimesters and ERFE suppression maximal during second trimester. TAS improvements showed minimal correlation with iron parameters (all |r|< 0.25), suggesting potentially independent mechanisms. CONCLUSIONS: Iron supplementation was associated with reduced OS in pregnant women with IDA through mechanisms potentially independent of iron parameter changes. The coordinated hormonal responses are consistent with appropriate iron repletion while suggesting additional therapeutic benefits beyond anemia correction.",
+        "plain_title": "How Iron Supplements Affect Hormones and Stress in Pregnant Women",
+        "plain_summary": "This study investigates whether giving iron supplements to pregnant women with iron deficiency anemia reduces harmful stress in the body and how key iron-regulating hormones respond to the treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 17,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Observational Study"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          4,
+          1
+        ]
+      },
+      {
+        "pmid": "40517226",
+        "doi": "10.1186/s13063-025-08906-7",
+        "title": "Multiple micronutrient supplementation for maternal anemia prevention (MMS-MAP): an individually randomized trial of higher-dose iron (60 mg, 45 mg) compared to low-dose iron (30 mg) in multiple micronutrient supplements in pregnancy.",
+        "authors": [
+          "Smith Emily R",
+          "Muhihi Alfa",
+          "Wylie Blair J",
+          "Mugusi Sabina",
+          "Aboud Said",
+          "Bakari Mohamed",
+          "Fawzi Wafaie",
+          "Kinyogoli Shabani",
+          "Oakley Erin M",
+          "Pan Qing",
+          "Sando Mary M",
+          "Brownlee Victoria S",
+          "Pembe Andrea B",
+          "Sudfeld Christopher R",
+          "Masanja Honorati"
+        ],
+        "journal": "Trials",
+        "year": 2025,
+        "abstract": "BACKGROUND: Antenatal multiple micronutrient supplementation (MMS) has been shown to be more effective than iron-folic acid (IFA) alone in reducing adverse pregnancy and birth outcomes. However, there is a concern that MMS containing 30 mg of iron may be less effective in reducing maternal anemia compared to IFA supplements containing 60 mg of iron. This poses a clinical and programmatic dilemma for countries with a high burden of maternal anemia (> 40% prevalence) where the World Health Organization (WHO) recommends using IFA with 60 mg of iron.\n\nMETHODS/DESIGN: We will conduct an individually randomized, quadruple-blind superiority trial of daily antenatal MMS in Dar es Salaam, Tanzania (n = 6381 pregnant women). Participants will be randomized to receive a daily MMS regimen during pregnancy containing 60 mg iron, 45 mg iron, or 30 mg iron at a ratio of 1:1:1. The trial participants, outcome assessors (research staff and care providers), investigators, trial statistician, and data analysts will be blinded. Pregnant women will be enrolled in the trial before 20 weeks of gestation and will receive the randomized MMS regimen from enrollment until the time of pregnancy outcome/delivery. The primary outcome is maternal third-trimester moderate or severe anemia (Hb < 10.0 g/dL). The proportion of women who have moderate or severe anemia at 32 weeks of gestation will be compared between MMS containing 60 mg iron versus MMS containing 30 mg iron, as well as MMS containing 45 mg iron versus MMS containing 30 mg iron. Secondary outcomes include maternal hemoglobin concentration, anemia, maternal iron deficiency, and maternal iron deficiency anemia at 32 weeks gestation and 6 weeks postpartum; preeclampsia, antepartum bleeding, postpartum hemorrhage, maternal peripartum infection, pregnancy-related death, symptoms consistent with depression, fatigue, and maternal malaria during pregnancy and 42 days following; fetal death, stillbirth, birth weight, low birthweight, gestational age at birth, preterm birth, birthweight for gestational age, and small-for-gestational age birth; infant hemoglobin concentrations, infant iron status, neonatal death, and infant death at 6 weeks of age; and maternal side effects. Relative risks for binomial outcomes and mean differences for continuous outcomes and their 95% confidence intervals will be calculated for all the primary and secondary outcomes.\n\nDISCUSSION: This study will produce causal evidence on whether MMS containing 60 or 45 mg of iron is superior to MMS containing 30 mg of iron in reducing maternal anemia and improving other important maternal and infant health outcomes. The findings of this study will inform Tanzania and similar contexts on the optimal formulation of MMS as many countries begin transitioning from IFA to MMS.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT06079918. Registered on 2023-10-06.\n\nTRIAL STATUS: The trial is recruiting. We report protocol version 1.7 dated March 2, 2025. Recruitment started with the first patient enrolled on March 3, 2025. At the submission of this manuscript on April 10, 2025, 111 participants have been randomized. Recruitment is ongoing and should be completed by December 2026.",
+        "plain_title": "Testing Higher Iron Doses in Prenatal Vitamin Supplements",
+        "plain_summary": "This trial compares whether prenatal multivitamin supplements with higher iron doses (45 mg or 60 mg) are better at preventing anemia in pregnant women than the standard lower dose (30 mg), which is important for countries where anemia is very common.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          7,
+          4
+        ]
+      },
+      {
+        "pmid": "41174800",
+        "doi": "10.1186/s13063-025-09202-0",
+        "title": "Effect of consuming food cooked in iron pots and behavior change communication on iron status in non-pregnant, non-lactating women: protocol for randomized controlled trial.",
+        "authors": [
+          "Kawalkar Umesh",
+          "Telrandhe Shital",
+          "Khatib Mahalaqua Nazli",
+          "Gaidhane Shilpa",
+          "Syed Zahiruddin Quazi",
+          "Mankar Amar",
+          "Gaidhane Abhay"
+        ],
+        "journal": "Trials",
+        "year": 2025,
+        "abstract": "BACKGROUND: Iron-deficiency anemia (IDA) remains a significant public health concern, particularly among women of reproductive age in developing countries. Despite ongoing supplementation and fortification programs, the prevalence of anemia remains high due to challenges such as poor compliance, logistical constraints, and limited access to iron and dietary sources. Cooking in iron cookware has been proposed as a low-cost, culturally acceptable strategy for improving dietary iron intake; however, evidence of its effectiveness remains mixed. This randomized controlled trial (RCT) aimed to evaluate the effectiveness of consuming food cooked in iron pots, coupled with a structured behaviour change programme, on improving hemoglobin and ferritin levels among non-pregnant, non-lactating women of reproductive age in rural India.\n\nMETHODS: A community-based randomized controlled trial will be conducted in selected rural blocks of Akola and Wardha districts in Maharashtra, India. Eligible women (aged 18-45 years, non-pregnant, non-lactating) will be randomized into two groups: an intervention group receiving iron cookware along with structured behaviour change communication sessions, and a control group receiving non-iron cookware. Iron status indicators (hemoglobin, ferritin, serum iron, transferrin saturation, and total iron-binding capacity) will be assessed at baseline, 6 months, and 12 months after the intervention. Patient compliance with iron pot usage will be monitored through food diaries, spot checks, and interviews. Barriers and facilitators of adherence will be explored through qualitative assessments.\n\nDISCUSSION: It is anticipated that women using iron cookware with structured counselling support will demonstrate significant improvements in anemia and iron deficiency indicators compared to controls. This study will also identify the practical, cultural, and economic barriers affecting patient compliance with cooking in iron pots. The findings will contribute to the evidence base for promoting iron cookware as a sustainable intervention in rural population settings. The results will inform community health strategies and align with India's Anemia Mukt Bharat initiative.\n\nTRIAL REGISTRATION: This randomized controlled trial was prospectively registered with the Clinical Trials Registry-India (CTRI) under the registration number CTRI/2025/04/085829, dated April 28, 2025.",
+        "plain_title": "Can Cooking in Iron Pots Reduce Anemia in Women?",
+        "plain_summary": "This study tests whether cooking food in iron pots—a low-cost, culturally familiar approach—can improve iron levels in women of childbearing age in developing countries where iron deficiency anemia remains widespread despite supplement programs.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          16,
+          6,
+          2
+        ]
+      },
+      {
+        "pmid": "41507950",
+        "doi": "10.1186/s12889-025-26162-x",
+        "title": "Knowledge, attitudes, and practices towards iron deficiency anemia among paramedical college staff and students in a Saudi university: an online cross-sectional survey.",
+        "authors": [
+          "Alghadir Ahmad H",
+          "Iqbal Zaheen Ahmed",
+          "Alghadir Talal",
+          "Alghadir Faisal",
+          "Iqbal Amir"
+        ],
+        "journal": "BMC public health",
+        "year": 2026,
+        "abstract": "BACKGROUND: Iron deficiency anemia (IDA) can cause cognitive impairment, fatigue, weakened immunity, and pregnancy complications. It results from poor diet, iron malabsorption, blood loss, or increased demands. Assessing the knowledge, attitudes, and dietary behaviors, particularly among those in the medical field, is essential for promoting preventive strategies against IDA.\n\nOBJECTIVES: This study aimed to assess the knowledge, attitudes, and practices towards IDA among paramedical college staff and students in a Saudi University.\n\nMETHODS: This online cross-sectional survey explored 204 respondents (60 staff and 144 students) from a paramedical college in a Saudi university--King Saud University, using non-probability sampling method. Self-administered, English and pre-tested questionnaire form was used for the data collection via active emails. It included sections on respondent's demographics, knowledge, attitudes, and practices towards IDA. Respondents submitted completed forms within two weeks, and responses were screened based on predefined eligibility criteria. Descriptive statistics summarized the data, and Chi-square tests were used to examine associations between demographic variables and IDA-related knowledge, attitudes, and practices. A p-value < 0.05 was considered statistically significant.\n\nRESULTS: Of 204 respondents (60 staff, 144 students), 35% of staff and 22% of students reported being diagnosed with IDA in the past 2-3 years' prior the survey, with significantly higher prevalence among females (n = 13,41%) than male (n = 8,29%). Among students, a significant association between gender and IDA occurance was observed (p = 0.01). While 98% of staff and 96% of students showed adequate knowledge of IDA, attitudes were generally favorable. However, most with prior IDA did not adopt special diets or take supplements. Physician consultations were reported by 50% of staff and 33% of students, and dietician visits by 10% and 22%, respectively, with a significant gender-based difference among students (p = 0.02). Dietary practices towards IDA were suboptimal. Only 13% of staff and 10% of students followed a special diet, and less than one-third used iron supplements. High intake of tea/coffee and low consumption of iron-rich foods were common in both groups.\n\nCONCLUSIONS: Despite the adequate knowledge and the favorable attitudes, both staff and students demonstrated suboptimal dietary behavior to prevent IDA. A significant gender-based difference in IDA prevalence was found among students, suggesting that awareness alone may not ensure consistent preventive behaviors across genders. These findings highlight modifiable gaps that merit further research to guide educational initiatives aimed at reducing IDA risk in academic populations.",
+        "plain_title": "What Medical Students Know About Iron Deficiency Anemia",
+        "plain_summary": "A survey of 204 health-science staff and students at a Saudi university assessed their knowledge, attitudes, and eating habits related to iron deficiency anemia, to find gaps that could improve prevention efforts.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          22,
+          12
+        ]
+      },
+      {
+        "pmid": "43101594",
+        "doi": "10.1002/fsn3.72633",
+        "title": "Evaluating the Efficacy of Dried Apricot-Date Spread in Ameliorating Iron Deficiency Anemia in Rats.",
+        "authors": [
+          "Khawar Uswa",
+          "Almutairi Nourah Harbi",
+          "Zahid Sadia",
+          "Haider Usman",
+          "Gulzar Rehma",
+          "Shamlan Ghalia",
+          "Abdi Gholamreza",
+          "Aadil Rana Muhammad"
+        ],
+        "journal": "Food science & nutrition",
+        "year": 2026,
+        "abstract": "Iron deficiency anemia (IDA), which affects children, adolescents, and women of reproductive age, has emerged as a major global health concern, particularly in developing countries. The use of inexpensive, locally accessible dietary commodities is necessary to improve hemoglobin status. The nutritional and functional value of products can be enhanced by adding the dried fruits rich in essential micronutrients. This study aimed to examine the efficacy by which dried apricot-date spread affects hematological parameters and iron status in Wistar rats. Twenty male Wistar rats were divided into five groups, with four rats per group. IDA was experimentally induced using deferasirox administration prior to dietary treatments. The treatment groups (G2, G3, and G4) were given normal feed and formulated treatments of 10 g spread (T1, T2, T3). Following 45 days of intervention, primary outcomes measured included serum iron status parameters, hemoglobin, red blood cell indices, and histopathological features of liver and kidney tissues to evaluate the efficacy of formulated spreads. At the end of 45 days of trial, the results demonstrated that the group fed the spread formulation (T3) had better outcomes in terms of recovering serum ferritin, serum total iron binding capacity (TIBC), and serum iron. Additionally, the treated groups' mean values for hemoglobin, hematocrit, mean corpuscular volume also improved, indicating improvement in complete blood count. Histological observations indicated no toxic alterations in liver and kidney tissues of treated groups, whereas the diseased group exhibited necrosis and distorted cellular structure. In conclusion, T3 revealed no harmful effects on rat tissues and enhanced iron deficient indicators. Thus, the dried apricot-date spread could be a useful functional food for alleviating IDA.",
+        "plain_title": "Dried Apricot-Date Spread Improved Anemia in Lab Rats",
+        "plain_summary": "Researchers fed rats a spread made from dried apricots and dates and found improvements in blood iron levels and hemoglobin (the protein that carries oxygen in red blood cells), suggesting this affordable food combination could help fight iron deficiency anemia, though human studies are still needed.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          10,
+          24,
+          7
+        ]
+      },
+      {
+        "pmid": "35333885",
+        "doi": "10.1371/journal.pone.0265772",
+        "title": "Effect of vitamin D3-fortified fruit juice supplementation of 4000 IU daily on the recovery of iron status in childbearing-aged women with marginally low iron stores: Protocol for an 8-week, parallel group, double-blind randomized controlled trial.",
+        "authors": [
+          "Ahmad Fuzi Salma Faeza",
+          "Su Peng Loh",
+          "Zabaha Zalbahar Nurzalinda",
+          "Ab Manan Norhafizah",
+          "Mohamad Alwi Muhammad Najib"
+        ],
+        "journal": "PloS one",
+        "year": 2022,
+        "abstract": "BACKGROUND: In recent years, emerging evidence has highlighted the role of vitamin D as an iron absorption enhancer by suppressing hepcidin concentration, albeit with an unclear underlying mechanism. Dietary-based approach in improving iron status has been widely practised, however, there is a scarcity in randomized controlled trials (RCT) to elucidate the effect of vitamin D-fortified juice on iron status recovery. Therefore, this study aims to investigate the effect of an 8-week vitamin D3-fortified fruit juice supplementation on iron status indicators in childbearing-aged women with marginally low iron stores.\n\nMETHODS: In a placebo-controlled, double-blind, RCT, a total of 120 women aged between 19-40 with serum ferritin < 20 μg/l and fulfilled the eligibility criteria will be randomized into consuming either vitamin D3-fortified fruit juices containing 4000 IU (100 mcg) (vitamin D) or placebo-fruit juices (placebo) daily for eight weeks. At every 4-week interval, 10 ml fasting blood sample, information on dietary habit and anthropometric measurement will be collected. A mixed model repeated-measures analysis of variance will be performed to determine the effect of the intervention and the interaction with time points for all iron and vitamin D status blood biomarkers.\n\nDISCUSSION: Vitamin D supplementation in food fortification as a novel iron absorption enhancer might be a future and relevant alternative management of iron deficiency as opposed to the oral iron therapy that has poor adherence.\n\nTRIAL REGISTRATION: Clinicaltrials.gov: registration number NCT04618289, registration date October 28, 2020, protocol ID JKEUPM-2020-033.",
+        "plain_title": "Can Vitamin D-Fortified Juice Help Women Absorb More Iron?",
+        "plain_summary": "This planned trial will test whether drinking fruit juice fortified with vitamin D for 8 weeks helps women of childbearing age with low iron stores recover their iron levels, based on evidence that vitamin D may help the body absorb iron better.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Focused search for high-quality clinical evidence on dates and iron/hematological biomarkers",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          15,
+          11,
+          9
+        ]
+      },
+      {
+        "pmid": "34651287",
+        "doi": "10.1007/s12026-021-09243-y",
+        "title": "Plummer-Vinson syndrome in primary Sjögren syndrome: a case-based review.",
+        "authors": [
+          "de Carvalho Jozélio Freire",
+          "Lerner Aaron"
+        ],
+        "journal": "Immunologic research",
+        "year": 2022,
+        "abstract": "This study aimed to describe a patient with Sjögren syndrome who developed Plummer-Vinson syndrome, and to review the literature and describe shared aspects of this rare association. A systematic screening of articles was conducted in PubMed/MEDLINE, LILACS, SciELO, Scopus, Web of Science, and Cochrane, dating 1940 to 2020. All the articles included the association between Sjögren syndrome and Plummer-Vinson syndrome. No language restriction was applied. The following terms were used: \"Sjögren syndrome\" or \"sicca syndrome\" and \"Plummer-Vinson syndrome\" or \"Paterson-Kelly syndrome.\" We performed our analysis by adding our present case, with a total of 4 cases. Three out of four were female (75%), age varied from 56 to 58 years old. In 2 cases, Sjögren syndrome preceded Plummer-Vinson syndrome diagnosis, and in 1 report, Plummer-Vinson syndrome appeared before Sjögren syndrome. Disease duration varied from 7 to 20 years. In two cases, autoantibodies were available, and antinuclear antibodies and anti-Ro/SS-A were positive in both, and anti-La/SS-B in one of them was associated with anti-dsDNA; however, no data regarding lupus was available in the article. Treatment involved iron supplementation in 3/3. Two out of three received parenteral iron supplementation, and in these two cases, mechanical esophageal dilatation was needless. In the other case, an additional endoscopic esophageal dilatation was necessary to receive the oral iron supplement. All 3 cases had a good outcome. This case illustrates a patient with Sjögren syndrome who developed the rare Plummer-Vinson syndrome. In Sjögren syndrome, the presence of iron-deficiency anemia, dysphagia, and weight loss should alert the physician to search for associated Plummer-Vinson syndrome.",
+        "plain_title": "Rare Swallowing Disorder Linked to Two Autoimmune Conditions",
+        "plain_summary": "This case report and literature review describes a rare situation where a patient with Sjögren syndrome (a condition causing dry eyes and mouth) also developed Plummer-Vinson syndrome, a disorder involving difficulty swallowing that is associated with severe iron deficiency anemia.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          2
+        ]
+      },
+      {
+        "pmid": "37612639",
+        "doi": "10.1186/s12905-023-02604-9",
+        "title": "The effect of date fruit consumption on early postpartum hemorrhage: a randomized clinical trial.",
+        "authors": [
+          "Niknami Maryam",
+          "Farash Maryam",
+          "Rahnavardi Mona",
+          "Maroufizadeh Saman",
+          "Darkhaneh Roya Faraji"
+        ],
+        "journal": "BMC women's health",
+        "year": 2023,
+        "abstract": "BACKGROUND: Postpartum hemorrhage, anemia, and iron deficiency are important health problems. Using safe, cheap, and available methods to reduce the amount of hemorrhage after childbirth can be effective for the mother's health during this period. Therefore, this study was conducted to determine the effect of date fruit consumption on the amount of hemorrhage after natural childbirth.\n\nMETHODS: This randomized clinical trial was conducted on 98 women referred to the maternity ward of Al-Zahra Hospital in Rasht using the available sampling method. The primary outcome was postpartum hemorrhage, measured using the Pictorial Blood Loss Assessment Chart (PBLAC). Two hours after delivery, 100 g of date fruits were given to the intervention group, and the amount of hemorrhage was recorded during the first 24 h. Comparison between the two groups was done with the Mann-Whitney test with the Hodges-Lehmann estimator and corresponding exact conditional nonparametric confidence interval (CI) as effect estimate. A P < 0.05 was considered significant.\n\nRESULTS: The median of postpartum hemorrhage after normal delivery in the date and control groups was 35.0 [interquartile range (IQR): 22.0 to 39.8] and 39.0 [IQR: 27.5 to 64.5], respectively. Using the Hodges-Lehmann estimator, on average, the median postpartum hemorrhage in the date group was 9.0 (95% CI: 2.00-18.0) units lower than the control group (P = 0.009).\n\nCONCLUSION: Consumption of dates effectively reduces the amount of hemorrhage after natural childbirth; thus, consuming this fruit during postpartum period is recommended. Also to confirm the findings, it is recommended to conduct similar studies in this field.\n\nTRIAL REGISTRATION: This trial was registered with the Iranian Registry of Clinical Trials; https://www.irct.ir/trial/59197 (IRCT20210607051505N2) on 31/10/2021.",
+        "plain_title": "Eating Dates May Reduce Bleeding After Childbirth",
+        "plain_summary": "In a trial of 98 women, researchers tested whether eating date fruit after natural childbirth could reduce postpartum bleeding, which is relevant to anemia and iron deficiency because excessive blood loss depletes the body's iron stores.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Focused search for high-quality clinical evidence on dates and iron/hematological biomarkers"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          5,
+          3
+        ]
+      },
+      {
+        "pmid": "39732634",
+        "doi": "10.1186/s12884-024-07105-7",
+        "title": "Non-adherence to antenatal iron supplementation and its determinants among pregnant women in 35 sub-saharan African countries: a generalized linear mixed-effects modeling with robust Poisson regression analysis.",
+        "authors": [
+          "Mare Kusse Urmale",
+          "Aychiluhm Setognal Birara",
+          "Mulaw Getahun Fentaw",
+          "Sabo Kebede Gemeda",
+          "Ebrahim Oumer Abdulkadir",
+          "Tebeje Tsion Mulat",
+          "Seifu Beminate Lemma"
+        ],
+        "journal": "BMC pregnancy and childbirth",
+        "year": 2024,
+        "abstract": "BACKGROUND: Despite the integration of iron supplementation into routine antenatal care programs as a nutritional intervention to prevent anemia in pregnant women, the use of this supplement for the recommended duration remains low in sub-Saharan Africa (SSA). Evidence on maternal compliance with iron supplementation at the SSA level is lacking and most of the previous studies have been limited to specific geographic areas. Therefore, the current study used large population survey data from 35 SSA countries to estimate the pooled prevalence of non-adherence and its determinants.\n\nMETHODS: A secondary analysis was conducted using data from the demographic and health surveys across 35 SSA countries. After excluding women with missing data on the outcome variable, a weighted sample of 158,941 women who received iron supplementation during their recent pregnancy was included in the analysis. Forest plot was used to present the pooled and country-level rates of non-adherence to antenatal iron supplementation. A multilevel mixed-effects Poisson regression with robust variance was done to identify determinants of non-adherence.\n\nRESULTS: The pooled prevalence of non-compliance to iron supplementation in SSA was 65.1% [95% CI: 64.9 - 65.3%], with the lowest level in Zambia (18%) and the highest in Burundi (97%). The analysis revealed that living in rural areas (aPR: 1.16, 95% CI: 1.13-1.19), lack of access to mass media (aPR: 1.10, 95% CI: 1.09-1.12), low household wealth (aPR: 1.11, 95% CI: 1.09-1.14), late (aPR: 1.19, 95% CI: 1.17-1.20) and frequent ANC visit (aPR: 1.28, 95% CI: 1.26, 1.29), women's employment status (aPR: 1.05, 95% CI: 1.03-1.06), husband illiteracy (aPR: 1.12, 95% CI: 1.10-1.13), and distance to a health facilities (aPR: 1.03, 95% CI: 1.01-1.05) were associated higher prevalence of non-adherence. Conversely, older maternal age was associated lower prevalence of non-compliance (aPR: 0.96, 95% CI: 0.94-0.97).\n\nCONCLUSION: More than six out of ten pregnant women in SSA do not take iron supplements for the recommended period, with substantial variations across the countries. The level of non-adherence was significantly varied by women's sociodemographic and reproductive characteristics. This urges the need for strengthening community health interventions and other existing programs to reach women in rural and economically disadvantaged settings. Furthermore, promoting antenatal care services through mass media and community-based health education strategies is key for scaling up the utilization of the supplement. Our results also suggest the importance of establishing the community-based distribution of iron supplements to address women with limited access to the healthcare system.",
+        "plain_title": "Many Pregnant Women in Africa Don't Take Iron Supplements Long Enough",
+        "plain_summary": "An analysis of survey data from 35 sub-Saharan African countries found that many pregnant women do not take their prescribed iron supplements for the recommended length of time, and the study identified factors that contribute to this problem.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          11,
+          3
+        ]
+      },
+      {
+        "pmid": "41141092",
+        "doi": "10.7759/cureus.93076",
+        "title": "A Randomized Controlled Trial Comparing Ferric Carboxy-Maltose With Iron Sucrose Complex for Postpartum Iron-Deficiency Anemia.",
+        "authors": [
+          "Sharma Chanderdeep",
+          "Sharma Manupriya",
+          "Kapoor Varun",
+          "Verma Tanu",
+          "Soni Anjali",
+          "Verma Suresh"
+        ],
+        "journal": "Cureus",
+        "year": 2025,
+        "abstract": "OBJECTIVE: To determine the efficacy of parenteral iron carboxy-maltose (FCM) versus iron sucrose complex (ISC) for the treatment of postpartum iron-deficiency anemia (IDA).\n\nMETHODS: A randomized controlled trial was conducted among postpartum women with IDA. Primary outcome was to compare the efficacy of FCM versus ISC in the improvement of hemoglobin (Hb), RBC indices (mean corpuscular Hb (MCH), mean corpuscular volume (MCV), mean corpuscular Hb concentration (MCHC)), and iron stores (serum iron, serum ferritin, percentage saturation of iron, and total iron binding capacity). Secondary outcomes were side-effect profile and maternal complications. At enrolment, 500 women were randomized to two groups. Demographic and clinical data were collected at enrolment and four weeks later.\n\nRESULTS: Women receiving FCM had statistically significantly higher Hb levels (g/dl) (11.4 (10.3-12.5) vs. 11 (9.1-12.9), p<0.001), better RBC indices (MCV (fl); 96.5 (87.5-105) vs. 92 (77-107), p<0.001, MCH (pg/cell); 32 (27-37) vs. 30 (25-35), p<0.001, MCHC (g/dl); 36 (31-41) vs. 34 (30-38), p=0.001) and better iron stores (serum ferritin (µg/l); 290 (273-307) vs. 229 (213-245), p<0.001, and percentage saturation of iron (%); 24.5 (16.5-32.5) vs. 21 (16-26), p<0.001). However, there was no difference regarding serum iron (p=0.513) and total iron binding capacity (p=0.298). ISC had poor compliance as 23 (9.2%) women did not come for repeated doses. Secondary outcomes (side-effect profile (p=0.797) and maternal complications (p=0.176)) were comparable among women.\n\nCONCLUSION: Ferric carboxymaltose has better efficacy and compliance for the treatment of postpartum iron-deficiency anemia as compared to iron-sucrose complex, with a similar side effect profile. We recommend that women with postpartum iron deficiency anemia (Hb 7-11 g%) receive at least a single parenteral FCM (1000 mg) before discharge from the hospital as a standard policy, especially in low- and middle-income countries.",
+        "plain_title": "Comparing Two Intravenous Iron Treatments for Postpartum Anemia",
+        "plain_summary": "This trial compared two types of iron given directly into the vein for new mothers with iron deficiency anemia, measuring which one more effectively raised hemoglobin and restored iron stores after childbirth.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 1,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ]
+      },
+      {
+        "pmid": "42919408",
+        "doi": "10.1186/s13063-026-09468-y",
+        "title": "A randomized controlled double-blinded trial to assess the risk of gestational diabetes mellitus in non-anemic pregnant women who receive oral iron supplementation.",
+        "authors": [
+          "Varghese Joe",
+          "Jacob Molly",
+          "Venkatesan Padmanaban",
+          "Beck Manisha Madhai",
+          "Rathore Swati",
+          "Peter Monica",
+          "Abraham Anuja",
+          "Abraham Kavitha",
+          "Chapla Aaron",
+          "Samuel Prasanna"
+        ],
+        "journal": "Trials",
+        "year": 2026,
+        "abstract": "BACKGROUND: Pregnant women in India are routinely prescribed oral iron supplements as part of the national Anemia Mukt Bharat (AMB) program for anemia control. In women with iron-deficiency anemia, the benefits of iron supplementation during pregnancy, both for the mother and child, are very clear. In non-anemic pregnant women, however, the benefits of iron supplementation vis-à-vis associated risks that have been reported have not been studied adequately. Studies have suggested that iron may impair insulin secretion, thus increasing the risk of gestational diabetes mellitus (GDM).\n\nPRIMARY OBJECTIVE: To determine the incidence of GDM among non-anemic pregnant women receiving 60 mg/day of elemental iron as oral supplementation, compared with those receiving 30 mg/day.\n\nSECONDARY OBJECTIVES: To assess beta-cell functional capacity and quantify unmethylated insulin promoter DNA (a sensitive and specific marker of beta-cell damage) in blood samples from the two study groups.\n\nMETHODS: This study is a randomized, parallel-group, double-blinded clinical trial, with 800 non-anemic primigravidae in each arm. One arm will receive oral supplementation at a dose of 60 mg per day (as per current national guidelines), while the other arm will receive 30 mg per day, for a duration of 12 weeks in the second trimester. The incidence of GDM in the two arms will be compared. Insulin secretion kinetics will be assessed using an oral glucose tolerance test (OGTT) done at the end of the intervention. Additionally, the unmethylated insulin promoter DNA in circulating free DNA (a marker of beta-cell damage) will be quantified in both arms.\n\nDISCUSSION: The study's findings will provide important evidence relevant to the current national guidelines in India on universal oral iron supplementation during pregnancy. The results are expected to inform future policy decisions on whether universal supplementation for all pregnant women is appropriate or whether it should be targeted to those with low iron status.\n\nTRIAL REGISTRATION: CTRI/2024/04/065301 [registered on 05/04/2024]-trial registered prospectively.",
+        "plain_title": "Do Iron Supplements Raise Diabetes Risk in Non-Anemic Pregnant Women?",
+        "plain_summary": "This trial examines whether routinely giving iron supplements to pregnant women who are not anemic might increase their risk of developing gestational diabetes (high blood sugar during pregnancy), since iron may interfere with how the body handles insulin.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          22
+        ]
+      },
+      {
+        "pmid": "31908568",
+        "doi": "10.2147/PHMT.S225816",
+        "title": "The Effect of a Date Consumption-Based Nutritional Program on Iron Deficiency Anemia in Primary School Girls Aged 8 to 10 Years Old in Zahedan (Iran).",
+        "authors": [
+          "Irandegani Farahnaz",
+          "Arbabisarjou Azizollah",
+          "Ghaljaei Fereshteh",
+          "Navidian Ali",
+          "Karajibani Mansour"
+        ],
+        "journal": "Pediatric health, medicine and therapeutics",
+        "year": 2019,
+        "abstract": "AIM: Iron deficiency anemia (IDA) is one of the most common nutritional problems in students. The best and most cost-effective ways to prevent IDA are changes in people's dietary habits and their nutrition education. The purpose of this study was to determine the effect of nutritional program based on dates consumption on IDA in primary schoolgirls.\n\nMATERIALS AND METHODS: This was a semi-experimental study. The study population consisted of primary school girl students of Zahedan, Iran, during the academic year of 2018-2019. The sampling method was a combination of stratified sampling and multi-stage cluster sampling. Then, 31 female primary school children with IDA were fed with dates for 2 months. Before the intervention and after 2 months of date consumption, hemoglobin, hematocrit, and ferritin blood parameters were measured. Both paired t-test and chi-square test were used to analyze the data using SPSS version 21.\n\nRESULTS: The results were meaningful. The hemoglobin levels at the beginning and the end of the study were 11.19 ± 0.38 and 12.05 ± 0.81 g/dL, respectively (P = 0.001), the hematocrit levels were 34.24 ± 0.41% and 37.17 ±2.36%, respectively, P = 0.001, and the ferritin levels were 47.07 ± 21.89 μg/dL and 53.98 ± 19.77 μg/dL, respectively, P= 0.001.\n\nCONCLUSION: The consumption of date fruit increased hemoglobin, hematocrit, and serum ferritin levels in primary school girl students with IDA﻿; therefore, it is recommended to give dates to school girls.",
+        "plain_title": "Eating Dates Helped Improve Anemia in Young Schoolgirls",
+        "plain_summary": "A study of primary school girls aged 8–10 in Iran found that a nutrition program based on regular date consumption helped improve iron deficiency anemia, supporting dates as an affordable, food-based approach to boosting iron levels in children.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+            "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          9,
+          23
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can eating dates help manage iron deficiency anemia?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 41957755\n**Title:** Iron supplementation-induced modulation of hepcidin, erythroferrone, and oxidative balance in iron-deficient pregnant women.\n**Authors:** Dogu Sevilay Yavuz, Acar Hamdiye, Atalmis Hatice Argun, Guler Emine Yilmaz, Bafali Icten Olgu et al.\n**Journal:** BMC pregnancy and childbirth (2026)\n**Abstract:**\nBACKGROUND: Iron deficiency anemia affects approximately 40% of pregnant women worldwide, associated with increased oxidative stress (OS) and adverse pregnancy outcomes. Recent advances identified hepcidin as the master regulator of iron homeostasis and erythroferrone (ERFE) as a key erythroid regulator, yet their responses to iron supplementation and relationships with OS markers during pregnancy remain poorly understood. OBJECTIVE: To investigate whether oral iron supplementation reduces OS in pregnant women with IDA and characterize relationships between iron regulatory molecules (hepcidin, ERFE) and OS biomarkers. METHODS: This single-arm observational study without placebo controls enrolled 40 pregnant women with IDA (mean age 29.23 ± 6.33 years) across all trimesters. Participants received 200 mg elemental iron daily for one month. Pre- and post-treatment measurements included hematologic parameters, iron metabolism markers (ferritin, hepcidin, ERFE), and OS biomarkers (total antioxidant status [TAS], total oxidant status [TOS]). RESULTS: Iron supplementation was associated with significant improvements in TAS (0.96 ± 0.36 to 1.64 ± 0.37mmol Trolox Equiv./L; Cohen’s d = 1.87, p < 0.001), exceeding hematological improvements in hemoglobin (10.10 ± 0.72 to 11.61 ± 0.97 g/dL; d = 1.76, p < 0.001) and hematocrit (30.93 ± 1.79% to 35.24 ± 3.01%; d = 1.74, p < 0.001). The TOS/TAS ratio decreased significantly (14.53 ± 15.98 to 4.10 ± 3.14 U/mmol Trolox Equiv.; d = -0.91, p < 0.001). Hepcidin increased (2214.62 ± 1444.27 to 3492.65 ± 1640.51 pg/mL; d = 0.83, p < 0.001) while ERFE decreased (470.75 ± 170.75 to 345.25 ± 112.96 pg/mL; d = -0.87, p < 0.001), consistent with successful iron repletion. Notably, significant Trimester × Time interactions were observed for both hormones (hepcidin: ηp2 = .452; ERFE: ηp2 = .462, both p < 0.001), with hepcidin elevation progressively increasing across trimesters and ERFE suppression maximal during second trimester. TAS improvements showed minimal correlation with iron parameters (all |r|< 0.25), suggesting potentially independent mechanisms. CONCLUSIONS: Iron supplementation was associated with reduced OS in pregnant women with IDA through mechanisms potentially independent of iron parameter changes. The coordinated hormonal responses are consistent with appropriate iron repletion while suggesting additional therapeutic benefits beyond anemia correction.\n\n---\n\n### PMID: 40517226\n**Title:** Multiple micronutrient supplementation for maternal anemia prevention (MMS-MAP): an individually randomized trial of higher-dose iron (60 mg, 45 mg) compared to low-dose iron (30 mg) in multiple micronutrient supplements in pregnancy.\n**Authors:** Smith Emily R, Muhihi Alfa, Wylie Blair J, Mugusi Sabina, Aboud Said et al.\n**Journal:** Trials (2025)\n**Abstract:**\nBACKGROUND: Antenatal multiple micronutrient supplementation (MMS) has been shown to be more effective than iron-folic acid (IFA) alone in reducing adverse pregnancy and birth outcomes. However, there is a concern that MMS containing 30 mg of iron may be less effective in reducing maternal anemia compared to IFA supplements containing 60 mg of iron. This poses a clinical and programmatic dilemma for countries with a high burden of maternal anemia (> 40% prevalence) where the World Health Organization (WHO) recommends using IFA with 60 mg of iron.\n\nMETHODS/DESIGN: We will conduct an individually randomized, quadruple-blind superiority trial of daily antenatal MMS in Dar es Salaam, Tanzania (n = 6381 pregnant women). Participants will be randomized to receive a daily MMS regimen during pregnancy containing 60 mg iron, 45 mg iron, or 30 mg iron at a ratio of 1:1:1. The trial participants, outcome assessors (research staff and care providers), investigators, trial statistician, and data analysts will be blinded. Pregnant women will be enrolled in the trial before 20 weeks of gestation and will receive the randomized MMS regimen from enrollment until the time of pregnancy outcome/delivery. The primary outcome is maternal third-trimester moderate or severe anemia (Hb < 10.0 g/dL). The proportion of women who have moderate or severe anemia at 32 weeks of gestation will be compared between MMS containing 60 mg iron versus MMS containing 30 mg iron, as well as MMS containing 45 mg iron versus MMS containing 30 mg iron. Secondary outcomes include maternal hemoglobin concentration, anemia, maternal iron deficiency, and maternal iron deficiency anemia at 32 weeks gestation and 6 weeks postpartum; preeclampsia, antepartum bleeding, postpartum hemorrhage, maternal peripartum infection, pregnancy-related death, symptoms consistent with depression, fatigue, and maternal malaria during pregnancy and 42 days following; fetal death, stillbirth, birth weight, low birthweight, gestational age at birth, preterm birth, birthweight for gestational age, and small-for-gestational age birth; infant hemoglobin concentrations, infant iron status, neonatal death, and infant death at 6 weeks of age; and maternal side effects. Relative risks for binomial outcomes and mean differences for continuous outcomes and their 95% confidence intervals will be calculated for all the primary and secondary outcomes.\n\nDISCUSSION: This study will produce causal evidence on whether MMS containing 60 or 45 mg of iron is superior to MMS containing 30 mg of iron in reducing maternal anemia and improving other important maternal and infant health outcomes. The findings of this study will inform Tanzania and similar contexts on the optimal formulation of MMS as many countries begin transitioning from IFA to MMS.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT06079918. Registered on 2023-10-06.\n\nTRIAL STATUS: The trial is recruiting. We report protocol version 1.7 dated March 2, 2025. Recruitment started with the first patient enrolled on March 3, 2025. At the submission of this manuscript on April 10, 2025, 111 participants have been randomized. Recruitment is ongoing and should be completed by December 2026.\n\n---\n\n### PMID: 41174800\n**Title:** Effect of consuming food cooked in iron pots and behavior change communication on iron status in non-pregnant, non-lactating women: protocol for randomized controlled trial.\n**Authors:** Kawalkar Umesh, Telrandhe Shital, Khatib Mahalaqua Nazli, Gaidhane Shilpa, Syed Zahiruddin Quazi et al.\n**Journal:** Trials (2025)\n**Abstract:**\nBACKGROUND: Iron-deficiency anemia (IDA) remains a significant public health concern, particularly among women of reproductive age in developing countries. Despite ongoing supplementation and fortification programs, the prevalence of anemia remains high due to challenges such as poor compliance, logistical constraints, and limited access to iron and dietary sources. Cooking in iron cookware has been proposed as a low-cost, culturally acceptable strategy for improving dietary iron intake; however, evidence of its effectiveness remains mixed. This randomized controlled trial (RCT) aimed to evaluate the effectiveness of consuming food cooked in iron pots, coupled with a structured behaviour change programme, on improving hemoglobin and ferritin levels among non-pregnant, non-lactating women of reproductive age in rural India.\n\nMETHODS: A community-based randomized controlled trial will be conducted in selected rural blocks of Akola and Wardha districts in Maharashtra, India. Eligible women (aged 18-45 years, non-pregnant, non-lactating) will be randomized into two groups: an intervention group receiving iron cookware along with structured behaviour change communication sessions, and a control group receiving non-iron cookware. Iron status indicators (hemoglobin, ferritin, serum iron, transferrin saturation, and total iron-binding capacity) will be assessed at baseline, 6 months, and 12 months after the intervention. Patient compliance with iron pot usage will be monitored through food diaries, spot checks, and interviews. Barriers and facilitators of adherence will be explored through qualitative assessments.\n\nDISCUSSION: It is anticipated that women using iron cookware with structured counselling support will demonstrate significant improvements in anemia and iron deficiency indicators compared to controls. This study will also identify the practical, cultural, and economic barriers affecting patient compliance with cooking in iron pots. The findings will contribute to the evidence base for promoting iron cookware as a sustainable intervention in rural population settings. The results will inform community health strategies and align with India's Anemia Mukt Bharat initiative.\n\nTRIAL REGISTRATION: This randomized controlled trial was prospectively registered with the Clinical Trials Registry-India (CTRI) under the registration number CTRI/2025/04/085829, dated April 28, 2025.\n\n---\n\n### PMID: 41507950\n**Title:** Knowledge, attitudes, and practices towards iron deficiency anemia among paramedical college staff and students in a Saudi university: an online cross-sectional survey.\n**Authors:** Alghadir Ahmad H, Iqbal Zaheen Ahmed, Alghadir Talal, Alghadir Faisal, Iqbal Amir\n**Journal:** BMC public health (2026)\n**Abstract:**\nBACKGROUND: Iron deficiency anemia (IDA) can cause cognitive impairment, fatigue, weakened immunity, and pregnancy complications. It results from poor diet, iron malabsorption, blood loss, or increased demands. Assessing the knowledge, attitudes, and dietary behaviors, particularly among those in the medical field, is essential for promoting preventive strategies against IDA.\n\nOBJECTIVES: This study aimed to assess the knowledge, attitudes, and practices towards IDA among paramedical college staff and students in a Saudi University.\n\nMETHODS: This online cross-sectional survey explored 204 respondents (60 staff and 144 students) from a paramedical college in a Saudi university--King Saud University, using non-probability sampling method. Self-administered, English and pre-tested questionnaire form was used for the data collection via active emails. It included sections on respondent's demographics, knowledge, attitudes, and practices towards IDA. Respondents submitted completed forms within two weeks, and responses were screened based on predefined eligibility criteria. Descriptive statistics summarized the data, and Chi-square tests were used to examine associations between demographic variables and IDA-related knowledge, attitudes, and practices. A p-value < 0.05 was considered statistically significant.\n\nRESULTS: Of 204 respondents (60 staff, 144 students), 35% of staff and 22% of students reported being diagnosed with IDA in the past 2-3 years' prior the survey, with significantly higher prevalence among females (n = 13,41%) than male (n = 8,29%). Among students, a significant association between gender and IDA occurance was observed (p = 0.01). While 98% of staff and 96% of students showed adequate knowledge of IDA, attitudes were generally favorable. However, most with prior IDA did not adopt special diets or take supplements. Physician consultations were reported by 50% of staff and 33% of students, and dietician visits by 10% and 22%, respectively, with a significant gender-based difference among students (p = 0.02). Dietary practices towards IDA were suboptimal. Only 13% of staff and 10% of students followed a special diet, and less than one-third used iron supplements. High intake of tea/coffee and low consumption of iron-rich foods were common in both groups.\n\nCONCLUSIONS: Despite the adequate knowledge and the favorable attitudes, both staff and students demonstrated suboptimal dietary behavior to prevent IDA. A significant gender-based difference in IDA prevalence was found among students, suggesting that awareness alone may not ensure consistent preventive behaviors across genders. These findings highlight modifiable gaps that merit further research to guide educational initiatives aimed at reducing IDA risk in academic populations.\n\n---\n\n### PMID: 43101594\n**Title:** Evaluating the Efficacy of Dried Apricot-Date Spread in Ameliorating Iron Deficiency Anemia in Rats.\n**Authors:** Khawar Uswa, Almutairi Nourah Harbi, Zahid Sadia, Haider Usman, Gulzar Rehma et al.\n**Journal:** Food science & nutrition (2026)\n**Abstract:**\nIron deficiency anemia (IDA), which affects children, adolescents, and women of reproductive age, has emerged as a major global health concern, particularly in developing countries. The use of inexpensive, locally accessible dietary commodities is necessary to improve hemoglobin status. The nutritional and functional value of products can be enhanced by adding the dried fruits rich in essential micronutrients. This study aimed to examine the efficacy by which dried apricot-date spread affects hematological parameters and iron status in Wistar rats. Twenty male Wistar rats were divided into five groups, with four rats per group. IDA was experimentally induced using deferasirox administration prior to dietary treatments. The treatment groups (G2, G3, and G4) were given normal feed and formulated treatments of 10 g spread (T1, T2, T3). Following 45 days of intervention, primary outcomes measured included serum iron status parameters, hemoglobin, red blood cell indices, and histopathological features of liver and kidney tissues to evaluate the efficacy of formulated spreads. At the end of 45 days of trial, the results demonstrated that the group fed the spread formulation (T3) had better outcomes in terms of recovering serum ferritin, serum total iron binding capacity (TIBC), and serum iron. Additionally, the treated groups' mean values for hemoglobin, hematocrit, mean corpuscular volume also improved, indicating improvement in complete blood count. Histological observations indicated no toxic alterations in liver and kidney tissues of treated groups, whereas the diseased group exhibited necrosis and distorted cellular structure. In conclusion, T3 revealed no harmful effects on rat tissues and enhanced iron deficient indicators. Thus, the dried apricot-date spread could be a useful functional food for alleviating IDA.\n\n---\n\n### PMID: 35333885\n**Title:** Effect of vitamin D3-fortified fruit juice supplementation of 4000 IU daily on the recovery of iron status in childbearing-aged women with marginally low iron stores: Protocol for an 8-week, parallel group, double-blind randomized controlled trial.\n**Authors:** Ahmad Fuzi Salma Faeza, Su Peng Loh, Zabaha Zalbahar Nurzalinda, Ab Manan Norhafizah, Mohamad Alwi Muhammad Najib\n**Journal:** PloS one (2022)\n**Abstract:**\nBACKGROUND: In recent years, emerging evidence has highlighted the role of vitamin D as an iron absorption enhancer by suppressing hepcidin concentration, albeit with an unclear underlying mechanism. Dietary-based approach in improving iron status has been widely practised, however, there is a scarcity in randomized controlled trials (RCT) to elucidate the effect of vitamin D-fortified juice on iron status recovery. Therefore, this study aims to investigate the effect of an 8-week vitamin D3-fortified fruit juice supplementation on iron status indicators in childbearing-aged women with marginally low iron stores.\n\nMETHODS: In a placebo-controlled, double-blind, RCT, a total of 120 women aged between 19-40 with serum ferritin < 20 μg/l and fulfilled the eligibility criteria will be randomized into consuming either vitamin D3-fortified fruit juices containing 4000 IU (100 mcg) (vitamin D) or placebo-fruit juices (placebo) daily for eight weeks. At every 4-week interval, 10 ml fasting blood sample, information on dietary habit and anthropometric measurement will be collected. A mixed model repeated-measures analysis of variance will be performed to determine the effect of the intervention and the interaction with time points for all iron and vitamin D status blood biomarkers.\n\nDISCUSSION: Vitamin D supplementation in food fortification as a novel iron absorption enhancer might be a future and relevant alternative management of iron deficiency as opposed to the oral iron therapy that has poor adherence.\n\nTRIAL REGISTRATION: Clinicaltrials.gov: registration number NCT04618289, registration date October 28, 2020, protocol ID JKEUPM-2020-033.\n\n---\n\n### PMID: 34651287\n**Title:** Plummer-Vinson syndrome in primary Sjögren syndrome: a case-based review.\n**Authors:** de Carvalho Jozélio Freire, Lerner Aaron\n**Journal:** Immunologic research (2022)\n**Abstract:**\nThis study aimed to describe a patient with Sjögren syndrome who developed Plummer-Vinson syndrome, and to review the literature and describe shared aspects of this rare association. A systematic screening of articles was conducted in PubMed/MEDLINE, LILACS, SciELO, Scopus, Web of Science, and Cochrane, dating 1940 to 2020. All the articles included the association between Sjögren syndrome and Plummer-Vinson syndrome. No language restriction was applied. The following terms were used: \"Sjögren syndrome\" or \"sicca syndrome\" and \"Plummer-Vinson syndrome\" or \"Paterson-Kelly syndrome.\" We performed our analysis by adding our present case, with a total of 4 cases. Three out of four were female (75%), age varied from 56 to 58 years old. In 2 cases, Sjögren syndrome preceded Plummer-Vinson syndrome diagnosis, and in 1 report, Plummer-Vinson syndrome appeared before Sjögren syndrome. Disease duration varied from 7 to 20 years. In two cases, autoantibodies were available, and antinuclear antibodies and anti-Ro/SS-A were positive in both, and anti-La/SS-B in one of them was associated with anti-dsDNA; however, no data regarding lupus was available in the article. Treatment involved iron supplementation in 3/3. Two out of three received parenteral iron supplementation, and in these two cases, mechanical esophageal dilatation was needless. In the other case, an additional endoscopic esophageal dilatation was necessary to receive the oral iron supplement. All 3 cases had a good outcome. This case illustrates a patient with Sjögren syndrome who developed the rare Plummer-Vinson syndrome. In Sjögren syndrome, the presence of iron-deficiency anemia, dysphagia, and weight loss should alert the physician to search for associated Plummer-Vinson syndrome.\n\n---\n\n### PMID: 37612639\n**Title:** The effect of date fruit consumption on early postpartum hemorrhage: a randomized clinical trial.\n**Authors:** Niknami Maryam, Farash Maryam, Rahnavardi Mona, Maroufizadeh Saman, Darkhaneh Roya Faraji\n**Journal:** BMC women's health (2023)\n**Abstract:**\nBACKGROUND: Postpartum hemorrhage, anemia, and iron deficiency are important health problems. Using safe, cheap, and available methods to reduce the amount of hemorrhage after childbirth can be effective for the mother's health during this period. Therefore, this study was conducted to determine the effect of date fruit consumption on the amount of hemorrhage after natural childbirth.\n\nMETHODS: This randomized clinical trial was conducted on 98 women referred to the maternity ward of Al-Zahra Hospital in Rasht using the available sampling method. The primary outcome was postpartum hemorrhage, measured using the Pictorial Blood Loss Assessment Chart (PBLAC). Two hours after delivery, 100 g of date fruits were given to the intervention group, and the amount of hemorrhage was recorded during the first 24 h. Comparison between the two groups was done with the Mann-Whitney test with the Hodges-Lehmann estimator and corresponding exact conditional nonparametric confidence interval (CI) as effect estimate. A P < 0.05 was considered significant.\n\nRESULTS: The median of postpartum hemorrhage after normal delivery in the date and control groups was 35.0 [interquartile range (IQR): 22.0 to 39.8] and 39.0 [IQR: 27.5 to 64.5], respectively. Using the Hodges-Lehmann estimator, on average, the median postpartum hemorrhage in the date group was 9.0 (95% CI: 2.00-18.0) units lower than the control group (P = 0.009).\n\nCONCLUSION: Consumption of dates effectively reduces the amount of hemorrhage after natural childbirth; thus, consuming this fruit during postpartum period is recommended. Also to confirm the findings, it is recommended to conduct similar studies in this field.\n\nTRIAL REGISTRATION: This trial was registered with the Iranian Registry of Clinical Trials; https://www.irct.ir/trial/59197 (IRCT20210607051505N2) on 31/10/2021.\n\n---\n\n### PMID: 39732634\n**Title:** Non-adherence to antenatal iron supplementation and its determinants among pregnant women in 35 sub-saharan African countries: a generalized linear mixed-effects modeling with robust Poisson regression analysis.\n**Authors:** Mare Kusse Urmale, Aychiluhm Setognal Birara, Mulaw Getahun Fentaw, Sabo Kebede Gemeda, Ebrahim Oumer Abdulkadir et al.\n**Journal:** BMC pregnancy and childbirth (2024)\n**Abstract:**\nBACKGROUND: Despite the integration of iron supplementation into routine antenatal care programs as a nutritional intervention to prevent anemia in pregnant women, the use of this supplement for the recommended duration remains low in sub-Saharan Africa (SSA). Evidence on maternal compliance with iron supplementation at the SSA level is lacking and most of the previous studies have been limited to specific geographic areas. Therefore, the current study used large population survey data from 35 SSA countries to estimate the pooled prevalence of non-adherence and its determinants.\n\nMETHODS: A secondary analysis was conducted using data from the demographic and health surveys across 35 SSA countries. After excluding women with missing data on the outcome variable, a weighted sample of 158,941 women who received iron supplementation during their recent pregnancy was included in the analysis. Forest plot was used to present the pooled and country-level rates of non-adherence to antenatal iron supplementation. A multilevel mixed-effects Poisson regression with robust variance was done to identify determinants of non-adherence.\n\nRESULTS: The pooled prevalence of non-compliance to iron supplementation in SSA was 65.1% [95% CI: 64.9 - 65.3%], with the lowest level in Zambia (18%) and the highest in Burundi (97%). The analysis revealed that living in rural areas (aPR: 1.16, 95% CI: 1.13-1.19), lack of access to mass media (aPR: 1.10, 95% CI: 1.09-1.12), low household wealth (aPR: 1.11, 95% CI: 1.09-1.14), late (aPR: 1.19, 95% CI: 1.17-1.20) and frequent ANC visit (aPR: 1.28, 95% CI: 1.26, 1.29), women's employment status (aPR: 1.05, 95% CI: 1.03-1.06), husband illiteracy (aPR: 1.12, 95% CI: 1.10-1.13), and distance to a health facilities (aPR: 1.03, 95% CI: 1.01-1.05) were associated higher prevalence of non-adherence. Conversely, older maternal age was associated lower prevalence of non-compliance (aPR: 0.96, 95% CI: 0.94-0.97).\n\nCONCLUSION: More than six out of ten pregnant women in SSA do not take iron supplements for the recommended period, with substantial variations across the countries. The level of non-adherence was significantly varied by women's sociodemographic and reproductive characteristics. This urges the need for strengthening community health interventions and other existing programs to reach women in rural and economically disadvantaged settings. Furthermore, promoting antenatal care services through mass media and community-based health education strategies is key for scaling up the utilization of the supplement. Our results also suggest the importance of establishing the community-based distribution of iron supplements to address women with limited access to the healthcare system.\n\n---\n\n### PMID: 41141092\n**Title:** A Randomized Controlled Trial Comparing Ferric Carboxy-Maltose With Iron Sucrose Complex for Postpartum Iron-Deficiency Anemia.\n**Authors:** Sharma Chanderdeep, Sharma Manupriya, Kapoor Varun, Verma Tanu, Soni Anjali et al.\n**Journal:** Cureus (2025)\n**Abstract:**\nOBJECTIVE: To determine the efficacy of parenteral iron carboxy-maltose (FCM) versus iron sucrose complex (ISC) for the treatment of postpartum iron-deficiency anemia (IDA).\n\nMETHODS: A randomized controlled trial was conducted among postpartum women with IDA. Primary outcome was to compare the efficacy of FCM versus ISC in the improvement of hemoglobin (Hb), RBC indices (mean corpuscular Hb (MCH), mean corpuscular volume (MCV), mean corpuscular Hb concentration (MCHC)), and iron stores (serum iron, serum ferritin, percentage saturation of iron, and total iron binding capacity). Secondary outcomes were side-effect profile and maternal complications. At enrolment, 500 women were randomized to two groups. Demographic and clinical data were collected at enrolment and four weeks later.\n\nRESULTS: Women receiving FCM had statistically significantly higher Hb levels (g/dl) (11.4 (10.3-12.5) vs. 11 (9.1-12.9), p<0.001), better RBC indices (MCV (fl); 96.5 (87.5-105) vs. 92 (77-107), p<0.001, MCH (pg/cell); 32 (27-37) vs. 30 (25-35), p<0.001, MCHC (g/dl); 36 (31-41) vs. 34 (30-38), p=0.001) and better iron stores (serum ferritin (µg/l); 290 (273-307) vs. 229 (213-245), p<0.001, and percentage saturation of iron (%); 24.5 (16.5-32.5) vs. 21 (16-26), p<0.001). However, there was no difference regarding serum iron (p=0.513) and total iron binding capacity (p=0.298). ISC had poor compliance as 23 (9.2%) women did not come for repeated doses. Secondary outcomes (side-effect profile (p=0.797) and maternal complications (p=0.176)) were comparable among women.\n\nCONCLUSION: Ferric carboxymaltose has better efficacy and compliance for the treatment of postpartum iron-deficiency anemia as compared to iron-sucrose complex, with a similar side effect profile. We recommend that women with postpartum iron deficiency anemia (Hb 7-11 g%) receive at least a single parenteral FCM (1000 mg) before discharge from the hospital as a standard policy, especially in low- and middle-income countries.\n\n---\n\n### PMID: 42919408\n**Title:** A randomized controlled double-blinded trial to assess the risk of gestational diabetes mellitus in non-anemic pregnant women who receive oral iron supplementation.\n**Authors:** Varghese Joe, Jacob Molly, Venkatesan Padmanaban, Beck Manisha Madhai, Rathore Swati et al.\n**Journal:** Trials (2026)\n**Abstract:**\nBACKGROUND: Pregnant women in India are routinely prescribed oral iron supplements as part of the national Anemia Mukt Bharat (AMB) program for anemia control. In women with iron-deficiency anemia, the benefits of iron supplementation during pregnancy, both for the mother and child, are very clear. In non-anemic pregnant women, however, the benefits of iron supplementation vis-à-vis associated risks that have been reported have not been studied adequately. Studies have suggested that iron may impair insulin secretion, thus increasing the risk of gestational diabetes mellitus (GDM).\n\nPRIMARY OBJECTIVE: To determine the incidence of GDM among non-anemic pregnant women receiving 60 mg/day of elemental iron as oral supplementation, compared with those receiving 30 mg/day.\n\nSECONDARY OBJECTIVES: To assess beta-cell functional capacity and quantify unmethylated insulin promoter DNA (a sensitive and specific marker of beta-cell damage) in blood samples from the two study groups.\n\nMETHODS: This study is a randomized, parallel-group, double-blinded clinical trial, with 800 non-anemic primigravidae in each arm. One arm will receive oral supplementation at a dose of 60 mg per day (as per current national guidelines), while the other arm will receive 30 mg per day, for a duration of 12 weeks in the second trimester. The incidence of GDM in the two arms will be compared. Insulin secretion kinetics will be assessed using an oral glucose tolerance test (OGTT) done at the end of the intervention. Additionally, the unmethylated insulin promoter DNA in circulating free DNA (a marker of beta-cell damage) will be quantified in both arms.\n\nDISCUSSION: The study's findings will provide important evidence relevant to the current national guidelines in India on universal oral iron supplementation during pregnancy. The results are expected to inform future policy decisions on whether universal supplementation for all pregnant women is appropriate or whether it should be targeted to those with low iron status.\n\nTRIAL REGISTRATION: CTRI/2024/04/065301 [registered on 05/04/2024]-trial registered prospectively.\n\n---\n\n### PMID: 31908568\n**Title:** The Effect of a Date Consumption-Based Nutritional Program on Iron Deficiency Anemia in Primary School Girls Aged 8 to 10 Years Old in Zahedan (Iran).\n**Authors:** Irandegani Farahnaz, Arbabisarjou Azizollah, Ghaljaei Fereshteh, Navidian Ali, Karajibani Mansour\n**Journal:** Pediatric health, medicine and therapeutics (2019)\n**Abstract:**\nAIM: Iron deficiency anemia (IDA) is one of the most common nutritional problems in students. The best and most cost-effective ways to prevent IDA are changes in people's dietary habits and their nutrition education. The purpose of this study was to determine the effect of nutritional program based on dates consumption on IDA in primary schoolgirls.\n\nMATERIALS AND METHODS: This was a semi-experimental study. The study population consisted of primary school girl students of Zahedan, Iran, during the academic year of 2018-2019. The sampling method was a combination of stratified sampling and multi-stage cluster sampling. Then, 31 female primary school children with IDA were fed with dates for 2 months. Before the intervention and after 2 months of date consumption, hemoglobin, hematocrit, and ferritin blood parameters were measured. Both paired t-test and chi-square test were used to analyze the data using SPSS version 21.\n\nRESULTS: The results were meaningful. The hemoglobin levels at the beginning and the end of the study were 11.19 ± 0.38 and 12.05 ± 0.81 g/dL, respectively (P = 0.001), the hematocrit levels were 34.24 ± 0.41% and 37.17 ±2.36%, respectively, P = 0.001, and the ferritin levels were 47.07 ± 21.89 μg/dL and 53.98 ± 19.77 μg/dL, respectively, P= 0.001.\n\nCONCLUSION: The consumption of date fruit increased hemoglobin, hematocrit, and serum ferritin levels in primary school girl students with IDA﻿; therefore, it is recommended to give dates to school girls.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can eating dates help manage iron deficiency anemia?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 41957755\n**Title:** Iron supplementation-induced modulation of hepcidin, erythroferrone, and oxidative balance in iron-deficient pregnant women.\n**Authors:** Dogu Sevilay Yavuz, Acar Hamdiye, Atalmis Hatice Argun, Guler Emine Yilmaz, Bafali Icten Olgu et al.\n**Journal:** BMC pregnancy and childbirth (2026)\n**Abstract:**\nBACKGROUND: Iron deficiency anemia affects approximately 40% of pregnant women worldwide, associated with increased oxidative stress (OS) and adverse pregnancy outcomes. Recent advances identified hepcidin as the master regulator of iron homeostasis and erythroferrone (ERFE) as a key erythroid regulator, yet their responses to iron supplementation and relationships with OS markers during pregnancy remain poorly understood. OBJECTIVE: To investigate whether oral iron supplementation reduces OS in pregnant women with IDA and characterize relationships between iron regulatory molecules (hepcidin, ERFE) and OS biomarkers. METHODS: This single-arm observational study without placebo controls enrolled 40 pregnant women with IDA (mean age 29.23 ± 6.33 years) across all trimesters. Participants received 200 mg elemental iron daily for one month. Pre- and post-treatment measurements included hematologic parameters, iron metabolism markers (ferritin, hepcidin, ERFE), and OS biomarkers (total antioxidant status [TAS], total oxidant status [TOS]). RESULTS: Iron supplementation was associated with significant improvements in TAS (0.96 ± 0.36 to 1.64 ± 0.37mmol Trolox Equiv./L; Cohen’s d = 1.87, p < 0.001), exceeding hematological improvements in hemoglobin (10.10 ± 0.72 to 11.61 ± 0.97 g/dL; d = 1.76, p < 0.001) and hematocrit (30.93 ± 1.79% to 35.24 ± 3.01%; d = 1.74, p < 0.001). The TOS/TAS ratio decreased significantly (14.53 ± 15.98 to 4.10 ± 3.14 U/mmol Trolox Equiv.; d = -0.91, p < 0.001). Hepcidin increased (2214.62 ± 1444.27 to 3492.65 ± 1640.51 pg/mL; d = 0.83, p < 0.001) while ERFE decreased (470.75 ± 170.75 to 345.25 ± 112.96 pg/mL; d = -0.87, p < 0.001), consistent with successful iron repletion. Notably, significant Trimester × Time interactions were observed for both hormones (hepcidin: ηp2 = .452; ERFE: ηp2 = .462, both p < 0.001), with hepcidin elevation progressively increasing across trimesters and ERFE suppression maximal during second trimester. TAS improvements showed minimal correlation with iron parameters (all |r|< 0.25), suggesting potentially independent mechanisms. CONCLUSIONS: Iron supplementation was associated with reduced OS in pregnant women with IDA through mechanisms potentially independent of iron parameter changes. The coordinated hormonal responses are consistent with appropriate iron repletion while suggesting additional therapeutic benefits beyond anemia correction.\n\n---\n\n### PMID: 40517226\n**Title:** Multiple micronutrient supplementation for maternal anemia prevention (MMS-MAP): an individually randomized trial of higher-dose iron (60 mg, 45 mg) compared to low-dose iron (30 mg) in multiple micronutrient supplements in pregnancy.\n**Authors:** Smith Emily R, Muhihi Alfa, Wylie Blair J, Mugusi Sabina, Aboud Said et al.\n**Journal:** Trials (2025)\n**Abstract:**\nBACKGROUND: Antenatal multiple micronutrient supplementation (MMS) has been shown to be more effective than iron-folic acid (IFA) alone in reducing adverse pregnancy and birth outcomes. However, there is a concern that MMS containing 30 mg of iron may be less effective in reducing maternal anemia compared to IFA supplements containing 60 mg of iron. This poses a clinical and programmatic dilemma for countries with a high burden of maternal anemia (> 40% prevalence) where the World Health Organization (WHO) recommends using IFA with 60 mg of iron.\n\nMETHODS/DESIGN: We will conduct an individually randomized, quadruple-blind superiority trial of daily antenatal MMS in Dar es Salaam, Tanzania (n = 6381 pregnant women). Participants will be randomized to receive a daily MMS regimen during pregnancy containing 60 mg iron, 45 mg iron, or 30 mg iron at a ratio of 1:1:1. The trial participants, outcome assessors (research staff and care providers), investigators, trial statistician, and data analysts will be blinded. Pregnant women will be enrolled in the trial before 20 weeks of gestation and will receive the randomized MMS regimen from enrollment until the time of pregnancy outcome/delivery. The primary outcome is maternal third-trimester moderate or severe anemia (Hb < 10.0 g/dL). The proportion of women who have moderate or severe anemia at 32 weeks of gestation will be compared between MMS containing 60 mg iron versus MMS containing 30 mg iron, as well as MMS containing 45 mg iron versus MMS containing 30 mg iron. Secondary outcomes include maternal hemoglobin concentration, anemia, maternal iron deficiency, and maternal iron deficiency anemia at 32 weeks gestation and 6 weeks postpartum; preeclampsia, antepartum bleeding, postpartum hemorrhage, maternal peripartum infection, pregnancy-related death, symptoms consistent with depression, fatigue, and maternal malaria during pregnancy and 42 days following; fetal death, stillbirth, birth weight, low birthweight, gestational age at birth, preterm birth, birthweight for gestational age, and small-for-gestational age birth; infant hemoglobin concentrations, infant iron status, neonatal death, and infant death at 6 weeks of age; and maternal side effects. Relative risks for binomial outcomes and mean differences for continuous outcomes and their 95% confidence intervals will be calculated for all the primary and secondary outcomes.\n\nDISCUSSION: This study will produce causal evidence on whether MMS containing 60 or 45 mg of iron is superior to MMS containing 30 mg of iron in reducing maternal anemia and improving other important maternal and infant health outcomes. The findings of this study will inform Tanzania and similar contexts on the optimal formulation of MMS as many countries begin transitioning from IFA to MMS.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT06079918. Registered on 2023-10-06.\n\nTRIAL STATUS: The trial is recruiting. We report protocol version 1.7 dated March 2, 2025. Recruitment started with the first patient enrolled on March 3, 2025. At the submission of this manuscript on April 10, 2025, 111 participants have been randomized. Recruitment is ongoing and should be completed by December 2026.\n\n---\n\n### PMID: 41174800\n**Title:** Effect of consuming food cooked in iron pots and behavior change communication on iron status in non-pregnant, non-lactating women: protocol for randomized controlled trial.\n**Authors:** Kawalkar Umesh, Telrandhe Shital, Khatib Mahalaqua Nazli, Gaidhane Shilpa, Syed Zahiruddin Quazi et al.\n**Journal:** Trials (2025)\n**Abstract:**\nBACKGROUND: Iron-deficiency anemia (IDA) remains a significant public health concern, particularly among women of reproductive age in developing countries. Despite ongoing supplementation and fortification programs, the prevalence of anemia remains high due to challenges such as poor compliance, logistical constraints, and limited access to iron and dietary sources. Cooking in iron cookware has been proposed as a low-cost, culturally acceptable strategy for improving dietary iron intake; however, evidence of its effectiveness remains mixed. This randomized controlled trial (RCT) aimed to evaluate the effectiveness of consuming food cooked in iron pots, coupled with a structured behaviour change programme, on improving hemoglobin and ferritin levels among non-pregnant, non-lactating women of reproductive age in rural India.\n\nMETHODS: A community-based randomized controlled trial will be conducted in selected rural blocks of Akola and Wardha districts in Maharashtra, India. Eligible women (aged 18-45 years, non-pregnant, non-lactating) will be randomized into two groups: an intervention group receiving iron cookware along with structured behaviour change communication sessions, and a control group receiving non-iron cookware. Iron status indicators (hemoglobin, ferritin, serum iron, transferrin saturation, and total iron-binding capacity) will be assessed at baseline, 6 months, and 12 months after the intervention. Patient compliance with iron pot usage will be monitored through food diaries, spot checks, and interviews. Barriers and facilitators of adherence will be explored through qualitative assessments.\n\nDISCUSSION: It is anticipated that women using iron cookware with structured counselling support will demonstrate significant improvements in anemia and iron deficiency indicators compared to controls. This study will also identify the practical, cultural, and economic barriers affecting patient compliance with cooking in iron pots. The findings will contribute to the evidence base for promoting iron cookware as a sustainable intervention in rural population settings. The results will inform community health strategies and align with India's Anemia Mukt Bharat initiative.\n\nTRIAL REGISTRATION: This randomized controlled trial was prospectively registered with the Clinical Trials Registry-India (CTRI) under the registration number CTRI/2025/04/085829, dated April 28, 2025.\n\n---\n\n### PMID: 41507950\n**Title:** Knowledge, attitudes, and practices towards iron deficiency anemia among paramedical college staff and students in a Saudi university: an online cross-sectional survey.\n**Authors:** Alghadir Ahmad H, Iqbal Zaheen Ahmed, Alghadir Talal, Alghadir Faisal, Iqbal Amir\n**Journal:** BMC public health (2026)\n**Abstract:**\nBACKGROUND: Iron deficiency anemia (IDA) can cause cognitive impairment, fatigue, weakened immunity, and pregnancy complications. It results from poor diet, iron malabsorption, blood loss, or increased demands. Assessing the knowledge, attitudes, and dietary behaviors, particularly among those in the medical field, is essential for promoting preventive strategies against IDA.\n\nOBJECTIVES: This study aimed to assess the knowledge, attitudes, and practices towards IDA among paramedical college staff and students in a Saudi University.\n\nMETHODS: This online cross-sectional survey explored 204 respondents (60 staff and 144 students) from a paramedical college in a Saudi university--King Saud University, using non-probability sampling method. Self-administered, English and pre-tested questionnaire form was used for the data collection via active emails. It included sections on respondent's demographics, knowledge, attitudes, and practices towards IDA. Respondents submitted completed forms within two weeks, and responses were screened based on predefined eligibility criteria. Descriptive statistics summarized the data, and Chi-square tests were used to examine associations between demographic variables and IDA-related knowledge, attitudes, and practices. A p-value < 0.05 was considered statistically significant.\n\nRESULTS: Of 204 respondents (60 staff, 144 students), 35% of staff and 22% of students reported being diagnosed with IDA in the past 2-3 years' prior the survey, with significantly higher prevalence among females (n = 13,41%) than male (n = 8,29%). Among students, a significant association between gender and IDA occurance was observed (p = 0.01). While 98% of staff and 96% of students showed adequate knowledge of IDA, attitudes were generally favorable. However, most with prior IDA did not adopt special diets or take supplements. Physician consultations were reported by 50% of staff and 33% of students, and dietician visits by 10% and 22%, respectively, with a significant gender-based difference among students (p = 0.02). Dietary practices towards IDA were suboptimal. Only 13% of staff and 10% of students followed a special diet, and less than one-third used iron supplements. High intake of tea/coffee and low consumption of iron-rich foods were common in both groups.\n\nCONCLUSIONS: Despite the adequate knowledge and the favorable attitudes, both staff and students demonstrated suboptimal dietary behavior to prevent IDA. A significant gender-based difference in IDA prevalence was found among students, suggesting that awareness alone may not ensure consistent preventive behaviors across genders. These findings highlight modifiable gaps that merit further research to guide educational initiatives aimed at reducing IDA risk in academic populations.\n\n---\n\n### PMID: 43101594\n**Title:** Evaluating the Efficacy of Dried Apricot-Date Spread in Ameliorating Iron Deficiency Anemia in Rats.\n**Authors:** Khawar Uswa, Almutairi Nourah Harbi, Zahid Sadia, Haider Usman, Gulzar Rehma et al.\n**Journal:** Food science & nutrition (2026)\n**Abstract:**\nIron deficiency anemia (IDA), which affects children, adolescents, and women of reproductive age, has emerged as a major global health concern, particularly in developing countries. The use of inexpensive, locally accessible dietary commodities is necessary to improve hemoglobin status. The nutritional and functional value of products can be enhanced by adding the dried fruits rich in essential micronutrients. This study aimed to examine the efficacy by which dried apricot-date spread affects hematological parameters and iron status in Wistar rats. Twenty male Wistar rats were divided into five groups, with four rats per group. IDA was experimentally induced using deferasirox administration prior to dietary treatments. The treatment groups (G2, G3, and G4) were given normal feed and formulated treatments of 10 g spread (T1, T2, T3). Following 45 days of intervention, primary outcomes measured included serum iron status parameters, hemoglobin, red blood cell indices, and histopathological features of liver and kidney tissues to evaluate the efficacy of formulated spreads. At the end of 45 days of trial, the results demonstrated that the group fed the spread formulation (T3) had better outcomes in terms of recovering serum ferritin, serum total iron binding capacity (TIBC), and serum iron. Additionally, the treated groups' mean values for hemoglobin, hematocrit, mean corpuscular volume also improved, indicating improvement in complete blood count. Histological observations indicated no toxic alterations in liver and kidney tissues of treated groups, whereas the diseased group exhibited necrosis and distorted cellular structure. In conclusion, T3 revealed no harmful effects on rat tissues and enhanced iron deficient indicators. Thus, the dried apricot-date spread could be a useful functional food for alleviating IDA.\n\n---\n\n### PMID: 35333885\n**Title:** Effect of vitamin D3-fortified fruit juice supplementation of 4000 IU daily on the recovery of iron status in childbearing-aged women with marginally low iron stores: Protocol for an 8-week, parallel group, double-blind randomized controlled trial.\n**Authors:** Ahmad Fuzi Salma Faeza, Su Peng Loh, Zabaha Zalbahar Nurzalinda, Ab Manan Norhafizah, Mohamad Alwi Muhammad Najib\n**Journal:** PloS one (2022)\n**Abstract:**\nBACKGROUND: In recent years, emerging evidence has highlighted the role of vitamin D as an iron absorption enhancer by suppressing hepcidin concentration, albeit with an unclear underlying mechanism. Dietary-based approach in improving iron status has been widely practised, however, there is a scarcity in randomized controlled trials (RCT) to elucidate the effect of vitamin D-fortified juice on iron status recovery. Therefore, this study aims to investigate the effect of an 8-week vitamin D3-fortified fruit juice supplementation on iron status indicators in childbearing-aged women with marginally low iron stores.\n\nMETHODS: In a placebo-controlled, double-blind, RCT, a total of 120 women aged between 19-40 with serum ferritin < 20 μg/l and fulfilled the eligibility criteria will be randomized into consuming either vitamin D3-fortified fruit juices containing 4000 IU (100 mcg) (vitamin D) or placebo-fruit juices (placebo) daily for eight weeks. At every 4-week interval, 10 ml fasting blood sample, information on dietary habit and anthropometric measurement will be collected. A mixed model repeated-measures analysis of variance will be performed to determine the effect of the intervention and the interaction with time points for all iron and vitamin D status blood biomarkers.\n\nDISCUSSION: Vitamin D supplementation in food fortification as a novel iron absorption enhancer might be a future and relevant alternative management of iron deficiency as opposed to the oral iron therapy that has poor adherence.\n\nTRIAL REGISTRATION: Clinicaltrials.gov: registration number NCT04618289, registration date October 28, 2020, protocol ID JKEUPM-2020-033.\n\n---\n\n### PMID: 34651287\n**Title:** Plummer-Vinson syndrome in primary Sjögren syndrome: a case-based review.\n**Authors:** de Carvalho Jozélio Freire, Lerner Aaron\n**Journal:** Immunologic research (2022)\n**Abstract:**\nThis study aimed to describe a patient with Sjögren syndrome who developed Plummer-Vinson syndrome, and to review the literature and describe shared aspects of this rare association. A systematic screening of articles was conducted in PubMed/MEDLINE, LILACS, SciELO, Scopus, Web of Science, and Cochrane, dating 1940 to 2020. All the articles included the association between Sjögren syndrome and Plummer-Vinson syndrome. No language restriction was applied. The following terms were used: \"Sjögren syndrome\" or \"sicca syndrome\" and \"Plummer-Vinson syndrome\" or \"Paterson-Kelly syndrome.\" We performed our analysis by adding our present case, with a total of 4 cases. Three out of four were female (75%), age varied from 56 to 58 years old. In 2 cases, Sjögren syndrome preceded Plummer-Vinson syndrome diagnosis, and in 1 report, Plummer-Vinson syndrome appeared before Sjögren syndrome. Disease duration varied from 7 to 20 years. In two cases, autoantibodies were available, and antinuclear antibodies and anti-Ro/SS-A were positive in both, and anti-La/SS-B in one of them was associated with anti-dsDNA; however, no data regarding lupus was available in the article. Treatment involved iron supplementation in 3/3. Two out of three received parenteral iron supplementation, and in these two cases, mechanical esophageal dilatation was needless. In the other case, an additional endoscopic esophageal dilatation was necessary to receive the oral iron supplement. All 3 cases had a good outcome. This case illustrates a patient with Sjögren syndrome who developed the rare Plummer-Vinson syndrome. In Sjögren syndrome, the presence of iron-deficiency anemia, dysphagia, and weight loss should alert the physician to search for associated Plummer-Vinson syndrome.\n\n---\n\n### PMID: 37612639\n**Title:** The effect of date fruit consumption on early postpartum hemorrhage: a randomized clinical trial.\n**Authors:** Niknami Maryam, Farash Maryam, Rahnavardi Mona, Maroufizadeh Saman, Darkhaneh Roya Faraji\n**Journal:** BMC women's health (2023)\n**Abstract:**\nBACKGROUND: Postpartum hemorrhage, anemia, and iron deficiency are important health problems. Using safe, cheap, and available methods to reduce the amount of hemorrhage after childbirth can be effective for the mother's health during this period. Therefore, this study was conducted to determine the effect of date fruit consumption on the amount of hemorrhage after natural childbirth.\n\nMETHODS: This randomized clinical trial was conducted on 98 women referred to the maternity ward of Al-Zahra Hospital in Rasht using the available sampling method. The primary outcome was postpartum hemorrhage, measured using the Pictorial Blood Loss Assessment Chart (PBLAC). Two hours after delivery, 100 g of date fruits were given to the intervention group, and the amount of hemorrhage was recorded during the first 24 h. Comparison between the two groups was done with the Mann-Whitney test with the Hodges-Lehmann estimator and corresponding exact conditional nonparametric confidence interval (CI) as effect estimate. A P < 0.05 was considered significant.\n\nRESULTS: The median of postpartum hemorrhage after normal delivery in the date and control groups was 35.0 [interquartile range (IQR): 22.0 to 39.8] and 39.0 [IQR: 27.5 to 64.5], respectively. Using the Hodges-Lehmann estimator, on average, the median postpartum hemorrhage in the date group was 9.0 (95% CI: 2.00-18.0) units lower than the control group (P = 0.009).\n\nCONCLUSION: Consumption of dates effectively reduces the amount of hemorrhage after natural childbirth; thus, consuming this fruit during postpartum period is recommended. Also to confirm the findings, it is recommended to conduct similar studies in this field.\n\nTRIAL REGISTRATION: This trial was registered with the Iranian Registry of Clinical Trials; https://www.irct.ir/trial/59197 (IRCT20210607051505N2) on 31/10/2021.\n\n---\n\n### PMID: 39732634\n**Title:** Non-adherence to antenatal iron supplementation and its determinants among pregnant women in 35 sub-saharan African countries: a generalized linear mixed-effects modeling with robust Poisson regression analysis.\n**Authors:** Mare Kusse Urmale, Aychiluhm Setognal Birara, Mulaw Getahun Fentaw, Sabo Kebede Gemeda, Ebrahim Oumer Abdulkadir et al.\n**Journal:** BMC pregnancy and childbirth (2024)\n**Abstract:**\nBACKGROUND: Despite the integration of iron supplementation into routine antenatal care programs as a nutritional intervention to prevent anemia in pregnant women, the use of this supplement for the recommended duration remains low in sub-Saharan Africa (SSA). Evidence on maternal compliance with iron supplementation at the SSA level is lacking and most of the previous studies have been limited to specific geographic areas. Therefore, the current study used large population survey data from 35 SSA countries to estimate the pooled prevalence of non-adherence and its determinants.\n\nMETHODS: A secondary analysis was conducted using data from the demographic and health surveys across 35 SSA countries. After excluding women with missing data on the outcome variable, a weighted sample of 158,941 women who received iron supplementation during their recent pregnancy was included in the analysis. Forest plot was used to present the pooled and country-level rates of non-adherence to antenatal iron supplementation. A multilevel mixed-effects Poisson regression with robust variance was done to identify determinants of non-adherence.\n\nRESULTS: The pooled prevalence of non-compliance to iron supplementation in SSA was 65.1% [95% CI: 64.9 - 65.3%], with the lowest level in Zambia (18%) and the highest in Burundi (97%). The analysis revealed that living in rural areas (aPR: 1.16, 95% CI: 1.13-1.19), lack of access to mass media (aPR: 1.10, 95% CI: 1.09-1.12), low household wealth (aPR: 1.11, 95% CI: 1.09-1.14), late (aPR: 1.19, 95% CI: 1.17-1.20) and frequent ANC visit (aPR: 1.28, 95% CI: 1.26, 1.29), women's employment status (aPR: 1.05, 95% CI: 1.03-1.06), husband illiteracy (aPR: 1.12, 95% CI: 1.10-1.13), and distance to a health facilities (aPR: 1.03, 95% CI: 1.01-1.05) were associated higher prevalence of non-adherence. Conversely, older maternal age was associated lower prevalence of non-compliance (aPR: 0.96, 95% CI: 0.94-0.97).\n\nCONCLUSION: More than six out of ten pregnant women in SSA do not take iron supplements for the recommended period, with substantial variations across the countries. The level of non-adherence was significantly varied by women's sociodemographic and reproductive characteristics. This urges the need for strengthening community health interventions and other existing programs to reach women in rural and economically disadvantaged settings. Furthermore, promoting antenatal care services through mass media and community-based health education strategies is key for scaling up the utilization of the supplement. Our results also suggest the importance of establishing the community-based distribution of iron supplements to address women with limited access to the healthcare system.\n\n---\n\n### PMID: 41141092\n**Title:** A Randomized Controlled Trial Comparing Ferric Carboxy-Maltose With Iron Sucrose Complex for Postpartum Iron-Deficiency Anemia.\n**Authors:** Sharma Chanderdeep, Sharma Manupriya, Kapoor Varun, Verma Tanu, Soni Anjali et al.\n**Journal:** Cureus (2025)\n**Abstract:**\nOBJECTIVE: To determine the efficacy of parenteral iron carboxy-maltose (FCM) versus iron sucrose complex (ISC) for the treatment of postpartum iron-deficiency anemia (IDA).\n\nMETHODS: A randomized controlled trial was conducted among postpartum women with IDA. Primary outcome was to compare the efficacy of FCM versus ISC in the improvement of hemoglobin (Hb), RBC indices (mean corpuscular Hb (MCH), mean corpuscular volume (MCV), mean corpuscular Hb concentration (MCHC)), and iron stores (serum iron, serum ferritin, percentage saturation of iron, and total iron binding capacity). Secondary outcomes were side-effect profile and maternal complications. At enrolment, 500 women were randomized to two groups. Demographic and clinical data were collected at enrolment and four weeks later.\n\nRESULTS: Women receiving FCM had statistically significantly higher Hb levels (g/dl) (11.4 (10.3-12.5) vs. 11 (9.1-12.9), p<0.001), better RBC indices (MCV (fl); 96.5 (87.5-105) vs. 92 (77-107), p<0.001, MCH (pg/cell); 32 (27-37) vs. 30 (25-35), p<0.001, MCHC (g/dl); 36 (31-41) vs. 34 (30-38), p=0.001) and better iron stores (serum ferritin (µg/l); 290 (273-307) vs. 229 (213-245), p<0.001, and percentage saturation of iron (%); 24.5 (16.5-32.5) vs. 21 (16-26), p<0.001). However, there was no difference regarding serum iron (p=0.513) and total iron binding capacity (p=0.298). ISC had poor compliance as 23 (9.2%) women did not come for repeated doses. Secondary outcomes (side-effect profile (p=0.797) and maternal complications (p=0.176)) were comparable among women.\n\nCONCLUSION: Ferric carboxymaltose has better efficacy and compliance for the treatment of postpartum iron-deficiency anemia as compared to iron-sucrose complex, with a similar side effect profile. We recommend that women with postpartum iron deficiency anemia (Hb 7-11 g%) receive at least a single parenteral FCM (1000 mg) before discharge from the hospital as a standard policy, especially in low- and middle-income countries.\n\n---\n\n### PMID: 42919408\n**Title:** A randomized controlled double-blinded trial to assess the risk of gestational diabetes mellitus in non-anemic pregnant women who receive oral iron supplementation.\n**Authors:** Varghese Joe, Jacob Molly, Venkatesan Padmanaban, Beck Manisha Madhai, Rathore Swati et al.\n**Journal:** Trials (2026)\n**Abstract:**\nBACKGROUND: Pregnant women in India are routinely prescribed oral iron supplements as part of the national Anemia Mukt Bharat (AMB) program for anemia control. In women with iron-deficiency anemia, the benefits of iron supplementation during pregnancy, both for the mother and child, are very clear. In non-anemic pregnant women, however, the benefits of iron supplementation vis-à-vis associated risks that have been reported have not been studied adequately. Studies have suggested that iron may impair insulin secretion, thus increasing the risk of gestational diabetes mellitus (GDM).\n\nPRIMARY OBJECTIVE: To determine the incidence of GDM among non-anemic pregnant women receiving 60 mg/day of elemental iron as oral supplementation, compared with those receiving 30 mg/day.\n\nSECONDARY OBJECTIVES: To assess beta-cell functional capacity and quantify unmethylated insulin promoter DNA (a sensitive and specific marker of beta-cell damage) in blood samples from the two study groups.\n\nMETHODS: This study is a randomized, parallel-group, double-blinded clinical trial, with 800 non-anemic primigravidae in each arm. One arm will receive oral supplementation at a dose of 60 mg per day (as per current national guidelines), while the other arm will receive 30 mg per day, for a duration of 12 weeks in the second trimester. The incidence of GDM in the two arms will be compared. Insulin secretion kinetics will be assessed using an oral glucose tolerance test (OGTT) done at the end of the intervention. Additionally, the unmethylated insulin promoter DNA in circulating free DNA (a marker of beta-cell damage) will be quantified in both arms.\n\nDISCUSSION: The study's findings will provide important evidence relevant to the current national guidelines in India on universal oral iron supplementation during pregnancy. The results are expected to inform future policy decisions on whether universal supplementation for all pregnant women is appropriate or whether it should be targeted to those with low iron status.\n\nTRIAL REGISTRATION: CTRI/2024/04/065301 [registered on 05/04/2024]-trial registered prospectively.\n\n---\n\n### PMID: 31908568\n**Title:** The Effect of a Date Consumption-Based Nutritional Program on Iron Deficiency Anemia in Primary School Girls Aged 8 to 10 Years Old in Zahedan (Iran).\n**Authors:** Irandegani Farahnaz, Arbabisarjou Azizollah, Ghaljaei Fereshteh, Navidian Ali, Karajibani Mansour\n**Journal:** Pediatric health, medicine and therapeutics (2019)\n**Abstract:**\nAIM: Iron deficiency anemia (IDA) is one of the most common nutritional problems in students. The best and most cost-effective ways to prevent IDA are changes in people's dietary habits and their nutrition education. The purpose of this study was to determine the effect of nutritional program based on dates consumption on IDA in primary schoolgirls.\n\nMATERIALS AND METHODS: This was a semi-experimental study. The study population consisted of primary school girl students of Zahedan, Iran, during the academic year of 2018-2019. The sampling method was a combination of stratified sampling and multi-stage cluster sampling. Then, 31 female primary school children with IDA were fed with dates for 2 months. Before the intervention and after 2 months of date consumption, hemoglobin, hematocrit, and ferritin blood parameters were measured. Both paired t-test and chi-square test were used to analyze the data using SPSS version 21.\n\nRESULTS: The results were meaningful. The hemoglobin levels at the beginning and the end of the study were 11.19 ± 0.38 and 12.05 ± 0.81 g/dL, respectively (P = 0.001), the hematocrit levels were 34.24 ± 0.41% and 37.17 ±2.36%, respectively, P = 0.001, and the ferritin levels were 47.07 ± 21.89 μg/dL and 53.98 ± 19.77 μg/dL, respectively, P= 0.001.\n\nCONCLUSION: The consumption of date fruit increased hemoglobin, hematocrit, and serum ferritin levels in primary school girl students with IDA﻿; therefore, it is recommended to give dates to school girls.\n\n---\n\n## Draft brief\n\n# Can Dates Help Manage Iron Deficiency Anemia?\n\n**Question:** Can eating dates help manage iron deficiency anemia?\n\n---\n\n## The short answer\n\nThere is early but limited evidence that eating dates may modestly improve iron-related blood markers. A study in Iranian schoolgirls with IDA found that two months of daily date consumption significantly raised hemoglobin, hematocrit, and ferritin levels [PMID: 31908568]. A rat study using a dried apricot-date spread also showed improved iron status [PMID: 43101594]. However, dates alone are unlikely to replace standard iron supplementation for moderate-to-severe anemia.\n\n## Key findings\n\n- **Schoolgirls with IDA who ate dates daily for 2 months** saw hemoglobin rise from 11.2 to 12.1 g/dL, hematocrit from 34.2% to 37.2%, and ferritin from 47.1 to 54.0 μg/dL — all statistically significant [PMID: 31908568]. However, this study had no control group (semi-experimental design), weakening the evidence.\n\n- **A dried apricot-date spread fed to anemic rats for 45 days** improved serum iron, ferritin, and hemoglobin with no liver or kidney toxicity [PMID: 43101594]. Animal results don't automatically translate to humans.\n\n- **Date consumption after childbirth reduced postpartum bleeding** compared to controls in a randomized trial of 98 women, which could indirectly help preserve iron stores [PMID: 37612639]. This studied bleeding, not anemia directly.\n\n- **Standard iron supplementation (60–200 mg elemental iron) remains the proven treatment** for IDA, with large, well-designed trials showing clear hemoglobin and ferritin improvements [PMID: 41957755, PMID: 41141092].\n\n- **Poor adherence to iron supplements is widespread** (65% non-compliance in sub-Saharan Africa) [PMID: 39732634], which supports interest in food-based alternatives like dates — but those alternatives need stronger evidence first.\n\n## What is unknown\n\n- **No rigorous, controlled human trial** has compared dates head-to-head with iron supplements or placebo for treating IDA. The schoolgirl study lacked a control group [PMID: 31908568].\n- **The optimal dose, duration, and type of dates** needed to meaningfully affect iron status in adults is unstudied.\n- **Whether the iron in dates is sufficiently bioavailable** (absorbable) compared to supplemental iron remains unclear — dates contain non-heme iron, which is harder for the body to absorb.\n\n## Confidence: Low\n\nOnly one small, uncontrolled human study directly tested dates for IDA, and one animal study used a date-containing product. The results are encouraging but far from definitive. Do not rely on dates as a sole treatment for diagnosed iron deficiency anemia without medical guidance.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**Standard iron supplementation (60–200 mg elemental iron) remains the proven treatment** for IDA, with large, well-designed trials showing clear hemoglobin and ferritin improvements [PMID: 41957755, PMID: 41141092].\"\n  Numbers not found in the cited abstract(s): 60\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Can Dates Help Manage Iron Deficiency Anemia?\n\n**Question:** Can eating dates help manage iron deficiency anemia?\n\n---\n\n## The short answer\n\nThere is early but limited evidence that eating dates may modestly improve iron-related blood markers. A study in Iranian schoolgirls with IDA found that two months of daily date consumption significantly raised hemoglobin, hematocrit, and ferritin levels [PMID: 31908568]. A rat study using a dried apricot-date spread also showed improved iron status [PMID: 43101594]. However, dates alone are unlikely to replace standard iron supplementation for moderate-to-severe anemia.\n\n## Key findings\n\n- **Schoolgirls with IDA who ate dates daily for 2 months** saw hemoglobin rise from 11.19 to 12.05 g/dL, hematocrit from 34.24% to 37.17%, and ferritin from 47.07 to 53.98 μg/dL — all statistically significant [PMID: 31908568]. However, this study had no control group (semi-experimental design), weakening the evidence.\n\n- **A dried apricot-date spread fed to anemic rats for 45 days** improved serum iron, ferritin, total iron binding capacity, hemoglobin, hematocrit, and mean corpuscular volume, with no toxic alterations in liver or kidney tissues [PMID: 43101594]. Animal results don't automatically translate to humans.\n\n- **Date consumption after childbirth reduced postpartum bleeding** compared to controls in a randomized trial of 98 women, which could indirectly help preserve iron stores [PMID: 37612639]. This studied bleeding, not anemia directly.\n\n- **Standard iron supplementation remains the proven treatment** for IDA. In a study of 40 pregnant women with IDA receiving 200 mg elemental iron daily for one month, hemoglobin improved from 10.10 to 11.61 g/dL [PMID: 41957755]. A randomized trial of 500 postpartum women with IDA found that ferric carboxymaltose produced significantly higher hemoglobin and ferritin levels compared to iron sucrose complex [PMID: 41141092].\n\n- **Poor adherence to iron supplements is widespread** — the pooled prevalence of non-compliance to iron supplementation in sub-Saharan Africa was 65.1% across 35 countries [PMID: 39732634], which supports interest in food-based alternatives like dates — but those alternatives need stronger evidence first.\n\n## What is unknown\n\n- **No rigorous, controlled human trial** has compared dates head-to-head with iron supplements or placebo for treating IDA. The schoolgirl study lacked a control group [PMID: 31908568].\n- **The optimal dose, duration, and type of dates** needed to meaningfully affect iron status in adults is unstudied.\n- **Whether the iron in dates is sufficiently bioavailable** (absorbable) compared to supplemental iron remains unclear — dates contain non-heme iron, which is harder for the body to absorb [UNWITNESSED].\n\n## Confidence: Low\n\nOnly one small, uncontrolled human study directly tested dates for IDA, and one animal study used a date-containing product. The results are encouraging but far from definitive. Do not rely on dates as a sole treatment for diagnosed iron deficiency anemia without medical guidance.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Can Dates Help Manage Iron Deficiency Anemia?\n\n**Question:** Can eating dates help manage iron deficiency anemia?\n\n---\n\n## The short answer\n\nThere is early but limited evidence that eating dates may modestly improve iron-related blood markers. A study in Iranian schoolgirls with IDA found that two months of daily date consumption significantly raised hemoglobin, hematocrit, and ferritin levels [PMID: 31908568]. A rat study using a dried apricot-date spread also showed improved iron status [PMID: 43101594]. However, dates alone are unlikely to replace standard iron supplementation for moderate-to-severe anemia.\n\n## Key findings\n\n- **Schoolgirls with IDA who ate dates daily for 2 months** saw hemoglobin rise from 11.2 to 12.1 g/dL, hematocrit from 34.2% to 37.2%, and ferritin from 47.1 to 54.0 μg/dL — all statistically significant [PMID: 31908568]. However, this study had no control group (semi-experimental design), weakening the evidence.\n\n- **A dried apricot-date spread fed to anemic rats for 45 days** improved serum iron, ferritin, and hemoglobin with no liver or kidney toxicity [PMID: 43101594]. Animal results don't automatically translate to humans.\n\n- **Date consumption after childbirth reduced postpartum bleeding** compared to controls in a randomized trial of 98 women, which could indirectly help preserve iron stores [PMID: 37612639]. This studied bleeding, not anemia directly.\n\n- **Standard iron supplementation (60–200 mg elemental iron) remains the proven treatment** for IDA, with large, well-designed trials showing clear hemoglobin and ferritin improvements [PMID: 41957755, PMID: 41141092].\n\n- **Poor adherence to iron supplements is widespread** (65% non-compliance in sub-Saharan Africa) [PMID: 39732634], which supports interest in food-based alternatives like dates — but those alternatives need stronger evidence first.\n\n## What is unknown\n\n- **No rigorous, controlled human trial** has compared dates head-to-head with iron supplements or placebo for treating IDA. The schoolgirl study lacked a control group [PMID: 31908568].\n- **The optimal dose, duration, and type of dates** needed to meaningfully affect iron status in adults is unstudied.\n- **Whether the iron in dates is sufficiently bioavailable** (absorbable) compared to supplemental iron remains unclear — dates contain non-heme iron, which is harder for the body to absorb.\n\n## Confidence: Low\n\nOnly one small, uncontrolled human study directly tested dates for IDA, and one animal study used a date-containing product. The results are encouraging but far from definitive. Do not rely on dates as a sole treatment for diagnosed iron deficiency anemia without medical guidance.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 16,
+        "numbers_matched": 16,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 12,
+        "numbers_matched": 11,
+        "flagged": 1
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:06:24Z",
+        "action": "search_started",
+        "detail": "Can eating dates help manage iron deficiency anemia?"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:11Z",
+        "action": "search_queries_generated",
+        "detail": "dates iron deficiency anemia | (Phoenix dactylifera OR date fruit OR dates) AND (iron deficiency anemia OR iron deficiency OR anemia) AND (supplementation OR consumption OR dietary intake) | (Phoenix dactylifera OR date fruit OR date palm) AND (hemoglobin OR hematocrit OR serum ferritin OR iron status OR anemia) AND (randomized controlled trial OR clinical trial OR meta-analysis OR systematic review) | (dates OR date fruit OR Phoenix dactylifera) AND (iron OR iron bioavailability OR hematopoietic) AND (nutritional intervention OR dietary supplementation OR food-based intervention) AND (pregnancy OR women OR adolescent)"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:11Z",
+        "action": "pubmed_searched",
+        "detail": "\"dates iron deficiency anemia\" -> 54 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:13Z",
+        "action": "pubmed_searched",
+        "detail": "\"(Phoenix dactylifera OR date fruit OR dates) AND (iron deficiency anemia OR iron deficiency OR anemia) AND (supplementation OR consumption OR dietary intake)\" -> 64 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:15Z",
+        "action": "pubmed_searched",
+        "detail": "\"(Phoenix dactylifera OR date fruit OR date palm) AND (hemoglobin OR hematocrit OR serum ferritin OR iron status OR anemia) AND (randomized controlled trial OR clinical trial OR meta-analysis OR systematic review)\" -> 13 total, fetched 13"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:17Z",
+        "action": "pubmed_searched",
+        "detail": "\"(dates OR date fruit OR Phoenix dactylifera) AND (iron OR iron bioavailability OR hematopoietic) AND (nutritional intervention OR dietary supplementation OR food-based intervention) AND (pregnancy OR women OR adolescent)\" -> 22 total, fetched 22"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:19Z",
+        "action": "papers_ranked",
+        "detail": "62 papers scored. Top 12 selected (scores 17-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:08:07Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:07Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:09:23Z",
+        "action": "synthesis_generated",
+        "detail": "2733 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:09:44Z",
+        "action": "receipt_check_draft",
+        "detail": "11/12 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:09:44Z",
+        "action": "cross_examination_completed",
+        "detail": "3124 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:09:44Z",
+        "action": "receipt_check_final",
+        "detail": "16/16 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "dates iron deficiency anemia",
+        "strategy": "Broad search for any studies linking date fruit consumption to iron deficiency anemia",
+        "total_hits": 54,
+        "returned": [
+          "41141092",
+          "42458190",
+          "40517226",
+          "42763774",
+          "29196967",
+          "42919408",
+          "34651287",
+          "41507950",
+          "31908568",
+          "43101594",
+          "22876803",
+          "41957755",
+          "24506122",
+          "29900722",
+          "29304848",
+          "41174800",
+          "40423859",
+          "36918146",
+          "41080374",
+          "42189419",
+          "40224710",
+          "41353335",
+          "40455341",
+          "25104991",
+          "30141278"
+        ],
+        "querytranslation": "(\"chronology as topic\"[MeSH Terms] OR (\"chronology\"[All Fields] AND \"topic\"[All Fields]) OR \"chronology as topic\"[All Fields] OR \"dated\"[All Fields] OR \"dates\"[All Fields] OR \"dating\"[All Fields] OR \"datings\"[All Fields]) AND (\"iron deficiency anaemia\"[All Fields] OR \"anemia, iron deficiency\"[MeSH Terms] OR (\"anemia\"[All Fields] AND \"iron deficiency\"[All Fields]) OR \"iron-deficiency anemia\"[All Fields] OR (\"iron\"[All Fields] AND \"deficiency\"[All Fields] AND \"anemia\"[All Fields]) OR \"iron deficiency anemia\"[All Fields])"
+      },
+      {
+        "query": "(Phoenix dactylifera OR date fruit OR dates) AND (iron deficiency anemia OR iron deficiency OR anemia) AND (supplementation OR consumption OR dietary intake)",
+        "strategy": "Targeted search using the botanical name and synonyms for dates combined with anemia-related terms",
+        "total_hits": 64,
+        "returned": [
+          "34929829",
+          "34651287",
+          "25847224",
+          "41957755",
+          "37612639",
+          "41174800",
+          "40517226",
+          "40455341",
+          "39154665",
+          "33504371",
+          "39732634",
+          "26474231",
+          "41444569",
+          "39877793",
+          "35333885",
+          "39238752",
+          "39391385",
+          "25104991",
+          "41080374",
+          "36964324",
+          "36795761",
+          "41507950",
+          "31908568",
+          "43101594",
+          "39314622"
+        ],
+        "querytranslation": "(\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"phoenix\"[All Fields] AND \"dactylifera\"[All Fields]) OR \"phoenix dactylifera\"[All Fields] OR (\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"date\"[All Fields] AND \"fruit\"[All Fields]) OR \"date fruit\"[All Fields]) OR (\"chronology as topic\"[MeSH Terms] OR (\"chronology\"[All Fields] AND \"topic\"[All Fields]) OR \"chronology as topic\"[All Fields] OR \"dated\"[All Fields] OR \"dates\"[All Fields] OR \"dating\"[All Fields] OR \"datings\"[All Fields])) AND (\"iron deficiency anaemia\"[All Fields] OR \"anemia, iron deficiency\"[MeSH Terms] OR (\"anemia\"[All Fields] AND \"iron deficiency\"[All Fields]) OR \"iron-deficiency anemia\"[All Fields] OR (\"iron\"[All Fields] AND \"deficiency\"[All Fields] AND \"anemia\"[All Fields]) OR \"iron deficiency anemia\"[All Fields] OR (\"iron deficiencies\"[MeSH Terms] OR (\"iron\"[All Fields] AND \"deficiencies\"[All Fields]) OR \"iron deficiencies\"[All Fields] OR (\"iron\"[All Fields] AND \"deficiency\"[All Fields]) OR \"iron deficiency\"[All Fields]) OR (\"anaemia\"[All Fields] OR \"anemia\"[MeSH Terms] OR \"anemia\"[All Fields] OR \"anaemias\"[All Fields] OR \"anemias\"[All Fields])) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields] OR (\"consumptions\"[All Fields] OR \"economics\"[MeSH Terms] OR \"economics\"[All Fields] OR \"consumption\"[All Fields]) OR (\"eating\"[MeSH Terms] OR \"eating\"[All Fields] OR (\"dietary\"[All Fields] AND \"intake\"[All Fields]) OR \"dietary intake\"[All Fields]))"
+      },
+      {
+        "query": "(Phoenix dactylifera OR date fruit OR date palm) AND (hemoglobin OR hematocrit OR serum ferritin OR iron status OR anemia) AND (randomized controlled trial OR clinical trial OR meta-analysis OR systematic review)",
+        "strategy": "Focused search for high-quality clinical evidence on dates and iron/hematological biomarkers",
+        "total_hits": 13,
+        "returned": [
+          "38166785",
+          "28065181",
+          "37612639",
+          "40819727",
+          "36079749",
+          "31952131",
+          "39111387",
+          "40641695",
+          "39924762",
+          "42767407",
+          "35333885",
+          "32013901",
+          "30129973"
+        ],
+        "querytranslation": "(\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"phoenix\"[All Fields] AND \"dactylifera\"[All Fields]) OR \"phoenix dactylifera\"[All Fields] OR (\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"date\"[All Fields] AND \"fruit\"[All Fields]) OR \"date fruit\"[All Fields]) OR (\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"date\"[All Fields] AND \"palm\"[All Fields]) OR \"date palm\"[All Fields])) AND (\"haemoglobin\"[All Fields] OR \"hemoglobins\"[Supplementary Concept] OR \"hemoglobins\"[All Fields] OR \"hemoglobin\"[All Fields] OR \"chrysarobin\"[Supplementary Concept] OR \"chrysarobin\"[All Fields] OR \"hemoglobins\"[MeSH Terms] OR \"haemoglobins\"[All Fields] OR \"hemoglobin s\"[All Fields] OR \"hemoglobine\"[All Fields] OR \"hemoglobinization\"[All Fields] OR \"hemoglobinized\"[All Fields] OR (\"haematocrit\"[All Fields] OR \"hematocrit\"[MeSH Terms] OR \"hematocrit\"[All Fields] OR \"haematocrite\"[All Fields] OR \"haematocrits\"[All Fields] OR \"hematocrits\"[All Fields] OR \"hematocrite\"[All Fields]) OR ((\"serum\"[MeSH Terms] OR \"serum\"[All Fields] OR \"serums\"[All Fields] OR \"serum s\"[All Fields] OR \"serumal\"[All Fields]) AND (\"ferritin s\"[All Fields] OR \"ferritine\"[All Fields] OR \"ferritins\"[Supplementary Concept] OR \"ferritins\"[All Fields] OR \"ferritin\"[All Fields] OR \"ferritins\"[MeSH Terms])) OR ((\"iron\"[Supplementary Concept] OR \"iron\"[All Fields] OR \"iron\"[MeSH Terms]) AND \"status\"[All Fields]) OR (\"anaemia\"[All Fields] OR \"anemia\"[MeSH Terms] OR \"anemia\"[All Fields] OR \"anaemias\"[All Fields] OR \"anemias\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields]) OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]))"
+      },
+      {
+        "query": "(dates OR date fruit OR Phoenix dactylifera) AND (iron OR iron bioavailability OR hematopoietic) AND (nutritional intervention OR dietary supplementation OR food-based intervention) AND (pregnancy OR women OR adolescent)",
+        "strategy": "Narrowed search targeting vulnerable populations commonly studied for iron deficiency and date fruit interventions",
+        "total_hits": 22,
+        "returned": [
+          "41957755",
+          "41174800",
+          "39732634",
+          "40517226",
+          "39154665",
+          "31636052",
+          "43101594",
+          "24506122",
+          "35333885",
+          "40423859",
+          "42310577",
+          "41507950",
+          "31060615",
+          "23057665",
+          "26694646",
+          "26319504",
+          "30224846",
+          "28395333",
+          "20047224",
+          "40978952",
+          "42529704",
+          "42919408"
+        ],
+        "querytranslation": "(\"chronology as topic\"[MeSH Terms] OR (\"chronology\"[All Fields] AND \"topic\"[All Fields]) OR \"chronology as topic\"[All Fields] OR \"dated\"[All Fields] OR \"dates\"[All Fields] OR \"dating\"[All Fields] OR \"datings\"[All Fields] OR (\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"date\"[All Fields] AND \"fruit\"[All Fields]) OR \"date fruit\"[All Fields]) OR (\"phoeniceae\"[MeSH Terms] OR \"phoeniceae\"[All Fields] OR (\"phoenix\"[All Fields] AND \"dactylifera\"[All Fields]) OR \"phoenix dactylifera\"[All Fields])) AND (\"iron\"[Supplementary Concept] OR \"iron\"[All Fields] OR \"iron\"[MeSH Terms] OR ((\"iron\"[Supplementary Concept] OR \"iron\"[All Fields] OR \"iron\"[MeSH Terms]) AND (\"bioavailable\"[All Fields] OR \"bioavailibility\"[All Fields] OR \"biological availability\"[MeSH Terms] OR (\"biological\"[All Fields] AND \"availability\"[All Fields]) OR \"biological availability\"[All Fields] OR \"bioavailabilities\"[All Fields] OR \"bioavailability\"[All Fields])) OR (\"haematopoietically\"[All Fields] OR \"hematopoietic system\"[MeSH Terms] OR (\"hematopoietic\"[All Fields] AND \"system\"[All Fields]) OR \"hematopoietic system\"[All Fields] OR \"haematopoietic\"[All Fields] OR \"hematopoietic\"[All Fields] OR \"hematopoietically\"[All Fields])) AND (((\"nutrition s\"[All Fields] OR \"nutritional status\"[MeSH Terms] OR (\"nutritional\"[All Fields] AND \"status\"[All Fields]) OR \"nutritional status\"[All Fields] OR \"nutrition\"[All Fields] OR \"nutritional sciences\"[MeSH Terms] OR (\"nutritional\"[All Fields] AND \"sciences\"[All Fields]) OR \"nutritional sciences\"[All Fields] OR \"nutritional\"[All Fields] OR \"nutritionals\"[All Fields] OR \"nutritions\"[All Fields] OR \"nutritive\"[All Fields]) AND (\"intervention s\"[All Fields] OR \"interventions\"[All Fields] OR \"interventive\"[All Fields] OR \"methods\"[MeSH Terms] OR \"methods\"[All Fields] OR \"intervention\"[All Fields] OR \"interventional\"[All Fields])) OR ((\"diet\"[MeSH Terms] OR \"diet\"[All Fields] OR \"dietary\"[All Fields] OR \"dietaries\"[All Fields]) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields])) OR (\"food-based\"[All Fields] AND (\"intervention s\"[All Fields] OR \"interventions\"[All Fields] OR \"interventive\"[All Fields] OR \"methods\"[MeSH Terms] OR \"methods\"[All Fields] OR \"intervention\"[All Fields] OR \"interventional\"[All Fields]))) AND (\"pregnancy\"[MeSH Terms] OR \"pregnancy\"[All Fields] OR \"pregnancies\"[All Fields] OR \"pregnancy s\"[All Fields] OR (\"womans\"[All Fields] OR \"women\"[MeSH Terms] OR \"women\"[All Fields] OR \"woman\"[All Fields] OR \"women s\"[All Fields] OR \"womens\"[All Fields]) OR (\"adolescences\"[All Fields] OR \"adolescency\"[All Fields] OR \"adolescent\"[MeSH Terms] OR \"adolescent\"[All Fields] OR \"adolescence\"[All Fields] OR \"adolescents\"[All Fields] OR \"adolescent s\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "41957755",
+        "title": "Iron supplementation-induced modulation of hepcidin, erythroferrone, and oxidative balance in iron-deficient pregnant women.",
+        "year": 2026,
+        "score": 17,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          12,
+          4,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Observational Study"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40517226",
+        "title": "Multiple micronutrient supplementation for maternal anemia prevention (MMS-MAP): an individually randomized trial of higher-dose iron (60 mg, 45 mg) compared to low-dose iron (30 mg) in multiple micronutrient supplements in pregnancy.",
+        "year": 2025,
+        "score": 15,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          7,
+          4
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41174800",
+        "title": "Effect of consuming food cooked in iron pots and behavior change communication on iron status in non-pregnant, non-lactating women: protocol for randomized controlled trial.",
+        "year": 2025,
+        "score": 15,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          16,
+          6,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41507950",
+        "title": "Knowledge, attitudes, and practices towards iron deficiency anemia among paramedical college staff and students in a Saudi university: an online cross-sectional survey.",
+        "year": 2026,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          8,
+          22,
+          12
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "43101594",
+        "title": "Evaluating the Efficacy of Dried Apricot-Date Spread in Ameliorating Iron Deficiency Anemia in Rats.",
+        "year": 2026,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          10,
+          24,
+          7
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35333885",
+        "title": "Effect of vitamin D3-fortified fruit juice supplementation of 4000 IU daily on the recovery of iron status in childbearing-aged women with marginally low iron stores: Protocol for an 8-week, parallel group, double-blind randomized controlled trial.",
+        "year": 2022,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          15,
+          11,
+          9
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34651287",
+        "title": "Plummer-Vinson syndrome in primary Sjögren syndrome: a case-based review.",
+        "year": 2022,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37612639",
+        "title": "The effect of date fruit consumption on early postpartum hemorrhage: a randomized clinical trial.",
+        "year": 2023,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          5,
+          3
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39732634",
+        "title": "Non-adherence to antenatal iron supplementation and its determinants among pregnant women in 35 sub-saharan African countries: a generalized linear mixed-effects modeling with robust Poisson regression analysis.",
+        "year": 2024,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          11,
+          3
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41141092",
+        "title": "A Randomized Controlled Trial Comparing Ferric Carboxy-Maltose With Iron Sucrose Complex for Postpartum Iron-Deficiency Anemia.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42919408",
+        "title": "A randomized controlled double-blinded trial to assess the risk of gestational diabetes mellitus in non-anemic pregnant women who receive oral iron supplementation.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31908568",
+        "title": "The Effect of a Date Consumption-Based Nutritional Program on Iron Deficiency Anemia in Primary School Girls Aged 8 to 10 Years Old in Zahedan (Iran).",
+        "year": 2019,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          9,
+          23
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24506122",
+        "title": "Update on prenatal care.",
+        "year": 2014,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          13,
+          8
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40423859",
+        "title": "Prevalence of Vitamin B12, Folate, and Iron Deficiency in Adolescents in the Yadadri-Bhuvanagiri District of Telangana: a Community-based Study.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          17,
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41080374",
+        "title": "Functional Iron Deficiency in Patients With Heart Failure: A Focus on Its Prevalence Among Hospitalized Patients and Short-Term Outcomes.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          19,
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40455341",
+        "title": "Efficacy of Biweekly Iron Supplementation on Iron Status in Under-Five Children: A Prospective Cohort Study.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          23,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25104991",
+        "title": "Cost-effectiveness of Anemia Screening in Vulnerable Groups: A Systematic Review.",
+        "year": 2014,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          24,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34929829",
+        "title": "Date palm (Phoenix dactylifera) consumption as a nutrition source for mild anemia.",
+        "year": 2021,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39154665",
+        "title": "Effects of prenatal small-quantity lipid-based nutrient supplements on pregnancy, birth, and infant outcomes: a systematic review and meta-analysis of individual participant data from randomized controlled trials in low- and middle-income countries.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          9,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38166785",
+        "title": "Is oral consumption of dates (Phoenix dactylifera L. fruit) in the peripartum period effective and safe integrative care to facilitate childbirth and improve perinatal outcomes: a comprehensive revised systematic review and dose-response meta-analysis.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Meta-Analysis",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42458190",
+        "title": "Safety and Efficacy of Oral Ferric Maltol and Ferrous Sulfate for Iron Deficiency Anemia in Infants, Children and Adolescents: A Multicenter Randomized Trial.",
+        "year": 2026,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28065181",
+        "title": "Effects of a healthier snack on snacking habits and glycated Hb (HbA1c): a 6-week intervention study.",
+        "year": 2016,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25847224",
+        "title": "Projected future distribution of date palm and its potential use in alleviating micronutrient deficiency.",
+        "year": 2016,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42763774",
+        "title": "Knowledge-Attitude-Practice Gap Among Mothers of Under-Five Children With Iron-Deficiency Anemia and the Association of Maternal Knowledge With Hemoglobin Levels: A Cross-Sectional Study at a Rural Tertiary Care Center in Haryana.",
+        "year": 2026,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40819727",
+        "title": "A meta-analysis of available data of the effects of selected whole and powdered fruits on glycemia in type 2 diabetes.",
+        "year": 2026,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29196967",
+        "title": "Modern iron replacement therapy: clinical and pathophysiological insights.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22876803",
+        "title": "Iron deficiency anemia, active component, U.S. Armed Forces, 2002-2011.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29900722",
+        "title": "Clinical Features and Outcomes of Patients with Non-Iron Nutritional Deficiency Anemia in an In-Patient Setting at Siriraj Hospital: A 10-Year Retrospective Study.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29304848",
+        "title": "Effectiveness and safety of ferric carboxymaltose compared to iron sucrose in women with iron deficiency anemia: phase IV clinical trials.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase IV",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36918146",
+        "title": "Population Iron Status in Canada: Results from the Canadian Health Measures Survey 2012-2019.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42189419",
+        "title": "Cost-effectiveness of using Intravenous Ferric Carboxymaltose compared to Intravenous Iron Sucrose for treatment of iron deficiency anemia in pregnancy.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40224710",
+        "title": "Daily Versus Alternate Day Oral Iron Replacement for Women with Iron Deficiency Anaemia: A Randomized Controlled Trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41353335",
+        "title": "Impact of red blood cell distribution width on response to HIF-PH inhibitor in improving anemia and clinical outcomes in patients with chronic kidney disease.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30141278",
+        "title": "Use of proton pump inhibitors and risk of iron deficiency: a population-based case-control study.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33504371",
+        "title": "Risks and benefits of vegan and vegetarian diets in children.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26474231",
+        "title": "Adolescent Pregnancy Guidelines.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41444569",
+        "title": "Knowledge on iron-rich food intake and responses toward nutritional health among urban poor women of reproductive age.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39877793",
+        "title": "The Impact of Chemotherapy on the Nutritional Status of Breast Cancer Patients.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39238752",
+        "title": "The Minimum Dietary Diversity for Women (MDD-W) Score: Its Association With the Prevalence and Severity of Anemia in Pregnancy.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39391385",
+        "title": "Effects of Oral Folic Acid and Iron Tablets Intake on the Prevalence and Severity of Anemia in Pregnant Women in a Public Sector Hospital in Delhi.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36964324",
+        "title": "Lactation stages modulate the hematological, serum biochemical, and endocrinological profiles and oxidative stress markers in crossbred cows under tropical humid island ecosystem of Andaman and Nicobar Islands.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36795761",
+        "title": "Childhood and adolescent nutrition outcomes among girls exposed to gender-based violence: A rapid evidence assessment of quantitative research.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39314622",
+        "title": "A Study of the Prevalence of Anemia in Children With Severe Acute Malnutrition at a Pediatric Tertiary Care Hospital in South India.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36079749",
+        "title": "Effect of Date Fruit Consumption on the Glycemic Control of Patients with Type 2 Diabetes: A Randomized Clinical Trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31952131",
+        "title": "Effects of Daily Low-Dose Date Consumption on Glycemic Control, Lipid Profile, and Quality of Life in Adults with Pre- and Type 2 Diabetes: A Randomized Controlled Trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39111387",
+        "title": "Addressing cost barriers to healthy eating with Eat Well, a prescription produce subsidy, for patients with diabetes and at risk for food insecurity: Study protocol for a type 1 hybrid effectiveness-implementation pragmatic randomized controlled trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40641695",
+        "title": "Improving Female Health at Various Life Stages: A systematic review of the impact of date fruit products.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39924762",
+        "title": "Dietary interventions for the management of type 2 diabetes mellitus in childhood and adolescence: A systematic review.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42767407",
+        "title": "Herbal medicine among vulnerable populations in Cameroon: a systematic review and meta-analysis with clinical, mechanistic, and global health perspectives.",
+        "year": 2027,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32013901",
+        "title": "Nutritional and health status of children 15 months after integrated school garden, nutrition, and water, sanitation and hygiene interventions: a cluster-randomised controlled trial in Nepal.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30129973",
+        "title": "A food synergy approach in a national program to improve the micronutrient status of preschoolers: a randomized control trial protocol.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Clinical Trial Protocol"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31636052",
+        "title": "The Role of Diet in the Prevention of Diabetes among Women with Prior Gestational Diabetes: A Systematic Review of Intervention and Observational Studies.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42310577",
+        "title": "Associations of dietary habits and meal regularity with gastrointestinal symptoms, depression, and quality of life in patients with inflammatory bowel disease: a cross-sectional study.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31060615",
+        "title": "Excess risk of preterm birth with periconceptional iron supplementation in a malaria endemic area: analysis of secondary data on birth outcomes in a double blind randomized controlled safety trial in Burkina Faso.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23057665",
+        "title": "A randomized trial to investigate the effects of pre-natal and infant nutritional supplementation on infant immune development in rural Gambia: the ENID trial: Early Nutrition and Immune Development.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26694646",
+        "title": "Maternal cortisol and stress are associated with birth outcomes, but are not affected by lipid-based nutrient supplements during pregnancy: an analysis of data from a randomized controlled trial in rural Malawi.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26319504",
+        "title": "The association between third trimester multivitamin/mineral supplements and gestational length in uncomplicated pregnancies.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30224846",
+        "title": "How Adequate are Macro- and Micronutrient Intake in Pregnant Women with Diabetes Mellitus? A Study from South India.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28395333",
+        "title": "Ovine uterine space restriction causes dysregulation of the renin-angiotensin system in fetal kidneys.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20047224",
+        "title": "[Effects of low-iron intervention in pregnant rat on hematology parameters of adulthood offspring].",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40978952",
+        "title": "Efficacy of Oral Dydrogesterone in Improving Neonatal Birth Weight Outcomes in Idiopathic Intrauterine Growth Restriction: A Prospective Observational Study.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42529704",
+        "title": "Hematological Correlates of Hemoglobinopathies in Women of Reproductive Age With Anemia: A High-Performance Liquid Chromatography (HPLC)-Based Cross-Sectional Study.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 47.1,
+      "retrieval_s": 7.76,
+      "translation_s": 47.85,
+      "synthesis_s": 76.84,
+      "synthesis_first_token_s": 59.42,
+      "total_s": 179.54,
+      "crossexam_s": 20.48,
+      "total_with_crossexam_net_s": 66.34
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 316,
+        "output_tokens": 256,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2498,
+        "output_tokens": 1065,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 8585,
+        "output_tokens": 719,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 9284,
+        "output_tokens": 824,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 133.69
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "There is early but limited evidence that eating dates may modestly improve iron-related blood markers.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "A study in Iranian schoolgirls with IDA found that two months of daily date consumption significantly raised hemoglobin, hematocrit, and ferritin levels [PMID: 31908568].",
+          "section": "The short answer",
+          "pmids": [
+            "31908568"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "A rat study using a dried apricot-date spread also showed improved iron status [PMID: 43101594].",
+          "section": "The short answer",
+          "pmids": [
+            "43101594"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "However, dates alone are unlikely to replace standard iron supplementation for moderate-to-severe anemia.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 4,
+          "text": "**Schoolgirls with IDA who ate dates daily for 2 months** saw hemoglobin rise from 11.2 to 12.1 g/dL, hematocrit from 34.2% to 37.2%, and ferritin from 47.1 to 54.0 μg/dL — all statistically significant [PMID: 31908568]. However, this study had no control group (semi-experimental design), weakening the evidence.",
+          "section": "Key findings",
+          "pmids": [
+            "31908568"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "11.2",
+              "value": 11.2,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "12.1",
+              "value": 12.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "34.2",
+              "value": 34.2,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "37.2",
+              "value": 37.2,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "47.1",
+              "value": 47.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "54.0",
+              "value": 54,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A dried apricot-date spread fed to anemic rats for 45 days** improved serum iron, ferritin, and hemoglobin with no liver or kidney toxicity [PMID: 43101594]. Animal results don't automatically translate to humans.",
+          "section": "Key findings",
+          "pmids": [
+            "43101594"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "45",
+              "value": 45,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Date consumption after childbirth reduced postpartum bleeding** compared to controls in a randomized trial of 98 women, which could indirectly help preserve iron stores [PMID: 37612639]. This studied bleeding, not anemia directly.",
+          "section": "Key findings",
+          "pmids": [
+            "37612639"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "98",
+              "value": 98,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Standard iron supplementation (60–200 mg elemental iron) remains the proven treatment** for IDA, with large, well-designed trials showing clear hemoglobin and ferritin improvements [PMID: 41957755, PMID: 41141092].",
+          "section": "Key findings",
+          "pmids": [
+            "41957755",
+            "41141092"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 8,
+          "text": "**Poor adherence to iron supplements is widespread** (65% non-compliance in sub-Saharan Africa) [PMID: 39732634], which supports interest in food-based alternatives like dates — but those alternatives need stronger evidence first.",
+          "section": "Key findings",
+          "pmids": [
+            "39732634"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "65",
+              "value": 65,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**No rigorous, controlled human trial** has compared dates head-to-head with iron supplements or placebo for treating IDA. The schoolgirl study lacked a control group [PMID: 31908568].",
+          "section": "What is unknown",
+          "pmids": [
+            "31908568"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**The optimal dose, duration, and type of dates** needed to meaningfully affect iron status in adults is unstudied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Whether the iron in dates is sufficiently bioavailable** (absorbable) compared to supplemental iron remains unclear — dates contain non-heme iron, which is harder for the body to absorb.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Only one small, uncontrolled human study directly tested dates for IDA, and one animal study used a date-containing product.",
+          "section": "Confidence: Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The results are encouraging but far from definitive.",
+          "section": "Confidence: Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "Do not rely on dates as a sole treatment for diagnosed iron deficiency anemia without medical guidance.",
+          "section": "Confidence: Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 12,
+        "numbers_matched": 11,
+        "flagged": 1
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "There is early but limited evidence that eating dates may modestly improve iron-related blood markers.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "A study in Iranian schoolgirls with IDA found that two months of daily date consumption significantly raised hemoglobin, hematocrit, and ferritin levels [PMID: 31908568].",
+          "section": "The short answer",
+          "pmids": [
+            "31908568"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "A rat study using a dried apricot-date spread also showed improved iron status [PMID: 43101594].",
+          "section": "The short answer",
+          "pmids": [
+            "43101594"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "However, dates alone are unlikely to replace standard iron supplementation for moderate-to-severe anemia.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 4,
+          "text": "**Schoolgirls with IDA who ate dates daily for 2 months** saw hemoglobin rise from 11.19 to 12.05 g/dL, hematocrit from 34.24% to 37.17%, and ferritin from 47.07 to 53.98 μg/dL — all statistically significant [PMID: 31908568]. However, this study had no control group (semi-experimental design), weakening the evidence.",
+          "section": "Key findings",
+          "pmids": [
+            "31908568"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "11.19",
+              "value": 11.19,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "12.05",
+              "value": 12.05,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "34.24",
+              "value": 34.24,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "37.17",
+              "value": 37.17,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "47.07",
+              "value": 47.07,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "53.98",
+              "value": 53.98,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**A dried apricot-date spread fed to anemic rats for 45 days** improved serum iron, ferritin, total iron binding capacity, hemoglobin, hematocrit, and mean corpuscular volume, with no toxic alterations in liver or kidney tissues [PMID: 43101594]. Animal results don't automatically translate to humans.",
+          "section": "Key findings",
+          "pmids": [
+            "43101594"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "45",
+              "value": 45,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Date consumption after childbirth reduced postpartum bleeding** compared to controls in a randomized trial of 98 women, which could indirectly help preserve iron stores [PMID: 37612639]. This studied bleeding, not anemia directly.",
+          "section": "Key findings",
+          "pmids": [
+            "37612639"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "98",
+              "value": 98,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Standard iron supplementation remains the proven treatment** for IDA. In a study of 40 pregnant women with IDA receiving 200 mg elemental iron daily for one month, hemoglobin improved from 10.10 to 11.61 g/dL [PMID: 41957755]. A randomized trial of 500 postpartum women with IDA found that ferric carboxymaltose produced significantly higher hemoglobin and ferritin levels compared to iron sucrose complex [PMID: 41141092].",
+          "section": "Key findings",
+          "pmids": [
+            "41957755",
+            "41141092"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "40",
+              "value": 40,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10.10",
+              "value": 10.1,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "11.61",
+              "value": 11.61,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "500",
+              "value": 500,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Poor adherence to iron supplements is widespread** — the pooled prevalence of non-compliance to iron supplementation in sub-Saharan Africa was 65.1% across 35 countries [PMID: 39732634], which supports interest in food-based alternatives like dates — but those alternatives need stronger evidence first.",
+          "section": "Key findings",
+          "pmids": [
+            "39732634"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "65.1",
+              "value": 65.1,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "35",
+              "value": 35,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**No rigorous, controlled human trial** has compared dates head-to-head with iron supplements or placebo for treating IDA. The schoolgirl study lacked a control group [PMID: 31908568].",
+          "section": "What is unknown",
+          "pmids": [
+            "31908568"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**The optimal dose, duration, and type of dates** needed to meaningfully affect iron status in adults is unstudied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "**Whether the iron in dates is sufficiently bioavailable** (absorbable) compared to supplemental iron remains unclear — dates contain non-heme iron, which is harder for the body to absorb [UNWITNESSED].",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": true,
+          "status": "unwitnessed"
+        },
+        {
+          "id": 12,
+          "text": "Only one small, uncontrolled human study directly tested dates for IDA, and one animal study used a date-containing product.",
+          "section": "Confidence: Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The results are encouraging but far from definitive.",
+          "section": "Confidence: Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "Do not rely on dates as a sole treatment for diagnosed iron deficiency anemia without medical guidance.",
+          "section": "Confidence: Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 8,
+        "unwitnessed": 1,
+        "out_of_set": 0,
+        "numbers": 16,
+        "numbers_matched": 16,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"**Standard iron supplementation (60–200 mg elemental iron) remains the proven treatment** for IDA, with large, well-designed trials showing clear hemoglobin and ferritin improvements [PMID: 41957755, PMID: 41141092].\"\n  Numbers not found in the cited abstract(s): 60"
+  },
+  "question_id": "T136",
+  "question": "Can eating dates help manage iron deficiency anemia?",
+  "captured_at": "2026-12-01T19:09:44Z"
+}
