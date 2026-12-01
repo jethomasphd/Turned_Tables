@@ -175,7 +175,9 @@ def audit_tt(qid: str) -> dict:
             "pubtypes": {i: resolved[i].get("pubtypes", []) for i in cited if i in resolved},
             "years": {i: resolved[i].get("year") for i in cited if i in resolved},
             "relevance": {r["pmid"]: r["relevance"] for r in rel["data"]["ratings"]},
-            "telemetry": {k: run["telemetry"][k] for k in ("timings", "usage", "per_query", "throttle_wait_s")},
+            "telemetry": {**{k: run["telemetry"][k] for k in ("timings", "usage", "per_query", "throttle_wait_s")},
+                          "pool_size": len(run["telemetry"]["candidate_pool"]),
+                          "n_strategies": len(tab["search"]["queries"])},
             "papers_shown": [{"pmid": p["pmid"], "overlap": p["ranking"]["overlap"], "score": p["ranking"]["score"],
                               "pubtypes": p.get("publication_types", []), "year": p.get("year")} for p in tab["papers"]]}
 

@@ -125,7 +125,61 @@ Answers were segmented into *statements*: each bullet, or each prose sentence, o
 
 # Results
 
-[[RESULTS]]
+## The pipeline in operation
+
+All 50 sessions produced four PubMed strategies. Together the strategies matched a median of {{E.tt.hits_median|n}} records per question (range {{E.tt.hits_range.0|n}}–{{E.tt.hits_range.1|n}}), retrieval assembled a median of {{E.tt.pool_median|n}} candidate papers, and {{E.tt.multi_strategy_share|pct}} of the papers shown to the reader had been found by at least two strategies. The judge rated {{E.tt.relevance.directly_relevant}} of the {{E.tt.relevance_n}} papers shown ({{E.tt.relevance_direct_share|pct}}) directly relevant, {{E.tt.relevance.tangential}} tangential and {{E.tt.relevance.off_topic|raw}} off-topic. Every one of the {{E.tt.cited_pmids|n}} PMIDs cited across the final briefs resolved in PubMed and belonged to the reader's set. No retracted paper appeared in any set. {{E.tt.cited_top_evidence_share|pct}} of cited papers were systematic reviews, meta-analyses, randomized trials or guidelines (median publication year {{E.tt.cited_median_year}}). A session took a median {{E.latency.tt_total_median_s}} s end to end, {{E.latency.tt_crossexam_median_s}} s of it in Cross-Examine, and cost {{E.cost.tt_mean_usd|usd}} in model usage.
+
+## One model, three answers
+
+<div class="table">
+<p class="tcap"><strong>Table 1. One model, three architectures: outcomes on the 50 TREC 2021 questions.</strong> Statement-level rates are pooled over all answers, with 95% cluster-bootstrap intervals (questions resampled). The Tables Turned draft is the same session's brief before Cross-Examine. Support is judged blind against the cited text: full abstracts for Tables Turned, the API-returned page excerpts for the search assistant.</p>
+<table>
+<thead><tr><th></th><th class="hl">Tables Turned</th><th>Tables Turned draft</th><th>Search-grounded assistant</th><th>Chatbot from memory</th></tr></thead>
+<tbody>
+<tr class="section"><td colspan="5">Provenance</td></tr>
+<tr><td>Statements per answer, mean</td><td class="hl">{{E.arms.tt_final.units_per_answer_mean}}</td><td>{{E.arms.tt_draft.units_per_answer_mean}}</td><td>{{E.arms.web.units_per_answer_mean}}</td><td>{{E.arms.chat.units_per_answer_mean}}</td></tr>
+<tr><td>Statements carrying a checkable citation</td><td class="hl">{{E.arms.tt_final.cited_share|pcts}}</td><td>{{E.arms.tt_draft.cited_share|pcts}}</td><td>{{E.arms.web.cited_share|pcts}}</td><td>0%</td></tr>
+<tr><td><strong>Statements cited and fully supported</strong></td><td class="hl"><strong>{{E.arms.tt_final.receipted_share_of_all_units|pcts}}</strong></td><td>{{E.arms.tt_draft.receipted_share_of_all_units|pcts}}</td><td>{{E.arms.web.receipted_share_of_all_units|pcts}}</td><td>0%</td></tr>
+<tr><td>Cited statements: supported / partly / not</td><td class="hl">{{E.arms.tt_final.supported_of_cited|pct}} / {{E.arms.tt_final.partial_of_cited|pct}} / {{E.arms.tt_final.not_supported_of_cited|pct}}</td><td>{{E.arms.tt_draft.supported_of_cited|pct}} / {{E.arms.tt_draft.partial_of_cited|pct}} / {{E.arms.tt_draft.not_supported_of_cited|pct}}</td><td>{{E.arms.web.supported_of_cited|pct}} / {{E.arms.web.partial_of_cited|pct}} / {{E.arms.web.not_supported_of_cited|pct}}</td><td>—</td></tr>
+<tr><td><strong>Numbers traced to the cited text</strong> (code)</td><td class="hl"><strong>{{E.arms.tt_final.numbers_traced|pcts}}</strong></td><td>{{E.arms.tt_draft.numbers_traced|pcts}}</td><td>{{E.arms.web.numbers_traced|pcts}}<sup>a</sup></td><td>—</td></tr>
+<tr class="section"><td colspan="5">Sources</td></tr>
+<tr><td>What citations point to</td><td class="hl">PubMed abstracts in the reader's set</td><td>same</td><td>Web pages; {{E.web.cited_literature_share|pct}} research literature</td><td>Nothing in the answer; studies listed on request</td></tr>
+<tr><td>Identifiers that resolve to the claimed record</td><td class="hl" colspan="2">{{E.tt.resolved}}/{{E.tt.cited_pmids}} PMIDs, all in the reader's set</td><td>{{E.web.cited_pages}} URLs (live pages)</td><td>{{E.chat.verified_or_real}}/{{E.chat.article_refs}} articles real<sup>b</sup></td></tr>
+<tr class="section"><td colspan="5">Bottom line vs. TREC reference (n = 50)</td></tr>
+<tr><td>Agrees</td><td class="hl">{{E.arms.tt_final.bottom_line.correct}}</td><td>{{E.arms.tt_draft.bottom_line.correct}}</td><td>{{E.arms.web.bottom_line.correct}}</td><td>{{E.arms.chat.bottom_line.correct}}</td></tr>
+<tr><td>No bottom line (uncertain)</td><td class="hl">{{E.arms.tt_final.bottom_line.noncommittal}}</td><td>{{E.arms.tt_draft.bottom_line.noncommittal}}</td><td>{{E.arms.web.bottom_line.noncommittal}}</td><td>{{E.arms.chat.bottom_line.noncommittal}}</td></tr>
+<tr><td>Opposite</td><td class="hl">{{E.arms.tt_final.bottom_line.wrong}}</td><td>{{E.arms.tt_draft.bottom_line.wrong}}</td><td>{{E.arms.web.bottom_line.wrong}}</td><td>{{E.arms.chat.bottom_line.wrong}}</td></tr>
+<tr class="section"><td colspan="5">Reading and cost</td></tr>
+<tr><td>Flesch–Kincaid grade, mean</td><td class="hl">{{E.arms.tt_final.fkgl_mean}}</td><td>{{E.arms.tt_draft.fkgl_mean}}</td><td>{{E.arms.web.fkgl_mean}}</td><td>{{E.arms.chat.fkgl_mean}}</td></tr>
+<tr><td>Words, mean</td><td class="hl">{{E.arms.tt_final.words_mean}}</td><td>{{E.arms.tt_draft.words_mean}}</td><td>{{E.arms.web.words_mean}}</td><td>{{E.arms.chat.words_mean}}</td></tr>
+<tr><td>Latency, median (s)</td><td class="hl">{{E.latency.tt_total_median_s}}</td><td>—</td><td>{{E.latency.web_median_s}}</td><td>{{E.latency.chat_median_s}}</td></tr>
+<tr><td>Model cost per answer (USD)</td><td class="hl">{{E.cost.tt_mean_usd|f2}}</td><td>—</td><td>{{E.cost.web_mean_usd|f2}}</td><td>{{E.cost.chat_mean_usd|f2}}</td></tr>
+</tbody>
+</table>
+<p class="tnote"><sup>a</sup> Against the short excerpt the search API attaches to each citation, not the full page; a lower bound. <sup>b</sup> Journal articles the chatbot listed when asked for its studies, verified against PubMed and CrossRef; {{E.chat.org_refs}} further items were organizational sources. No arm cited a retracted paper.</p>
+</div>
+
+
+[[RESULTS_PROVENANCE]]
+
+::: {.figure}
+![**Figure 3. One model, three architectures.** (a) Every statement in every answer to the 50 questions, by whether it carries a checkable citation and, if so, whether the blinded judge found it supported by the cited text. (b) Each answer's bottom line against the TREC 2021 reference. The chatbot cited nothing, so all of its statements fall in the grey segment.](../figures/fig3_receipts.png)
+:::
+
+## Cross-Examine
+
+[[RESULTS_CROSSEXAM]]
+
+::: {.figure}
+![**Figure 4. Cross-Examine, paired within session.** (a) Share of numbers in cited statements found in the cited abstracts, for each of the 50 briefs before and after Cross-Examine. Gold lines improved, red worsened, grey were unchanged. (b) The blinded judge's verdicts on cited statements before (pale) and after (solid) Cross-Examine.](../figures/fig4_crossexam.png)
+:::
+
+[[EXHIBIT]]
+
+## Bottom lines
+
+[[RESULTS_BOTTOMLINE]]
+
 
 # Discussion
 
