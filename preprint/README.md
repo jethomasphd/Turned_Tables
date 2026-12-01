@@ -2,7 +2,7 @@
 
 # Receipts, Not Answers
 
-**Binding AI Health Answers to the Public Record**
+**An Evidence-First Architecture That Keeps the Reader Sovereign over AI Health Answers**
 Jacob E. Thomas, MA, PhD · Preprint, December 2026
 
 [**Read the paper (PDF, 10 pages)**](Tables_Turned_preprint.pdf) · [Live tool](https://tables-turned.com) · [Source of the tool](../commons-table/)
@@ -25,9 +25,11 @@ One model (claude-opus-4-6) answered all 50 questions of the TREC 2021 Health Mi
 | Numbers found in the cited text (code, no judge) | **98.6%** | 34% | — |
 | Median time · model cost per answer | 69.9 s · USD 0.17 | 22.5 s · USD 0.11 | 9.3 s · USD 0.01 |
 
-The model decides what an answer says. The architecture decides whether anyone can check it.
+The model decides what an answer says. The architecture decides who holds the evidence, and whether anyone can check it. Tables Turned matched the alternatives on correctness and was the only design that tied its claims to research the reader chose.
 
-**Cross-Examine**, the receipt check shipped with this release, works in three steps. Code checks every number in every cited claim against the abstract it cites. The model repairs what fails. Code checks again. It cut untraced numbers from 40 to 11 (traced share 92.4% → 98.6%). It raised the share of cited claims the blinded judge found fully supported from 68% to 76%, and it changed no conclusion. The draft and the final brief come from the same session, so this is a paired comparison. The same audit caught a brief citing a retracted meta-analysis; retracted papers are now flagged and deselected by default.
+**Evidence sovereignty.** Tables Turned is built on four properties. The reader chooses the evidence from the public record. Every claim is bound to that evidence. Code in the reader's own browser checks the binding. The whole session, every prompt and step included, belongs to the reader.
+
+**Cross-Examine**, the verification stage, works in three steps. Code checks every number in every cited claim against the abstract it cites. The model repairs what fails. Code checks again. It cut untraced numbers from 40 to 11 (traced share 92.4% → 98.6%). It raised the share of cited claims the blinded judge found fully supported from 68% to 76%, and it changed no conclusion. The draft and the final brief come from the same session, so this is a paired comparison. In the study, one brief cited a retracted meta-analysis kept by the accept-everything simulated reader. The interface shows PubMed's retraction flag at curation, where the reader decides.
 
 ## How the study runs
 
@@ -66,15 +68,15 @@ Requirements: Python ≥ 3.10 (`requirements.txt`), Node ≥ 18, pandoc ≥ 3, a
 | `Tables_Turned_preprint.pdf` | The paper |
 | `paper/` | `manuscript.md` (source, with metric placeholders), `references.json`, `style.css`, `template.html`, `build.py`, vendored fonts (SIL OFL) |
 | `figures/` | Figures 1–4, 300 dpi |
-| `config/` | `eval_questions.json` (TREC 2021, all 50 topics) · `pilot_questions.json` (the six pilot questions) |
+| `config/` | `eval_questions.json` (TREC 2021, all 50 topics) · `pilot_questions.json` (the six development questions) |
 | `data/eval/` | The evaluation: raw outputs per arm, `audit/` (including `_judge_cache.json`, every judge call verbatim), `metrics/`, run logs, and the TREC source XML |
-| `data/pilot/` | The September 2026 pilot, frozen: six questions, three arms, audits, metrics and its own figures |
+| `data/pilot/` | The development set, frozen: six questions, three arms, audits, metrics and its own figures |
 | `data/screenshots/` | Raw captures behind Figure 2 |
 | `scripts/` | `eval_run.py` · `eval_audit.py` · `eval_analyze.py` · `headless_pipeline.py` (shared replication of the site) · `js_bridge.js` · `fig1_architecture.py` · `fig2_interface.py` · `pilot_*.py` · `refs.py` · `tt_common.py` · `textstats.py` |
 
 ## Integrity notes
 
-- **Pilot, then evaluation.** The six pilot questions were used to build the audit and to design and tune the receipt check. The 50 evaluation questions were taken whole from TREC, and the study ran once with the code fixed.
+- **Development set, then evaluation.** The six development questions (archived under `data/pilot/`) were used to build the audit and to design and tune the receipt check. The 50 evaluation questions were taken whole from TREC, and the study ran once with the code fixed.
 - **One model throughout.** The production Worker serves only claude-opus-4-6, so the generator, both comparators and the judge are the same model. Judgments are blinded: the judge sees a statement and its cited text, or anonymous answers under shuffled letters. Citation coverage and numeric traceability need no judge. Test–retest agreement of the judge was 86% (κ = 0.52).
 - **A zero-effort reader.** The Tables Turned arm kept all 12 suggested papers, the interface default. That is the least favourable case for a design whose point is the reader's choice.
 - **What the receipt check does not do.** It checks numbers, not meaning. Population, direction and certainty are left to the repair pass and to the judge.
