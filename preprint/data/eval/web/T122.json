@@ -1,0 +1,434 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Yes, **Aleve (naproxen sodium) can help relieve migraine headaches**, though its effectiveness varies depending on migraine severity. Here's what the evidence shows:\n\n## How It Works\n\nNaproxen (generic Aleve®) is an NSAID medication that helps to relieve the acute symptoms that come with a painful migraine headache. [1] NSAIDs like Aleve work by blocking the inflammation that causes migraine pain. [2] More specifically, prostaglandins contribute significantly to migraine inflammation and pain pathways, and Aleve's ability to inhibit prostaglandin production helps reduce migraine severity when taken early during an attack. [3]\n\n## Effectiveness\n\nNaproxen sodium is a proven pain reliever for both tension headaches and migraines, and it's rated as a **Level A (effective)** treatment for acute migraine by the American Headache Society. [4] However, a review concluded it's not particularly strong as a standalone migraine treatment — if you get occasional mild migraines, Aleve may be enough. [4]\n\n## How It Compares to Other Treatments\n\nTriptans are usually the first treatment recommended for moderate to severe migraine attacks. NSAIDs like Aleve may be recommended for people with mild, non-disabling attacks or for patients who can't take triptans. [5] You can also use naproxen alongside other migraine medications like sumatriptan (Imitrex®) and rizatriptan (Maxalt®). [1]\n\n## When to Take It\n\nYou should take naproxen tablets at the first sign of an attack. [1] If you can't take naproxen at the onset of a migraine attack, take it as soon as you can to offset the pain. [1]\n\n## Dosing & Cautions\n\nOver-the-counter NSAIDs like Aleve® aren't as potent as prescription-strength naproxen, so you would have to take more tablets to get the same effect. [2] Additionally, be aware of the risk of overuse: if you take NSAIDs like Aleve on 15 or more days per month, your brain can adapt in ways that actually make headaches more frequent and harder to treat (medication overuse headaches). [4]\n\n**Bottom line:** Aleve can be effective for mild to moderate migraines, especially when taken early. For more severe or frequent migraines, consult a healthcare provider about prescription-strength options or migraine-specific medications.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.drugs.com/comments/naproxen/aleve-for-headache.html",
+      "title": "Aleve for Headache Reviews - Drugs.com",
+      "page_age": "1996 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment",
+      "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://americanmigrainefoundation.org/resource-library/nsaids-migraine/",
+      "title": "Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) for Acute Migraine Treatment",
+      "page_age": "616 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.aleve.com/products/aleve-tablets",
+      "title": "Aleve® Tablets",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://www.withcove.com/learn/nsaids-naproxen-acute-migraine-treatment",
+      "title": "Prescription NSAIDs for Migraine Headaches",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://lemmahealth.com/treatments/naproxen-for-migraines",
+      "title": "Aleve (naproxen) for migraines — Research, Side Effects & Real Reports",
+      "page_age": "205 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://biologyinsights.com/is-aleve-good-for-headaches-dosing-and-safety/",
+      "title": "Is Aleve Good for Headaches? Dosing and Safety - Biology Insights",
+      "page_age": "216 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://snuggymom.com/does-aleve-work-for-headaches/",
+      "title": "Does Aleve Work For Headaches?",
+      "page_age": "413 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://mattbivens.substack.com/p/er-secrets-on-how-to-treat-a-headache/comments",
+      "title": "mattbivens.substack.com",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment",
+      "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine"
+    },
+    {
+      "n": 2,
+      "url": "https://www.withcove.com/learn/nsaids-naproxen-acute-migraine-treatment",
+      "title": "Prescription NSAIDs for Migraine Headaches"
+    },
+    {
+      "n": 3,
+      "url": "https://snuggymom.com/does-aleve-work-for-headaches/",
+      "title": "Does Aleve Work For Headaches?"
+    },
+    {
+      "n": 4,
+      "url": "https://biologyinsights.com/is-aleve-good-for-headaches-dosing-and-safety/",
+      "title": "Is Aleve Good for Headaches? Dosing and Safety - Biology Insights"
+    },
+    {
+      "n": 5,
+      "url": "https://americanmigrainefoundation.org/resource-library/nsaids-migraine/",
+      "title": "Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) for Acute Migraine Treatment"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Naproxen (generic Aleve®) is an NSAID medication that helps to relieve the acute symptoms that come with a painful migraine headache.",
+      "cited_text": "Naproxen (generic Aleve®) is an NSAID medication that helps to relieve the acute symptoms that come with a painful migraine headache. "
+    },
+    {
+      "n": 2,
+      "text": "NSAIDs like Aleve work by blocking the inflammation that causes migraine pain.",
+      "cited_text": "The short and sweet answer is that NSAIDs block the inflammation that causes your migraine pain."
+    },
+    {
+      "n": 3,
+      "text": "prostaglandins contribute significantly to migraine inflammation and pain pathways, and Aleve's ability to inhibit prostaglandin production helps reduce migraine severity when taken early during an attack.",
+      "cited_text": "## The Science Behind Aleve’s Effectiveness on Different Types of Headaches\n### Tension Headaches\n\n### Migraine Headaches\n\nProstaglandins contribute s..."
+    },
+    {
+      "n": 4,
+      "text": "Naproxen sodium is a proven pain reliever for both tension headaches and migraines, and it's rated as a **Level A (effective)** treatment for acute migraine by the American Headache Society.",
+      "cited_text": "Its active ingredient, naproxen sodium, is a proven pain reliever for both tension headaches and migraines, and it’s rated as a Level A (effective) tr..."
+    },
+    {
+      "n": 4,
+      "text": "a review concluded it's not particularly strong as a standalone migraine treatment — if you get occasional mild migraines, Aleve may be enough.",
+      "cited_text": "Those numbers make naproxen statistically better than nothing for migraines, but the review concluded it’s not particularly strong as a standalone mig..."
+    },
+    {
+      "n": 5,
+      "text": "Triptans are usually the first treatment recommended for moderate to severe migraine attacks. NSAIDs like Aleve may be recommended for people with mild, non-disabling attacks or for patients who can't take triptans.",
+      "cited_text": "Triptan s are usually the first treatment recommended for moderate to severe migraine attacks in patients. NSAIDs may be recommended for people with m..."
+    },
+    {
+      "n": 1,
+      "text": "You can also use naproxen alongside other migraine medications like sumatriptan (Imitrex®) and rizatriptan (Maxalt®).",
+      "cited_text": "You can use naproxen alongside other migraine medications like sumatriptan (Imitrex®) and rizatriptan (Maxalt®). "
+    },
+    {
+      "n": 1,
+      "text": "You should take naproxen tablets at the first sign of an attack.",
+      "cited_text": "… You should take naproxen tablets at the first sign of an attack.\n\n"
+    },
+    {
+      "n": 1,
+      "text": "If you can't take naproxen at the onset of a migraine attack, take it as soon as you can to offset the pain.",
+      "cited_text": "If you can’t take naproxen at the onset of a migraine attack, take it as soon as you can to offset the pain."
+    },
+    {
+      "n": 2,
+      "text": "Over-the-counter NSAIDs like Aleve® aren't as potent as prescription-strength naproxen, so you would have to take more tablets to get the same effect.",
+      "cited_text": "Weighing OTC Aleve® vs. prescription naproxen? Over-the-counter NSAIDs like Aleve® aren’t as potent as prescription-strength naproxen, so you would ha..."
+    },
+    {
+      "n": 4,
+      "text": "if you take NSAIDs like Aleve on 15 or more days per month, your brain can adapt in ways that actually make headaches more frequent and harder to treat (medication overuse headaches).",
+      "cited_text": "## Medication Overuse Headaches\nOne of the most important things to know about using any pain reliever for headaches is the risk of rebound headaches,..."
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 19.45,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 11860,
+      "output_tokens": 802,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01GyrG2ZhZdNsNr3LnuJoggq",
+        "input": {
+          "query": "Aleve for migraine headaches"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "1996 days ago",
+            "title": "Aleve for Headache Reviews - Drugs.com",
+            "type": "web_search_result",
+            "url": "https://www.drugs.com/comments/naproxen/aleve-for-headache.html"
+          },
+          {
+            "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine",
+            "type": "web_search_result",
+            "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment"
+          },
+          {
+            "page_age": "616 days ago",
+            "title": "Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) for Acute Migraine Treatment",
+            "type": "web_search_result",
+            "url": "https://americanmigrainefoundation.org/resource-library/nsaids-migraine/"
+          },
+          {
+            "title": "Aleve® Tablets",
+            "type": "web_search_result",
+            "url": "https://www.aleve.com/products/aleve-tablets"
+          },
+          {
+            "title": "Prescription NSAIDs for Migraine Headaches",
+            "type": "web_search_result",
+            "url": "https://www.withcove.com/learn/nsaids-naproxen-acute-migraine-treatment"
+          },
+          {
+            "page_age": "205 days ago",
+            "title": "Aleve (naproxen) for migraines — Research, Side Effects & Real Reports",
+            "type": "web_search_result",
+            "url": "https://lemmahealth.com/treatments/naproxen-for-migraines"
+          },
+          {
+            "page_age": "216 days ago",
+            "title": "Is Aleve Good for Headaches? Dosing and Safety - Biology Insights",
+            "type": "web_search_result",
+            "url": "https://biologyinsights.com/is-aleve-good-for-headaches-dosing-and-safety/"
+          },
+          {
+            "page_age": "413 days ago",
+            "title": "Does Aleve Work For Headaches?",
+            "type": "web_search_result",
+            "url": "https://snuggymom.com/does-aleve-work-for-headaches/"
+          },
+          {
+            "title": "mattbivens.substack.com",
+            "type": "web_search_result",
+            "url": "https://mattbivens.substack.com/p/er-secrets-on-how-to-treat-a-headache/comments"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01GyrG2ZhZdNsNr3LnuJoggq",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "Yes, **Aleve (naproxen sodium) can help relieve migraine headaches**, though its effectiveness varies depending on migraine severity. Here's what the evidence shows:\n\n## How It Works\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Naproxen (generic Aleve®) is an NSAID medication that helps to relieve the acute symptoms that come with a painful migraine headache. ",
+            "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine",
+            "type": "web_search_result_location",
+            "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment"
+          }
+        ],
+        "text": "Naproxen (generic Aleve®) is an NSAID medication that helps to relieve the acute symptoms that come with a painful migraine headache.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The short and sweet answer is that NSAIDs block the inflammation that causes your migraine pain.",
+            "title": "Prescription NSAIDs for Migraine Headaches",
+            "type": "web_search_result_location",
+            "url": "https://www.withcove.com/learn/nsaids-naproxen-acute-migraine-treatment"
+          }
+        ],
+        "text": "NSAIDs like Aleve work by blocking the inflammation that causes migraine pain.",
+        "type": "text"
+      },
+      {
+        "text": " More specifically, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## The Science Behind Aleve’s Effectiveness on Different Types of Headaches\n### Tension Headaches\n\n### Migraine Headaches\n\nProstaglandins contribute s...",
+            "title": "Does Aleve Work For Headaches?",
+            "type": "web_search_result_location",
+            "url": "https://snuggymom.com/does-aleve-work-for-headaches/"
+          }
+        ],
+        "text": "prostaglandins contribute significantly to migraine inflammation and pain pathways, and Aleve's ability to inhibit prostaglandin production helps reduce migraine severity when taken early during an attack.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Effectiveness\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Its active ingredient, naproxen sodium, is a proven pain reliever for both tension headaches and migraines, and it’s rated as a Level A (effective) tr...",
+            "title": "Is Aleve Good for Headaches? Dosing and Safety - Biology Insights",
+            "type": "web_search_result_location",
+            "url": "https://biologyinsights.com/is-aleve-good-for-headaches-dosing-and-safety/"
+          }
+        ],
+        "text": "Naproxen sodium is a proven pain reliever for both tension headaches and migraines, and it's rated as a **Level A (effective)** treatment for acute migraine by the American Headache Society.",
+        "type": "text"
+      },
+      {
+        "text": " However, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Those numbers make naproxen statistically better than nothing for migraines, but the review concluded it’s not particularly strong as a standalone mig...",
+            "title": "Is Aleve Good for Headaches? Dosing and Safety - Biology Insights",
+            "type": "web_search_result_location",
+            "url": "https://biologyinsights.com/is-aleve-good-for-headaches-dosing-and-safety/"
+          }
+        ],
+        "text": "a review concluded it's not particularly strong as a standalone migraine treatment — if you get occasional mild migraines, Aleve may be enough.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## How It Compares to Other Treatments\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Triptan s are usually the first treatment recommended for moderate to severe migraine attacks in patients. NSAIDs may be recommended for people with m...",
+            "title": "Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) for Acute Migraine Treatment",
+            "type": "web_search_result_location",
+            "url": "https://americanmigrainefoundation.org/resource-library/nsaids-migraine/"
+          }
+        ],
+        "text": "Triptans are usually the first treatment recommended for moderate to severe migraine attacks. NSAIDs like Aleve may be recommended for people with mild, non-disabling attacks or for patients who can't take triptans.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "You can use naproxen alongside other migraine medications like sumatriptan (Imitrex®) and rizatriptan (Maxalt®). ",
+            "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine",
+            "type": "web_search_result_location",
+            "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment"
+          }
+        ],
+        "text": "You can also use naproxen alongside other migraine medications like sumatriptan (Imitrex®) and rizatriptan (Maxalt®).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## When to Take It\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "… You should take naproxen tablets at the first sign of an attack.\n\n",
+            "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine",
+            "type": "web_search_result_location",
+            "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment"
+          }
+        ],
+        "text": "You should take naproxen tablets at the first sign of an attack.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "If you can’t take naproxen at the onset of a migraine attack, take it as soon as you can to offset the pain.",
+            "title": "Buy Affordable Prescription Naproxen (generic Aleve®) for Migraine",
+            "type": "web_search_result_location",
+            "url": "https://www.withcove.com/learn/buy-affordable-naproxen-migraine-treatment"
+          }
+        ],
+        "text": "If you can't take naproxen at the onset of a migraine attack, take it as soon as you can to offset the pain.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Dosing & Cautions\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Weighing OTC Aleve® vs. prescription naproxen? Over-the-counter NSAIDs like Aleve® aren’t as potent as prescription-strength naproxen, so you would ha...",
+            "title": "Prescription NSAIDs for Migraine Headaches",
+            "type": "web_search_result_location",
+            "url": "https://www.withcove.com/learn/nsaids-naproxen-acute-migraine-treatment"
+          }
+        ],
+        "text": "Over-the-counter NSAIDs like Aleve® aren't as potent as prescription-strength naproxen, so you would have to take more tablets to get the same effect.",
+        "type": "text"
+      },
+      {
+        "text": " Additionally, be aware of the risk of overuse: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Medication Overuse Headaches\nOne of the most important things to know about using any pain reliever for headaches is the risk of rebound headaches,...",
+            "title": "Is Aleve Good for Headaches? Dosing and Safety - Biology Insights",
+            "type": "web_search_result_location",
+            "url": "https://biologyinsights.com/is-aleve-good-for-headaches-dosing-and-safety/"
+          }
+        ],
+        "text": "if you take NSAIDs like Aleve on 15 or more days per month, your brain can adapt in ways that actually make headaches more frequent and harder to treat (medication overuse headaches).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**Bottom line:** Aleve can be effective for mild to moderate migraines, especially when taken early. For more severe or frequent migraines, consult a healthcare provider about prescription-strength options or migraine-specific medications.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T122",
+  "question": "Does Aleve relieve migraine headaches?",
+  "captured_at": "2026-12-01T19:03:23Z"
+}

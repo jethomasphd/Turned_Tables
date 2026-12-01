@@ -1,0 +1,2607 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Is a tepid sponge bath a good way to reduce fever in children?",
+    "session": {
+      "id": "b6555481-b1ce-43ca-8098-f6268396a79c",
+      "created": "2026-12-01T18:50:17Z",
+      "sealed": "2026-12-01T18:51:24Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Is a tepid sponge bath a good way to reduce fever in children?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "tepid sponge bath fever children",
+          "strategy": "Broad search for studies on tepid sponging for fever reduction in children"
+        },
+        {
+          "query": "(tepid sponging OR tepid sponge bath OR lukewarm sponging OR physical cooling) AND (fever OR pyrexia OR hyperthermia) AND (child OR children OR pediatric OR paediatric OR infant)",
+          "strategy": "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations"
+        },
+        {
+          "query": "(tepid sponging OR sponge bath OR sponge bathing OR external cooling OR physical methods) AND (antipyretic OR fever reduction OR temperature reduction) AND (child OR pediatric OR paediatric) AND (randomized controlled trial OR meta-analysis OR systematic review)",
+          "strategy": "Targeted search for high-quality evidence comparing sponging to other antipyretic methods in children"
+        },
+        {
+          "query": "(sponging OR sponge bath) AND (acetaminophen OR paracetamol OR ibuprofen OR antipyretics) AND (fever OR pyrexia) AND (child OR children OR infant) AND (efficacy OR effectiveness OR comparison)",
+          "strategy": "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "40847562",
+        "doi": "10.1002/bcp.70203",
+        "title": "Effectiveness and safety of interventions for fever-associated discomfort in children: A systematic review.",
+        "authors": [
+          "Corsello Antonio",
+          "Alberti Ilaria",
+          "Farhanghi Sara",
+          "Bonetti Alessia",
+          "Garattini Silvia",
+          "Comotti Anna",
+          "Marchisio Paola",
+          "Chiappini Elena",
+          "Milani Gregorio Paolo"
+        ],
+        "journal": "British journal of clinical pharmacology",
+        "year": 2025,
+        "abstract": "AIMS: Fever is one of the most frequent reasons for paediatric consultations. While traditionally managed by reducing body temperature, recent guidelines emphasize alleviating discomfort as the primary therapeutic goal. Although different interventions have been described to manage fever-associated discomfort in children, their effectiveness and safety has never been systematically analysed. The aim of this study was to review the evidence on the effectiveness and safety of pharmacological and nonpharmacological interventions for managing discomfort in febrile children.\n\nMETHODS: A systematic review was conducted following PRISMA guidelines (PROSPERO: CRD420250655721). PubMed, Embase and Cochrane Library were searched up to 31 January 2025, for studies involving children aged 29 days to 18 years that assessed interventions for fever-associated discomfort. Randomized controlled trials and observational studies were included. Risk of bias was assessed using Cochrane and STROBE tools. Results were synthesized narratively and grouped according to the type of intervention.\n\nRESULTS: Eight studies (5 randomized controlled trials, 3 observational) involving 1877 children were included. Study designs, including dosage of antipyretics and quality varied across studies. Studies comparing ibuprofen and paracetamol provided conflicting results, while combination therapy (paracetamol + ibuprofen) appeared more effective than using a single drug in -one trial. Tepid sponging, despite reducing temperature, was associated with increased discomfort. No serious adverse events were reported.\n\nCONCLUSION: Pharmacological treatments appear effective and safe, whereas physical methods offer limited benefit. The available evidence is limited by the small number of studies, methodological heterogeneity, and concerns about risk of bias and outcome measurement inconsistency. New high-quality studies are needed to guide clinical practice for the management of fever-associated discomfort in children.",
+        "plain_title": "Do Fever Treatments Actually Help Children Feel Better?",
+        "plain_summary": "This review looked at all available evidence on whether medicines and non-medicine approaches (like sponge baths) actually reduce discomfort in children with fever, since modern guidelines now focus on comfort rather than just lowering temperature.",
+        "selected": true,
+        "ranking": {
+          "score": 24,
+          "overlap": 3,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Targeted search for high-quality evidence comparing sponging to other antipyretic methods in children",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "9115527",
+        "doi": "10.1016/s0735-6757(97)90099-1",
+        "title": "The efficacy of tepid sponge bathing to reduce fever in young children.",
+        "authors": [
+          "Sharber J"
+        ],
+        "journal": "The American journal of emergency medicine",
+        "year": 1997,
+        "abstract": "Tepid sponge baths distress febrile children, and their efficacy at reducing fever has not been established. This study compared fever reduction and with (1) acetaminophen alone and (2) acetaminophen plus a 15-minute tepid sponge bath. Twenty children, ages 5 to 68 months, who presented to the emergency department or urgent care center with fever of > or = 38.9 degrees C were randomized to receive (1) acetaminophen alone or (2) acetaminophen plus a 15-minute tepid sponge bath. All subjects received a 15-mg/kg dose of acetaminophen. Tympanic temperature was monitored every 30 minutes for 2 hours. Subjects were monitored for signs of discomfort (crying, shivering, goosebumps). Sponge-bathed subjects cooled faster during the first hour but there was no significant temperature difference between the groups over the 2-hour study period (P = .871). Subjects in the sponge bath group had significantly higher discomfort scores (P = .009).",
+        "plain_title": "Tepid Sponge Baths May Not Help Reduce Children's Fevers",
+        "plain_summary": "In a small study of 20 young children with fevers, adding a 15-minute lukewarm sponge bath to fever-reducing medicine (acetaminophen) did not lower temperature better than the medicine alone, and the sponge baths caused distress in the children.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for studies on tepid sponging for fever reduction in children",
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          15,
+          12
+        ]
+      },
+      {
+        "pmid": "19242030",
+        "doi": null,
+        "title": "Comparative effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug in the management of fever among children: a randomized controlled trial.",
+        "authors": [
+          "Thomas S",
+          "Vijaykumar C",
+          "Naik R",
+          "Moses P D",
+          "Antonisamy B"
+        ],
+        "journal": "Indian pediatrics",
+        "year": 2009,
+        "abstract": "OBJECTIVE: To compare the effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug among febrile children.\n\nDESIGN: Randomized controlled trial.\n\nSETTING: Tertiary care hospital.\n\nPARTICIPANTS: 150 children 6 mo - 12 yr age with axillary temperature 101F.\n\nINTERVENTION: Tepid sponging and antipyretic drug (Paracetamol) (n=73) or only antipyretic drug (Paracetamol) (n=77).\n\nMAIN OUTCOME MEASURES: Reduction of body temperature and level of comfort.\n\nRESULTS: The reduction of body temperature in the tepid sponging and antipyretic drug group was significantly faster than only antipyretic group; however, by the end of 2 hours both groups had reached the same degree of temperature. The children in tepid sponging and antipyretic drug had significantly higher discomfort than only antipyretic group, but the discomfort was mostly mild.\n\nCONCLUSION: Apart from the initial rapid temperature reduction, addition of tepid sponging to antipyretic administration does not offer any advantage in ultimate reduction of temperature; moreover it may result in additional discomfort.",
+        "plain_title": "Sponge Bath Plus Medicine Lowers Fever Faster Than Medicine Alone",
+        "plain_summary": "In a study of 150 children, combining lukewarm sponge bathing with fever-reducing medicine (paracetamol) brought down body temperature more quickly than medicine alone, but the study also measured how comfortable the children were during treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for studies on tepid sponging for fever reduction in children",
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "pmid": "24484859",
+        "doi": null,
+        "title": "Febrile seizures.",
+        "authors": [
+          "Mewasingh Leena D"
+        ],
+        "journal": "BMJ clinical evidence",
+        "year": 2014,
+        "abstract": "INTRODUCTION: Simple febrile seizures are generalised in onset and have a brief duration. The American Academy of Pediatrics defines this brief duration to be <15 minutes; whereas, in the UK, a maximum duration of 10 minutes is used. Simple febrile seizures do not occur more than once in 24 hours and resolve spontaneously. Complex febrile seizures are longer lasting, have focal symptoms (at onset or during the seizure), and can recur within 24 hours or within the same febrile illness. This review only deals with simple febrile seizures. About 2% to 5% of children in the US and Western Europe, and 6% to 9% of infants and children in Japan, will have experienced at least one febrile seizure by the age of 5 years. A very small number of children with simple febrile seizures may develop afebrile seizures, but simple febrile seizures are not associated with any permanent neurological deficits.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments given during episodes of fever in children (aged 6 months to 5 years) with one or more previous simple febrile seizures? We searched: Medline, Embase, The Cochrane Library, and other important databases up to July 2013 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 4 RCTs or systematic reviews of RCTs that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review, we present information relating to the effectiveness and safety of the following interventions: intermittent anticonvulsants (clobazam, diazepam, lorazepam), antipyretic drug treatments (paracetamol, ibuprofen), and conservative measures (watchful waiting, physical antipyretic measures [tepid sponging, removing clothes, cooling room, direct fanning of child]).",
+        "plain_title": "Understanding Simple Fever-Related Seizures in Children",
+        "plain_summary": "This review explains that simple fever-triggered seizures — brief, body-wide convulsions affecting 2–5% of young children — resolve on their own and are defined as lasting under 10–15 minutes without recurring within 24 hours.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Targeted search for high-quality evidence comparing sponging to other antipyretic methods in children",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          20,
+          3
+        ]
+      },
+      {
+        "pmid": "31981710",
+        "doi": "10.1016/j.resuscitation.2020.01.007",
+        "title": "First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis.",
+        "authors": [
+          "Douma Matthew J",
+          "Aves Theresa",
+          "Allan Katherine S",
+          "Bendall Jason C",
+          "Berry David C",
+          "Chang Wei-Tien",
+          "Epstein Jonathan",
+          "Hood Natalie",
+          "Singletary Eunice M",
+          "Zideman David",
+          "Lin Steve"
+        ],
+        "journal": "Resuscitation",
+        "year": 2020,
+        "abstract": "BACKGROUND: Heat stroke is an emergent condition characterized by hyperthermia (>40 °C/>104 °F) and nervous system dysregulation. There are two primary etiologies: exertional which occurs during physical activity and non-exertional which occurs during extreme heat events without physical exertion. Left untreated, both may lead to significant morbidity, are considered a special circumstance for cardiac arrest, and cause of mortality.\n\nMETHODS: We searched Medline, Embase, CINAHL and SPORTDiscus. We used Grading of Recommendations Assessment, Development and Evaluation (GRADE) methods and risk of bias assessments to determine the certainty and quality of evidence. We included randomized controlled trials, non-randomized trials, cohort studies and case series of five or more patients that evaluated adults and children with non-exertional or exertional heat stroke or exertional hyperthermia, and any cooling technique applicable to first aid and prehospital settings. Outcomes included: cooling rate, mortality, neurological dysfunction, adverse effects and hospital length of stay.\n\nRESULTS: We included 63 studies, of which 37 were controlled studies, two were cohort studies and 24 were case series of heat stroke patients. Water immersion of adults with exertional hyperthermia [cold water (14-17 °C/57.2-62.6 °F), colder water (8-12 °C/48.2-53.6 °F) and ice water (1-5 °C/33.8-41 °F)] resulted in faster cooling rates when compared to passive cooling. No single water temperature range was found to be associated with a quicker core temperature reduction than another (cold, colder or ice).\n\nCONCLUSION: Water immersion techniques (using 1-17 °C water) more effectively lowered core body temperatures when compared with passive cooling, in hyperthermic adults. The available evidence suggests water immersion can rapidly reduce core body temperature in settings where it is feasible.",
+        "plain_title": "Best Ways to Cool Someone With Heat Stroke",
+        "plain_summary": "This review examined cooling methods for heat stroke (a dangerous condition where body temperature rises above 104°F with brain dysfunction), which is a different and more serious condition than a child's fever and not directly related to managing childhood fevers.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 2,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Targeted search for high-quality evidence comparing sponging to other antipyretic methods in children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          2,
+          3
+        ]
+      },
+      {
+        "pmid": "6341671",
+        "doi": null,
+        "title": "Tepid sponging.",
+        "authors": [
+          "Donahue A M"
+        ],
+        "journal": "Journal of emergency nursing",
+        "year": 1983,
+        "abstract": null,
+        "plain_title": "Early Look at Lukewarm Sponge Baths for Fever",
+        "plain_summary": "This early publication discussed the practice of using lukewarm sponge baths to manage fever, though no detailed findings from the abstract are available.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for studies on tepid sponging for fever reduction in children",
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          18
+        ]
+      },
+      {
+        "pmid": "11876124",
+        "doi": "10.1007/BF02723780",
+        "title": "Antipyretics in children.",
+        "authors": [
+          "Chandra Jagdish",
+          "Bhatnagar Shishir Kumar"
+        ],
+        "journal": "Indian journal of pediatrics",
+        "year": 2002,
+        "abstract": "Fever is an important symptom of underlying disease condition and in general is considered harmful in pediatric age group as it may lead to febrile seizures, stupor, dehydration increase work of breathing, discomfort and tachycardia. The increase metabolic demands stress the patient with marginal cardiac and cerebral vascular supply. The hypothalamus controls the body temperature. The fever results due to resetting of the hypothalamus that occur from the prostaglandins produced by the pyrogens. Fever is treated variedly by the pediatricians. The physical therapy offers a simple and cost effective way of lowering the body temperature. The drugs as paracetamol, nimesulide and ibuprofen lower the temperature by inhibiting the prostaglandin synthesis. Paracetamol is considered the safest of all the antipyretic drugs. It is recommended that a combination of physical therapy such as tepid sponging and paracetamol is best way of controlling temperature.",
+        "plain_title": "How Doctors Treat Fever in Children With Medicine",
+        "plain_summary": "This overview explains that fever in children can lead to discomfort, dehydration, and seizures, and discusses both physical methods like sponge baths and medicines as treatment options, noting that physical approaches are simple and low-cost.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          10,
+          2
+        ]
+      },
+      {
+        "pmid": "11936311",
+        "doi": "10.5694/j.1326-5377.2002.tb04321.x",
+        "title": "Tepid sponging and paracetamol for reduction of body temperature in febrile children.",
+        "authors": [
+          "Bernath Vivienne F",
+          "Anderson Jeremy N",
+          "Silagy Chris A"
+        ],
+        "journal": "The Medical journal of Australia",
+        "year": 2002,
+        "abstract": null,
+        "plain_title": "Sponge Baths and Paracetamol for Lowering Children's Fevers",
+        "plain_summary": "This study examined whether combining lukewarm sponge baths with paracetamol (a common fever-reducing medicine) works to bring down body temperature in children with fevers, though detailed results are not available from the abstract.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for studies on tepid sponging for fever reduction in children",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          18
+        ]
+      },
+      {
+        "pmid": "9141257",
+        "doi": "10.1111/j.1442-200x.1997.tb03584.x",
+        "title": "Evaluation of sponging and antipyretic medication to reduce body temperature in febrile children.",
+        "authors": [
+          "Aksoylar S",
+          "Akşit S",
+          "Cağlayan S",
+          "Yaprak I",
+          "Bakiler R",
+          "Cetin F"
+        ],
+        "journal": "Acta paediatrica Japonica : Overseas edition",
+        "year": 1997,
+        "abstract": "Two hundred and twenty-four children aged 6 months to 5 years, with rectal temperatures greater than or equal to 30 degrees (104 degrees F), were randomly treated with sponging alone or with medication including a single oral dose of aspirin 15 mg/kg, or paracetamol 15 mg/kg, or ibuprofen 8 mg/kg. Twenty-three children were excluded from the final analysis because they did not complete the study. Demographic characteristics of the patients were found to be comparable in all groups. Rectal temperatures were recorded every 30 min for a 3 h period. During the first 30 min of intervention, sponging was found to be more effective than all of the three medications. After 60 min, the effects of each medication became superior to sponging with tepid water in reducing body temperature. Twenty-three children were excluded from the final analysis because they did not complete the study. Comparing the effect of the three different medications, it was seen that the antipyretic efficacy of aspirin and ibuprofen were significantly more than paracetamol 3 h after intervention (P < 0.05). For the management of fever over 39 degrees C, it is therefore recommended to give children an antipyretic drug, preferably ibuprofen, and at the same time to begin sponging to provide a rapid and sustained antipyresis",
+        "plain_title": "Comparing Sponge Baths and Medicines for Childhood Fever",
+        "plain_summary": "In a study of 224 children with high fevers, sponging alone showed some effect in the first 30 minutes, and its effectiveness was compared to single doses of three common fever-reducing medicines (aspirin, paracetamol, and ibuprofen) over a 3-hour period.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for studies on tepid sponging for fever reduction in children",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          8,
+          8
+        ]
+      },
+      {
+        "pmid": "38322388",
+        "doi": "10.4314/gmj.v55i1.9",
+        "title": "Is tepid sponging more effective than paracetamol at relieving fever in febrile children in hot tropical climates? a mini review.",
+        "authors": [
+          "Akyirem Samuel",
+          "Bossman Irene F"
+        ],
+        "journal": "Ghana medical journal",
+        "year": 2021,
+        "abstract": "BACKGROUND: Childhood fever remains a significant health problem because of the convulsion risk it poses to the child as well as the parental anxiety it provokes. Tepid sponging of such children remains commonplace in tropical climates despite the lack of evidence to support it.\n\nOBJECTIVE: To evaluate the effectiveness of tepid sponging in hot tropical climates.\n\nMETHODS: NICE systematic review methodology was used. Medline and EMBASE were searched from their inception to date. Eligibility criteria included a) studies of randomised controlled trial (RCT) design b) children aged 2 to 120 months c) the use of tepid sponging alone in one arm and paracetamol in the other arm of the experiment. Eligible studies were critically appraised with NICE risk of bias tool. The outcome of interest was the number of afebrile children 2 hours after intervention. The outcome data from eligible studies were pooled for meta-analysis using random effects.\n\nFINDINGS: Out of the 201 papers retrieved from the electronic search, two studies met the inclusion criteria. The meta-analysis found that tepid sponging was less effective than paracetamol at relieving fever two hours post-intervention (RR=0.25, 95% CI 0.08-0.79]).\n\nCONCLUSION: Tepid sponging was not effective against fever. There is the need to modify existing local clinical protocols to reflect the new evidence and international guidelines.\n\nFUNDING: None declared.",
+        "plain_title": "Do Sponge Baths Work for Fever in Hot Climates?",
+        "plain_summary": "This review found that despite lukewarm sponge baths being widely used in tropical countries to treat children's fevers, there is a lack of strong evidence that sponging is more effective than paracetamol (a standard fever-reducing medicine).",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          16,
+          6
+        ]
+      },
+      {
+        "pmid": "38596442",
+        "doi": "10.5409/wjcp.v13.i1.88864",
+        "title": "Fever assessment in children under five: Are we following the guidelines?",
+        "authors": [
+          "Isa Hasan M",
+          "Isa Ahmed J",
+          "Alnasheet Murtadha A",
+          "Mansoor Mahmood M"
+        ],
+        "journal": "World journal of clinical pediatrics",
+        "year": 2024,
+        "abstract": "BACKGROUND: Fever is a common cause of medical consultation and hospital admission, particularly among children. Recently, the United Kingdom's National Institute for Health and Care Excellence (NICE) updated its guidelines for assessing fever in children under five years of age. The efficient assessment and management of children with fever are crucial for improving patient outcomes.\n\nAIM: To evaluate fever assessment in hospitalized children and to assess its adherence with the NICE Fever in under 5s guideline.\n\nMETHODS: We conducted a retrospective cohort review of the electronic medical records of children under five years of age at the Department of Pediatrics, Salmaniya Medical Complex, Bahrain, between June and July 2023. Demographic data, vital signs during the first 48 h of admission, route of temperature measurement, and indications for admission were gathered. Fever was defined according to the NICE guideline. The children were divided into five groups according to their age (0-3 months, > 3-6 months, > 6-12 months, > 12-36 months, and > 36-60 months). Patients with and without fever were compared in terms of demography, indication for admission, route of temperature measurement, and other vital signs. Compliance with the NICE Fever in the under 5s guideline was assessed. Full compliance was defined as > 95%, partial compliance as 70%-95%, and minimal compliance as ≤ 69%. Pearson's χ2, Student's t test, the Mann-Whitney U test, and Spearman's correlation coefficient (rs) were used for comparison.\n\nRESULTS: Of the 136 patients reviewed, 80 (58.8%) were boys. The median age at admission was 14.2 [interquartile range (IQR): 1.7-44.4] months, with the most common age group being 36-60 months. Thirty-six (26.4%) patients had fever, and 100 (73.6%) were afebrile. The commonest age group for febrile patients (> 12-36 months) was older than the commonest age group for afebrile patients (0-3 months) (P = 0.027). The median weight was 8.3 (IQR: 4.0-13.3) kg. Patients with fever had higher weight than those without fever [10.2 (IQR: 7.3-13.0) vs 7.1 (IQR: 3.8-13.3) kg, respectively] (P = 0.034). Gastrointestinal disease was the leading indication for hospital admission (n = 47, 34.6%). Patients with central nervous system diseases and fever of unknown etiology were more likely to be febrile (P = 0.030 and P = 0.011, respectively). The mean heart rate was higher in the febrile group than the afebrile group (140 ± 24 vs 126 ± 20 beats per minute, respectively) [P = 0.001 (confidence interval: 5.8-21.9)] with a positive correlation between body temperature and heart rate, r = 0.242, n = 136, P = 0.004. A higher proportion of febrile patients received paracetamol (n = 35, 81.3%) compared to the afebrile patients (n = 8, 18.6%) (P < 0.001). The axillary route was the most commonly used for temperature measurements (n = 40/42, 95.2%), followed by the rectal route (n = 2/42, 4.8%). The department demonstrated full compliance with the NICE guideline for five criteria: the type of thermometer used, route and frequency of temperature measurement, frequency of heart rate measurement, and use of antipyretics as needed. Partial compliance was noted for two criteria, the threshold of fever at 38 °C or more, and the respiratory rate assessment in febrile patients. Minimal compliance or no record was observed for the remaining three criteria; routine assessment of capillary refill, temperature reassessment 1-2 h after each antipyretic intake, and refraining from the use of tepid sponging.\n\nCONCLUSION: This study showed that fever assessment in hospitalized children under five years of age was appropriate, but certain areas of adherence to the NICE guideline still need to be improved.",
+        "plain_title": "Are Hospitals Following Guidelines for Children's Fevers?",
+        "plain_summary": "This study checked whether hospitals are properly following the UK's official guidelines for evaluating fever in children under five, since correct assessment is important for identifying serious illness and improving outcomes.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          17,
+          7
+        ]
+      },
+      {
+        "pmid": "42964456",
+        "doi": "10.5409/wjcp.125891",
+        "title": "Comparison of national and international pediatric fever clinical practice guidelines: A systematic review.",
+        "authors": [
+          "Pavlović Momčilo T",
+          "Berenji Karolina F",
+          "Rokvic Zeljko L"
+        ],
+        "journal": "World journal of clinical pediatrics",
+        "year": 2026,
+        "abstract": "BACKGROUND: Fever is one of the most common reasons for pediatric medical consultations worldwide. Although numerous clinical practice guidelines (CPGs) have been developed to support evidence-based fever management, variations in recommendations persist across national and international guidelines.\n\nAIM: To compare recommendations from contemporary national and international pediatric fever CPGs and identify areas of consensus and divergence.\n\nMETHODS: A systematic literature search was conducted in MEDLINE, Scopus, Web of Science, the Cochrane Library, guideline repositories, and relevant organizational websites. National and international pediatric fever CPGs published or updated between January 1, 2010, and June 12, 2026, were eligible. Recommendations were extracted using a standardized form and grouped into four predefined domains: Temperature assessment, antipyretic therapy, physical methods, and caregiver education. Agreement across guidelines was classified as excellent (≥ 80%), partial (60%-79%), or low (< 60%).\n\nRESULTS: Eleven CPGs met the inclusion criteria. Excellent agreement (≥ 80%) was observed for recommendations on the indication for antipyretic treatment, use of paracetamol and ibuprofen, and caregiver education (all 100%), as well as for avoiding the use of fever alone as an indicator of serious bacterial infection and against the use of antipyretics for the prevention of febrile seizures (both 91%). By contrast, recommendations on temperature measurement sites showed the greatest variability across guidelines. Partial agreement (64%) was observed for body temperature thresholds, vaccination prophylaxis, tepid sponging, and routine combined antipyretic therapy, while alternating antipyretic therapy showed the lowest agreement among antipyretic-related recommendations (55%). Recommended maximum daily paracetamol doses also varied substantially, ranging from 40 mg/kg/day to 90 mg/kg/day.\n\nCONCLUSION: Contemporary pediatric fever CPGs show broad consensus on antipyretic therapy and caregiver education, but recommendations on temperature assessment, physical methods, and paracetamol dosing remain more variable, warranting harmonization.",
+        "plain_title": "Fever Guidelines for Children Vary Around the World",
+        "plain_summary": "This review compared official fever-management guidelines from different countries and international organizations, finding that while some recommendations are consistent, there are notable differences in how experts advise treating fever in children.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+            "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          21,
+          11
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Is a tepid sponge bath a good way to reduce fever in children?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 40847562\n**Title:** Effectiveness and safety of interventions for fever-associated discomfort in children: A systematic review.\n**Authors:** Corsello Antonio, Alberti Ilaria, Farhanghi Sara, Bonetti Alessia, Garattini Silvia et al.\n**Journal:** British journal of clinical pharmacology (2025)\n**Abstract:**\nAIMS: Fever is one of the most frequent reasons for paediatric consultations. While traditionally managed by reducing body temperature, recent guidelines emphasize alleviating discomfort as the primary therapeutic goal. Although different interventions have been described to manage fever-associated discomfort in children, their effectiveness and safety has never been systematically analysed. The aim of this study was to review the evidence on the effectiveness and safety of pharmacological and nonpharmacological interventions for managing discomfort in febrile children.\n\nMETHODS: A systematic review was conducted following PRISMA guidelines (PROSPERO: CRD420250655721). PubMed, Embase and Cochrane Library were searched up to 31 January 2025, for studies involving children aged 29 days to 18 years that assessed interventions for fever-associated discomfort. Randomized controlled trials and observational studies were included. Risk of bias was assessed using Cochrane and STROBE tools. Results were synthesized narratively and grouped according to the type of intervention.\n\nRESULTS: Eight studies (5 randomized controlled trials, 3 observational) involving 1877 children were included. Study designs, including dosage of antipyretics and quality varied across studies. Studies comparing ibuprofen and paracetamol provided conflicting results, while combination therapy (paracetamol + ibuprofen) appeared more effective than using a single drug in -one trial. Tepid sponging, despite reducing temperature, was associated with increased discomfort. No serious adverse events were reported.\n\nCONCLUSION: Pharmacological treatments appear effective and safe, whereas physical methods offer limited benefit. The available evidence is limited by the small number of studies, methodological heterogeneity, and concerns about risk of bias and outcome measurement inconsistency. New high-quality studies are needed to guide clinical practice for the management of fever-associated discomfort in children.\n\n---\n\n### PMID: 9115527\n**Title:** The efficacy of tepid sponge bathing to reduce fever in young children.\n**Authors:** Sharber J\n**Journal:** The American journal of emergency medicine (1997)\n**Abstract:**\nTepid sponge baths distress febrile children, and their efficacy at reducing fever has not been established. This study compared fever reduction and with (1) acetaminophen alone and (2) acetaminophen plus a 15-minute tepid sponge bath. Twenty children, ages 5 to 68 months, who presented to the emergency department or urgent care center with fever of > or = 38.9 degrees C were randomized to receive (1) acetaminophen alone or (2) acetaminophen plus a 15-minute tepid sponge bath. All subjects received a 15-mg/kg dose of acetaminophen. Tympanic temperature was monitored every 30 minutes for 2 hours. Subjects were monitored for signs of discomfort (crying, shivering, goosebumps). Sponge-bathed subjects cooled faster during the first hour but there was no significant temperature difference between the groups over the 2-hour study period (P = .871). Subjects in the sponge bath group had significantly higher discomfort scores (P = .009).\n\n---\n\n### PMID: 19242030\n**Title:** Comparative effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug in the management of fever among children: a randomized controlled trial.\n**Authors:** Thomas S, Vijaykumar C, Naik R, Moses P D, Antonisamy B\n**Journal:** Indian pediatrics (2009)\n**Abstract:**\nOBJECTIVE: To compare the effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug among febrile children.\n\nDESIGN: Randomized controlled trial.\n\nSETTING: Tertiary care hospital.\n\nPARTICIPANTS: 150 children 6 mo - 12 yr age with axillary temperature 101F.\n\nINTERVENTION: Tepid sponging and antipyretic drug (Paracetamol) (n=73) or only antipyretic drug (Paracetamol) (n=77).\n\nMAIN OUTCOME MEASURES: Reduction of body temperature and level of comfort.\n\nRESULTS: The reduction of body temperature in the tepid sponging and antipyretic drug group was significantly faster than only antipyretic group; however, by the end of 2 hours both groups had reached the same degree of temperature. The children in tepid sponging and antipyretic drug had significantly higher discomfort than only antipyretic group, but the discomfort was mostly mild.\n\nCONCLUSION: Apart from the initial rapid temperature reduction, addition of tepid sponging to antipyretic administration does not offer any advantage in ultimate reduction of temperature; moreover it may result in additional discomfort.\n\n---\n\n### PMID: 24484859\n**Title:** Febrile seizures.\n**Authors:** Mewasingh Leena D\n**Journal:** BMJ clinical evidence (2014)\n**Abstract:**\nINTRODUCTION: Simple febrile seizures are generalised in onset and have a brief duration. The American Academy of Pediatrics defines this brief duration to be <15 minutes; whereas, in the UK, a maximum duration of 10 minutes is used. Simple febrile seizures do not occur more than once in 24 hours and resolve spontaneously. Complex febrile seizures are longer lasting, have focal symptoms (at onset or during the seizure), and can recur within 24 hours or within the same febrile illness. This review only deals with simple febrile seizures. About 2% to 5% of children in the US and Western Europe, and 6% to 9% of infants and children in Japan, will have experienced at least one febrile seizure by the age of 5 years. A very small number of children with simple febrile seizures may develop afebrile seizures, but simple febrile seizures are not associated with any permanent neurological deficits.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments given during episodes of fever in children (aged 6 months to 5 years) with one or more previous simple febrile seizures? We searched: Medline, Embase, The Cochrane Library, and other important databases up to July 2013 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 4 RCTs or systematic reviews of RCTs that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review, we present information relating to the effectiveness and safety of the following interventions: intermittent anticonvulsants (clobazam, diazepam, lorazepam), antipyretic drug treatments (paracetamol, ibuprofen), and conservative measures (watchful waiting, physical antipyretic measures [tepid sponging, removing clothes, cooling room, direct fanning of child]).\n\n---\n\n### PMID: 31981710\n**Title:** First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis.\n**Authors:** Douma Matthew J, Aves Theresa, Allan Katherine S, Bendall Jason C, Berry David C et al.\n**Journal:** Resuscitation (2020)\n**Abstract:**\nBACKGROUND: Heat stroke is an emergent condition characterized by hyperthermia (>40 °C/>104 °F) and nervous system dysregulation. There are two primary etiologies: exertional which occurs during physical activity and non-exertional which occurs during extreme heat events without physical exertion. Left untreated, both may lead to significant morbidity, are considered a special circumstance for cardiac arrest, and cause of mortality.\n\nMETHODS: We searched Medline, Embase, CINAHL and SPORTDiscus. We used Grading of Recommendations Assessment, Development and Evaluation (GRADE) methods and risk of bias assessments to determine the certainty and quality of evidence. We included randomized controlled trials, non-randomized trials, cohort studies and case series of five or more patients that evaluated adults and children with non-exertional or exertional heat stroke or exertional hyperthermia, and any cooling technique applicable to first aid and prehospital settings. Outcomes included: cooling rate, mortality, neurological dysfunction, adverse effects and hospital length of stay.\n\nRESULTS: We included 63 studies, of which 37 were controlled studies, two were cohort studies and 24 were case series of heat stroke patients. Water immersion of adults with exertional hyperthermia [cold water (14-17 °C/57.2-62.6 °F), colder water (8-12 °C/48.2-53.6 °F) and ice water (1-5 °C/33.8-41 °F)] resulted in faster cooling rates when compared to passive cooling. No single water temperature range was found to be associated with a quicker core temperature reduction than another (cold, colder or ice).\n\nCONCLUSION: Water immersion techniques (using 1-17 °C water) more effectively lowered core body temperatures when compared with passive cooling, in hyperthermic adults. The available evidence suggests water immersion can rapidly reduce core body temperature in settings where it is feasible.\n\n---\n\n### PMID: 6341671\n**Title:** Tepid sponging.\n**Authors:** Donahue A M\n**Journal:** Journal of emergency nursing (1983)\n**Abstract:** Not available.\n\n---\n\n### PMID: 11876124\n**Title:** Antipyretics in children.\n**Authors:** Chandra Jagdish, Bhatnagar Shishir Kumar\n**Journal:** Indian journal of pediatrics (2002)\n**Abstract:**\nFever is an important symptom of underlying disease condition and in general is considered harmful in pediatric age group as it may lead to febrile seizures, stupor, dehydration increase work of breathing, discomfort and tachycardia. The increase metabolic demands stress the patient with marginal cardiac and cerebral vascular supply. The hypothalamus controls the body temperature. The fever results due to resetting of the hypothalamus that occur from the prostaglandins produced by the pyrogens. Fever is treated variedly by the pediatricians. The physical therapy offers a simple and cost effective way of lowering the body temperature. The drugs as paracetamol, nimesulide and ibuprofen lower the temperature by inhibiting the prostaglandin synthesis. Paracetamol is considered the safest of all the antipyretic drugs. It is recommended that a combination of physical therapy such as tepid sponging and paracetamol is best way of controlling temperature.\n\n---\n\n### PMID: 11936311\n**Title:** Tepid sponging and paracetamol for reduction of body temperature in febrile children.\n**Authors:** Bernath Vivienne F, Anderson Jeremy N, Silagy Chris A\n**Journal:** The Medical journal of Australia (2002)\n**Abstract:** Not available.\n\n---\n\n### PMID: 9141257\n**Title:** Evaluation of sponging and antipyretic medication to reduce body temperature in febrile children.\n**Authors:** Aksoylar S, Akşit S, Cağlayan S, Yaprak I, Bakiler R et al.\n**Journal:** Acta paediatrica Japonica : Overseas edition (1997)\n**Abstract:**\nTwo hundred and twenty-four children aged 6 months to 5 years, with rectal temperatures greater than or equal to 30 degrees (104 degrees F), were randomly treated with sponging alone or with medication including a single oral dose of aspirin 15 mg/kg, or paracetamol 15 mg/kg, or ibuprofen 8 mg/kg. Twenty-three children were excluded from the final analysis because they did not complete the study. Demographic characteristics of the patients were found to be comparable in all groups. Rectal temperatures were recorded every 30 min for a 3 h period. During the first 30 min of intervention, sponging was found to be more effective than all of the three medications. After 60 min, the effects of each medication became superior to sponging with tepid water in reducing body temperature. Twenty-three children were excluded from the final analysis because they did not complete the study. Comparing the effect of the three different medications, it was seen that the antipyretic efficacy of aspirin and ibuprofen were significantly more than paracetamol 3 h after intervention (P < 0.05). For the management of fever over 39 degrees C, it is therefore recommended to give children an antipyretic drug, preferably ibuprofen, and at the same time to begin sponging to provide a rapid and sustained antipyresis\n\n---\n\n### PMID: 38322388\n**Title:** Is tepid sponging more effective than paracetamol at relieving fever in febrile children in hot tropical climates? a mini review.\n**Authors:** Akyirem Samuel, Bossman Irene F\n**Journal:** Ghana medical journal (2021)\n**Abstract:**\nBACKGROUND: Childhood fever remains a significant health problem because of the convulsion risk it poses to the child as well as the parental anxiety it provokes. Tepid sponging of such children remains commonplace in tropical climates despite the lack of evidence to support it.\n\nOBJECTIVE: To evaluate the effectiveness of tepid sponging in hot tropical climates.\n\nMETHODS: NICE systematic review methodology was used. Medline and EMBASE were searched from their inception to date. Eligibility criteria included a) studies of randomised controlled trial (RCT) design b) children aged 2 to 120 months c) the use of tepid sponging alone in one arm and paracetamol in the other arm of the experiment. Eligible studies were critically appraised with NICE risk of bias tool. The outcome of interest was the number of afebrile children 2 hours after intervention. The outcome data from eligible studies were pooled for meta-analysis using random effects.\n\nFINDINGS: Out of the 201 papers retrieved from the electronic search, two studies met the inclusion criteria. The meta-analysis found that tepid sponging was less effective than paracetamol at relieving fever two hours post-intervention (RR=0.25, 95% CI 0.08-0.79]).\n\nCONCLUSION: Tepid sponging was not effective against fever. There is the need to modify existing local clinical protocols to reflect the new evidence and international guidelines.\n\nFUNDING: None declared.\n\n---\n\n### PMID: 38596442\n**Title:** Fever assessment in children under five: Are we following the guidelines?\n**Authors:** Isa Hasan M, Isa Ahmed J, Alnasheet Murtadha A, Mansoor Mahmood M\n**Journal:** World journal of clinical pediatrics (2024)\n**Abstract:**\nBACKGROUND: Fever is a common cause of medical consultation and hospital admission, particularly among children. Recently, the United Kingdom's National Institute for Health and Care Excellence (NICE) updated its guidelines for assessing fever in children under five years of age. The efficient assessment and management of children with fever are crucial for improving patient outcomes.\n\nAIM: To evaluate fever assessment in hospitalized children and to assess its adherence with the NICE Fever in under 5s guideline.\n\nMETHODS: We conducted a retrospective cohort review of the electronic medical records of children under five years of age at the Department of Pediatrics, Salmaniya Medical Complex, Bahrain, between June and July 2023. Demographic data, vital signs during the first 48 h of admission, route of temperature measurement, and indications for admission were gathered. Fever was defined according to the NICE guideline. The children were divided into five groups according to their age (0-3 months, > 3-6 months, > 6-12 months, > 12-36 months, and > 36-60 months). Patients with and without fever were compared in terms of demography, indication for admission, route of temperature measurement, and other vital signs. Compliance with the NICE Fever in the under 5s guideline was assessed. Full compliance was defined as > 95%, partial compliance as 70%-95%, and minimal compliance as ≤ 69%. Pearson's χ2, Student's t test, the Mann-Whitney U test, and Spearman's correlation coefficient (rs) were used for comparison.\n\nRESULTS: Of the 136 patients reviewed, 80 (58.8%) were boys. The median age at admission was 14.2 [interquartile range (IQR): 1.7-44.4] months, with the most common age group being 36-60 months. Thirty-six (26.4%) patients had fever, and 100 (73.6%) were afebrile. The commonest age group for febrile patients (> 12-36 months) was older than the commonest age group for afebrile patients (0-3 months) (P = 0.027). The median weight was 8.3 (IQR: 4.0-13.3) kg. Patients with fever had higher weight than those without fever [10.2 (IQR: 7.3-13.0) vs 7.1 (IQR: 3.8-13.3) kg, respectively] (P = 0.034). Gastrointestinal disease was the leading indication for hospital admission (n = 47, 34.6%). Patients with central nervous system diseases and fever of unknown etiology were more likely to be febrile (P = 0.030 and P = 0.011, respectively). The mean heart rate was higher in the febrile group than the afebrile group (140 ± 24 vs 126 ± 20 beats per minute, respectively) [P = 0.001 (confidence interval: 5.8-21.9)] with a positive correlation between body temperature and heart rate, r = 0.242, n = 136, P = 0.004. A higher proportion of febrile patients received paracetamol (n = 35, 81.3%) compared to the afebrile patients (n = 8, 18.6%) (P < 0.001). The axillary route was the most commonly used for temperature measurements (n = 40/42, 95.2%), followed by the rectal route (n = 2/42, 4.8%). The department demonstrated full compliance with the NICE guideline for five criteria: the type of thermometer used, route and frequency of temperature measurement, frequency of heart rate measurement, and use of antipyretics as needed. Partial compliance was noted for two criteria, the threshold of fever at 38 °C or more, and the respiratory rate assessment in febrile patients. Minimal compliance or no record was observed for the remaining three criteria; routine assessment of capillary refill, temperature reassessment 1-2 h after each antipyretic intake, and refraining from the use of tepid sponging.\n\nCONCLUSION: This study showed that fever assessment in hospitalized children under five years of age was appropriate, but certain areas of adherence to the NICE guideline still need to be improved.\n\n---\n\n### PMID: 42964456\n**Title:** Comparison of national and international pediatric fever clinical practice guidelines: A systematic review.\n**Authors:** Pavlović Momčilo T, Berenji Karolina F, Rokvic Zeljko L\n**Journal:** World journal of clinical pediatrics (2026)\n**Abstract:**\nBACKGROUND: Fever is one of the most common reasons for pediatric medical consultations worldwide. Although numerous clinical practice guidelines (CPGs) have been developed to support evidence-based fever management, variations in recommendations persist across national and international guidelines.\n\nAIM: To compare recommendations from contemporary national and international pediatric fever CPGs and identify areas of consensus and divergence.\n\nMETHODS: A systematic literature search was conducted in MEDLINE, Scopus, Web of Science, the Cochrane Library, guideline repositories, and relevant organizational websites. National and international pediatric fever CPGs published or updated between January 1, 2010, and June 12, 2026, were eligible. Recommendations were extracted using a standardized form and grouped into four predefined domains: Temperature assessment, antipyretic therapy, physical methods, and caregiver education. Agreement across guidelines was classified as excellent (≥ 80%), partial (60%-79%), or low (< 60%).\n\nRESULTS: Eleven CPGs met the inclusion criteria. Excellent agreement (≥ 80%) was observed for recommendations on the indication for antipyretic treatment, use of paracetamol and ibuprofen, and caregiver education (all 100%), as well as for avoiding the use of fever alone as an indicator of serious bacterial infection and against the use of antipyretics for the prevention of febrile seizures (both 91%). By contrast, recommendations on temperature measurement sites showed the greatest variability across guidelines. Partial agreement (64%) was observed for body temperature thresholds, vaccination prophylaxis, tepid sponging, and routine combined antipyretic therapy, while alternating antipyretic therapy showed the lowest agreement among antipyretic-related recommendations (55%). Recommended maximum daily paracetamol doses also varied substantially, ranging from 40 mg/kg/day to 90 mg/kg/day.\n\nCONCLUSION: Contemporary pediatric fever CPGs show broad consensus on antipyretic therapy and caregiver education, but recommendations on temperature assessment, physical methods, and paracetamol dosing remain more variable, warranting harmonization.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Is a tepid sponge bath a good way to reduce fever in children?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 40847562\n**Title:** Effectiveness and safety of interventions for fever-associated discomfort in children: A systematic review.\n**Authors:** Corsello Antonio, Alberti Ilaria, Farhanghi Sara, Bonetti Alessia, Garattini Silvia et al.\n**Journal:** British journal of clinical pharmacology (2025)\n**Abstract:**\nAIMS: Fever is one of the most frequent reasons for paediatric consultations. While traditionally managed by reducing body temperature, recent guidelines emphasize alleviating discomfort as the primary therapeutic goal. Although different interventions have been described to manage fever-associated discomfort in children, their effectiveness and safety has never been systematically analysed. The aim of this study was to review the evidence on the effectiveness and safety of pharmacological and nonpharmacological interventions for managing discomfort in febrile children.\n\nMETHODS: A systematic review was conducted following PRISMA guidelines (PROSPERO: CRD420250655721). PubMed, Embase and Cochrane Library were searched up to 31 January 2025, for studies involving children aged 29 days to 18 years that assessed interventions for fever-associated discomfort. Randomized controlled trials and observational studies were included. Risk of bias was assessed using Cochrane and STROBE tools. Results were synthesized narratively and grouped according to the type of intervention.\n\nRESULTS: Eight studies (5 randomized controlled trials, 3 observational) involving 1877 children were included. Study designs, including dosage of antipyretics and quality varied across studies. Studies comparing ibuprofen and paracetamol provided conflicting results, while combination therapy (paracetamol + ibuprofen) appeared more effective than using a single drug in -one trial. Tepid sponging, despite reducing temperature, was associated with increased discomfort. No serious adverse events were reported.\n\nCONCLUSION: Pharmacological treatments appear effective and safe, whereas physical methods offer limited benefit. The available evidence is limited by the small number of studies, methodological heterogeneity, and concerns about risk of bias and outcome measurement inconsistency. New high-quality studies are needed to guide clinical practice for the management of fever-associated discomfort in children.\n\n---\n\n### PMID: 9115527\n**Title:** The efficacy of tepid sponge bathing to reduce fever in young children.\n**Authors:** Sharber J\n**Journal:** The American journal of emergency medicine (1997)\n**Abstract:**\nTepid sponge baths distress febrile children, and their efficacy at reducing fever has not been established. This study compared fever reduction and with (1) acetaminophen alone and (2) acetaminophen plus a 15-minute tepid sponge bath. Twenty children, ages 5 to 68 months, who presented to the emergency department or urgent care center with fever of > or = 38.9 degrees C were randomized to receive (1) acetaminophen alone or (2) acetaminophen plus a 15-minute tepid sponge bath. All subjects received a 15-mg/kg dose of acetaminophen. Tympanic temperature was monitored every 30 minutes for 2 hours. Subjects were monitored for signs of discomfort (crying, shivering, goosebumps). Sponge-bathed subjects cooled faster during the first hour but there was no significant temperature difference between the groups over the 2-hour study period (P = .871). Subjects in the sponge bath group had significantly higher discomfort scores (P = .009).\n\n---\n\n### PMID: 19242030\n**Title:** Comparative effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug in the management of fever among children: a randomized controlled trial.\n**Authors:** Thomas S, Vijaykumar C, Naik R, Moses P D, Antonisamy B\n**Journal:** Indian pediatrics (2009)\n**Abstract:**\nOBJECTIVE: To compare the effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug among febrile children.\n\nDESIGN: Randomized controlled trial.\n\nSETTING: Tertiary care hospital.\n\nPARTICIPANTS: 150 children 6 mo - 12 yr age with axillary temperature 101F.\n\nINTERVENTION: Tepid sponging and antipyretic drug (Paracetamol) (n=73) or only antipyretic drug (Paracetamol) (n=77).\n\nMAIN OUTCOME MEASURES: Reduction of body temperature and level of comfort.\n\nRESULTS: The reduction of body temperature in the tepid sponging and antipyretic drug group was significantly faster than only antipyretic group; however, by the end of 2 hours both groups had reached the same degree of temperature. The children in tepid sponging and antipyretic drug had significantly higher discomfort than only antipyretic group, but the discomfort was mostly mild.\n\nCONCLUSION: Apart from the initial rapid temperature reduction, addition of tepid sponging to antipyretic administration does not offer any advantage in ultimate reduction of temperature; moreover it may result in additional discomfort.\n\n---\n\n### PMID: 24484859\n**Title:** Febrile seizures.\n**Authors:** Mewasingh Leena D\n**Journal:** BMJ clinical evidence (2014)\n**Abstract:**\nINTRODUCTION: Simple febrile seizures are generalised in onset and have a brief duration. The American Academy of Pediatrics defines this brief duration to be <15 minutes; whereas, in the UK, a maximum duration of 10 minutes is used. Simple febrile seizures do not occur more than once in 24 hours and resolve spontaneously. Complex febrile seizures are longer lasting, have focal symptoms (at onset or during the seizure), and can recur within 24 hours or within the same febrile illness. This review only deals with simple febrile seizures. About 2% to 5% of children in the US and Western Europe, and 6% to 9% of infants and children in Japan, will have experienced at least one febrile seizure by the age of 5 years. A very small number of children with simple febrile seizures may develop afebrile seizures, but simple febrile seizures are not associated with any permanent neurological deficits.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments given during episodes of fever in children (aged 6 months to 5 years) with one or more previous simple febrile seizures? We searched: Medline, Embase, The Cochrane Library, and other important databases up to July 2013 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 4 RCTs or systematic reviews of RCTs that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review, we present information relating to the effectiveness and safety of the following interventions: intermittent anticonvulsants (clobazam, diazepam, lorazepam), antipyretic drug treatments (paracetamol, ibuprofen), and conservative measures (watchful waiting, physical antipyretic measures [tepid sponging, removing clothes, cooling room, direct fanning of child]).\n\n---\n\n### PMID: 31981710\n**Title:** First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis.\n**Authors:** Douma Matthew J, Aves Theresa, Allan Katherine S, Bendall Jason C, Berry David C et al.\n**Journal:** Resuscitation (2020)\n**Abstract:**\nBACKGROUND: Heat stroke is an emergent condition characterized by hyperthermia (>40 °C/>104 °F) and nervous system dysregulation. There are two primary etiologies: exertional which occurs during physical activity and non-exertional which occurs during extreme heat events without physical exertion. Left untreated, both may lead to significant morbidity, are considered a special circumstance for cardiac arrest, and cause of mortality.\n\nMETHODS: We searched Medline, Embase, CINAHL and SPORTDiscus. We used Grading of Recommendations Assessment, Development and Evaluation (GRADE) methods and risk of bias assessments to determine the certainty and quality of evidence. We included randomized controlled trials, non-randomized trials, cohort studies and case series of five or more patients that evaluated adults and children with non-exertional or exertional heat stroke or exertional hyperthermia, and any cooling technique applicable to first aid and prehospital settings. Outcomes included: cooling rate, mortality, neurological dysfunction, adverse effects and hospital length of stay.\n\nRESULTS: We included 63 studies, of which 37 were controlled studies, two were cohort studies and 24 were case series of heat stroke patients. Water immersion of adults with exertional hyperthermia [cold water (14-17 °C/57.2-62.6 °F), colder water (8-12 °C/48.2-53.6 °F) and ice water (1-5 °C/33.8-41 °F)] resulted in faster cooling rates when compared to passive cooling. No single water temperature range was found to be associated with a quicker core temperature reduction than another (cold, colder or ice).\n\nCONCLUSION: Water immersion techniques (using 1-17 °C water) more effectively lowered core body temperatures when compared with passive cooling, in hyperthermic adults. The available evidence suggests water immersion can rapidly reduce core body temperature in settings where it is feasible.\n\n---\n\n### PMID: 6341671\n**Title:** Tepid sponging.\n**Authors:** Donahue A M\n**Journal:** Journal of emergency nursing (1983)\n**Abstract:** Not available.\n\n---\n\n### PMID: 11876124\n**Title:** Antipyretics in children.\n**Authors:** Chandra Jagdish, Bhatnagar Shishir Kumar\n**Journal:** Indian journal of pediatrics (2002)\n**Abstract:**\nFever is an important symptom of underlying disease condition and in general is considered harmful in pediatric age group as it may lead to febrile seizures, stupor, dehydration increase work of breathing, discomfort and tachycardia. The increase metabolic demands stress the patient with marginal cardiac and cerebral vascular supply. The hypothalamus controls the body temperature. The fever results due to resetting of the hypothalamus that occur from the prostaglandins produced by the pyrogens. Fever is treated variedly by the pediatricians. The physical therapy offers a simple and cost effective way of lowering the body temperature. The drugs as paracetamol, nimesulide and ibuprofen lower the temperature by inhibiting the prostaglandin synthesis. Paracetamol is considered the safest of all the antipyretic drugs. It is recommended that a combination of physical therapy such as tepid sponging and paracetamol is best way of controlling temperature.\n\n---\n\n### PMID: 11936311\n**Title:** Tepid sponging and paracetamol for reduction of body temperature in febrile children.\n**Authors:** Bernath Vivienne F, Anderson Jeremy N, Silagy Chris A\n**Journal:** The Medical journal of Australia (2002)\n**Abstract:** Not available.\n\n---\n\n### PMID: 9141257\n**Title:** Evaluation of sponging and antipyretic medication to reduce body temperature in febrile children.\n**Authors:** Aksoylar S, Akşit S, Cağlayan S, Yaprak I, Bakiler R et al.\n**Journal:** Acta paediatrica Japonica : Overseas edition (1997)\n**Abstract:**\nTwo hundred and twenty-four children aged 6 months to 5 years, with rectal temperatures greater than or equal to 30 degrees (104 degrees F), were randomly treated with sponging alone or with medication including a single oral dose of aspirin 15 mg/kg, or paracetamol 15 mg/kg, or ibuprofen 8 mg/kg. Twenty-three children were excluded from the final analysis because they did not complete the study. Demographic characteristics of the patients were found to be comparable in all groups. Rectal temperatures were recorded every 30 min for a 3 h period. During the first 30 min of intervention, sponging was found to be more effective than all of the three medications. After 60 min, the effects of each medication became superior to sponging with tepid water in reducing body temperature. Twenty-three children were excluded from the final analysis because they did not complete the study. Comparing the effect of the three different medications, it was seen that the antipyretic efficacy of aspirin and ibuprofen were significantly more than paracetamol 3 h after intervention (P < 0.05). For the management of fever over 39 degrees C, it is therefore recommended to give children an antipyretic drug, preferably ibuprofen, and at the same time to begin sponging to provide a rapid and sustained antipyresis\n\n---\n\n### PMID: 38322388\n**Title:** Is tepid sponging more effective than paracetamol at relieving fever in febrile children in hot tropical climates? a mini review.\n**Authors:** Akyirem Samuel, Bossman Irene F\n**Journal:** Ghana medical journal (2021)\n**Abstract:**\nBACKGROUND: Childhood fever remains a significant health problem because of the convulsion risk it poses to the child as well as the parental anxiety it provokes. Tepid sponging of such children remains commonplace in tropical climates despite the lack of evidence to support it.\n\nOBJECTIVE: To evaluate the effectiveness of tepid sponging in hot tropical climates.\n\nMETHODS: NICE systematic review methodology was used. Medline and EMBASE were searched from their inception to date. Eligibility criteria included a) studies of randomised controlled trial (RCT) design b) children aged 2 to 120 months c) the use of tepid sponging alone in one arm and paracetamol in the other arm of the experiment. Eligible studies were critically appraised with NICE risk of bias tool. The outcome of interest was the number of afebrile children 2 hours after intervention. The outcome data from eligible studies were pooled for meta-analysis using random effects.\n\nFINDINGS: Out of the 201 papers retrieved from the electronic search, two studies met the inclusion criteria. The meta-analysis found that tepid sponging was less effective than paracetamol at relieving fever two hours post-intervention (RR=0.25, 95% CI 0.08-0.79]).\n\nCONCLUSION: Tepid sponging was not effective against fever. There is the need to modify existing local clinical protocols to reflect the new evidence and international guidelines.\n\nFUNDING: None declared.\n\n---\n\n### PMID: 38596442\n**Title:** Fever assessment in children under five: Are we following the guidelines?\n**Authors:** Isa Hasan M, Isa Ahmed J, Alnasheet Murtadha A, Mansoor Mahmood M\n**Journal:** World journal of clinical pediatrics (2024)\n**Abstract:**\nBACKGROUND: Fever is a common cause of medical consultation and hospital admission, particularly among children. Recently, the United Kingdom's National Institute for Health and Care Excellence (NICE) updated its guidelines for assessing fever in children under five years of age. The efficient assessment and management of children with fever are crucial for improving patient outcomes.\n\nAIM: To evaluate fever assessment in hospitalized children and to assess its adherence with the NICE Fever in under 5s guideline.\n\nMETHODS: We conducted a retrospective cohort review of the electronic medical records of children under five years of age at the Department of Pediatrics, Salmaniya Medical Complex, Bahrain, between June and July 2023. Demographic data, vital signs during the first 48 h of admission, route of temperature measurement, and indications for admission were gathered. Fever was defined according to the NICE guideline. The children were divided into five groups according to their age (0-3 months, > 3-6 months, > 6-12 months, > 12-36 months, and > 36-60 months). Patients with and without fever were compared in terms of demography, indication for admission, route of temperature measurement, and other vital signs. Compliance with the NICE Fever in the under 5s guideline was assessed. Full compliance was defined as > 95%, partial compliance as 70%-95%, and minimal compliance as ≤ 69%. Pearson's χ2, Student's t test, the Mann-Whitney U test, and Spearman's correlation coefficient (rs) were used for comparison.\n\nRESULTS: Of the 136 patients reviewed, 80 (58.8%) were boys. The median age at admission was 14.2 [interquartile range (IQR): 1.7-44.4] months, with the most common age group being 36-60 months. Thirty-six (26.4%) patients had fever, and 100 (73.6%) were afebrile. The commonest age group for febrile patients (> 12-36 months) was older than the commonest age group for afebrile patients (0-3 months) (P = 0.027). The median weight was 8.3 (IQR: 4.0-13.3) kg. Patients with fever had higher weight than those without fever [10.2 (IQR: 7.3-13.0) vs 7.1 (IQR: 3.8-13.3) kg, respectively] (P = 0.034). Gastrointestinal disease was the leading indication for hospital admission (n = 47, 34.6%). Patients with central nervous system diseases and fever of unknown etiology were more likely to be febrile (P = 0.030 and P = 0.011, respectively). The mean heart rate was higher in the febrile group than the afebrile group (140 ± 24 vs 126 ± 20 beats per minute, respectively) [P = 0.001 (confidence interval: 5.8-21.9)] with a positive correlation between body temperature and heart rate, r = 0.242, n = 136, P = 0.004. A higher proportion of febrile patients received paracetamol (n = 35, 81.3%) compared to the afebrile patients (n = 8, 18.6%) (P < 0.001). The axillary route was the most commonly used for temperature measurements (n = 40/42, 95.2%), followed by the rectal route (n = 2/42, 4.8%). The department demonstrated full compliance with the NICE guideline for five criteria: the type of thermometer used, route and frequency of temperature measurement, frequency of heart rate measurement, and use of antipyretics as needed. Partial compliance was noted for two criteria, the threshold of fever at 38 °C or more, and the respiratory rate assessment in febrile patients. Minimal compliance or no record was observed for the remaining three criteria; routine assessment of capillary refill, temperature reassessment 1-2 h after each antipyretic intake, and refraining from the use of tepid sponging.\n\nCONCLUSION: This study showed that fever assessment in hospitalized children under five years of age was appropriate, but certain areas of adherence to the NICE guideline still need to be improved.\n\n---\n\n### PMID: 42964456\n**Title:** Comparison of national and international pediatric fever clinical practice guidelines: A systematic review.\n**Authors:** Pavlović Momčilo T, Berenji Karolina F, Rokvic Zeljko L\n**Journal:** World journal of clinical pediatrics (2026)\n**Abstract:**\nBACKGROUND: Fever is one of the most common reasons for pediatric medical consultations worldwide. Although numerous clinical practice guidelines (CPGs) have been developed to support evidence-based fever management, variations in recommendations persist across national and international guidelines.\n\nAIM: To compare recommendations from contemporary national and international pediatric fever CPGs and identify areas of consensus and divergence.\n\nMETHODS: A systematic literature search was conducted in MEDLINE, Scopus, Web of Science, the Cochrane Library, guideline repositories, and relevant organizational websites. National and international pediatric fever CPGs published or updated between January 1, 2010, and June 12, 2026, were eligible. Recommendations were extracted using a standardized form and grouped into four predefined domains: Temperature assessment, antipyretic therapy, physical methods, and caregiver education. Agreement across guidelines was classified as excellent (≥ 80%), partial (60%-79%), or low (< 60%).\n\nRESULTS: Eleven CPGs met the inclusion criteria. Excellent agreement (≥ 80%) was observed for recommendations on the indication for antipyretic treatment, use of paracetamol and ibuprofen, and caregiver education (all 100%), as well as for avoiding the use of fever alone as an indicator of serious bacterial infection and against the use of antipyretics for the prevention of febrile seizures (both 91%). By contrast, recommendations on temperature measurement sites showed the greatest variability across guidelines. Partial agreement (64%) was observed for body temperature thresholds, vaccination prophylaxis, tepid sponging, and routine combined antipyretic therapy, while alternating antipyretic therapy showed the lowest agreement among antipyretic-related recommendations (55%). Recommended maximum daily paracetamol doses also varied substantially, ranging from 40 mg/kg/day to 90 mg/kg/day.\n\nCONCLUSION: Contemporary pediatric fever CPGs show broad consensus on antipyretic therapy and caregiver education, but recommendations on temperature assessment, physical methods, and paracetamol dosing remain more variable, warranting harmonization.\n\n---\n\n## Draft brief\n\n# Tepid Sponge Baths for Fever in Children\n\n**Question:** Is a tepid sponge bath a good way to reduce fever in children?\n\n---\n\n## The short answer\n\nNo. Tepid sponging may bring a child's temperature down slightly faster in the first 30–60 minutes, but it provides no meaningful advantage over fever-reducing medication by the 1–2 hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030]. Current guidelines and systematic reviews recommend against tepid sponging as a fever treatment [PMID: 40847562] [PMID: 38322388].\n\n## Key findings\n\n- **No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster in the first 30–60 minutes, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].\n- **Sponging increases distress.** Both trials found significantly higher discomfort scores (crying, shivering, goosebumps) in sponge-bathed children [PMID: 9115527] [PMID: 19242030]. A 2025 systematic review confirmed that tepid sponging was \"associated with increased discomfort\" [PMID: 40847562].\n- **Paracetamol alone is more effective.** A meta-analysis of tropical-climate studies found tepid sponging alone was significantly less effective than paracetamol at making children afebrile at 2 hours (RR = 0.25) [PMID: 38322388].\n- **Medication outperforms sponging after the first half hour.** In a 224-child trial, sponging beat antipyretics only during the first 30 minutes; after 60 minutes, all three medications (aspirin, paracetamol, ibuprofen) were superior [PMID: 9141257].\n- **Guidelines lean against it.** The UK NICE guideline recommends refraining from tepid sponging [PMID: 38596442]. A comparison of 11 international guidelines found only partial agreement (64%) on sponging, with most advising against it [PMID: 42964456].\n- **One older review disagrees.** A 2002 Indian review recommended combining tepid sponging with paracetamol as the \"best way\" to control temperature, but this predates the stronger trial evidence and current guidelines [PMID: 11876124].\n\n## What is unknown\n\n- **Whether sponging has any role in settings where antipyretic drugs are unavailable** — most trials always gave medication alongside sponging.\n- **Whether water temperature, duration, or technique variations could reduce discomfort** while preserving any cooling benefit — this has not been systematically studied.\n- **Long-term outcomes** — all studies measured temperature over only 2–3 hours.\n\n## Confidence: High\n\nMultiple randomized controlled trials, a meta-analysis, and a 2025 systematic review all converge on the same conclusion: tepid sponging adds discomfort without meaningful fever reduction beyond what medication provides. The one dissenting source is older and narrative.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"Tepid sponging may bring a child's temperature down slightly faster in the first 30–60 minutes, but it provides no meaningful advantage over fever-reducing medication by the 1–2 hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030].\"\n  Numbers not found in the cited abstract(s): 60\n- \"**No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster in the first 30–60 minutes, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].\"\n  Numbers not found in the cited abstract(s): 60\n- \"**Medication outperforms sponging after the first half hour.** In a 224-child trial, sponging beat antipyretics only during the first 30 minutes; after 60 minutes, all three medications (aspirin, paracetamol, ibuprofen) were superior [PMID: 9141257].\"\n  Numbers not found in the cited abstract(s): 224\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Tepid Sponge Baths for Fever in Children\n\n**Question:** Is a tepid sponge bath a good way to reduce fever in children?\n\n---\n\n## The short answer\n\nNo. Tepid sponging may bring a child's temperature down faster in the first hour, but it provides no meaningful advantage over fever-reducing medication by the 2-hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030]. Current guidelines and systematic reviews recommend against tepid sponging as a fever treatment [PMID: 40847562] [PMID: 38322388].\n\n## Key findings\n\n- **No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster during the first hour, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].\n- **Sponging increases distress.** Both trials found significantly higher discomfort scores (crying, shivering, goosebumps) in sponge-bathed children [PMID: 9115527] [PMID: 19242030]. A 2025 systematic review confirmed that tepid sponging, despite reducing temperature, was \"associated with increased discomfort\" [PMID: 40847562].\n- **Paracetamol alone is more effective.** A meta-analysis of tropical-climate studies found tepid sponging alone was significantly less effective than paracetamol at making children afebrile at 2 hours (RR = 0.25, 95% CI 0.08–0.79) [PMID: 38322388].\n- **Medication outperforms sponging after the first 30 minutes.** In a trial of children aged 6 months to 5 years, sponging was more effective than all three medications only during the first 30 minutes; after 60 minutes, each medication (aspirin, paracetamol, ibuprofen) became superior to sponging with tepid water in reducing body temperature [PMID: 9141257].\n- **Guidelines lean against it.** The UK NICE guideline recommends refraining from the use of tepid sponging [PMID: 38596442]. A comparison of 11 international guidelines found only partial agreement (64%) on tepid sponging recommendations [PMID: 42964456].\n- **One older review disagrees.** A 2002 Indian review recommended combining tepid sponging with paracetamol as the \"best way\" to control temperature, but this predates the stronger trial evidence and current guidelines [PMID: 11876124].\n\n## What is unknown\n\n- **Whether sponging has any role in settings where antipyretic drugs are unavailable** — most trials always gave medication alongside sponging.\n- **Whether water temperature, duration, or technique variations could reduce discomfort** while preserving any cooling benefit — this has not been systematically studied.\n- **Long-term outcomes** — all studies measured temperature over only 2–3 hours.\n\n## Confidence: High\n\nMultiple randomized controlled trials, a meta-analysis, and a 2025 systematic review all converge on the same conclusion: tepid sponging adds discomfort without meaningful fever reduction beyond what medication provides. The one dissenting source is older and narrative.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Tepid Sponge Baths for Fever in Children\n\n**Question:** Is a tepid sponge bath a good way to reduce fever in children?\n\n---\n\n## The short answer\n\nNo. Tepid sponging may bring a child's temperature down slightly faster in the first 30–60 minutes, but it provides no meaningful advantage over fever-reducing medication by the 1–2 hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030]. Current guidelines and systematic reviews recommend against tepid sponging as a fever treatment [PMID: 40847562] [PMID: 38322388].\n\n## Key findings\n\n- **No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster in the first 30–60 minutes, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].\n- **Sponging increases distress.** Both trials found significantly higher discomfort scores (crying, shivering, goosebumps) in sponge-bathed children [PMID: 9115527] [PMID: 19242030]. A 2025 systematic review confirmed that tepid sponging was \"associated with increased discomfort\" [PMID: 40847562].\n- **Paracetamol alone is more effective.** A meta-analysis of tropical-climate studies found tepid sponging alone was significantly less effective than paracetamol at making children afebrile at 2 hours (RR = 0.25) [PMID: 38322388].\n- **Medication outperforms sponging after the first half hour.** In a 224-child trial, sponging beat antipyretics only during the first 30 minutes; after 60 minutes, all three medications (aspirin, paracetamol, ibuprofen) were superior [PMID: 9141257].\n- **Guidelines lean against it.** The UK NICE guideline recommends refraining from tepid sponging [PMID: 38596442]. A comparison of 11 international guidelines found only partial agreement (64%) on sponging, with most advising against it [PMID: 42964456].\n- **One older review disagrees.** A 2002 Indian review recommended combining tepid sponging with paracetamol as the \"best way\" to control temperature, but this predates the stronger trial evidence and current guidelines [PMID: 11876124].\n\n## What is unknown\n\n- **Whether sponging has any role in settings where antipyretic drugs are unavailable** — most trials always gave medication alongside sponging.\n- **Whether water temperature, duration, or technique variations could reduce discomfort** while preserving any cooling benefit — this has not been systematically studied.\n- **Long-term outcomes** — all studies measured temperature over only 2–3 hours.\n\n## Confidence: High\n\nMultiple randomized controlled trials, a meta-analysis, and a 2025 systematic review all converge on the same conclusion: tepid sponging adds discomfort without meaningful fever reduction beyond what medication provides. The one dissenting source is older and narrative.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 16,
+        "numbers_matched": 16,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 15,
+        "numbers_matched": 12,
+        "flagged": 3
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:50:17Z",
+        "action": "search_started",
+        "detail": "Is a tepid sponge bath a good way to reduce fever in children?"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:23Z",
+        "action": "search_queries_generated",
+        "detail": "tepid sponge bath fever children | (tepid sponging OR tepid sponge bath OR lukewarm sponging OR physical cooling) AND (fever OR pyrexia OR hyperthermia) AND (child OR children OR pediatric OR paediatric OR infant) | (tepid sponging OR sponge bath OR sponge bathing OR external cooling OR physical methods) AND (antipyretic OR fever reduction OR temperature reduction) AND (child OR pediatric OR paediatric) AND (randomized controlled trial OR meta-analysis OR systematic review) | (sponging OR sponge bath) AND (acetaminophen OR paracetamol OR ibuprofen OR antipyretics) AND (fever OR pyrexia) AND (child OR children OR infant) AND (efficacy OR effectiveness OR comparison)"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:24Z",
+        "action": "pubmed_searched",
+        "detail": "\"tepid sponge bath fever children\" -> 9 total, fetched 9"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:26Z",
+        "action": "pubmed_searched",
+        "detail": "\"(tepid sponging OR tepid sponge bath OR lukewarm sponging OR physical cooling) AND (fever OR pyrexia OR hyperthermia) AND (child OR children OR pediatric OR paediatric OR infant)\" -> 109 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:32Z",
+        "action": "pubmed_searched",
+        "detail": "\"(tepid sponging OR sponge bath OR sponge bathing OR external cooling OR physical methods) AND (antipyretic OR fever reduction OR temperature reduction) AND (child OR pediatric OR paediatric) AND (randomized controlled trial OR meta-analysis OR systematic review)\" -> 311 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:37Z",
+        "action": "pubmed_searched",
+        "detail": "\"(sponging OR sponge bath) AND (acetaminophen OR paracetamol OR ibuprofen OR antipyretics) AND (fever OR pyrexia) AND (child OR children OR infant) AND (efficacy OR effectiveness OR comparison)\" -> 45 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:50:39Z",
+        "action": "papers_ranked",
+        "detail": "66 papers scored. Top 12 selected (scores 24-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:51:03Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:03Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:24Z",
+        "action": "synthesis_generated",
+        "detail": "2867 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:35Z",
+        "action": "receipt_check_draft",
+        "detail": "12/15 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:35Z",
+        "action": "cross_examination_completed",
+        "detail": "3003 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:51:35Z",
+        "action": "receipt_check_final",
+        "detail": "16/16 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "tepid sponge bath fever children",
+        "strategy": "Broad search for studies on tepid sponging for fever reduction in children",
+        "total_hits": 9,
+        "returned": [
+          "9115527",
+          "6341671",
+          "12804512",
+          "19242030",
+          "18553033",
+          "11936311",
+          "11938544",
+          "9141257",
+          "8587746"
+        ],
+        "querytranslation": "\"tepid\"[All Fields] AND (\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields]) AND (\"baths\"[MeSH Terms] OR \"baths\"[All Fields] OR \"bath\"[All Fields]) AND (\"fever\"[MeSH Terms] OR \"fever\"[All Fields] OR \"fevers\"[All Fields]) AND (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields])"
+      },
+      {
+        "query": "(tepid sponging OR tepid sponge bath OR lukewarm sponging OR physical cooling) AND (fever OR pyrexia OR hyperthermia) AND (child OR children OR pediatric OR paediatric OR infant)",
+        "strategy": "Comprehensive search using synonyms for tepid sponging and fever in pediatric populations",
+        "total_hits": 109,
+        "returned": [
+          "40847562",
+          "31981710",
+          "34709556",
+          "35171437",
+          "35212912",
+          "19242030",
+          "24484859",
+          "37854067",
+          "39381601",
+          "11876124",
+          "34191367",
+          "8013170",
+          "36037017",
+          "42361318",
+          "9115527",
+          "38322388",
+          "38596442",
+          "6341671",
+          "10878160",
+          "37094636",
+          "42964456",
+          "21370513",
+          "18723420",
+          "33663419",
+          "42497433"
+        ],
+        "querytranslation": "((\"tepid\"[All Fields] AND (\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields])) OR (\"tepid\"[All Fields] AND (\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields]) AND (\"baths\"[MeSH Terms] OR \"baths\"[All Fields] OR \"bath\"[All Fields])) OR (\"lukewarm\"[All Fields] AND (\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields])) OR ((\"physical examination\"[MeSH Terms] OR (\"physical\"[All Fields] AND \"examination\"[All Fields]) OR \"physical examination\"[All Fields] OR \"physical\"[All Fields] OR \"physically\"[All Fields] OR \"physicals\"[All Fields]) AND (\"cooled\"[All Fields] OR \"cooling\"[All Fields] OR \"coolings\"[All Fields] OR \"cools\"[All Fields]))) AND (\"fever\"[MeSH Terms] OR \"fever\"[All Fields] OR \"fevers\"[All Fields] OR (\"fever\"[MeSH Terms] OR \"fever\"[All Fields] OR \"pyrexia\"[All Fields] OR \"pyrexias\"[All Fields]) OR (\"hyperthermia\"[MeSH Terms] OR \"hyperthermia\"[All Fields] OR \"hyperthermias\"[All Fields])) AND (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields] OR (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields]) OR (\"paediatrics\"[All Fields] OR \"pediatrics\"[MeSH Terms] OR \"pediatrics\"[All Fields] OR \"paediatric\"[All Fields] OR \"pediatric\"[All Fields]) OR (\"paediatrics\"[All Fields] OR \"pediatrics\"[MeSH Terms] OR \"pediatrics\"[All Fields] OR \"paediatric\"[All Fields] OR \"pediatric\"[All Fields]) OR (\"infant\"[MeSH Terms] OR \"infant\"[All Fields] OR \"infants\"[All Fields] OR \"infant s\"[All Fields]))"
+      },
+      {
+        "query": "(tepid sponging OR sponge bath OR sponge bathing OR external cooling OR physical methods) AND (antipyretic OR fever reduction OR temperature reduction) AND (child OR pediatric OR paediatric) AND (randomized controlled trial OR meta-analysis OR systematic review)",
+        "strategy": "Targeted search for high-quality evidence comparing sponging to other antipyretic methods in children",
+        "total_hits": 311,
+        "returned": [
+          "40847562",
+          "31881621",
+          "31981710",
+          "40286466",
+          "37708601",
+          "38689310",
+          "41712811",
+          "26312955",
+          "18211998",
+          "40618387",
+          "39162571",
+          "32442828",
+          "39938855",
+          "17332198",
+          "14998225",
+          "31274602",
+          "21974764",
+          "25181557",
+          "10839074",
+          "24484859",
+          "31250761",
+          "21883125",
+          "40396501",
+          "28558384",
+          "33181557"
+        ],
+        "querytranslation": "((\"tepid\"[All Fields] AND (\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields])) OR ((\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields]) AND (\"baths\"[MeSH Terms] OR \"baths\"[All Fields] OR \"bath\"[All Fields])) OR ((\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields]) AND (\"bathes\"[All Fields] OR \"bathings\"[All Fields] OR \"baths\"[MeSH Terms] OR \"baths\"[All Fields] OR \"bathe\"[All Fields] OR \"bathed\"[All Fields] OR \"bathing\"[All Fields])) OR ((\"external\"[All Fields] OR \"externally\"[All Fields] OR \"externals\"[All Fields]) AND (\"cooled\"[All Fields] OR \"cooling\"[All Fields] OR \"coolings\"[All Fields] OR \"cools\"[All Fields])) OR ((\"physical examination\"[MeSH Terms] OR (\"physical\"[All Fields] AND \"examination\"[All Fields]) OR \"physical examination\"[All Fields] OR \"physical\"[All Fields] OR \"physically\"[All Fields] OR \"physicals\"[All Fields]) AND (\"method s\"[All Fields] OR \"methods\"[MeSH Terms] OR \"methods\"[All Fields] OR \"method\"[All Fields] OR \"methods\"[MeSH Subheading]))) AND (\"antipyretics\"[Pharmacological Action] OR \"antipyretics\"[Supplementary Concept] OR \"antipyretics\"[All Fields] OR \"antipyretic\"[All Fields] OR \"antipyretics\"[MeSH Terms] OR ((\"fever\"[MeSH Terms] OR \"fever\"[All Fields] OR \"fevers\"[All Fields]) AND (\"reduction\"[All Fields] OR \"reductions\"[All Fields])) OR ((\"temperature\"[MeSH Terms] OR \"temperature\"[All Fields] OR \"temperatures\"[All Fields] OR \"temperature s\"[All Fields]) AND (\"reduction\"[All Fields] OR \"reductions\"[All Fields]))) AND (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields] OR (\"paediatrics\"[All Fields] OR \"pediatrics\"[MeSH Terms] OR \"pediatrics\"[All Fields] OR \"paediatric\"[All Fields] OR \"pediatric\"[All Fields]) OR (\"paediatrics\"[All Fields] OR \"pediatrics\"[MeSH Terms] OR \"pediatrics\"[All Fields] OR \"paediatric\"[All Fields] OR \"pediatric\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]))"
+      },
+      {
+        "query": "(sponging OR sponge bath) AND (acetaminophen OR paracetamol OR ibuprofen OR antipyretics) AND (fever OR pyrexia) AND (child OR children OR infant) AND (efficacy OR effectiveness OR comparison)",
+        "strategy": "Focused search comparing sponge bathing with pharmacological antipyretics in febrile children",
+        "total_hits": 45,
+        "returned": [
+          "40847562",
+          "11876124",
+          "24484859",
+          "19242030",
+          "12588622",
+          "38322388",
+          "38596442",
+          "9141257",
+          "42497433",
+          "12076499",
+          "42964456",
+          "9115527",
+          "37524553",
+          "24479070",
+          "16096897",
+          "9425385",
+          "2320489",
+          "11936311",
+          "1671951",
+          "26482129",
+          "41507938",
+          "23622106",
+          "1286550",
+          "9291905",
+          "3978484"
+        ],
+        "querytranslation": "(\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields] OR ((\"porifera\"[MeSH Terms] OR \"porifera\"[All Fields] OR \"sponge\"[All Fields] OR \"sponges\"[All Fields] OR \"sponged\"[All Fields] OR \"sponging\"[All Fields]) AND (\"baths\"[MeSH Terms] OR \"baths\"[All Fields] OR \"bath\"[All Fields]))) AND (\"acetaminophen\"[Supplementary Concept] OR \"acetaminophen\"[All Fields] OR \"acetaminophen\"[MeSH Terms] OR \"paracetamol\"[All Fields] OR \"acetaminophen s\"[All Fields] OR \"acetaminophene\"[All Fields] OR \"acetaminophens\"[All Fields] OR \"paracetamol s\"[All Fields] OR \"paracetamols\"[All Fields] OR (\"acetaminophen\"[Supplementary Concept] OR \"acetaminophen\"[All Fields] OR \"acetaminophen\"[MeSH Terms] OR \"paracetamol\"[All Fields] OR \"acetaminophen s\"[All Fields] OR \"acetaminophene\"[All Fields] OR \"acetaminophens\"[All Fields] OR \"paracetamol s\"[All Fields] OR \"paracetamols\"[All Fields]) OR (\"ibuprofen\"[Supplementary Concept] OR \"ibuprofen\"[All Fields] OR \"ibuprofen\"[MeSH Terms] OR \"ibuprofen s\"[All Fields] OR \"ibuprofens\"[All Fields]) OR (\"antipyretics\"[Pharmacological Action] OR \"antipyretics\"[Supplementary Concept] OR \"antipyretics\"[All Fields] OR \"antipyretic\"[All Fields] OR \"antipyretics\"[MeSH Terms])) AND (\"fever\"[MeSH Terms] OR \"fever\"[All Fields] OR \"fevers\"[All Fields] OR (\"fever\"[MeSH Terms] OR \"fever\"[All Fields] OR \"pyrexia\"[All Fields] OR \"pyrexias\"[All Fields])) AND (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields] OR (\"child\"[MeSH Terms] OR \"child\"[All Fields] OR \"children\"[All Fields] OR \"child s\"[All Fields] OR \"children s\"[All Fields] OR \"childrens\"[All Fields] OR \"childs\"[All Fields]) OR (\"infant\"[MeSH Terms] OR \"infant\"[All Fields] OR \"infants\"[All Fields] OR \"infant s\"[All Fields])) AND (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields] OR (\"effect\"[All Fields] OR \"effecting\"[All Fields] OR \"effective\"[All Fields] OR \"effectively\"[All Fields] OR \"effectiveness\"[All Fields] OR \"effectivenesses\"[All Fields] OR \"effectives\"[All Fields] OR \"effectivities\"[All Fields] OR \"effectivity\"[All Fields] OR \"effects\"[All Fields]) OR (\"comparison\"[All Fields] OR \"comparisons\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "40847562",
+        "title": "Effectiveness and safety of interventions for fever-associated discomfort in children: A systematic review.",
+        "year": 2025,
+        "score": 24,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          1
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9115527",
+        "title": "The efficacy of tepid sponge bathing to reduce fever in young children.",
+        "year": 1997,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          1,
+          15,
+          12
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19242030",
+        "title": "Comparative effectiveness of tepid sponging and antipyretic drug versus only antipyretic drug in the management of fever among children: a randomized controlled trial.",
+        "year": 2009,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          6,
+          4
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24484859",
+        "title": "Febrile seizures.",
+        "year": 2014,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          20,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31981710",
+        "title": "First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis.",
+        "year": 2020,
+        "score": 13,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          2,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6341671",
+        "title": "Tepid sponging.",
+        "year": 1983,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "11876124",
+        "title": "Antipyretics in children.",
+        "year": 2002,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          10,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11936311",
+        "title": "Tepid sponging and paracetamol for reduction of body temperature in febrile children.",
+        "year": 2002,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "9141257",
+        "title": "Evaluation of sponging and antipyretic medication to reduce body temperature in febrile children.",
+        "year": 1997,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          8,
+          8
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38322388",
+        "title": "Is tepid sponging more effective than paracetamol at relieving fever in febrile children in hot tropical climates? a mini review.",
+        "year": 2021,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          16,
+          6
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38596442",
+        "title": "Fever assessment in children under five: Are we following the guidelines?",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          17,
+          7
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42964456",
+        "title": "Comparison of national and international pediatric fever clinical practice guidelines: A systematic review.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          21,
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42497433",
+        "title": "Maternal knowledge, attitudes, and practices regarding childhood fever: a cross-sectional study.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          25,
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31881621",
+        "title": "Evaluation of Hydrocodone/Acetaminophen for Pediatric Laceration Repair: A Randomized Trial.",
+        "year": 2020,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12804512",
+        "title": "Physical methods for treating fever in children.",
+        "year": 2003,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34709556",
+        "title": "Effect of Tepid Sponging Versus Warm Sponging on Body Temperature and Comfort among Under-Five Children with Pyrexia.",
+        "year": 2022,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Letter"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "35171437",
+        "title": "Effect of Tepid Sponging Versus Warm Sponging on Body Temperature and Comfort among Under-Five Children with Pyrexia: Correspondence.",
+        "year": 2022,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "40286466",
+        "title": "Randomized clinical trial of non-opioid pain medications after intracapsular adenotonsillectomy.",
+        "year": 2025,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18553033",
+        "title": "Tepid sponging plus dipyrone versus dipyrone alone for reducing body temperature in febrile children.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11938544",
+        "title": "[Ways to reduce fever: are luke-warm water baths still indicated?].",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8587746",
+        "title": "Assessing and managing the febrile child.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35212912",
+        "title": "Effect of Tepid Sponging Versus Warm Sponging on Body Temperature and Comfort among Under-Five Children with Pyrexia: Authors' Reply.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "37854067",
+        "title": "Diagnosis and treatment of Hymenoptera venom allergy: S2k Guideline of the German Society of Allergology and Clinical Immunology (DGAKI) in collaboration with the Arbeitsgemeinschaft für Berufs- und Umweltdermatologie e.V. (ABD), the Medical Association of German Allergologists (AeDA), the German Society of Dermatology (DDG), the German Society of Oto-Rhino-Laryngology, Head and Neck Surgery (DGHNOKC), the German Society of Pediatrics and Adolescent Medicine (DGKJ), the Society for Pediatric Allergy and Environmental Medicine (GPA), German Respiratory Society (DGP), and the Austrian Society for Allergy and Immunology (ÖGAI).",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39381601",
+        "title": "Rapid identification of primary atopic disorders (PAD) by a clinical landmark-guided, upfront use of genomic sequencing.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34191367",
+        "title": "Australian care givers' knowledge of and attitudes towards paediatric fever management.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8013170",
+        "title": "Tepid sponging to reduce temperature in febrile children in a tropical climate.",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36037017",
+        "title": "Hydrotherapeutic Heat Application as Support in Febrile Patients: A Scoping Review.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Scoping Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42361318",
+        "title": "Hyperthermia in a Teenager: Is it Just a Heat Stroke?",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Case Reports"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10878160",
+        "title": "Hypothermia and hyperthermia in children after resuscitation from cardiac arrest.",
+        "year": 2000,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37094636",
+        "title": "Evidence-based labor management: postpartum care after vaginal delivery (part 6).",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18723420",
+        "title": "Impact of fever on outcome in patients with stroke and neurologic injury: a comprehensive meta-analysis.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33663419",
+        "title": "Hyperthermia in a pediatric patient with neuroblastoma during anesthesia: a case report.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37708601",
+        "title": "Virtual reality facilitated exercise improves pain perception: A crossover study.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38689310",
+        "title": "Intermittent intravenous paracetamol versus continuous morphine in infants undergoing cardiothoracic surgery: a multi-center randomized controlled trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41712811",
+        "title": "[Not Available].",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26312955",
+        "title": "Tramadol versus codeine/acetaminophen after pediatric tonsillectomy: A prospective, double-blinded, randomized controlled trial.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18211998",
+        "title": "Randomized controlled trial of duration of analgesia following intravenous or rectal acetaminophen after adenotonsillectomy in children.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40618387",
+        "title": "Paracetamol-Diclofenac Versus Pentazocine-Diclofenac for Post-Caesarean Section Pain Relief: A Double Blind Randomized Controlled Trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Comparative Study"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39162571",
+        "title": "Blood pressure increase preceded spontaneous and paracetamol-induced, early ductal closure in very preterm infants.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32442828",
+        "title": "Subgroup analysis of the early paracetamol trial to preterm infants found haemodynamic changes and improved oxygenation.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39938855",
+        "title": "A randomized trial of postpartum ibuprofen in severe hypertensive disorders of pregnancy.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17332198",
+        "title": "A randomized, controlled trial of acetaminophen, ibuprofen, and codeine for acute pain relief in children with musculoskeletal trauma.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14998225",
+        "title": "The antipyretic effect of ibuprofen and acetaminophen in children.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31274602",
+        "title": "Effects of Perioperative Administration of Acetaminophen on Postoperative Shivering: A Randomized, Triple-Blind, Placebo-Controlled Trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21974764",
+        "title": "The efficacy and safety of valsartan in obese and non-obese pediatric hypertensive patients.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25181557",
+        "title": "Analgesic interaction between ondansetron and acetaminophen after tonsillectomy in children: the Paratron randomized, controlled trial.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10839074",
+        "title": "The effect of paracetamol, fentanyl, and systematic assessments on children's pain after tonsillectomy and adenoidectomy.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31250761",
+        "title": "The Effect of Viola Odorata L. Oil for Fever in Children: A Randomized Triple-blinded Placebo-controlled Clinical Trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21883125",
+        "title": "A randomised controlled trial of two analgesic techniques for paediatric tonsillectomy*.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40396501",
+        "title": "Opioid Analgesia Following Pediatric Adenotonsillectomy: A Randomized Clinical Trial.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28558384",
+        "title": "Randomized Controlled Trial Comparing Different Single Doses of Intravenous Paracetamol for Placement of Peripherally Inserted Central Catheters in Preterm Infants.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33181557",
+        "title": "Comparison of Monotherapy Versus Combination of Intravenous Ibuprofen and Propacetamol (Acetaminophen) for Reduction of Postoperative Opioid Administration in Children Undergoing Laparoscopic Hernia Repair: A Double-Blind Randomized Controlled Trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12588622",
+        "title": "Nursing management of fever in children: a systematic review.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12076499",
+        "title": "Paracetamol for treating fever in children.",
+        "year": 2002,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37524553",
+        "title": "PARIST study protocol: a phase I/II randomised, controlled clinical trial to assess the feasibility, safety and effectiveness of paracetamol in resolving acute kidney injury in children with severe malaria.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24479070",
+        "title": "Comparison of cold water sponging and acetaminophen in control of Fever among children attending a tertiary hospital in South Nigeria.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16096897",
+        "title": "When fever, paracetamol? Theory and practice in a paediatric outpatient clinic.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9425385",
+        "title": "Efficacy of tepid sponging versus paracetamol in reducing temperature in febrile children.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2320489",
+        "title": "Efficacy of sponging vs acetaminophen for reduction of fever. Sponging Study Group.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1671951",
+        "title": "Risks and benefits of paracetamol antipyresis in young children with fever of presumed viral origin.",
+        "year": 1991,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26482129",
+        "title": "Fever phobia: a comparison survey between caregivers in the inpatient ward and caregivers at the outpatient department in a children's hospital in China.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41507938",
+        "title": "A phase I/II randomized controlled clinical trial to assess the feasibility, safety, and preliminary effectiveness of paracetamol in resolving acute kidney injury in children with severe malaria.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Clinical Trial, Phase II",
+          "Clinical Trial, Phase I"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23622106",
+        "title": "Beliefs and practices regarding childhood fever among parents: a cross-sectional study from Palestine.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1286550",
+        "title": "Antipyretic therapy in the febrile child.",
+        "year": 1992,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9291905",
+        "title": "Effect of paracetamol on parasite clearance time in Plasmodium falciparum malaria.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3978484",
+        "title": "Evaluation of sponging to reduce body temperature in febrile children.",
+        "year": 1985,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 6.4,
+      "retrieval_s": 16.07,
+      "translation_s": 23.91,
+      "synthesis_s": 20.77,
+      "synthesis_first_token_s": 1.99,
+      "total_s": 67.15,
+      "crossexam_s": 10.67,
+      "total_with_crossexam_net_s": 77.82
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 322,
+        "output_tokens": 285,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2067,
+        "output_tokens": 1050,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 5771,
+        "output_tokens": 786,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6735,
+        "output_tokens": 814,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 0.0
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Tepid sponging may bring a child's temperature down slightly faster in the first 30–60 minutes, but it provides no meaningful advantage over fever-reducing medication by the 1–2 hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030].",
+          "section": "The short answer",
+          "pmids": [
+            "9115527",
+            "19242030"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 1,
+          "text": "Current guidelines and systematic reviews recommend against tepid sponging as a fever treatment [PMID: 40847562] [PMID: 38322388].",
+          "section": "The short answer",
+          "pmids": [
+            "40847562",
+            "38322388"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "**No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster in the first 30–60 minutes, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].",
+          "section": "Key findings",
+          "pmids": [
+            "9115527",
+            "19242030"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 3,
+          "text": "**Sponging increases distress.** Both trials found significantly higher discomfort scores (crying, shivering, goosebumps) in sponge-bathed children [PMID: 9115527] [PMID: 19242030]. A 2025 systematic review confirmed that tepid sponging was \"associated with increased discomfort\" [PMID: 40847562].",
+          "section": "Key findings",
+          "pmids": [
+            "9115527",
+            "19242030",
+            "40847562"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2025",
+              "value": 2025,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Paracetamol alone is more effective.** A meta-analysis of tropical-climate studies found tepid sponging alone was significantly less effective than paracetamol at making children afebrile at 2 hours (RR = 0.25) [PMID: 38322388].",
+          "section": "Key findings",
+          "pmids": [
+            "38322388"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.25",
+              "value": 0.25,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Medication outperforms sponging after the first half hour.** In a 224-child trial, sponging beat antipyretics only during the first 30 minutes; after 60 minutes, all three medications (aspirin, paracetamol, ibuprofen) were superior [PMID: 9141257].",
+          "section": "Key findings",
+          "pmids": [
+            "9141257"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "224",
+              "value": 224,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 6,
+          "text": "**Guidelines lean against it.** The UK NICE guideline recommends refraining from tepid sponging [PMID: 38596442]. A comparison of 11 international guidelines found only partial agreement (64%) on sponging, with most advising against it [PMID: 42964456].",
+          "section": "Key findings",
+          "pmids": [
+            "38596442",
+            "42964456"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "11",
+              "value": 11,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "64",
+              "value": 64,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**One older review disagrees.** A 2002 Indian review recommended combining tepid sponging with paracetamol as the \"best way\" to control temperature, but this predates the stronger trial evidence and current guidelines [PMID: 11876124].",
+          "section": "Key findings",
+          "pmids": [
+            "11876124"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2002",
+              "value": 2002,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Whether sponging has any role in settings where antipyretic drugs are unavailable** — most trials always gave medication alongside sponging.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 9,
+          "text": "**Whether water temperature, duration, or technique variations could reduce discomfort** while preserving any cooling benefit — this has not been systematically studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Long-term outcomes** — all studies measured temperature over only 2–3 hours.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Multiple randomized controlled trials, a meta-analysis, and a 2025 systematic review all converge on the same conclusion: tepid sponging adds discomfort without meaningful fever reduction beyond what medication provides.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The one dissenting source is older and narrative.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 15,
+        "numbers_matched": 12,
+        "flagged": 3
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Tepid sponging may bring a child's temperature down faster in the first hour, but it provides no meaningful advantage over fever-reducing medication by the 2-hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030].",
+          "section": "The short answer",
+          "pmids": [
+            "9115527",
+            "19242030"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 1,
+          "text": "Current guidelines and systematic reviews recommend against tepid sponging as a fever treatment [PMID: 40847562] [PMID: 38322388].",
+          "section": "The short answer",
+          "pmids": [
+            "40847562",
+            "38322388"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "**No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster during the first hour, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].",
+          "section": "Key findings",
+          "pmids": [
+            "9115527",
+            "19242030"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Sponging increases distress.** Both trials found significantly higher discomfort scores (crying, shivering, goosebumps) in sponge-bathed children [PMID: 9115527] [PMID: 19242030]. A 2025 systematic review confirmed that tepid sponging, despite reducing temperature, was \"associated with increased discomfort\" [PMID: 40847562].",
+          "section": "Key findings",
+          "pmids": [
+            "9115527",
+            "19242030",
+            "40847562"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2025",
+              "value": 2025,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Paracetamol alone is more effective.** A meta-analysis of tropical-climate studies found tepid sponging alone was significantly less effective than paracetamol at making children afebrile at 2 hours (RR = 0.25, 95% CI 0.08–0.79) [PMID: 38322388].",
+          "section": "Key findings",
+          "pmids": [
+            "38322388"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.25",
+              "value": 0.25,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.08",
+              "value": 0.08,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.79",
+              "value": 0.79,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Medication outperforms sponging after the first 30 minutes.** In a trial of children aged 6 months to 5 years, sponging was more effective than all three medications only during the first 30 minutes; after 60 minutes, each medication (aspirin, paracetamol, ibuprofen) became superior to sponging with tepid water in reducing body temperature [PMID: 9141257].",
+          "section": "Key findings",
+          "pmids": [
+            "9141257"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "5",
+              "value": 5,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "60",
+              "value": 60,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Guidelines lean against it.** The UK NICE guideline recommends refraining from the use of tepid sponging [PMID: 38596442]. A comparison of 11 international guidelines found only partial agreement (64%) on tepid sponging recommendations [PMID: 42964456].",
+          "section": "Key findings",
+          "pmids": [
+            "38596442",
+            "42964456"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "11",
+              "value": 11,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "64",
+              "value": 64,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**One older review disagrees.** A 2002 Indian review recommended combining tepid sponging with paracetamol as the \"best way\" to control temperature, but this predates the stronger trial evidence and current guidelines [PMID: 11876124].",
+          "section": "Key findings",
+          "pmids": [
+            "11876124"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2002",
+              "value": 2002,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Whether sponging has any role in settings where antipyretic drugs are unavailable** — most trials always gave medication alongside sponging.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 9,
+          "text": "**Whether water temperature, duration, or technique variations could reduce discomfort** while preserving any cooling benefit — this has not been systematically studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Long-term outcomes** — all studies measured temperature over only 2–3 hours.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Multiple randomized controlled trials, a meta-analysis, and a 2025 systematic review all converge on the same conclusion: tepid sponging adds discomfort without meaningful fever reduction beyond what medication provides.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The one dissenting source is older and narrative.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 16,
+        "numbers_matched": 16,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"Tepid sponging may bring a child's temperature down slightly faster in the first 30–60 minutes, but it provides no meaningful advantage over fever-reducing medication by the 1–2 hour mark — and it makes children more uncomfortable [PMID: 9115527] [PMID: 19242030].\"\n  Numbers not found in the cited abstract(s): 60\n- \"**No lasting temperature benefit.** Children who received tepid sponging plus paracetamol cooled faster in the first 30–60 minutes, but by 2 hours their temperatures were the same as children who received paracetamol alone [PMID: 9115527] [PMID: 19242030].\"\n  Numbers not found in the cited abstract(s): 60\n- \"**Medication outperforms sponging after the first half hour.** In a 224-child trial, sponging beat antipyretics only during the first 30 minutes; after 60 minutes, all three medications (aspirin, paracetamol, ibuprofen) were superior [PMID: 9141257].\"\n  Numbers not found in the cited abstract(s): 224"
+  },
+  "question_id": "T102",
+  "question": "Is a tepid sponge bath a good way to reduce fever in children?",
+  "captured_at": "2026-12-01T18:51:35Z"
+}

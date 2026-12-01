@@ -1,0 +1,2705 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can l-theanine supplements reduce stress and anxiety?",
+    "session": {
+      "id": "52f78e54-bbe7-43f8-a990-43f798a068e2",
+      "created": "2026-12-01T19:03:23Z",
+      "sealed": "2026-12-01T19:04:57Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can l-theanine supplements reduce stress and anxiety?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "l-theanine stress anxiety",
+          "strategy": "Broad search for any studies on l-theanine and stress or anxiety"
+        },
+        {
+          "query": "(l-theanine OR theanine OR gamma-glutamylethylamide) AND (stress OR anxiety OR anxiolytic) AND (supplementation OR supplement OR oral)",
+          "strategy": "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context"
+        },
+        {
+          "query": "(l-theanine OR theanine) AND (anxiety OR stress OR cortisol OR relaxation OR anxiolytic) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+          "strategy": "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress"
+        },
+        {
+          "query": "(l-theanine OR theanine OR \"Camellia sinensis\" amino acid) AND (\"Anxiety\"[MeSH] OR \"Stress, Psychological\"[MeSH] OR \"Stress, Physiological\"[MeSH]) AND (humans[MeSH])",
+          "strategy": "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "31758301",
+        "doi": "10.1007/s11130-019-00771-5",
+        "title": "The Effects of Green Tea Amino Acid L-Theanine Consumption on the Ability to Manage Stress and Anxiety Levels: a Systematic Review.",
+        "authors": [
+          "Williams Jackson L",
+          "Everett Julian M",
+          "D'Cunha Nathan M",
+          "Sergi Domenico",
+          "Georgousopoulou Ekavi N",
+          "Keegan Richard J",
+          "McKune Andrew J",
+          "Mellor Duane D",
+          "Anstice Nicola",
+          "Naumovski Nenad"
+        ],
+        "journal": "Plant foods for human nutrition (Dordrecht, Netherlands)",
+        "year": 2020,
+        "abstract": "The green tea amino acid, L-theanine (L-THE) is associated with several health benefits, including improvements in mood, cognition and a reduction of stress and anxiety-like symptoms. This systematic review evaluated the effect of pure L-THE intake, in the form of orally administered nutritional supplements, on stress responses and anxiety levels in human randomised controlled trials. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) checklist, 9 peer-reviewed journal articles were identified where L-THE as a supplement was compared to a control. Our findings suggest that supplementation of 200-400 mg/day of L-THE may assist in the reduction of stress and anxiety in people exposed to stressful conditions. Despite this finding, longer-term and larger cohort clinical studies, including those where L-THE is incorporated into the diet regularly, are needed to clinically justify the use of L-THE as a therapeutic agent to reduce stress and anxiety in people exposed to stressful conditions.",
+        "plain_title": "Review of L-Theanine Supplements for Stress and Anxiety Relief",
+        "plain_summary": "A review of 9 controlled studies found that L-theanine supplements from green tea are associated with improvements in mood and reductions in stress and anxiety symptoms, though the review's full conclusions were cut off.",
+        "selected": true,
+        "ranking": {
+          "score": 28,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          7,
+          1
+        ]
+      },
+      {
+        "pmid": "31623400",
+        "doi": "10.3390/nu11102362",
+        "title": "Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial.",
+        "authors": [
+          "Hidese Shinsuke",
+          "Ogawa Shintaro",
+          "Ota Miho",
+          "Ishida Ikki",
+          "Yasukawa Zenta",
+          "Ozeki Makoto",
+          "Kunugi Hiroshi"
+        ],
+        "journal": "Nutrients",
+        "year": 2019,
+        "abstract": "This randomized, placebo-controlled, crossover, and double-blind trial aimed to examine the possible effects of four weeks L-theanine administration on stress-related symptoms and cognitive functions in healthy adults. Participants were 30 individuals (nine men and 21 women; age: 48.3 ± 11.9 years) who had no major psychiatric illness. L-theanine (200 mg/day) or placebo tablets were randomly and blindly assigned for four-week administration. For stress-related symptoms, Self-rating Depression Scale, State-Trait Anxiety Inventory-trait, and Pittsburgh Sleep Quality Index (PSQI) scores decreased after L-theanine administration (p = 0.019, 0.006, and 0.013, respectively). The PSQI subscale scores for sleep latency, sleep disturbance, and use of sleep medication reduced after L-theanine administration, compared to the placebo administration (all p < 0.05). For cognitive functions, verbal fluency and executive function scores improved after L-theanine administration (p = 0.001 and 0.031, respectively). Stratified analyses revealed that scores for verbal fluency (p = 0.002), especially letter fluency (p = 0.002), increased after L-theanine administration, compared to the placebo administration, in individuals who were sub-grouped into the lower half by the median split based on the mean pretreatment scores. Our findings suggest that L-theanine has the potential to promote mental health in the general population with stress-related ailments and cognitive impairments.",
+        "plain_title": "Four Weeks of L-Theanine Reduced Stress and Improved Sleep",
+        "plain_summary": "In a carefully controlled study of 30 healthy adults, taking 200 mg/day of L-theanine for four weeks reduced symptoms of depression, anxiety, and improved sleep quality compared to a dummy pill.",
+        "selected": true,
+        "ranking": {
+          "score": 20,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "pmid": "42410082",
+        "doi": "10.1038/s41380-026-03727-9",
+        "title": "Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials.",
+        "authors": [
+          "Gerolymos Cyril",
+          "Saddier Elisa",
+          "Boyer Laurent",
+          "Fond Guillaume"
+        ],
+        "journal": "Molecular psychiatry",
+        "year": 2026,
+        "abstract": "BACKGROUND: L-theanine, an amino acid derived from green tea, has been suggested to alleviate affective symptoms and enhance cognitive performance, but its clinical relevance remains uncertain.\n\nMETHODS: We conducted a systematic review and meta-analysis of 31 randomised controlled trials (n = 1168) comparing oral L-theanine with placebo in healthy and clinical populations. The primary outcome was the acute effect of a single dose on stress in healthy adults. Secondary outcomes included clinical measures (stress after repeated dosing, anxiety, depressive symptoms, and fatigue) and cognitive measures (reaction times and attention tasks with single and repeated doses). Safety was assessed by comparing dropout rates and reasons between L-theanine and placebo groups.\n\nRESULTS: A single 200 mg dose taken 30-60 min before cognitive testing significantly improved choice reaction time (Standardised Mean Difference [SMD] = 0.51; 95% CI, 0.25-0.77), indicating enhanced attention. The reduction in acute stress was modest (SMD = 0.31) and largely influenced by studies with a high risk of bias. No significant effect on fatigue was observed. Excluding one outlier, a significant reduction in depressive symptoms following a single dose in healthy individuals was found (SMD = 0.69; 95% CI, 0.13-1.25) with low heterogeneity. Anxiety effects were inconsistent and non-significant except for one study on psychotic anxiety (SMD = 0.54; 400 mg/day for 8 weeks). No serious adverse events were reported.\n\nCONCLUSIONS: L-theanine is safe and shows a robust short-term benefit on attention in healthy adults, with a potential antidepressant effect warranting confirmation in high-quality trials, especially in clinical populations.",
+        "plain_title": "Large Analysis of 31 Studies on L-Theanine's Mental Effects",
+        "plain_summary": "A large-scale analysis combining 31 studies with 1,168 participants examined whether L-theanine truly reduces stress, anxiety, depression, and fatigue and improves thinking ability, though the full results were not shown in this excerpt.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          9,
+          10,
+          6
+        ]
+      },
+      {
+        "pmid": "16930802",
+        "doi": "10.1016/j.biopsycho.2006.06.006",
+        "title": "L-Theanine reduces psychological and physiological stress responses.",
+        "authors": [
+          "Kimura Kenta",
+          "Ozeki Makoto",
+          "Juneja Lekh Raj",
+          "Ohira Hideki"
+        ],
+        "journal": "Biological psychology",
+        "year": 2007,
+        "abstract": "L-Theanine is an amino acid contained in green tea leaves which is known to block the binding of L-glutamic acid to glutamate receptors in the brain. Because the characteristics of L-Theanine suggest that it may influence psychological and physiological states under stress, the present study examined these possible effects in a laboratory setting using a mental arithmetic task as an acute stressor. Twelve participants underwent four separate trials: one in which they took L-Theanine at the start of an experimental procedure, one in which they took L-Theanine midway, and two control trials in which they either took a placebo or nothing. The experimental sessions were performed by double-blind, and the order of them was counterbalanced. The results showed that L-Theanine intake resulted in a reduction in the heart rate (HR) and salivary immunoglobulin A (s-IgA) responses to an acute stress task relative to the placebo control condition. Moreover, analyses of heart rate variability indicated that the reductions in HR and s-IgA were likely attributable to an attenuation of sympathetic nervous activation. Thus, it was suggested that the oral intake of L-Theanine could cause anti-stress effects via the inhibition of cortical neuron excitation.",
+        "plain_title": "L-Theanine Lowered Mental and Physical Stress Responses",
+        "plain_summary": "In a small study of 12 people given a stressful math task, taking L-theanine reduced both psychological feelings of stress and physical stress responses in the body.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          6,
+          8,
+          3
+        ]
+      },
+      {
+        "pmid": "39854799",
+        "doi": "10.1016/j.nutres.2024.12.008",
+        "title": "l-theanine: From tea leaf to trending supplement - does the science match the hype for brain health and relaxation?",
+        "authors": [
+          "Dashwood Roderick",
+          "Visioli Francesco"
+        ],
+        "journal": "Nutrition research (New York, N.Y.)",
+        "year": 2025,
+        "abstract": "l-Theanine is a unique non-protein amino acid found abundantly in tea leaves. Interest in its potential use as a dietary supplement has surged recently, especially claims related to promoting relaxation and cognitive enhancement. This review surveys the chemistry, metabolism, and purported biological activities of l-theanine. It is well absorbed from the intestine and can cross the blood-brain barrier. Some studies suggest l-theanine may increase alpha waves in the brain associated with relaxation and selective attention, reduce stress and anxiety, and improve sleep quality, though findings are often inconsistent. Potential neuroprotective and anti-seizure effects have also been reported in animal models. When combined with caffeine, l-theanine may improve cognitive performance, alertness and focus. However, the evidence supporting many health claims remains limited, especially the lack of rigorous human clinical trials. While l-theanine exhibits a good safety profile based on toxicology studies, caution is warranted regarding the purported health benefits, until stronger scientific substantiation emerges. Overall, the mechanisms of action and therapeutic potential of l-theanine require further investigation, given the current interest and increasing popularity of this nutraceutical supplement marketed for brain health and relaxation. In the absence of well-designed and carefully controlled human clinical trials, we would urge caution in the use of l-theanine supplements at pharmacologic doses by the wider population, and believe that the science does not yet match the hype behind this trending supplement for brain health and relaxation.",
+        "plain_title": "Does L-Theanine Really Help Relaxation and Brain Health?",
+        "plain_summary": "This review found that L-theanine can enter the brain and may promote relaxation, reduce stress and anxiety, and improve sleep, but noted that research findings are not entirely consistent and more evidence is needed.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          2
+        ]
+      },
+      {
+        "pmid": "26797633",
+        "doi": "10.3390/nu8010053",
+        "title": "Anti-Stress, Behavioural and Magnetoencephalography Effects of an L-Theanine-Based Nutrient Drink: A Randomised, Double-Blind, Placebo-Controlled, Crossover Trial.",
+        "authors": [
+          "White David J",
+          "de Klerk Suzanne",
+          "Woods William",
+          "Gondalia Shakuntla",
+          "Noonan Chris",
+          "Scholey Andrew B"
+        ],
+        "journal": "Nutrients",
+        "year": 2016,
+        "abstract": "L-theanine (γ-glutamylethylamide) is an amino acid found primarily in the green tea plant. This study explored the effects of an L-theanine-based nutrient drink on mood responses to a cognitive stressor. Additional measures included an assessment of cognitive performance and resting state alpha oscillatory activity using magnetoencephalography (MEG). Thirty-four healthy adults aged 18-40 participated in this double-blind, placebo-controlled, balanced crossover study. The primary outcome measure, subjective stress response to a multitasking cognitive stressor, was significantly reduced one hour after administration of the L-theanine drink when compared to placebo. The salivary cortisol response to the stressor was reduced three hours post-dose following active treatment. No treatment-related cognitive performance changes were observed. Resting state alpha oscillatory activity was significantly greater in posterior MEG sensors after active treatment compared to placebo two hours post-dose; however, this effect was only apparent for those higher in trait anxiety. This change in resting state alpha oscillatory activity was not correlated with the change in subjective stress response or the cortisol response, suggesting further research is required to assess the functional relevance of these treatment-related changes in resting alpha activity. These findings further support the anti-stress effects of L-theanine.",
+        "plain_title": "L-Theanine Drink Reduced Stress During Challenging Mental Tasks",
+        "plain_summary": "In a well-controlled study of 34 healthy adults, an L-theanine-based drink significantly reduced feelings of stress one hour after consumption when participants were given a demanding multitasking challenge.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          17,
+          7
+        ]
+      },
+      {
+        "pmid": "16971751",
+        "doi": "10.1002/biof.5520260305",
+        "title": "Relaxation and immunity enhancement effects of gamma-aminobutyric acid (GABA) administration in humans.",
+        "authors": [
+          "Abdou Adham M",
+          "Higashiguchi S",
+          "Horie K",
+          "Kim Mujo",
+          "Hatta H",
+          "Yokogoshi H"
+        ],
+        "journal": "BioFactors (Oxford, England)",
+        "year": 2006,
+        "abstract": "The effect of orally administrated gamma-aminobutyric acid (GABA) on relaxation and immunity during stress has been investigated in humans. Two studies were conducted. The first evaluated the effect of GABA intake by 13 subjects on their brain waves. Electroencephalograms (EEG) were obtained after 3 tests on each volunteer as follows: intake only water, GABA, or L-theanine. After 60 minutes of administration, GABA significantly increases alpha waves and decreases beta waves compared to water or L-theanine. These findings denote that GABA not only induces relaxation but also reduces anxiety. The second study was conducted to see the role of relaxant and anxiolytic effects of GABA intake on immunity in stressed volunteers. Eight acrophobic subjects were divided into 2 groups (placebo and GABA). All subjects were crossing a suspended bridge as a stressful stimulus. Immunoglobulin A (IgA) levels in their saliva were monitored during bridge crossing. Placebo group showed marked decrease of their IgA levels, while GABA group showed significantly higher levels. In conclusion, GABA could work effectively as a natural relaxant and its effects could be seen within 1 hour of its administration to induce relaxation and diminish anxiety. Moreover, GABA administration could enhance immunity under stress conditions.",
+        "plain_title": "GABA Supplement Promoted Relaxation More Than L-Theanine",
+        "plain_summary": "This study compared GABA (a different supplement) to L-theanine and water, finding that GABA increased relaxation-related brain waves and reduced anxiety-related brain waves more than L-theanine did in 13 people.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          13,
+          7,
+          4
+        ]
+      },
+      {
+        "pmid": "35565828",
+        "doi": "10.3390/nu14091863",
+        "title": "Effect of a Combination of Magnesium, B Vitamins, Rhodiola, and Green Tea (L-Theanine) on Chronically Stressed Healthy Individuals-A Randomized, Placebo-Controlled Study.",
+        "authors": [
+          "Noah Lionel",
+          "Morel Veronique",
+          "Bertin Claire",
+          "Pouteau Etienne",
+          "Macian Nicolas",
+          "Dualé Christian",
+          "Pereira Bruno",
+          "Pickering Gisèle"
+        ],
+        "journal": "Nutrients",
+        "year": 2022,
+        "abstract": "The effect of a combination of magnesium, vitamins B6, B9, B12, rhodiola and green tea/L-theanine (Mg-Teadiola) on stress was evaluated in chronically stressed, otherwise healthy individuals. Effects on stress-related quality-of-life parameters (sleep and perception of pain) were also explored. Adults with stress for ≥1 month, scoring ≥14 points on the Depression Anxiety Stress Scale (DASS)-42 questionnaire, were randomized (1:1) to receive oral Mg-Teadiola (n = 49) or a placebo (n = 51), for 28 days, with a follow-up assessment on Day 56 (NCT04391452). The primary endpoint was the change in the DASS-42 stress score from baseline to Day 28 with Mg-Teadiola versus placebo. The DASS-42 stress scores significantly decreased from baseline to Day 28 with Mg-Teadiola versus placebo (effect size, 0.29; 95% CI [0.01, 0.57]; p = 0.04). Similar reductions were observed on Day 14 (p = 0.006) and Day 56 (p = 0.02). A significant reduction in sensitivity to cold pain (p = 0.01) and a trend for lower sensitivity to warm pain was observed (p = 0.06) on Day 28. Improvements in daytime dysfunction due to sleepiness (Pittsburgh Sleep Quality Index-7 component score) were reported on Day 28, and were significant on Day 56 (p < 0.001). Mg-Teadiola is effective in managing stress in otherwise healthy individuals. Its beneficial effects on sleep and pain perception need further investigation.",
+        "plain_title": "Combined Supplement with L-Theanine Tested for Chronic Stress",
+        "plain_summary": "A study of 100 chronically stressed adults tested a combination supplement containing magnesium, B vitamins, rhodiola, and L-theanine, so the specific contribution of L-theanine alone to any stress reduction cannot be determined from this study.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          9,
+          11,
+          5
+        ]
+      },
+      {
+        "pmid": "38975711",
+        "doi": "10.1080/10253890.2024.2375588",
+        "title": "Impact of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality based active shooter training drill.",
+        "authors": [
+          "McAllister Matthew J",
+          "Martaindale M Hunter",
+          "Dillard Courtney C",
+          "McCullough Rory"
+        ],
+        "journal": "Stress (Amsterdam, Netherlands)",
+        "year": 2024,
+        "abstract": "Ingestion of L-theanine and L-tyrosine has been shown to reduce salivary stress biomarkers and improve aspects of cognitive performance in response to stress. However, there have been no studies to concurrently examine the impact of both L-theanine and L-tyrosine ingestion during a mental stress challenge (MSC) involving a brief cognitive challenge and a virtual reality based active shooter training drill. Thus, the purpose of this study was to determine the impact of ingestion of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality active shooter drill and cognitive challenge. The cognitive challenge involved a Stroop challenge and mental arithmetic. Eighty subjects (age = 21 ± 2.6 yrs; male = 46; female = 34) were randomly assigned L-tyrosine (n = 28; 2000 mg), L-theanine (n = 25; 200 mg), or placebo (n = 27) prior to MSC exposure. Saliva samples, state-anxiety inventory (SAI) scales, and heart rate (HR) were collected before and after exposure to the MSC. Saliva was analyzed for stress markers α-amylase (sAA) and secretory immunoglobulin A (SIgA). The MSC resulted in significant increases in sAA, SIgA, HR, and SAI. Ingestion of L-theanine and L-tyrosine did not impact markers of stress. However, the L-tyrosine treatment demonstrated significantly lower missed responses compared to the placebo treatment group during the Stroop challenge. These data demonstrate that ingestion of L-theanine or L-tyrosine does not impact markers of stress in response to a MSC but may impact cognitive performance. This study was pre-registered as a clinical trial (\"Impact of supplements on stress markers\": NCT05592561).",
+        "plain_title": "L-Theanine and L-Tyrosine Tested During Stressful Shooter Drill",
+        "plain_summary": "This study tested whether taking L-theanine along with another amino acid (L-tyrosine) could reduce stress hormones and improve mental performance during a high-stress virtual reality active shooter training scenario.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          12,
+          24,
+          18
+        ]
+      },
+      {
+        "pmid": "40977612",
+        "doi": "10.1080/15502783.2025.2564238",
+        "title": "Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.",
+        "authors": [
+          "Razazan Rouzbeh",
+          "Hemmatinafar Mohammad",
+          "Imanian Babak",
+          "Jahaniboushehri Nima",
+          "Rezaei Rasoul",
+          "Nazemzadegan Gholamhossein"
+        ],
+        "journal": "Journal of the International Society of Sports Nutrition",
+        "year": 2025,
+        "abstract": "BACKGROUND: Caffeine is a well-known ergogenic aid that can enhance physical and cognitive performance. However, it often induces side effects, such as anxiety and overstimulation, which can be problematic in high-pressure sports like wrestling. L-theanine, a non-stimulant amino acid found in tea, may help mitigate these effects by promoting a calm yet focused mental state. This study aimed to investigate the acute effects of caffeine, L-theanine, and their combination on physical performance, cognitive function, and anxiety in elite male wrestlers.\n\nMETHODS: In a double-blind, placebo-controlled, crossover design, 12 elite male wrestlers (21.8 ± 2.1 years) completed four test sessions under randomized conditions: placebo (PLA), caffeine (CAF; 3 mg/kg), L-theanine (THE; 3 mg/kg), and caffeine + L-theanine (CAF+THE; 3 mg/kg each). After 60 minutes, athletes performed the wall-squat test, vertical jump height (VJH), medicine ball throw (MBT), handgrip strength, and the Specific Wrestling Fitness Test (SWFT). Cognitive function was assessed pre- and post-SWFT using a computerized Stroop test. Anxiety was assessed using the State-Trait Anxiety Inventory (STAI), and side effects were recorded.\n\nRESULTS: CAF+THE outperformed PLA in wall-squat time (p = 0.001), MBT (p = 0.005), VJH (p = 0.011), and grip strength (p = 0.004). SWFT throw count was highest in CAF+THE versus all other conditions (p < 0.001). Post-SWFT Stroop reaction time was faster in CAF+THE than PLA (p = 0.004) and THE (p = 0.036), and accuracy was also higher (p = 0.009 vs PLA). CAF alone increased state anxiety compared to PLA (p = 0.021), while CAF+THE reduced anxiety to below placebo levels (8% incidence vs 33%). Trait anxiety was lower in CAF+THE compared to CAF (p = 0.018). The prevalence of caffeine-induced tachycardia (92%) was notably reduced under CAF+THE (17%).\n\nCONCLUSION: CAF+THE (3 mg/kg each) enhances elite wrestlers' strength, endurance, cognitive speed, and accuracy while reducing anxiety and physiological side effects commonly associated with caffeine alone. This combination represents a safe, practical supplement strategy for combat sports athletes who must maintain explosive performance and mental control under stress. Coaches are encouraged to trial CAF+THE protocols during training to personalize timing and dosage.",
+        "plain_title": "Caffeine Plus L-Theanine Tested in Elite Wrestlers' Performance",
+        "plain_summary": "This study on elite wrestlers found that combining L-theanine with caffeine may help reduce caffeine's side effects like anxiety and overstimulation while still maintaining the physical and mental performance benefits.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+            "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          18,
+          15,
+          23
+        ]
+      },
+      {
+        "pmid": "38758503",
+        "doi": "10.1007/s40120-024-00624-7",
+        "title": "Safety and Efficacy of AlphaWave® L-Theanine Supplementation for 28 Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+        "authors": [
+          "Moulin Marc",
+          "Crowley David C",
+          "Xiong Lora",
+          "Guthrie Najla",
+          "Lewis Erin D"
+        ],
+        "journal": "Neurology and therapy",
+        "year": 2024,
+        "abstract": "BACKGROUND: Prolonged periods of stress may lead to negative health consequences. AlphaWave® L-Theanine was safe and efficacious during an acute stress challenge. However, double-blind, placebo-controlled clinical trials investigating the longer term effects of L-theanine supplementation on stress are warranted.\n\nMETHODS: Thirty healthy adults (18-65 years) with moderate stress were randomized to AlphaWave® L-Theanine (400 mg L-theanine/day) or placebo (n = 15/group) for 28 days. Stress was assessed by salivary cortisol, Perceived Stress Scale (PSS) and Depression, Anxiety and Stress Scale-21; sleep was assessed by the Healthy People Sleep Quality Index and actigraphy device; cognition was assessed by Computerized Mental Performance Assessment System; mood was assessed by Profile of Mood States. All outcomes were measured at baseline, Days 14 and 28. Safety included vital signs, clinical chemistry, haematology and adverse events (AEs).\n\nRESULTS: All AEs were resolved by the end of the study period or upon subsequent follow up, and out of range laboratory values and changes in vital signs were deemed not clinically relevant following AlphaWave® L-Theanine supplementation. Participants supplemented with AlphaWave® L-Theanine had decreases of 12.92% (p = 0.051) and 17.98% (p = 0.04) in PSS scores after 14 and 28 days, respectively, while those on placebo had respective decreases of 9.74% (p = 0.061) and 17.88% (p = 0.009). There were no significant differences between groups for change in salivary cortisol. The AlphaWave® L-Theanine group demonstrated decreased time asleep after 28 days and significantly reduced light sleep after 14 and 28 days compared to placebo (p ≤ 0.040). The AlphaWave® L-Theanine group significantly improved by 21.79% and 21.33% in Stroop test correct reaction time after 14 and 28 days, respectively, while those on placebo improved after 28 days only (p = 0.005).\n\nCONCLUSIONS: AlphaWave® L-Theanine supplementation for 28 days was safe and significantly decreased perceived stress significantly decreased perceived stress and light sleep, improved sleep quality and enhanced cognitive attention in the studied population. Larger, randomized controlled trials with longer duration of AlphaWave® L-Theanine supplementation are warranted to reduce inter-individual variability and the potential placebo effect.\n\nTRIAL REGISTRATION: ClinicalTrials.gov identifier, NCT05808595.",
+        "plain_title": "28-Day L-Theanine Supplement Trial for Moderately Stressed Adults",
+        "plain_summary": "In a controlled study of 30 moderately stressed healthy adults, taking 400 mg/day of L-theanine for 28 days was tested for its effects on the stress hormone cortisol and self-reported stress and anxiety levels, though full results were not shown.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          8
+        ]
+      },
+      {
+        "pmid": "34562208",
+        "doi": "10.1007/s40120-021-00284-x",
+        "title": "A Randomized, Triple-Blind, Placebo-Controlled, Crossover Study to Investigate the Efficacy of a Single Dose of AlphaWave® L-Theanine on Stress in a Healthy Adult Population.",
+        "authors": [
+          "Evans Malkanthi",
+          "McDonald Alison C",
+          "Xiong Lora",
+          "Crowley David C",
+          "Guthrie Najla"
+        ],
+        "journal": "Neurology and therapy",
+        "year": 2021,
+        "abstract": "INTRODUCTION: Stress is a complex life occurrence essential for survival and goal achievement but can be damaging in excess. Because of the high prevalence of stress in North America, a safe supplement that effectively reduces stress is in demand. The objective of this study was to investigate the efficacy and safety of AlphaWave® L-Theanine on whole-scalp and frontal alpha power, midline theta power, and salivary cortisol in healthy, moderately stressed adults.\n\nMETHODS: This was a randomized, triple-blind, placebo-controlled, crossover study that consisted of two study periods with a 7-day washout. A single dose of AlphaWave® L-Theanine (200 mg) or placebo was administered. To induce stress, a mental arithmetic test (MAT) was administered before and after the dose. Electroencephalogram, salivary cortisol, blood pressure, heart rate, self-reported stress, adverse events, clinical chemistry, and hematology were assessed to evaluate efficacy and safety.\n\nRESULTS: Increases in heart rate, blood pressure, and self-reported stress and state anxiety indicated that participants experienced stress during the MAT. AlphaWave® L-Theanine led to a greater increase in frontal region and whole-scalp alpha power 3 h post-dose compared to placebo (p ≤ 0.050). Within groups, there were increases in alpha power, at 3 h with AlphaWave® L-Theanine, over the whole recording and during the eyes-open portions (p ≤ 0.048) of the alpha task. The changes in alpha wave activity are supported by greater decreases in salivary cortisol 1 h post-dose (p < 0.001) with AlphaWave® L-Theanine compared to placebo.\n\nCONCLUSION: This study was conducted during the SARS-CoV-2 pandemic, which has had a rapid and significant effect on both physical and mental health around the world. A single dose of AlphaWave® L-Theanine significantly increased frontal region alpha power compared to placebo in response to an acute stress challenge. These changes are indicative of relaxation in the brain and suggest a calming response. AlphaWave® L-Theanine was found to be safe and well tolerated by participants.\n\nTRIAL REGISTRATION: ClinicalTrials.gov identifier NCT04706494.\n\nStress is a complex part of life that is essential for survival and achieving goals. Too much stress, however, can be damaging. There is a high prevalence of stress in North America, creating a demand for a safe and effective supplement to reduce it. This study investigated the effectiveness and safety of AlphaWave® L-Theanine on brainwaves and salivary cortisol in healthy, moderately stressed adults facing an acute stressor. This was a randomized, triple-blind, placebo-controlled, crossover study that consisted of two study periods with a 7-day washout. A single dose of 200 mg of AlphaWave® L-Theanine or placebo was administered before and after a mental arithmetic test to elicit acute stress. Electroencephalogram, salivary cortisol, blood pressure, heart rate, self-reported stress, and safety were assessed to evaluate efficacy and safety. This study was conducted during the coronavirus pandemic, which has had a rapid and significant effect on both physical and mental health around the world. A single dose of AlphaWave® L-Theanine had significant positive effects on brainwaves, salivary cortisol, and self-reported state anxiety compared to the placebo in response to an acute stress challenge. These changes are indicative of relaxation in the brain and suggest a calming response in a moderately stressed but otherwise healthy population. AlphaWave® L-Theanine was found to be safe and well tolerated by participants.",
+        "plain_title": "Single Dose of L-Theanine Tested for Immediate Stress Relief",
+        "plain_summary": "A rigorously controlled study in moderately stressed healthy adults tested whether a single dose of L-theanine could immediately increase relaxation-related brain waves and lower cortisol (a stress hormone) compared to a dummy pill.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on l-theanine and stress or anxiety",
+            "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          12
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can l-theanine supplements reduce stress and anxiety?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 31758301\n**Title:** The Effects of Green Tea Amino Acid L-Theanine Consumption on the Ability to Manage Stress and Anxiety Levels: a Systematic Review.\n**Authors:** Williams Jackson L, Everett Julian M, D'Cunha Nathan M, Sergi Domenico, Georgousopoulou Ekavi N et al.\n**Journal:** Plant foods for human nutrition (Dordrecht, Netherlands) (2020)\n**Abstract:**\nThe green tea amino acid, L-theanine (L-THE) is associated with several health benefits, including improvements in mood, cognition and a reduction of stress and anxiety-like symptoms. This systematic review evaluated the effect of pure L-THE intake, in the form of orally administered nutritional supplements, on stress responses and anxiety levels in human randomised controlled trials. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) checklist, 9 peer-reviewed journal articles were identified where L-THE as a supplement was compared to a control. Our findings suggest that supplementation of 200-400 mg/day of L-THE may assist in the reduction of stress and anxiety in people exposed to stressful conditions. Despite this finding, longer-term and larger cohort clinical studies, including those where L-THE is incorporated into the diet regularly, are needed to clinically justify the use of L-THE as a therapeutic agent to reduce stress and anxiety in people exposed to stressful conditions.\n\n---\n\n### PMID: 31623400\n**Title:** Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial.\n**Authors:** Hidese Shinsuke, Ogawa Shintaro, Ota Miho, Ishida Ikki, Yasukawa Zenta et al.\n**Journal:** Nutrients (2019)\n**Abstract:**\nThis randomized, placebo-controlled, crossover, and double-blind trial aimed to examine the possible effects of four weeks L-theanine administration on stress-related symptoms and cognitive functions in healthy adults. Participants were 30 individuals (nine men and 21 women; age: 48.3 ± 11.9 years) who had no major psychiatric illness. L-theanine (200 mg/day) or placebo tablets were randomly and blindly assigned for four-week administration. For stress-related symptoms, Self-rating Depression Scale, State-Trait Anxiety Inventory-trait, and Pittsburgh Sleep Quality Index (PSQI) scores decreased after L-theanine administration (p = 0.019, 0.006, and 0.013, respectively). The PSQI subscale scores for sleep latency, sleep disturbance, and use of sleep medication reduced after L-theanine administration, compared to the placebo administration (all p < 0.05). For cognitive functions, verbal fluency and executive function scores improved after L-theanine administration (p = 0.001 and 0.031, respectively). Stratified analyses revealed that scores for verbal fluency (p = 0.002), especially letter fluency (p = 0.002), increased after L-theanine administration, compared to the placebo administration, in individuals who were sub-grouped into the lower half by the median split based on the mean pretreatment scores. Our findings suggest that L-theanine has the potential to promote mental health in the general population with stress-related ailments and cognitive impairments.\n\n---\n\n### PMID: 42410082\n**Title:** Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials.\n**Authors:** Gerolymos Cyril, Saddier Elisa, Boyer Laurent, Fond Guillaume\n**Journal:** Molecular psychiatry (2026)\n**Abstract:**\nBACKGROUND: L-theanine, an amino acid derived from green tea, has been suggested to alleviate affective symptoms and enhance cognitive performance, but its clinical relevance remains uncertain.\n\nMETHODS: We conducted a systematic review and meta-analysis of 31 randomised controlled trials (n = 1168) comparing oral L-theanine with placebo in healthy and clinical populations. The primary outcome was the acute effect of a single dose on stress in healthy adults. Secondary outcomes included clinical measures (stress after repeated dosing, anxiety, depressive symptoms, and fatigue) and cognitive measures (reaction times and attention tasks with single and repeated doses). Safety was assessed by comparing dropout rates and reasons between L-theanine and placebo groups.\n\nRESULTS: A single 200 mg dose taken 30-60 min before cognitive testing significantly improved choice reaction time (Standardised Mean Difference [SMD] = 0.51; 95% CI, 0.25-0.77), indicating enhanced attention. The reduction in acute stress was modest (SMD = 0.31) and largely influenced by studies with a high risk of bias. No significant effect on fatigue was observed. Excluding one outlier, a significant reduction in depressive symptoms following a single dose in healthy individuals was found (SMD = 0.69; 95% CI, 0.13-1.25) with low heterogeneity. Anxiety effects were inconsistent and non-significant except for one study on psychotic anxiety (SMD = 0.54; 400 mg/day for 8 weeks). No serious adverse events were reported.\n\nCONCLUSIONS: L-theanine is safe and shows a robust short-term benefit on attention in healthy adults, with a potential antidepressant effect warranting confirmation in high-quality trials, especially in clinical populations.\n\n---\n\n### PMID: 16930802\n**Title:** L-Theanine reduces psychological and physiological stress responses.\n**Authors:** Kimura Kenta, Ozeki Makoto, Juneja Lekh Raj, Ohira Hideki\n**Journal:** Biological psychology (2007)\n**Abstract:**\nL-Theanine is an amino acid contained in green tea leaves which is known to block the binding of L-glutamic acid to glutamate receptors in the brain. Because the characteristics of L-Theanine suggest that it may influence psychological and physiological states under stress, the present study examined these possible effects in a laboratory setting using a mental arithmetic task as an acute stressor. Twelve participants underwent four separate trials: one in which they took L-Theanine at the start of an experimental procedure, one in which they took L-Theanine midway, and two control trials in which they either took a placebo or nothing. The experimental sessions were performed by double-blind, and the order of them was counterbalanced. The results showed that L-Theanine intake resulted in a reduction in the heart rate (HR) and salivary immunoglobulin A (s-IgA) responses to an acute stress task relative to the placebo control condition. Moreover, analyses of heart rate variability indicated that the reductions in HR and s-IgA were likely attributable to an attenuation of sympathetic nervous activation. Thus, it was suggested that the oral intake of L-Theanine could cause anti-stress effects via the inhibition of cortical neuron excitation.\n\n---\n\n### PMID: 39854799\n**Title:** l-theanine: From tea leaf to trending supplement - does the science match the hype for brain health and relaxation?\n**Authors:** Dashwood Roderick, Visioli Francesco\n**Journal:** Nutrition research (New York, N.Y.) (2025)\n**Abstract:**\nl-Theanine is a unique non-protein amino acid found abundantly in tea leaves. Interest in its potential use as a dietary supplement has surged recently, especially claims related to promoting relaxation and cognitive enhancement. This review surveys the chemistry, metabolism, and purported biological activities of l-theanine. It is well absorbed from the intestine and can cross the blood-brain barrier. Some studies suggest l-theanine may increase alpha waves in the brain associated with relaxation and selective attention, reduce stress and anxiety, and improve sleep quality, though findings are often inconsistent. Potential neuroprotective and anti-seizure effects have also been reported in animal models. When combined with caffeine, l-theanine may improve cognitive performance, alertness and focus. However, the evidence supporting many health claims remains limited, especially the lack of rigorous human clinical trials. While l-theanine exhibits a good safety profile based on toxicology studies, caution is warranted regarding the purported health benefits, until stronger scientific substantiation emerges. Overall, the mechanisms of action and therapeutic potential of l-theanine require further investigation, given the current interest and increasing popularity of this nutraceutical supplement marketed for brain health and relaxation. In the absence of well-designed and carefully controlled human clinical trials, we would urge caution in the use of l-theanine supplements at pharmacologic doses by the wider population, and believe that the science does not yet match the hype behind this trending supplement for brain health and relaxation.\n\n---\n\n### PMID: 26797633\n**Title:** Anti-Stress, Behavioural and Magnetoencephalography Effects of an L-Theanine-Based Nutrient Drink: A Randomised, Double-Blind, Placebo-Controlled, Crossover Trial.\n**Authors:** White David J, de Klerk Suzanne, Woods William, Gondalia Shakuntla, Noonan Chris et al.\n**Journal:** Nutrients (2016)\n**Abstract:**\nL-theanine (γ-glutamylethylamide) is an amino acid found primarily in the green tea plant. This study explored the effects of an L-theanine-based nutrient drink on mood responses to a cognitive stressor. Additional measures included an assessment of cognitive performance and resting state alpha oscillatory activity using magnetoencephalography (MEG). Thirty-four healthy adults aged 18-40 participated in this double-blind, placebo-controlled, balanced crossover study. The primary outcome measure, subjective stress response to a multitasking cognitive stressor, was significantly reduced one hour after administration of the L-theanine drink when compared to placebo. The salivary cortisol response to the stressor was reduced three hours post-dose following active treatment. No treatment-related cognitive performance changes were observed. Resting state alpha oscillatory activity was significantly greater in posterior MEG sensors after active treatment compared to placebo two hours post-dose; however, this effect was only apparent for those higher in trait anxiety. This change in resting state alpha oscillatory activity was not correlated with the change in subjective stress response or the cortisol response, suggesting further research is required to assess the functional relevance of these treatment-related changes in resting alpha activity. These findings further support the anti-stress effects of L-theanine.\n\n---\n\n### PMID: 16971751\n**Title:** Relaxation and immunity enhancement effects of gamma-aminobutyric acid (GABA) administration in humans.\n**Authors:** Abdou Adham M, Higashiguchi S, Horie K, Kim Mujo, Hatta H et al.\n**Journal:** BioFactors (Oxford, England) (2006)\n**Abstract:**\nThe effect of orally administrated gamma-aminobutyric acid (GABA) on relaxation and immunity during stress has been investigated in humans. Two studies were conducted. The first evaluated the effect of GABA intake by 13 subjects on their brain waves. Electroencephalograms (EEG) were obtained after 3 tests on each volunteer as follows: intake only water, GABA, or L-theanine. After 60 minutes of administration, GABA significantly increases alpha waves and decreases beta waves compared to water or L-theanine. These findings denote that GABA not only induces relaxation but also reduces anxiety. The second study was conducted to see the role of relaxant and anxiolytic effects of GABA intake on immunity in stressed volunteers. Eight acrophobic subjects were divided into 2 groups (placebo and GABA). All subjects were crossing a suspended bridge as a stressful stimulus. Immunoglobulin A (IgA) levels in their saliva were monitored during bridge crossing. Placebo group showed marked decrease of their IgA levels, while GABA group showed significantly higher levels. In conclusion, GABA could work effectively as a natural relaxant and its effects could be seen within 1 hour of its administration to induce relaxation and diminish anxiety. Moreover, GABA administration could enhance immunity under stress conditions.\n\n---\n\n### PMID: 35565828\n**Title:** Effect of a Combination of Magnesium, B Vitamins, Rhodiola, and Green Tea (L-Theanine) on Chronically Stressed Healthy Individuals-A Randomized, Placebo-Controlled Study.\n**Authors:** Noah Lionel, Morel Veronique, Bertin Claire, Pouteau Etienne, Macian Nicolas et al.\n**Journal:** Nutrients (2022)\n**Abstract:**\nThe effect of a combination of magnesium, vitamins B6, B9, B12, rhodiola and green tea/L-theanine (Mg-Teadiola) on stress was evaluated in chronically stressed, otherwise healthy individuals. Effects on stress-related quality-of-life parameters (sleep and perception of pain) were also explored. Adults with stress for ≥1 month, scoring ≥14 points on the Depression Anxiety Stress Scale (DASS)-42 questionnaire, were randomized (1:1) to receive oral Mg-Teadiola (n = 49) or a placebo (n = 51), for 28 days, with a follow-up assessment on Day 56 (NCT04391452). The primary endpoint was the change in the DASS-42 stress score from baseline to Day 28 with Mg-Teadiola versus placebo. The DASS-42 stress scores significantly decreased from baseline to Day 28 with Mg-Teadiola versus placebo (effect size, 0.29; 95% CI [0.01, 0.57]; p = 0.04). Similar reductions were observed on Day 14 (p = 0.006) and Day 56 (p = 0.02). A significant reduction in sensitivity to cold pain (p = 0.01) and a trend for lower sensitivity to warm pain was observed (p = 0.06) on Day 28. Improvements in daytime dysfunction due to sleepiness (Pittsburgh Sleep Quality Index-7 component score) were reported on Day 28, and were significant on Day 56 (p < 0.001). Mg-Teadiola is effective in managing stress in otherwise healthy individuals. Its beneficial effects on sleep and pain perception need further investigation.\n\n---\n\n### PMID: 38975711\n**Title:** Impact of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality based active shooter training drill.\n**Authors:** McAllister Matthew J, Martaindale M Hunter, Dillard Courtney C, McCullough Rory\n**Journal:** Stress (Amsterdam, Netherlands) (2024)\n**Abstract:**\nIngestion of L-theanine and L-tyrosine has been shown to reduce salivary stress biomarkers and improve aspects of cognitive performance in response to stress. However, there have been no studies to concurrently examine the impact of both L-theanine and L-tyrosine ingestion during a mental stress challenge (MSC) involving a brief cognitive challenge and a virtual reality based active shooter training drill. Thus, the purpose of this study was to determine the impact of ingestion of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality active shooter drill and cognitive challenge. The cognitive challenge involved a Stroop challenge and mental arithmetic. Eighty subjects (age = 21 ± 2.6 yrs; male = 46; female = 34) were randomly assigned L-tyrosine (n = 28; 2000 mg), L-theanine (n = 25; 200 mg), or placebo (n = 27) prior to MSC exposure. Saliva samples, state-anxiety inventory (SAI) scales, and heart rate (HR) were collected before and after exposure to the MSC. Saliva was analyzed for stress markers α-amylase (sAA) and secretory immunoglobulin A (SIgA). The MSC resulted in significant increases in sAA, SIgA, HR, and SAI. Ingestion of L-theanine and L-tyrosine did not impact markers of stress. However, the L-tyrosine treatment demonstrated significantly lower missed responses compared to the placebo treatment group during the Stroop challenge. These data demonstrate that ingestion of L-theanine or L-tyrosine does not impact markers of stress in response to a MSC but may impact cognitive performance. This study was pre-registered as a clinical trial (\"Impact of supplements on stress markers\": NCT05592561).\n\n---\n\n### PMID: 40977612\n**Title:** Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.\n**Authors:** Razazan Rouzbeh, Hemmatinafar Mohammad, Imanian Babak, Jahaniboushehri Nima, Rezaei Rasoul et al.\n**Journal:** Journal of the International Society of Sports Nutrition (2025)\n**Abstract:**\nBACKGROUND: Caffeine is a well-known ergogenic aid that can enhance physical and cognitive performance. However, it often induces side effects, such as anxiety and overstimulation, which can be problematic in high-pressure sports like wrestling. L-theanine, a non-stimulant amino acid found in tea, may help mitigate these effects by promoting a calm yet focused mental state. This study aimed to investigate the acute effects of caffeine, L-theanine, and their combination on physical performance, cognitive function, and anxiety in elite male wrestlers.\n\nMETHODS: In a double-blind, placebo-controlled, crossover design, 12 elite male wrestlers (21.8 ± 2.1 years) completed four test sessions under randomized conditions: placebo (PLA), caffeine (CAF; 3 mg/kg), L-theanine (THE; 3 mg/kg), and caffeine + L-theanine (CAF+THE; 3 mg/kg each). After 60 minutes, athletes performed the wall-squat test, vertical jump height (VJH), medicine ball throw (MBT), handgrip strength, and the Specific Wrestling Fitness Test (SWFT). Cognitive function was assessed pre- and post-SWFT using a computerized Stroop test. Anxiety was assessed using the State-Trait Anxiety Inventory (STAI), and side effects were recorded.\n\nRESULTS: CAF+THE outperformed PLA in wall-squat time (p = 0.001), MBT (p = 0.005), VJH (p = 0.011), and grip strength (p = 0.004). SWFT throw count was highest in CAF+THE versus all other conditions (p < 0.001). Post-SWFT Stroop reaction time was faster in CAF+THE than PLA (p = 0.004) and THE (p = 0.036), and accuracy was also higher (p = 0.009 vs PLA). CAF alone increased state anxiety compared to PLA (p = 0.021), while CAF+THE reduced anxiety to below placebo levels (8% incidence vs 33%). Trait anxiety was lower in CAF+THE compared to CAF (p = 0.018). The prevalence of caffeine-induced tachycardia (92%) was notably reduced under CAF+THE (17%).\n\nCONCLUSION: CAF+THE (3 mg/kg each) enhances elite wrestlers' strength, endurance, cognitive speed, and accuracy while reducing anxiety and physiological side effects commonly associated with caffeine alone. This combination represents a safe, practical supplement strategy for combat sports athletes who must maintain explosive performance and mental control under stress. Coaches are encouraged to trial CAF+THE protocols during training to personalize timing and dosage.\n\n---\n\n### PMID: 38758503\n**Title:** Safety and Efficacy of AlphaWave® L-Theanine Supplementation for 28 Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.\n**Authors:** Moulin Marc, Crowley David C, Xiong Lora, Guthrie Najla, Lewis Erin D\n**Journal:** Neurology and therapy (2024)\n**Abstract:**\nBACKGROUND: Prolonged periods of stress may lead to negative health consequences. AlphaWave® L-Theanine was safe and efficacious during an acute stress challenge. However, double-blind, placebo-controlled clinical trials investigating the longer term effects of L-theanine supplementation on stress are warranted.\n\nMETHODS: Thirty healthy adults (18-65 years) with moderate stress were randomized to AlphaWave® L-Theanine (400 mg L-theanine/day) or placebo (n = 15/group) for 28 days. Stress was assessed by salivary cortisol, Perceived Stress Scale (PSS) and Depression, Anxiety and Stress Scale-21; sleep was assessed by the Healthy People Sleep Quality Index and actigraphy device; cognition was assessed by Computerized Mental Performance Assessment System; mood was assessed by Profile of Mood States. All outcomes were measured at baseline, Days 14 and 28. Safety included vital signs, clinical chemistry, haematology and adverse events (AEs).\n\nRESULTS: All AEs were resolved by the end of the study period or upon subsequent follow up, and out of range laboratory values and changes in vital signs were deemed not clinically relevant following AlphaWave® L-Theanine supplementation. Participants supplemented with AlphaWave® L-Theanine had decreases of 12.92% (p = 0.051) and 17.98% (p = 0.04) in PSS scores after 14 and 28 days, respectively, while those on placebo had respective decreases of 9.74% (p = 0.061) and 17.88% (p = 0.009). There were no significant differences between groups for change in salivary cortisol. The AlphaWave® L-Theanine group demonstrated decreased time asleep after 28 days and significantly reduced light sleep after 14 and 28 days compared to placebo (p ≤ 0.040). The AlphaWave® L-Theanine group significantly improved by 21.79% and 21.33% in Stroop test correct reaction time after 14 and 28 days, respectively, while those on placebo improved after 28 days only (p = 0.005).\n\nCONCLUSIONS: AlphaWave® L-Theanine supplementation for 28 days was safe and significantly decreased perceived stress significantly decreased perceived stress and light sleep, improved sleep quality and enhanced cognitive attention in the studied population. Larger, randomized controlled trials with longer duration of AlphaWave® L-Theanine supplementation are warranted to reduce inter-individual variability and the potential placebo effect.\n\nTRIAL REGISTRATION: ClinicalTrials.gov identifier, NCT05808595.\n\n---\n\n### PMID: 34562208\n**Title:** A Randomized, Triple-Blind, Placebo-Controlled, Crossover Study to Investigate the Efficacy of a Single Dose of AlphaWave® L-Theanine on Stress in a Healthy Adult Population.\n**Authors:** Evans Malkanthi, McDonald Alison C, Xiong Lora, Crowley David C, Guthrie Najla\n**Journal:** Neurology and therapy (2021)\n**Abstract:**\nINTRODUCTION: Stress is a complex life occurrence essential for survival and goal achievement but can be damaging in excess. Because of the high prevalence of stress in North America, a safe supplement that effectively reduces stress is in demand. The objective of this study was to investigate the efficacy and safety of AlphaWave® L-Theanine on whole-scalp and frontal alpha power, midline theta power, and salivary cortisol in healthy, moderately stressed adults.\n\nMETHODS: This was a randomized, triple-blind, placebo-controlled, crossover study that consisted of two study periods with a 7-day washout. A single dose of AlphaWave® L-Theanine (200 mg) or placebo was administered. To induce stress, a mental arithmetic test (MAT) was administered before and after the dose. Electroencephalogram, salivary cortisol, blood pressure, heart rate, self-reported stress, adverse events, clinical chemistry, and hematology were assessed to evaluate efficacy and safety.\n\nRESULTS: Increases in heart rate, blood pressure, and self-reported stress and state anxiety indicated that participants experienced stress during the MAT. AlphaWave® L-Theanine led to a greater increase in frontal region and whole-scalp alpha power 3 h post-dose compared to placebo (p ≤ 0.050). Within groups, there were increases in alpha power, at 3 h with AlphaWave® L-Theanine, over the whole recording and during the eyes-open portions (p ≤ 0.048) of the alpha task. The changes in alpha wave activity are supported by greater decreases in salivary cortisol 1 h post-dose (p < 0.001) with AlphaWave® L-Theanine compared to placebo.\n\nCONCLUSION: This study was conducted during the SARS-CoV-2 pandemic, which has had a rapid and significant effect on both physical and mental health around the world. A single dose of AlphaWave® L-Theanine significantly increased frontal region alpha power compared to placebo in response to an acute stress challenge. These changes are indicative of relaxation in the brain and suggest a calming response. AlphaWave® L-Theanine was found to be safe and well tolerated by participants.\n\nTRIAL REGISTRATION: ClinicalTrials.gov identifier NCT04706494.\n\nStress is a complex part of life that is essential for survival and achieving goals. Too much stress, however, can be damaging. There is a high prevalence of stress in North America, creating a demand for a safe and effective supplement to reduce it. This study investigated the effectiveness and safety of AlphaWave® L-Theanine on brainwaves and salivary cortisol in healthy, moderately stressed adults facing an acute stressor. This was a randomized, triple-blind, placebo-controlled, crossover study that consisted of two study periods with a 7-day washout. A single dose of 200 mg of AlphaWave® L-Theanine or placebo was administered before and after a mental arithmetic test to elicit acute stress. Electroencephalogram, salivary cortisol, blood pressure, heart rate, self-reported stress, and safety were assessed to evaluate efficacy and safety. This study was conducted during the coronavirus pandemic, which has had a rapid and significant effect on both physical and mental health around the world. A single dose of AlphaWave® L-Theanine had significant positive effects on brainwaves, salivary cortisol, and self-reported state anxiety compared to the placebo in response to an acute stress challenge. These changes are indicative of relaxation in the brain and suggest a calming response in a moderately stressed but otherwise healthy population. AlphaWave® L-Theanine was found to be safe and well tolerated by participants.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can l-theanine supplements reduce stress and anxiety?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 31758301\n**Title:** The Effects of Green Tea Amino Acid L-Theanine Consumption on the Ability to Manage Stress and Anxiety Levels: a Systematic Review.\n**Authors:** Williams Jackson L, Everett Julian M, D'Cunha Nathan M, Sergi Domenico, Georgousopoulou Ekavi N et al.\n**Journal:** Plant foods for human nutrition (Dordrecht, Netherlands) (2020)\n**Abstract:**\nThe green tea amino acid, L-theanine (L-THE) is associated with several health benefits, including improvements in mood, cognition and a reduction of stress and anxiety-like symptoms. This systematic review evaluated the effect of pure L-THE intake, in the form of orally administered nutritional supplements, on stress responses and anxiety levels in human randomised controlled trials. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) checklist, 9 peer-reviewed journal articles were identified where L-THE as a supplement was compared to a control. Our findings suggest that supplementation of 200-400 mg/day of L-THE may assist in the reduction of stress and anxiety in people exposed to stressful conditions. Despite this finding, longer-term and larger cohort clinical studies, including those where L-THE is incorporated into the diet regularly, are needed to clinically justify the use of L-THE as a therapeutic agent to reduce stress and anxiety in people exposed to stressful conditions.\n\n---\n\n### PMID: 31623400\n**Title:** Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial.\n**Authors:** Hidese Shinsuke, Ogawa Shintaro, Ota Miho, Ishida Ikki, Yasukawa Zenta et al.\n**Journal:** Nutrients (2019)\n**Abstract:**\nThis randomized, placebo-controlled, crossover, and double-blind trial aimed to examine the possible effects of four weeks L-theanine administration on stress-related symptoms and cognitive functions in healthy adults. Participants were 30 individuals (nine men and 21 women; age: 48.3 ± 11.9 years) who had no major psychiatric illness. L-theanine (200 mg/day) or placebo tablets were randomly and blindly assigned for four-week administration. For stress-related symptoms, Self-rating Depression Scale, State-Trait Anxiety Inventory-trait, and Pittsburgh Sleep Quality Index (PSQI) scores decreased after L-theanine administration (p = 0.019, 0.006, and 0.013, respectively). The PSQI subscale scores for sleep latency, sleep disturbance, and use of sleep medication reduced after L-theanine administration, compared to the placebo administration (all p < 0.05). For cognitive functions, verbal fluency and executive function scores improved after L-theanine administration (p = 0.001 and 0.031, respectively). Stratified analyses revealed that scores for verbal fluency (p = 0.002), especially letter fluency (p = 0.002), increased after L-theanine administration, compared to the placebo administration, in individuals who were sub-grouped into the lower half by the median split based on the mean pretreatment scores. Our findings suggest that L-theanine has the potential to promote mental health in the general population with stress-related ailments and cognitive impairments.\n\n---\n\n### PMID: 42410082\n**Title:** Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials.\n**Authors:** Gerolymos Cyril, Saddier Elisa, Boyer Laurent, Fond Guillaume\n**Journal:** Molecular psychiatry (2026)\n**Abstract:**\nBACKGROUND: L-theanine, an amino acid derived from green tea, has been suggested to alleviate affective symptoms and enhance cognitive performance, but its clinical relevance remains uncertain.\n\nMETHODS: We conducted a systematic review and meta-analysis of 31 randomised controlled trials (n = 1168) comparing oral L-theanine with placebo in healthy and clinical populations. The primary outcome was the acute effect of a single dose on stress in healthy adults. Secondary outcomes included clinical measures (stress after repeated dosing, anxiety, depressive symptoms, and fatigue) and cognitive measures (reaction times and attention tasks with single and repeated doses). Safety was assessed by comparing dropout rates and reasons between L-theanine and placebo groups.\n\nRESULTS: A single 200 mg dose taken 30-60 min before cognitive testing significantly improved choice reaction time (Standardised Mean Difference [SMD] = 0.51; 95% CI, 0.25-0.77), indicating enhanced attention. The reduction in acute stress was modest (SMD = 0.31) and largely influenced by studies with a high risk of bias. No significant effect on fatigue was observed. Excluding one outlier, a significant reduction in depressive symptoms following a single dose in healthy individuals was found (SMD = 0.69; 95% CI, 0.13-1.25) with low heterogeneity. Anxiety effects were inconsistent and non-significant except for one study on psychotic anxiety (SMD = 0.54; 400 mg/day for 8 weeks). No serious adverse events were reported.\n\nCONCLUSIONS: L-theanine is safe and shows a robust short-term benefit on attention in healthy adults, with a potential antidepressant effect warranting confirmation in high-quality trials, especially in clinical populations.\n\n---\n\n### PMID: 16930802\n**Title:** L-Theanine reduces psychological and physiological stress responses.\n**Authors:** Kimura Kenta, Ozeki Makoto, Juneja Lekh Raj, Ohira Hideki\n**Journal:** Biological psychology (2007)\n**Abstract:**\nL-Theanine is an amino acid contained in green tea leaves which is known to block the binding of L-glutamic acid to glutamate receptors in the brain. Because the characteristics of L-Theanine suggest that it may influence psychological and physiological states under stress, the present study examined these possible effects in a laboratory setting using a mental arithmetic task as an acute stressor. Twelve participants underwent four separate trials: one in which they took L-Theanine at the start of an experimental procedure, one in which they took L-Theanine midway, and two control trials in which they either took a placebo or nothing. The experimental sessions were performed by double-blind, and the order of them was counterbalanced. The results showed that L-Theanine intake resulted in a reduction in the heart rate (HR) and salivary immunoglobulin A (s-IgA) responses to an acute stress task relative to the placebo control condition. Moreover, analyses of heart rate variability indicated that the reductions in HR and s-IgA were likely attributable to an attenuation of sympathetic nervous activation. Thus, it was suggested that the oral intake of L-Theanine could cause anti-stress effects via the inhibition of cortical neuron excitation.\n\n---\n\n### PMID: 39854799\n**Title:** l-theanine: From tea leaf to trending supplement - does the science match the hype for brain health and relaxation?\n**Authors:** Dashwood Roderick, Visioli Francesco\n**Journal:** Nutrition research (New York, N.Y.) (2025)\n**Abstract:**\nl-Theanine is a unique non-protein amino acid found abundantly in tea leaves. Interest in its potential use as a dietary supplement has surged recently, especially claims related to promoting relaxation and cognitive enhancement. This review surveys the chemistry, metabolism, and purported biological activities of l-theanine. It is well absorbed from the intestine and can cross the blood-brain barrier. Some studies suggest l-theanine may increase alpha waves in the brain associated with relaxation and selective attention, reduce stress and anxiety, and improve sleep quality, though findings are often inconsistent. Potential neuroprotective and anti-seizure effects have also been reported in animal models. When combined with caffeine, l-theanine may improve cognitive performance, alertness and focus. However, the evidence supporting many health claims remains limited, especially the lack of rigorous human clinical trials. While l-theanine exhibits a good safety profile based on toxicology studies, caution is warranted regarding the purported health benefits, until stronger scientific substantiation emerges. Overall, the mechanisms of action and therapeutic potential of l-theanine require further investigation, given the current interest and increasing popularity of this nutraceutical supplement marketed for brain health and relaxation. In the absence of well-designed and carefully controlled human clinical trials, we would urge caution in the use of l-theanine supplements at pharmacologic doses by the wider population, and believe that the science does not yet match the hype behind this trending supplement for brain health and relaxation.\n\n---\n\n### PMID: 26797633\n**Title:** Anti-Stress, Behavioural and Magnetoencephalography Effects of an L-Theanine-Based Nutrient Drink: A Randomised, Double-Blind, Placebo-Controlled, Crossover Trial.\n**Authors:** White David J, de Klerk Suzanne, Woods William, Gondalia Shakuntla, Noonan Chris et al.\n**Journal:** Nutrients (2016)\n**Abstract:**\nL-theanine (γ-glutamylethylamide) is an amino acid found primarily in the green tea plant. This study explored the effects of an L-theanine-based nutrient drink on mood responses to a cognitive stressor. Additional measures included an assessment of cognitive performance and resting state alpha oscillatory activity using magnetoencephalography (MEG). Thirty-four healthy adults aged 18-40 participated in this double-blind, placebo-controlled, balanced crossover study. The primary outcome measure, subjective stress response to a multitasking cognitive stressor, was significantly reduced one hour after administration of the L-theanine drink when compared to placebo. The salivary cortisol response to the stressor was reduced three hours post-dose following active treatment. No treatment-related cognitive performance changes were observed. Resting state alpha oscillatory activity was significantly greater in posterior MEG sensors after active treatment compared to placebo two hours post-dose; however, this effect was only apparent for those higher in trait anxiety. This change in resting state alpha oscillatory activity was not correlated with the change in subjective stress response or the cortisol response, suggesting further research is required to assess the functional relevance of these treatment-related changes in resting alpha activity. These findings further support the anti-stress effects of L-theanine.\n\n---\n\n### PMID: 16971751\n**Title:** Relaxation and immunity enhancement effects of gamma-aminobutyric acid (GABA) administration in humans.\n**Authors:** Abdou Adham M, Higashiguchi S, Horie K, Kim Mujo, Hatta H et al.\n**Journal:** BioFactors (Oxford, England) (2006)\n**Abstract:**\nThe effect of orally administrated gamma-aminobutyric acid (GABA) on relaxation and immunity during stress has been investigated in humans. Two studies were conducted. The first evaluated the effect of GABA intake by 13 subjects on their brain waves. Electroencephalograms (EEG) were obtained after 3 tests on each volunteer as follows: intake only water, GABA, or L-theanine. After 60 minutes of administration, GABA significantly increases alpha waves and decreases beta waves compared to water or L-theanine. These findings denote that GABA not only induces relaxation but also reduces anxiety. The second study was conducted to see the role of relaxant and anxiolytic effects of GABA intake on immunity in stressed volunteers. Eight acrophobic subjects were divided into 2 groups (placebo and GABA). All subjects were crossing a suspended bridge as a stressful stimulus. Immunoglobulin A (IgA) levels in their saliva were monitored during bridge crossing. Placebo group showed marked decrease of their IgA levels, while GABA group showed significantly higher levels. In conclusion, GABA could work effectively as a natural relaxant and its effects could be seen within 1 hour of its administration to induce relaxation and diminish anxiety. Moreover, GABA administration could enhance immunity under stress conditions.\n\n---\n\n### PMID: 35565828\n**Title:** Effect of a Combination of Magnesium, B Vitamins, Rhodiola, and Green Tea (L-Theanine) on Chronically Stressed Healthy Individuals-A Randomized, Placebo-Controlled Study.\n**Authors:** Noah Lionel, Morel Veronique, Bertin Claire, Pouteau Etienne, Macian Nicolas et al.\n**Journal:** Nutrients (2022)\n**Abstract:**\nThe effect of a combination of magnesium, vitamins B6, B9, B12, rhodiola and green tea/L-theanine (Mg-Teadiola) on stress was evaluated in chronically stressed, otherwise healthy individuals. Effects on stress-related quality-of-life parameters (sleep and perception of pain) were also explored. Adults with stress for ≥1 month, scoring ≥14 points on the Depression Anxiety Stress Scale (DASS)-42 questionnaire, were randomized (1:1) to receive oral Mg-Teadiola (n = 49) or a placebo (n = 51), for 28 days, with a follow-up assessment on Day 56 (NCT04391452). The primary endpoint was the change in the DASS-42 stress score from baseline to Day 28 with Mg-Teadiola versus placebo. The DASS-42 stress scores significantly decreased from baseline to Day 28 with Mg-Teadiola versus placebo (effect size, 0.29; 95% CI [0.01, 0.57]; p = 0.04). Similar reductions were observed on Day 14 (p = 0.006) and Day 56 (p = 0.02). A significant reduction in sensitivity to cold pain (p = 0.01) and a trend for lower sensitivity to warm pain was observed (p = 0.06) on Day 28. Improvements in daytime dysfunction due to sleepiness (Pittsburgh Sleep Quality Index-7 component score) were reported on Day 28, and were significant on Day 56 (p < 0.001). Mg-Teadiola is effective in managing stress in otherwise healthy individuals. Its beneficial effects on sleep and pain perception need further investigation.\n\n---\n\n### PMID: 38975711\n**Title:** Impact of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality based active shooter training drill.\n**Authors:** McAllister Matthew J, Martaindale M Hunter, Dillard Courtney C, McCullough Rory\n**Journal:** Stress (Amsterdam, Netherlands) (2024)\n**Abstract:**\nIngestion of L-theanine and L-tyrosine has been shown to reduce salivary stress biomarkers and improve aspects of cognitive performance in response to stress. However, there have been no studies to concurrently examine the impact of both L-theanine and L-tyrosine ingestion during a mental stress challenge (MSC) involving a brief cognitive challenge and a virtual reality based active shooter training drill. Thus, the purpose of this study was to determine the impact of ingestion of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality active shooter drill and cognitive challenge. The cognitive challenge involved a Stroop challenge and mental arithmetic. Eighty subjects (age = 21 ± 2.6 yrs; male = 46; female = 34) were randomly assigned L-tyrosine (n = 28; 2000 mg), L-theanine (n = 25; 200 mg), or placebo (n = 27) prior to MSC exposure. Saliva samples, state-anxiety inventory (SAI) scales, and heart rate (HR) were collected before and after exposure to the MSC. Saliva was analyzed for stress markers α-amylase (sAA) and secretory immunoglobulin A (SIgA). The MSC resulted in significant increases in sAA, SIgA, HR, and SAI. Ingestion of L-theanine and L-tyrosine did not impact markers of stress. However, the L-tyrosine treatment demonstrated significantly lower missed responses compared to the placebo treatment group during the Stroop challenge. These data demonstrate that ingestion of L-theanine or L-tyrosine does not impact markers of stress in response to a MSC but may impact cognitive performance. This study was pre-registered as a clinical trial (\"Impact of supplements on stress markers\": NCT05592561).\n\n---\n\n### PMID: 40977612\n**Title:** Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.\n**Authors:** Razazan Rouzbeh, Hemmatinafar Mohammad, Imanian Babak, Jahaniboushehri Nima, Rezaei Rasoul et al.\n**Journal:** Journal of the International Society of Sports Nutrition (2025)\n**Abstract:**\nBACKGROUND: Caffeine is a well-known ergogenic aid that can enhance physical and cognitive performance. However, it often induces side effects, such as anxiety and overstimulation, which can be problematic in high-pressure sports like wrestling. L-theanine, a non-stimulant amino acid found in tea, may help mitigate these effects by promoting a calm yet focused mental state. This study aimed to investigate the acute effects of caffeine, L-theanine, and their combination on physical performance, cognitive function, and anxiety in elite male wrestlers.\n\nMETHODS: In a double-blind, placebo-controlled, crossover design, 12 elite male wrestlers (21.8 ± 2.1 years) completed four test sessions under randomized conditions: placebo (PLA), caffeine (CAF; 3 mg/kg), L-theanine (THE; 3 mg/kg), and caffeine + L-theanine (CAF+THE; 3 mg/kg each). After 60 minutes, athletes performed the wall-squat test, vertical jump height (VJH), medicine ball throw (MBT), handgrip strength, and the Specific Wrestling Fitness Test (SWFT). Cognitive function was assessed pre- and post-SWFT using a computerized Stroop test. Anxiety was assessed using the State-Trait Anxiety Inventory (STAI), and side effects were recorded.\n\nRESULTS: CAF+THE outperformed PLA in wall-squat time (p = 0.001), MBT (p = 0.005), VJH (p = 0.011), and grip strength (p = 0.004). SWFT throw count was highest in CAF+THE versus all other conditions (p < 0.001). Post-SWFT Stroop reaction time was faster in CAF+THE than PLA (p = 0.004) and THE (p = 0.036), and accuracy was also higher (p = 0.009 vs PLA). CAF alone increased state anxiety compared to PLA (p = 0.021), while CAF+THE reduced anxiety to below placebo levels (8% incidence vs 33%). Trait anxiety was lower in CAF+THE compared to CAF (p = 0.018). The prevalence of caffeine-induced tachycardia (92%) was notably reduced under CAF+THE (17%).\n\nCONCLUSION: CAF+THE (3 mg/kg each) enhances elite wrestlers' strength, endurance, cognitive speed, and accuracy while reducing anxiety and physiological side effects commonly associated with caffeine alone. This combination represents a safe, practical supplement strategy for combat sports athletes who must maintain explosive performance and mental control under stress. Coaches are encouraged to trial CAF+THE protocols during training to personalize timing and dosage.\n\n---\n\n### PMID: 38758503\n**Title:** Safety and Efficacy of AlphaWave® L-Theanine Supplementation for 28 Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.\n**Authors:** Moulin Marc, Crowley David C, Xiong Lora, Guthrie Najla, Lewis Erin D\n**Journal:** Neurology and therapy (2024)\n**Abstract:**\nBACKGROUND: Prolonged periods of stress may lead to negative health consequences. AlphaWave® L-Theanine was safe and efficacious during an acute stress challenge. However, double-blind, placebo-controlled clinical trials investigating the longer term effects of L-theanine supplementation on stress are warranted.\n\nMETHODS: Thirty healthy adults (18-65 years) with moderate stress were randomized to AlphaWave® L-Theanine (400 mg L-theanine/day) or placebo (n = 15/group) for 28 days. Stress was assessed by salivary cortisol, Perceived Stress Scale (PSS) and Depression, Anxiety and Stress Scale-21; sleep was assessed by the Healthy People Sleep Quality Index and actigraphy device; cognition was assessed by Computerized Mental Performance Assessment System; mood was assessed by Profile of Mood States. All outcomes were measured at baseline, Days 14 and 28. Safety included vital signs, clinical chemistry, haematology and adverse events (AEs).\n\nRESULTS: All AEs were resolved by the end of the study period or upon subsequent follow up, and out of range laboratory values and changes in vital signs were deemed not clinically relevant following AlphaWave® L-Theanine supplementation. Participants supplemented with AlphaWave® L-Theanine had decreases of 12.92% (p = 0.051) and 17.98% (p = 0.04) in PSS scores after 14 and 28 days, respectively, while those on placebo had respective decreases of 9.74% (p = 0.061) and 17.88% (p = 0.009). There were no significant differences between groups for change in salivary cortisol. The AlphaWave® L-Theanine group demonstrated decreased time asleep after 28 days and significantly reduced light sleep after 14 and 28 days compared to placebo (p ≤ 0.040). The AlphaWave® L-Theanine group significantly improved by 21.79% and 21.33% in Stroop test correct reaction time after 14 and 28 days, respectively, while those on placebo improved after 28 days only (p = 0.005).\n\nCONCLUSIONS: AlphaWave® L-Theanine supplementation for 28 days was safe and significantly decreased perceived stress significantly decreased perceived stress and light sleep, improved sleep quality and enhanced cognitive attention in the studied population. Larger, randomized controlled trials with longer duration of AlphaWave® L-Theanine supplementation are warranted to reduce inter-individual variability and the potential placebo effect.\n\nTRIAL REGISTRATION: ClinicalTrials.gov identifier, NCT05808595.\n\n---\n\n### PMID: 34562208\n**Title:** A Randomized, Triple-Blind, Placebo-Controlled, Crossover Study to Investigate the Efficacy of a Single Dose of AlphaWave® L-Theanine on Stress in a Healthy Adult Population.\n**Authors:** Evans Malkanthi, McDonald Alison C, Xiong Lora, Crowley David C, Guthrie Najla\n**Journal:** Neurology and therapy (2021)\n**Abstract:**\nINTRODUCTION: Stress is a complex life occurrence essential for survival and goal achievement but can be damaging in excess. Because of the high prevalence of stress in North America, a safe supplement that effectively reduces stress is in demand. The objective of this study was to investigate the efficacy and safety of AlphaWave® L-Theanine on whole-scalp and frontal alpha power, midline theta power, and salivary cortisol in healthy, moderately stressed adults.\n\nMETHODS: This was a randomized, triple-blind, placebo-controlled, crossover study that consisted of two study periods with a 7-day washout. A single dose of AlphaWave® L-Theanine (200 mg) or placebo was administered. To induce stress, a mental arithmetic test (MAT) was administered before and after the dose. Electroencephalogram, salivary cortisol, blood pressure, heart rate, self-reported stress, adverse events, clinical chemistry, and hematology were assessed to evaluate efficacy and safety.\n\nRESULTS: Increases in heart rate, blood pressure, and self-reported stress and state anxiety indicated that participants experienced stress during the MAT. AlphaWave® L-Theanine led to a greater increase in frontal region and whole-scalp alpha power 3 h post-dose compared to placebo (p ≤ 0.050). Within groups, there were increases in alpha power, at 3 h with AlphaWave® L-Theanine, over the whole recording and during the eyes-open portions (p ≤ 0.048) of the alpha task. The changes in alpha wave activity are supported by greater decreases in salivary cortisol 1 h post-dose (p < 0.001) with AlphaWave® L-Theanine compared to placebo.\n\nCONCLUSION: This study was conducted during the SARS-CoV-2 pandemic, which has had a rapid and significant effect on both physical and mental health around the world. A single dose of AlphaWave® L-Theanine significantly increased frontal region alpha power compared to placebo in response to an acute stress challenge. These changes are indicative of relaxation in the brain and suggest a calming response. AlphaWave® L-Theanine was found to be safe and well tolerated by participants.\n\nTRIAL REGISTRATION: ClinicalTrials.gov identifier NCT04706494.\n\nStress is a complex part of life that is essential for survival and achieving goals. Too much stress, however, can be damaging. There is a high prevalence of stress in North America, creating a demand for a safe and effective supplement to reduce it. This study investigated the effectiveness and safety of AlphaWave® L-Theanine on brainwaves and salivary cortisol in healthy, moderately stressed adults facing an acute stressor. This was a randomized, triple-blind, placebo-controlled, crossover study that consisted of two study periods with a 7-day washout. A single dose of 200 mg of AlphaWave® L-Theanine or placebo was administered before and after a mental arithmetic test to elicit acute stress. Electroencephalogram, salivary cortisol, blood pressure, heart rate, self-reported stress, and safety were assessed to evaluate efficacy and safety. This study was conducted during the coronavirus pandemic, which has had a rapid and significant effect on both physical and mental health around the world. A single dose of AlphaWave® L-Theanine had significant positive effects on brainwaves, salivary cortisol, and self-reported state anxiety compared to the placebo in response to an acute stress challenge. These changes are indicative of relaxation in the brain and suggest a calming response in a moderately stressed but otherwise healthy population. AlphaWave® L-Theanine was found to be safe and well tolerated by participants.\n\n---\n\n## Draft brief\n\n# Can L-Theanine Reduce Stress and Anxiety?\n\n**Question:** Can l-theanine supplements reduce stress and anxiety?\n\n---\n\n## The short answer\n\nProbably yes, but modestly. Most controlled trials show that 200–400 mg/day of L-theanine can reduce subjective stress and some physiological stress markers (like cortisol and heart rate) in people facing stressful tasks [PMID: 31758301, PMID: 16930802]. However, the effects on anxiety specifically are inconsistent, and the largest meta-analysis to date found that the stress reduction was modest and heavily influenced by lower-quality studies [PMID: 42410082].\n\n## Key findings\n\n- **Systematic review of 9 RCTs:** 200–400 mg/day of L-theanine may reduce stress and anxiety in people under stressful conditions, but larger, longer studies are needed [PMID: 31758301].\n- **Meta-analysis of 31 RCTs (n=1,168):** Acute stress reduction was modest (effect size 0.31) and driven by studies with high risk of bias. Anxiety effects were inconsistent and mostly non-significant. L-theanine was safe with no serious adverse events [PMID: 42410082].\n- **4-week RCT (n=30):** 200 mg/day reduced trait anxiety scores, depression scores, and improved sleep quality compared to placebo [PMID: 31623400].\n- **Physiological evidence:** A single dose reduced heart rate and stress-related immune markers during a math-stress task, suggesting it dampens the sympathetic (\"fight-or-flight\") nervous system [PMID: 16930802]. A single 200 mg dose increased relaxation-linked brain waves (alpha waves) and lowered cortisol after stress [PMID: 34562208].\n- **Contradicting finding:** In a well-powered study (n=80), 200 mg L-theanine did not reduce any stress biomarkers (salivary stress hormones, heart rate, or state anxiety) during a virtual-reality active-shooter drill [PMID: 38975711].\n- **A cautionary review** concluded the science \"does not yet match the hype\" and urged caution about supplement use at pharmacologic doses until stronger clinical trials exist [PMID: 39854799].\n\n## What is unknown\n\n- **Long-term effects:** Nearly all trials lasted days to weeks. Whether L-theanine works for chronic, real-world stress over months is untested [PMID: 31758301].\n- **Who benefits most:** It may help more in people with higher baseline anxiety or milder stressors; it may not hold up under intense acute stress [PMID: 38975711, PMID: 42410082].\n- **Optimal dose and clinical anxiety disorders:** No rigorous trials have tested L-theanine as a treatment for diagnosed anxiety disorders—most studies involve healthy, mildly stressed adults.\n\n## Confidence: Medium\n\nMultiple RCTs point in a positive direction, but effect sizes are small, sample sizes are generally tiny (12–80 people), and the most rigorous meta-analysis flags bias concerns. One well-designed study found no stress benefit at all. L-theanine appears safe, but the evidence for meaningful anxiety relief is not yet strong.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**Contradicting finding:** In a well-powered study (n=80), 200 mg L-theanine did not reduce any stress biomarkers (salivary stress hormones, heart rate, or state anxiety) during a virtual-reality active-shooter drill [PMID: 38975711].\"\n  Numbers not found in the cited abstract(s): 80\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Can L-Theanine Reduce Stress and Anxiety?\n\n**Question:** Can l-theanine supplements reduce stress and anxiety?\n\n---\n\n## The short answer\n\nProbably yes, but modestly. Most controlled trials show that 200–400 mg/day of L-theanine can reduce subjective stress and some physiological stress markers (like cortisol and heart rate) in people facing stressful tasks [PMID: 31758301, PMID: 16930802]. However, the effects on anxiety specifically are inconsistent, and the largest meta-analysis to date found that the stress reduction was modest and largely influenced by studies with high risk of bias [PMID: 42410082].\n\n## Key findings\n\n- **Systematic review of 9 RCTs:** 200–400 mg/day of L-theanine may reduce stress and anxiety in people exposed to stressful conditions, but larger, longer studies are needed [PMID: 31758301].\n- **Meta-analysis of 31 RCTs (n=1,168):** Acute stress reduction was modest (SMD = 0.31) and largely influenced by studies with high risk of bias. Anxiety effects were inconsistent and non-significant except for one study on psychotic anxiety. L-theanine was safe with no serious adverse events [PMID: 42410082].\n- **4-week RCT (n=30):** 200 mg/day reduced trait anxiety scores (p = 0.006), depression scores (p = 0.019), and improved sleep quality (p = 0.013) in healthy adults without major psychiatric illness. Sleep-related PSQI subscale scores (sleep latency, sleep disturbance, and use of sleep medication) were reduced compared to placebo [PMID: 31623400].\n- **Physiological evidence:** In a small study (12 participants), a single dose reduced heart rate and salivary immunoglobulin A responses during a math-stress task, likely through attenuation of sympathetic nervous system activation [PMID: 16930802]. A single 200 mg dose increased relaxation-linked brain waves (frontal alpha power) and led to greater decreases in salivary cortisol compared to placebo after an acute stress challenge in moderately stressed healthy adults [PMID: 34562208].\n- **Contradicting finding:** In a study of 80 subjects, neither 200 mg L-theanine nor 2000 mg L-tyrosine reduced any stress markers (salivary alpha-amylase, secretory immunoglobulin A, heart rate, or state anxiety) during a virtual-reality active-shooter drill and cognitive challenge [PMID: 38975711].\n- **A cautionary review** concluded the science \"does not yet match the hype\" and urged caution about supplement use at pharmacologic doses until stronger clinical trials exist [PMID: 39854799].\n\n## What is unknown\n\n- **Long-term effects:** Nearly all trials lasted days to weeks. Whether L-theanine works for chronic, real-world stress over months is untested [PMID: 31758301].\n- **Who benefits most:** It may help more in people under milder stressors; it may not hold up under intense acute stress [PMID: 38975711]. The meta-analysis also notes that effects need confirmation especially in clinical populations [PMID: 42410082].\n- **Optimal dose and clinical anxiety disorders:** No rigorous trials have tested L-theanine as a treatment for diagnosed anxiety disorders—most studies involve healthy or mildly stressed adults.\n\n## Confidence: Medium\n\nMultiple RCTs point in a positive direction, but effect sizes are small, sample sizes are generally tiny (12–80 people), and the most rigorous meta-analysis flags bias concerns. One study found no stress benefit at all. L-theanine appears safe, but the evidence for meaningful anxiety relief is not yet strong.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Can L-Theanine Reduce Stress and Anxiety?\n\n**Question:** Can l-theanine supplements reduce stress and anxiety?\n\n---\n\n## The short answer\n\nProbably yes, but modestly. Most controlled trials show that 200–400 mg/day of L-theanine can reduce subjective stress and some physiological stress markers (like cortisol and heart rate) in people facing stressful tasks [PMID: 31758301, PMID: 16930802]. However, the effects on anxiety specifically are inconsistent, and the largest meta-analysis to date found that the stress reduction was modest and heavily influenced by lower-quality studies [PMID: 42410082].\n\n## Key findings\n\n- **Systematic review of 9 RCTs:** 200–400 mg/day of L-theanine may reduce stress and anxiety in people under stressful conditions, but larger, longer studies are needed [PMID: 31758301].\n- **Meta-analysis of 31 RCTs (n=1,168):** Acute stress reduction was modest (effect size 0.31) and driven by studies with high risk of bias. Anxiety effects were inconsistent and mostly non-significant. L-theanine was safe with no serious adverse events [PMID: 42410082].\n- **4-week RCT (n=30):** 200 mg/day reduced trait anxiety scores, depression scores, and improved sleep quality compared to placebo [PMID: 31623400].\n- **Physiological evidence:** A single dose reduced heart rate and stress-related immune markers during a math-stress task, suggesting it dampens the sympathetic (\"fight-or-flight\") nervous system [PMID: 16930802]. A single 200 mg dose increased relaxation-linked brain waves (alpha waves) and lowered cortisol after stress [PMID: 34562208].\n- **Contradicting finding:** In a well-powered study (n=80), 200 mg L-theanine did not reduce any stress biomarkers (salivary stress hormones, heart rate, or state anxiety) during a virtual-reality active-shooter drill [PMID: 38975711].\n- **A cautionary review** concluded the science \"does not yet match the hype\" and urged caution about supplement use at pharmacologic doses until stronger clinical trials exist [PMID: 39854799].\n\n## What is unknown\n\n- **Long-term effects:** Nearly all trials lasted days to weeks. Whether L-theanine works for chronic, real-world stress over months is untested [PMID: 31758301].\n- **Who benefits most:** It may help more in people with higher baseline anxiety or milder stressors; it may not hold up under intense acute stress [PMID: 38975711, PMID: 42410082].\n- **Optimal dose and clinical anxiety disorders:** No rigorous trials have tested L-theanine as a treatment for diagnosed anxiety disorders—most studies involve healthy, mildly stressed adults.\n\n## Confidence: Medium\n\nMultiple RCTs point in a positive direction, but effect sizes are small, sample sizes are generally tiny (12–80 people), and the most rigorous meta-analysis flags bias concerns. One well-designed study found no stress benefit at all. L-theanine appears safe, but the evidence for meaningful anxiety relief is not yet strong.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 19,
+        "numbers_matched": 18,
+        "flagged": 1
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 14,
+        "numbers_matched": 13,
+        "flagged": 1
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:03:23Z",
+        "action": "search_started",
+        "detail": "Can l-theanine supplements reduce stress and anxiety?"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:40Z",
+        "action": "search_queries_generated",
+        "detail": "l-theanine stress anxiety | (l-theanine OR theanine OR gamma-glutamylethylamide) AND (stress OR anxiety OR anxiolytic) AND (supplementation OR supplement OR oral) | (l-theanine OR theanine) AND (anxiety OR stress OR cortisol OR relaxation OR anxiolytic) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]) | (l-theanine OR theanine OR \"Camellia sinensis\" amino acid) AND (\"Anxiety\"[MeSH] OR \"Stress, Psychological\"[MeSH] OR \"Stress, Physiological\"[MeSH]) AND (humans[MeSH])"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:40Z",
+        "action": "pubmed_searched",
+        "detail": "\"l-theanine stress anxiety\" -> 41 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:42Z",
+        "action": "pubmed_searched",
+        "detail": "\"(l-theanine OR theanine OR gamma-glutamylethylamide) AND (stress OR anxiety OR anxiolytic) AND (supplementation OR supplement OR oral)\" -> 79 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:43Z",
+        "action": "pubmed_searched",
+        "detail": "\"(l-theanine OR theanine) AND (anxiety OR stress OR cortisol OR relaxation OR anxiolytic) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])\" -> 40 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:44Z",
+        "action": "pubmed_searched",
+        "detail": "\"(l-theanine OR theanine OR \"Camellia sinensis\" amino acid) AND (\"Anxiety\"[MeSH] OR \"Stress, Psychological\"[MeSH] OR \"Stress, Physiological\"[MeSH]) AND (humans[MeSH])\" -> 52 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:03:45Z",
+        "action": "papers_ranked",
+        "detail": "65 papers scored. Top 12 selected (scores 28-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:04:26Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:26Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:04:57Z",
+        "action": "synthesis_generated",
+        "detail": "2966 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:06:16Z",
+        "action": "receipt_check_draft",
+        "detail": "13/14 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:06:16Z",
+        "action": "cross_examination_completed",
+        "detail": "3498 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:06:16Z",
+        "action": "receipt_check_final",
+        "detail": "18/19 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "l-theanine stress anxiety",
+        "strategy": "Broad search for any studies on l-theanine and stress or anxiety",
+        "total_hits": 41,
+        "returned": [
+          "31758301",
+          "31623400",
+          "39854799",
+          "26797633",
+          "38758503",
+          "34562208",
+          "31412272",
+          "42410082",
+          "35565828",
+          "36511090",
+          "39934632",
+          "38975711",
+          "16971751",
+          "42180808",
+          "37105354",
+          "41991056",
+          "33144101",
+          "40977612",
+          "42761839",
+          "40026748",
+          "25165739",
+          "39593401",
+          "24051231",
+          "23107346",
+          "40722728"
+        ],
+        "querytranslation": "(\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields] OR \"l theanine\"[All Fields]) AND (\"stress\"[All Fields] OR \"stressed\"[All Fields] OR \"stresses\"[All Fields] OR \"stressful\"[All Fields] OR \"stressfulness\"[All Fields] OR \"stressing\"[All Fields]) AND (\"anxiety\"[MeSH Terms] OR \"anxiety\"[All Fields] OR \"anxieties\"[All Fields] OR \"anxiety s\"[All Fields])"
+      },
+      {
+        "query": "(l-theanine OR theanine OR gamma-glutamylethylamide) AND (stress OR anxiety OR anxiolytic) AND (supplementation OR supplement OR oral)",
+        "strategy": "Targeted search using synonyms for l-theanine and stress/anxiety outcomes with supplementation context",
+        "total_hits": 79,
+        "returned": [
+          "31758301",
+          "39854799",
+          "30707852",
+          "41839508",
+          "39633316",
+          "16930802",
+          "16971751",
+          "38758503",
+          "42410082",
+          "35215501",
+          "35565828",
+          "34562208",
+          "39468986",
+          "33144101",
+          "40977612",
+          "42829807",
+          "37105354",
+          "41292298",
+          "35264238",
+          "42761839",
+          "35011010",
+          "41042405",
+          "40913986",
+          "24312747",
+          "39934632"
+        ],
+        "querytranslation": "(\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields] OR \"l theanine\"[All Fields] OR (\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields]) OR (\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields] OR \"gamma glutamylethylamide\"[All Fields])) AND (\"stress\"[All Fields] OR \"stressed\"[All Fields] OR \"stresses\"[All Fields] OR \"stressful\"[All Fields] OR \"stressfulness\"[All Fields] OR \"stressing\"[All Fields] OR (\"anxiety\"[MeSH Terms] OR \"anxiety\"[All Fields] OR \"anxieties\"[All Fields] OR \"anxiety s\"[All Fields]) OR (\"anti anxiety agents\"[Pharmacological Action] OR \"anti anxiety agents\"[Supplementary Concept] OR \"anti anxiety agents\"[All Fields] OR \"anxiolytic\"[All Fields] OR \"anti anxiety agents\"[MeSH Terms] OR (\"anti anxiety\"[All Fields] AND \"agents\"[All Fields]) OR \"anxiolytics\"[All Fields])) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields] OR (\"dietary supplements\"[MeSH Terms] OR (\"dietary\"[All Fields] AND \"supplements\"[All Fields]) OR \"dietary supplements\"[All Fields] OR \"supplement\"[All Fields] OR \"supplement s\"[All Fields] OR \"supplemented\"[All Fields] OR \"supplementing\"[All Fields] OR \"supplements\"[All Fields]) OR (\"mouth\"[MeSH Terms] OR \"mouth\"[All Fields] OR \"oral\"[All Fields]))"
+      },
+      {
+        "query": "(l-theanine OR theanine) AND (anxiety OR stress OR cortisol OR relaxation OR anxiolytic) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+        "strategy": "Focused search for high-quality evidence including RCTs, meta-analyses, and systematic reviews on theanine for anxiety and stress",
+        "total_hits": 40,
+        "returned": [
+          "28899506",
+          "35378276",
+          "31623400",
+          "33751906",
+          "35565828",
+          "18296328",
+          "31758301",
+          "16930802",
+          "37169515",
+          "42410082",
+          "30580081",
+          "41176609",
+          "42775228",
+          "39633316",
+          "31811480",
+          "38580720",
+          "26797633",
+          "35215501",
+          "28566632",
+          "38917989",
+          "37801460",
+          "35277011",
+          "24946991",
+          "38975711",
+          "42829807"
+        ],
+        "querytranslation": "(\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields] OR \"l theanine\"[All Fields] OR (\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields])) AND (\"anxiety\"[MeSH Terms] OR \"anxiety\"[All Fields] OR \"anxieties\"[All Fields] OR \"anxiety s\"[All Fields] OR (\"stress\"[All Fields] OR \"stressed\"[All Fields] OR \"stresses\"[All Fields] OR \"stressful\"[All Fields] OR \"stressfulness\"[All Fields] OR \"stressing\"[All Fields]) OR (\"cortisol s\"[All Fields] OR \"cortisole\"[All Fields] OR \"hydrocortisone\"[Supplementary Concept] OR \"hydrocortisone\"[All Fields] OR \"cortisol\"[All Fields] OR \"hydrocortisone\"[MeSH Terms] OR \"cortisols\"[All Fields]) OR (\"relaxant\"[All Fields] OR \"relaxants\"[All Fields] OR \"relaxation\"[MeSH Terms] OR \"relaxation\"[All Fields] OR \"relax\"[All Fields] OR \"relaxations\"[All Fields] OR \"relaxed\"[All Fields] OR \"relaxational\"[All Fields] OR \"relaxative\"[All Fields] OR \"relaxes\"[All Fields] OR \"relaxing\"[All Fields] OR \"relaxivities\"[All Fields] OR \"relaxivity\"[All Fields]) OR (\"anti anxiety agents\"[Pharmacological Action] OR \"anti anxiety agents\"[Supplementary Concept] OR \"anti anxiety agents\"[All Fields] OR \"anxiolytic\"[All Fields] OR \"anti anxiety agents\"[MeSH Terms] OR (\"anti anxiety\"[All Fields] AND \"agents\"[All Fields]) OR \"anxiolytics\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type])"
+      },
+      {
+        "query": "(l-theanine OR theanine OR \"Camellia sinensis\" amino acid) AND (\"Anxiety\"[MeSH] OR \"Stress, Psychological\"[MeSH] OR \"Stress, Physiological\"[MeSH]) AND (humans[MeSH])",
+        "strategy": "MeSH-term driven search targeting human studies on theanine and anxiety or psychological/physiological stress",
+        "total_hits": 52,
+        "returned": [
+          "31758301",
+          "31623400",
+          "16930802",
+          "16971751",
+          "39593401",
+          "42410082",
+          "26797633",
+          "29495349",
+          "26192072",
+          "25228271",
+          "35011010",
+          "41796839",
+          "30728513",
+          "39607236",
+          "15279898",
+          "31412272",
+          "41991056",
+          "38975711",
+          "31183510",
+          "42015657",
+          "17874165",
+          "36511090",
+          "40977612",
+          "38873964",
+          "24304633"
+        ],
+        "querytranslation": "(\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields] OR \"l theanine\"[All Fields] OR (\"theanine\"[Supplementary Concept] OR \"theanine\"[All Fields]) OR \"Camellia sinensis\"[All Fields]) AND (\"amino acids\"[Supplementary Concept] OR \"amino acids\"[All Fields] OR \"amino acid\"[All Fields] OR \"amino acids\"[MeSH Terms] OR (\"amino\"[All Fields] AND \"acids\"[All Fields]) OR (\"amino\"[All Fields] AND \"acid\"[All Fields])) AND (\"Anxiety\"[MeSH Terms] OR \"stress, psychological\"[MeSH Terms] OR \"stress, physiological\"[MeSH Terms]) AND \"humans\"[MeSH Terms]"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "31758301",
+        "title": "The Effects of Green Tea Amino Acid L-Theanine Consumption on the Ability to Manage Stress and Anxiety Levels: a Systematic Review.",
+        "year": 2020,
+        "score": 28,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          7,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31623400",
+        "title": "Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial.",
+        "year": 2019,
+        "score": 20,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          3,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42410082",
+        "title": "Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials.",
+        "year": 2026,
+        "score": 16,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          9,
+          10,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16930802",
+        "title": "L-Theanine reduces psychological and physiological stress responses.",
+        "year": 2007,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          6,
+          8,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39854799",
+        "title": "l-theanine: From tea leaf to trending supplement - does the science match the hype for brain health and relaxation?",
+        "year": 2025,
+        "score": 13,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26797633",
+        "title": "Anti-Stress, Behavioural and Magnetoencephalography Effects of an L-Theanine-Based Nutrient Drink: A Randomised, Double-Blind, Placebo-Controlled, Crossover Trial.",
+        "year": 2016,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          17,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16971751",
+        "title": "Relaxation and immunity enhancement effects of gamma-aminobutyric acid (GABA) administration in humans.",
+        "year": 2006,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          13,
+          7,
+          4
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35565828",
+        "title": "Effect of a Combination of Magnesium, B Vitamins, Rhodiola, and Green Tea (L-Theanine) on Chronically Stressed Healthy Individuals-A Randomized, Placebo-Controlled Study.",
+        "year": 2022,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          9,
+          11,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38975711",
+        "title": "Impact of L-theanine and L-tyrosine on markers of stress and cognitive performance in response to a virtual reality based active shooter training drill.",
+        "year": 2024,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          12,
+          24,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40977612",
+        "title": "Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.",
+        "year": 2025,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          18,
+          15,
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38758503",
+        "title": "Safety and Efficacy of AlphaWave® L-Theanine Supplementation for 28 Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          8
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34562208",
+        "title": "A Randomized, Triple-Blind, Placebo-Controlled, Crossover Study to Investigate the Efficacy of a Single Dose of AlphaWave® L-Theanine on Stress in a Healthy Adult Population.",
+        "year": 2021,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          12
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31412272",
+        "title": "Psychotropic effects of L-theanine and its clinical properties: From the management of anxiety and stress to a potential use in schizophrenia.",
+        "year": 2019,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          7,
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36511090",
+        "title": "L-Theanine alleviates heat stress-induced impairment of immune function by regulating the p38 MAPK signalling pathway in mice.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          10,
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39934632",
+        "title": "Effects of supplement L-theanine on cognitive anxiety, salivary alpha-amylase, and cortisol in archery competition.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          11,
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37105354",
+        "title": "L-theanine attenuates nicotine reward and withdrawal signs in mice.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          15,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41991056",
+        "title": "The effect of green tea amino acid L-theanine formulation on markers of stress and quality of sleep (THESleep project) - a study protocol for a pilot randomised control trial.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          16,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial Protocol"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33144101",
+        "title": "GABA-enriched teas as neuro-nutraceuticals.",
+        "year": 2020,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          17,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42761839",
+        "title": "Effects of L-theanine on cognition, mood and sleep: evidence from human trials.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          19,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39593401",
+        "title": "Uncovering the effects and mechanisms of tea and its components on depression, anxiety, and sleep disorders: A comprehensive review.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          22,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39633316",
+        "title": "The effects of L-theanine supplementation on the outcomes of patients with mental disorders: a systematic review.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          5,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35215501",
+        "title": "Use of Nutritional Supplements Based on L-Theanine and Vitamin B6 in Children with Tourette Syndrome, with Anxiety Disorders: A Pilot Study.",
+        "year": 2022,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          10,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42829807",
+        "title": "Modulating stress and sleep through a multi-compound dietary supplement: a randomized, double-blind, placebo-controlled trial.",
+        "year": 2026,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          16,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35011010",
+        "title": "Cystine and Theanine as Stress-Reducing Amino Acids-Perioperative Use for Early Recovery after Surgical Stress.",
+        "year": 2021,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          21,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28899506",
+        "title": "Green tea effects on cognition, mood and human brain function: A systematic review.",
+        "year": 2017,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35378276",
+        "title": "Medicinal herbs for the treatment of anxiety: A systematic review and network meta-analysis.",
+        "year": 2022,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30707852",
+        "title": "GABA and l-theanine mixture decreases sleep latency and improves NREM sleep.",
+        "year": 2019,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41839508",
+        "title": "New and emerging treatments for anxiety disorders.",
+        "year": 2026,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33751906",
+        "title": "Effects of l-Theanine on Cognitive Function in Middle-Aged and Older Subjects: A Randomized Placebo-Controlled Study.",
+        "year": 2021,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42180808",
+        "title": "Multisystem pathology in chronic variable stress: gut-liver-brain axis disruption and the therapeutic promise of magnesium-L-theanine.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40026748",
+        "title": "Comparison of the effects of two amino acids, Gamma-aminobutyric acid (GABA) and L-theanine, on sedation, anxiety, and cognition in preoperative surgical patients - A randomized controlled study.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25165739",
+        "title": "Effects of L-theanine on posttraumatic stress disorder induced changes in rat brain gene expression.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24051231",
+        "title": "Anti-stress effect of theanine on students during pharmacy practice: positive correlation among salivary α-amylase activity, trait anxiety and subjective stress.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23107346",
+        "title": "Effects of L-theanine or caffeine intake on changes in blood pressure under physical and psychological stresses.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40722728",
+        "title": "The Impact of Green Tea and Its Bioactive Compounds on Mood Disorder Symptomology and Brain Derived Neurotrophic Factor: A Systematic Review of Randomized Controlled Trials.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39468986",
+        "title": "Protective Effect and Mechanism of L-Theanine on Acute Alcoholic Liver Injury in Mice.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41292298",
+        "title": "Magnesium-L-theanine complex protects against liver and intestinal damage caused by chronic variable stress.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35264238",
+        "title": "Functional roles of taurine, L-theanine, L-citrulline, and betaine during heat stress in poultry.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41042405",
+        "title": "Combined nicotinamide riboside and magnesium-l-theanine protects against chronic stress-induced gut-liver injury by modulating NAD⁺ and metabolic pathways.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40913986",
+        "title": "Synergistic stress-relieving and cognitive-enhancing effects of walnut peptide and theanine in human brain organoid and mouse stress models.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24312747",
+        "title": "Cystine and theanine: amino acids as oral immunomodulative nutrients.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18296328",
+        "title": "L-theanine, a natural constituent in tea, and its effect on mental state.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37169515",
+        "title": "L-theanine combination therapy with fluvoxamine in moderate-to-severe obsessive-compulsive disorder: A placebo-controlled, double-blind, randomized trial.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30580081",
+        "title": "L-theanine in the adjunctive treatment of generalized anxiety disorder: A double-blind, randomised, placebo-controlled trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase II",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41176609",
+        "title": "Examining the effect of L-theanine on sleep: a systematic review of dietary supplementation trials.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42775228",
+        "title": "A CE/TA-stratified systematic review and evidence map of matcha and green tea bioactives in endocrine stress regulation: testosterone, cortisol, and the T:C ratio.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31811480",
+        "title": "Efficacy of oral administration of cystine and theanine in colorectal cancer patients undergoing capecitabine-based adjuvant chemotherapy after surgery: a multi-institutional, randomized, double-blinded, placebo-controlled, phase II trial (JORTC-CAM03).",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase II",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38580720",
+        "title": "Effect of a nutraceutical combination on sleep quality among people with impaired sleep: a randomised, placebo-controlled trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28566632",
+        "title": "Anti-stress Effect of Green Tea with Lowered Caffeine on Humans: A Pilot Study.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38917989",
+        "title": "Caffeine Gum Improves Reaction Time but Reduces Composure Versus Placebo During the Extra-Time Period of Simulated Soccer Match-Play in Male Semiprofessional Players.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37801460",
+        "title": "[Clinical evaluation of the efficacy of innovative spread of a given fatty acid composition enriched by adaptogens].",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "English Abstract",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35277011",
+        "title": "Effect of Alpha-S1-Casein Tryptic Hydrolysate and L-Theanine on Poor Sleep Quality: A Double Blind, Randomized Placebo-Controlled Crossover Trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24946991",
+        "title": "Acute effects of tea constituents L-theanine, caffeine, and epigallocatechin gallate on cognitive function and mood: a systematic review and meta-analysis.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29495349",
+        "title": "Neuroprotective Effects and Mechanisms of Tea Bioactive Components in Neurodegenerative Diseases.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26192072",
+        "title": "L-theanine, unique amino acid of tea, and its metabolism, health effects, and safety.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25228271",
+        "title": "Nutritional interventions for the adjunctive treatment of schizophrenia: a brief review.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41796839",
+        "title": "Pharmacological effects and molecular targets of L-theanine in cardiovascular diseases and comorbidities.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30728513",
+        "title": "The science of tea's mood-altering magic.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "39607236",
+        "title": "The protective powers of L-theanine against drug-induced kidney damage.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15279898",
+        "title": "Theanine, a specific glutamate derivative in green tea, reduces the adverse reactions of doxorubicin by changing the glutathione level.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31183510",
+        "title": "L-Theanine promotes cultured human Sertoli cells proliferation and modulates glucose metabolism.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42015657",
+        "title": "Yunnan pickled tea partially mitigates d-galactose-induced aging in mice via Bacteroides vulgatus-associated microbiota-gut-liver-brain axis.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17874165",
+        "title": "Cellular responses and proteomic analysis of Escherichia coli exposed to green tea polyphenols.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38873964",
+        "title": "Hepatoprotective effects and mechanisms of l-theanine and epigallocatechin gallate combined intervention in alcoholic fatty liver rats.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24304633",
+        "title": "L-theanine (suntheanin): effects of L-theanine, an amino acid derived from Camellia sinensis (green tea), on stress response parameters.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      }
+    ],
+    "timings": {
+      "query_generation_s": 16.9,
+      "retrieval_s": 4.65,
+      "translation_s": 41.04,
+      "synthesis_s": 30.7,
+      "synthesis_first_token_s": 9.28,
+      "total_s": 93.29,
+      "crossexam_s": 79.71,
+      "total_with_crossexam_net_s": 70.01
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 317,
+        "output_tokens": 285,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2580,
+        "output_tokens": 1067,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 7082,
+        "output_tokens": 790,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 7859,
+        "output_tokens": 918,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 102.99
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Probably yes, but modestly.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Most controlled trials show that 200–400 mg/day of L-theanine can reduce subjective stress and some physiological stress markers (like cortisol and heart rate) in people facing stressful tasks [PMID: 31758301, PMID: 16930802].",
+          "section": "The short answer",
+          "pmids": [
+            "31758301",
+            "16930802"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "However, the effects on anxiety specifically are inconsistent, and the largest meta-analysis to date found that the stress reduction was modest and heavily influenced by lower-quality studies [PMID: 42410082].",
+          "section": "The short answer",
+          "pmids": [
+            "42410082"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Systematic review of 9 RCTs:** 200–400 mg/day of L-theanine may reduce stress and anxiety in people under stressful conditions, but larger, longer studies are needed [PMID: 31758301].",
+          "section": "Key findings",
+          "pmids": [
+            "31758301"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "9",
+              "value": 9,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Meta-analysis of 31 RCTs (n=1,168):** Acute stress reduction was modest (effect size 0.31) and driven by studies with high risk of bias. Anxiety effects were inconsistent and mostly non-significant. L-theanine was safe with no serious adverse events [PMID: 42410082].",
+          "section": "Key findings",
+          "pmids": [
+            "42410082"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "31",
+              "value": 31,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1168",
+              "value": 1168,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.31",
+              "value": 0.31,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**4-week RCT (n=30):** 200 mg/day reduced trait anxiety scores, depression scores, and improved sleep quality compared to placebo [PMID: 31623400].",
+          "section": "Key findings",
+          "pmids": [
+            "31623400"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Physiological evidence:** A single dose reduced heart rate and stress-related immune markers during a math-stress task, suggesting it dampens the sympathetic (\"fight-or-flight\") nervous system [PMID: 16930802]. A single 200 mg dose increased relaxation-linked brain waves (alpha waves) and lowered cortisol after stress [PMID: 34562208].",
+          "section": "Key findings",
+          "pmids": [
+            "16930802",
+            "34562208"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Contradicting finding:** In a well-powered study (n=80), 200 mg L-theanine did not reduce any stress biomarkers (salivary stress hormones, heart rate, or state anxiety) during a virtual-reality active-shooter drill [PMID: 38975711].",
+          "section": "Key findings",
+          "pmids": [
+            "38975711"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 8,
+          "text": "**A cautionary review** concluded the science \"does not yet match the hype\" and urged caution about supplement use at pharmacologic doses until stronger clinical trials exist [PMID: 39854799].",
+          "section": "Key findings",
+          "pmids": [
+            "39854799"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term effects:** Nearly all trials lasted days to weeks. Whether L-theanine works for chronic, real-world stress over months is untested [PMID: 31758301].",
+          "section": "What is unknown",
+          "pmids": [
+            "31758301"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Who benefits most:** It may help more in people with higher baseline anxiety or milder stressors; it may not hold up under intense acute stress [PMID: 38975711, PMID: 42410082].",
+          "section": "What is unknown",
+          "pmids": [
+            "38975711",
+            "42410082"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Optimal dose and clinical anxiety disorders:** No rigorous trials have tested L-theanine as a treatment for diagnosed anxiety disorders—most studies involve healthy, mildly stressed adults.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple RCTs point in a positive direction, but effect sizes are small, sample sizes are generally tiny (12–80 people), and the most rigorous meta-analysis flags bias concerns.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "One well-designed study found no stress benefit at all.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "L-theanine appears safe, but the evidence for meaningful anxiety relief is not yet strong.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 14,
+        "numbers_matched": 13,
+        "flagged": 1
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Probably yes, but modestly.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Most controlled trials show that 200–400 mg/day of L-theanine can reduce subjective stress and some physiological stress markers (like cortisol and heart rate) in people facing stressful tasks [PMID: 31758301, PMID: 16930802].",
+          "section": "The short answer",
+          "pmids": [
+            "31758301",
+            "16930802"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "However, the effects on anxiety specifically are inconsistent, and the largest meta-analysis to date found that the stress reduction was modest and largely influenced by studies with high risk of bias [PMID: 42410082].",
+          "section": "The short answer",
+          "pmids": [
+            "42410082"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Systematic review of 9 RCTs:** 200–400 mg/day of L-theanine may reduce stress and anxiety in people exposed to stressful conditions, but larger, longer studies are needed [PMID: 31758301].",
+          "section": "Key findings",
+          "pmids": [
+            "31758301"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "9",
+              "value": 9,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "400",
+              "value": 400,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Meta-analysis of 31 RCTs (n=1,168):** Acute stress reduction was modest (SMD = 0.31) and largely influenced by studies with high risk of bias. Anxiety effects were inconsistent and non-significant except for one study on psychotic anxiety. L-theanine was safe with no serious adverse events [PMID: 42410082].",
+          "section": "Key findings",
+          "pmids": [
+            "42410082"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "31",
+              "value": 31,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1168",
+              "value": 1168,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.31",
+              "value": 0.31,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**4-week RCT (n=30):** 200 mg/day reduced trait anxiety scores (p = 0.006), depression scores (p = 0.019), and improved sleep quality (p = 0.013) in healthy adults without major psychiatric illness. Sleep-related PSQI subscale scores (sleep latency, sleep disturbance, and use of sleep medication) were reduced compared to placebo [PMID: 31623400].",
+          "section": "Key findings",
+          "pmids": [
+            "31623400"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.006",
+              "value": 0.006,
+              "decimals": 3,
+              "found": true
+            },
+            {
+              "raw": "0.019",
+              "value": 0.019,
+              "decimals": 3,
+              "found": true
+            },
+            {
+              "raw": "0.013",
+              "value": 0.013,
+              "decimals": 3,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Physiological evidence:** In a small study (12 participants), a single dose reduced heart rate and salivary immunoglobulin A responses during a math-stress task, likely through attenuation of sympathetic nervous system activation [PMID: 16930802]. A single 200 mg dose increased relaxation-linked brain waves (frontal alpha power) and led to greater decreases in salivary cortisol compared to placebo after an acute stress challenge in moderately stressed healthy adults [PMID: 34562208].",
+          "section": "Key findings",
+          "pmids": [
+            "16930802",
+            "34562208"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "12",
+              "value": 12,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Contradicting finding:** In a study of 80 subjects, neither 200 mg L-theanine nor 2000 mg L-tyrosine reduced any stress markers (salivary alpha-amylase, secretory immunoglobulin A, heart rate, or state anxiety) during a virtual-reality active-shooter drill and cognitive challenge [PMID: 38975711].",
+          "section": "Key findings",
+          "pmids": [
+            "38975711"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "200",
+              "value": 200,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2000",
+              "value": 2000,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 8,
+          "text": "**A cautionary review** concluded the science \"does not yet match the hype\" and urged caution about supplement use at pharmacologic doses until stronger clinical trials exist [PMID: 39854799].",
+          "section": "Key findings",
+          "pmids": [
+            "39854799"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term effects:** Nearly all trials lasted days to weeks. Whether L-theanine works for chronic, real-world stress over months is untested [PMID: 31758301].",
+          "section": "What is unknown",
+          "pmids": [
+            "31758301"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Who benefits most:** It may help more in people under milder stressors; it may not hold up under intense acute stress [PMID: 38975711]. The meta-analysis also notes that effects need confirmation especially in clinical populations [PMID: 42410082].",
+          "section": "What is unknown",
+          "pmids": [
+            "38975711",
+            "42410082"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Optimal dose and clinical anxiety disorders:** No rigorous trials have tested L-theanine as a treatment for diagnosed anxiety disorders—most studies involve healthy or mildly stressed adults.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple RCTs point in a positive direction, but effect sizes are small, sample sizes are generally tiny (12–80 people), and the most rigorous meta-analysis flags bias concerns.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "One study found no stress benefit at all.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "L-theanine appears safe, but the evidence for meaningful anxiety relief is not yet strong.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 19,
+        "numbers_matched": 18,
+        "flagged": 1
+      }
+    },
+    "flagged_text": "- \"**Contradicting finding:** In a well-powered study (n=80), 200 mg L-theanine did not reduce any stress biomarkers (salivary stress hormones, heart rate, or state anxiety) during a virtual-reality active-shooter drill [PMID: 38975711].\"\n  Numbers not found in the cited abstract(s): 80"
+  },
+  "question_id": "T131",
+  "question": "Can l-theanine supplements reduce stress and anxiety?",
+  "captured_at": "2026-12-01T19:06:16Z"
+}

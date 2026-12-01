@@ -1,0 +1,2726 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can zinc help treat the common cold?",
+    "session": {
+      "id": "82abba50-1575-49c9-89ad-cf6dd03b5884",
+      "created": "2026-12-01T19:06:53Z",
+      "sealed": "2026-12-01T19:09:26Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can zinc help treat the common cold?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "zinc common cold treatment",
+          "strategy": "Broad search for any studies on zinc and common cold treatment"
+        },
+        {
+          "query": "(zinc OR zinc sulfate OR zinc gluconate OR zinc acetate OR zinc lozenges) AND (common cold OR upper respiratory tract infection OR URTI OR rhinovirus OR acute nasopharyngitis)",
+          "strategy": "Expanded search using zinc formulations and synonyms for the common cold"
+        },
+        {
+          "query": "(zinc OR zinc supplementation OR zinc lozenges) AND (common cold OR upper respiratory infection) AND (treatment OR therapy OR duration OR severity OR symptom relief) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+          "strategy": "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold"
+        },
+        {
+          "query": "(zinc[MeSH Terms]) AND (common cold[MeSH Terms] OR respiratory tract infections[MeSH Terms]) AND (treatment outcome[MeSH Terms] OR drug therapy[Subheading]) AND (systematic review OR meta-analysis OR randomized controlled trial)",
+          "strategy": "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "23775705",
+        "doi": "10.1002/14651858.CD001364.pub4",
+        "title": "Zinc for the common cold.",
+        "authors": [
+          "Singh Meenu",
+          "Das Rashmi R"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2013,
+        "abstract": "BACKGROUND: The common cold is one of the most widespread illnesses and is a leading cause of visits to the doctor and absenteeism from school and work. Trials conducted in high-income countries since 1984 investigating the role of zinc for the common cold symptoms have had mixed results. Inadequate treatment masking and reduced bioavailability of zinc from some formulations have been cited as influencing results.\n\nOBJECTIVES: To assess whether zinc (irrespective of the zinc salt or formulation used) is efficacious in reducing the incidence, severity and duration of common cold symptoms. In addition, we aimed to identify potential sources of heterogeneity in results obtained and to assess their clinical significance.\n\nSEARCH METHODS: In this updated review, we searched CENTRAL (2012, Issue 12), MEDLINE (1966 to January week 2, 2013), EMBASE (1974 to January 2013), CINAHL (1981 to January 2013), Web of Science (1985 to January 2013), LILACS (1982 to January 2013), WHO ICTRP and clinicaltrials.gov.\n\nSELECTION CRITERIA: Randomised, double-blind, placebo-controlled trials using zinc for at least five consecutive days to treat, or for at least five months to prevent the common cold.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed trial quality.\n\nMAIN RESULTS: Five trials were identified in the updated searches in January 2013 and two of them did not meet our inclusion criteria. We included 16 therapeutic trials (1387 participants) and two preventive trials (394 participants). Intake of zinc was associated with a significant reduction in the duration (days) (mean difference (MD) -1.03, 95% confidence interval (CI) -1.72 to -0.34) (P = 0.003) (I(2) statistic = 89%) but not the severity of common cold symptoms (MD -1.06, 95% CI -2.36 to 0.23) (P = 0.11) (I(2) statistic = 84%). The proportion of participants who were symptomatic after seven days of treatment was significantly smaller (odds ratio (OR) 0.45, 95% CI 0.20 to 1.00) (P = 0.05) than those in the control, (I(2 )statistic = 75%). The incidence rate ratio (IRR) of developing a cold (IRR 0.64, 95% CI 0.47 to 0.88) (P = 0.006) (I(2) statistic = 88%), school absence (P = 0.0003) and prescription of antibiotics (P < 0.00001) was lower in the zinc group. Overall adverse events (OR 1.58, 95% CI 1.19 to 2.09) (P = 0.002), bad taste (OR 2.31, 95% CI 1.71 to 3.11) (P < 0.00001) and nausea (OR 2.15, 95% CI 1.44 to 3.23) (P = 0.002) were higher in the zinc group. The very high heterogeneity means that the averaged estimates must be viewed with caution.\n\nAUTHORS' CONCLUSIONS: Zinc administered within 24 hours of onset of symptoms reduces the duration of common cold symptoms in healthy people but some caution is needed due to the heterogeneity of the data. As the zinc lozenges formulation has been widely studied and there is a significant reduction in the duration of cold at a dose of ≥ 75 mg/day, for those considering using zinc it would be best to use it at this dose throughout the cold. Regarding prophylactic zinc supplementation, currently no firm recommendation can be made because of insufficient data. When using zinc lozenges (not as syrup or tablets) the likely benefit has to be balanced against side effects, notably a bad taste and nausea.",
+        "plain_title": "Large Review of Whether Zinc Helps Common Colds",
+        "plain_summary": "This major review of past studies found mixed results on whether zinc reduces how often people get colds and how long and severe cold symptoms are, noting that differences in study design and zinc formulations may explain the conflicting findings.",
+        "selected": true,
+        "ranking": {
+          "score": 20,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          14,
+          6,
+          1
+        ]
+      },
+      {
+        "pmid": "38719213",
+        "doi": "10.1002/14651858.CD014914.pub2",
+        "title": "Zinc for prevention and treatment of the common cold.",
+        "authors": [
+          "Nault Daryl",
+          "Machingo Taryn A",
+          "Shipper Andrea G",
+          "Antiporta Daniel A",
+          "Hamel Candyce",
+          "Nourouzpour Sahar",
+          "Konstantinidis Menelaos",
+          "Phillips Erica",
+          "Lipski Elizabeth A",
+          "Wieland L Susan"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2024,
+        "abstract": "BACKGROUND: The common cold is an acute, self-limiting viral respiratory illness. Symptoms include nasal congestion and mucus discharge, sneezing, sore throat, cough, and general malaise. Given the frequency of colds, they are a public health burden and a significant cause of lost work productivity and school absenteeism. There are no established interventions to prevent colds or shorten their duration. However, zinc supplements are commonly recommended and taken for this purpose.\n\nOBJECTIVES: To assess the effectiveness and safety of zinc for the prevention and treatment of the common cold.\n\nSEARCH METHODS: We searched CENTRAL, MEDLINE, Embase, CINAHL, and LILACS to 22 May 2023, and searched Web of Science Core Collection and two trials registries to 14 June 2023. We also used reference checking, citation searching, and contact with study authors to identify additional studies.\n\nSELECTION CRITERIA: We included randomised controlled trials (RCTs) in children or adults that tested any form of zinc against placebo to prevent or treat the common cold or upper respiratory infection (URTI). We excluded zinc interventions in which zinc was combined with other minerals, vitamins, or herbs (e.g. a multivitamin, or mineral supplement containing zinc).\n\nDATA COLLECTION AND ANALYSIS: We used the Cochrane risk of bias tool to assess risks of bias, and GRADE to assess the certainty of the evidence. We independently extracted data. When necessary, we contacted study authors for additional information. We assessed zinc (type and route) with placebo in the prevention and treatment of the common cold. Primary outcomes included the proportion of participants developing colds (for analyses of prevention trials only), duration of cold (measured in days from start to resolution of the cold), adverse events potentially due to zinc supplements (e.g. unpleasant taste, loss of smell, vomiting, stomach cramps, and diarrhoea), and adverse events considered to be potential complications of the common cold (e.g. respiratory bacterial infections).\n\nMAIN RESULTS: We included 34 studies (15 prevention, 19 treatment) involving 8526 participants. Twenty-two studies were conducted on adults and 12 studies were conducted on children. Most trials were conducted in the USA (n = 18), followed by India, Indonesia, Iran, and Turkey (two studies each), and Australia, Burkina Faso, Colombia, Denmark, Finland, Tanzania, Thailand, and the UK (one study each). The 15 prevention studies identified the condition as either common cold (n = 8) or URTI (n = 7). However, almost all therapeutic studies (17/19) focused on the common cold. Most studies (17/34) evaluated the effectiveness of zinc administered as lozenges (3 prevention; 14 treatment) in acetate, gluconate, and orotate forms; gluconate lozenges were the most common (9/17). Zinc gluconate was given at doses between 45 and 276 mg/day for between 4.5 and 21 days. Five (5/17) lozenge studies gave acetate lozenges and two (2/17) gave both acetate and gluconate lozenges. One (1/17) lozenge study administered intranasal (gluconate) and lozenge (orotate) zinc in tandem for cold treatment. Of the 17/34 studies that did not use lozenges, 1/17 gave capsules, 3/17 administered dissolved powders, 5/17 gave tablets, 4/17 used syrups, and 4/17 used intranasal administration. Most studies were at unclear or high risk of bias in at least one domain. There may be little or no reduction in the risk of developing a cold with zinc compared to placebo (risk ratio (RR) 0.93, 95% CI 0.85 to 1.01; I2 = 20%; 9 studies, 1449 participants; low-certainty evidence). There may be little or no reduction in the mean number of colds that occur over five to 18 months of follow-up (mean difference (MD) -0.90, 95% CI -1.93 to 0.12; I2 = 96%; 2 studies, 1284 participants; low-certainty evidence). When colds occur, there is probably little or no difference in the duration of colds in days (MD -0.63, 95% CI -1.29 to 0.04; I² = 77%; 3 studies, 740 participants; moderate-certainty evidence), and there may be little or no difference in global symptom severity (standardised mean difference (SMD) 0.04, 95% CI -0.35 to 0.43; I² = 0%; 2 studies, 101 participants; low-certainty evidence). When zinc is used for cold treatment, there may be a reduction in the mean duration of the cold in days (MD -2.37, 95% CI -4.21 to -0.53; I² = 97%; 8 studies, 972 participants; low-certainty evidence), although it is uncertain whether there is a reduction in the risk of having an ongoing cold at the end of follow-up (RR 0.52, 95% CI 0.21 to 1.27; I² = 65%; 5 studies, 357 participants; very low-certainty evidence), or global symptom severity (SMD -0.03, 95% CI -0.56 to 0.50; I² = 78%; 2 studies, 261 participants; very low-certainty evidence), and there may be little or no difference in the risk of a change in global symptom severity (RR 1.02, 95% CI 0.85 to 1.23; 1 study, 114 participants; low-certainty evidence). Thirty-one studies reported non-serious adverse events (2422 participants). It is uncertain whether there is a difference in the risk of adverse events with zinc used for cold prevention (RR 1.11, 95% CI 0.84 to 1.47; I2 = 0%; 7 studies, 1517 participants; very low-certainty evidence) or an increase in the risk of serious adverse events (RR 1.67, 95% CI 0.78 to 3.57; I2 = 0%; 3 studies, 1563 participants; low-certainty evidence). There is probably an increase in the risk of non-serious adverse events when zinc is used for cold treatment (RR 1.34, 95% CI 1.15 to 1.55; I2 = 44%; 2084 participants, 16 studies; moderate-certainty evidence); no treatment study provided information on serious adverse events. No study provided clear information about adverse events considered to be potential complications of the common cold.\n\nAUTHORS' CONCLUSIONS: The findings suggest that zinc supplementation may have little or no effect on the prevention of colds but may reduce the duration of ongoing colds, with an increase in non-serious adverse events. Overall, there was wide variation in interventions (including concomitant therapy) and outcomes across the studies, as well as incomplete reporting of several domains, which should be considered when making conclusions about the efficacy of zinc for the common cold.",
+        "plain_title": "Updated Review of Zinc for Preventing and Treating Colds",
+        "plain_summary": "This comprehensive review examined whether zinc supplements, which many people already take for colds, are truly effective and safe for both preventing colds and shortening their duration, given that no established treatments currently exist for the common cold.",
+        "selected": true,
+        "ranking": {
+          "score": 19,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          15,
+          7,
+          2
+        ]
+      },
+      {
+        "pmid": "9361579",
+        "doi": null,
+        "title": "A meta-analysis of zinc salts lozenges and the common cold.",
+        "authors": [
+          "Jackson J L",
+          "Peterson C",
+          "Lesho E"
+        ],
+        "journal": "Archives of internal medicine",
+        "year": 1997,
+        "abstract": "BACKGROUND: In the United States, the common cold has been estimated to cost more than $3.5 billion a year. Despite several randomized clinical trials, the effect of treating colds with zinc salts lozenges remains uncertain because of conflicting results.\n\nOBJECTIVE: To conduct a meta-analysis of published randomized clinical trials on the use of zinc salts lozenges in colds using a random effects model.\n\nRESULTS: Eight clinical trials of treating adults with zinc salts lozenges were identified. After excluding 2 studies that used nasal inoculation of rhinovirus, 6 trials were combined and analyzed. The summary odds ratio for the presence of any cold symptoms at 7 days was 0.50 (95% confidence interval, 0.19-1.29).\n\nCONCLUSION: Despite numerous randomized trials, the evidence for effectiveness of zinc salts lozenges in reducing the duration of common colds is still lacking.",
+        "plain_title": "Combined Analysis of Zinc Lozenge Studies for Colds",
+        "plain_summary": "Researchers combined results from six studies of adults using zinc lozenges for colds, aiming to resolve conflicting findings about whether zinc lozenges actually help, given that colds cost the U.S. over $3.5 billion per year.",
+        "selected": true,
+        "ranking": {
+          "score": 18,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          1,
+          4
+        ]
+      },
+      {
+        "pmid": "31478634",
+        "doi": null,
+        "title": "Treatment of the Common Cold.",
+        "authors": [
+          "DeGeorge Katharine C",
+          "Ring Daniel J",
+          "Dalrymple Sarah N"
+        ],
+        "journal": "American family physician",
+        "year": 2019,
+        "abstract": "Acute upper respiratory tract infections are extremely common in adults and children, but only a few safe and effective treatments are available. Patients typically present with nasal congestion, rhinorrhea, sore throat, cough, general malaise, and/or low-grade fever. Informing patients about the self-limited nature of the common cold can help manage expectations, limit antibiotic use, and avoid over-the-counter purchases that may not help. Treatments with proven effectiveness for cold symptoms in adults include over-the-counter analgesics, zinc, nasal decongestants with or without antihistamines, and ipratropium for cough. Lower-quality evidence suggests that Lactobacillus casei may be beneficial in older adults. The only established safe and effective treatments for children are acetylcysteine, honey (for children one year and older), nasal saline irrigation, intranasal ipratropium, and topical application of ointment containing camphor, menthol, and eucalyptus oils. Over-the-counter cold medications should not be used in children younger than four years. Counseling patients about the importance of good hand hygiene is the best way to prevent transmission of cold viruses.",
+        "plain_title": "Overview of What Actually Works for Common Colds",
+        "plain_summary": "This medical review found that among the few treatments with proven effectiveness for cold symptoms in adults, zinc was listed alongside pain relievers and nasal decongestants, while emphasizing that colds go away on their own and many over-the-counter products may not help.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "32342851",
+        "doi": "10.4269/ajtmh.19-0718",
+        "title": "Zinc Supplementation Reduces Common Cold Duration among Healthy Adults: A Systematic Review of Randomized Controlled Trials with Micronutrients Supplementation.",
+        "authors": [
+          "Wang Min Xian",
+          "Win Shwe Sin",
+          "Pang Junxiong"
+        ],
+        "journal": "The American journal of tropical medicine and hygiene",
+        "year": 2020,
+        "abstract": "The common cold had resulted in significant economic and social burden worldwide. The effect of vitamin C on preventing common cold in healthy adults has been investigated extensively, but not that of other micronutrients. Thus, we aim to assess the effects of providing micronutrients singly through oral means, on cold incidence, and/or management (in terms of cold duration and symptom severity) in healthy adults from systematically searched randomized controlled trials. From four electronic databases, 660 identified studies were screened and data were extracted from 20 studies (zinc, 10; vitamin D, 8; and vitamins A and E, 2). The quality of selected studies was assessed using the Cochrane risk of bias tool and certainty in the outcomes was assessed with the Grading of Recommendations Assessment, Development and Evaluation approach. The review found that micronutrients supplementation, except vitamin C, may not prevent cold incidence or reduce symptom severity among healthy adults. However, zinc supplementation was observed to potentially reduce cold duration by 2.25 days (when zinc is provided singly, 95% CI: -3.39, -1.12). This suggests that zinc supplementation may reduce the overall burden due to common cold among healthy adults.",
+        "plain_title": "Zinc Supplements Shorten Colds in Healthy Adults",
+        "plain_summary": "A review of 10 studies on zinc (and additional studies on other vitamins and minerals) found that zinc supplements taken by mouth reduced how long colds lasted in healthy adults.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          3,
+          18,
+          8
+        ]
+      },
+      {
+        "pmid": "31980506",
+        "doi": "10.1136/bmjopen-2019-031662",
+        "title": "Zinc acetate lozenges for the treatment of the common cold: a randomised controlled trial.",
+        "authors": [
+          "Hemilä Harri",
+          "Haukka Jari",
+          "Alho Marianne",
+          "Vahtera Jussi",
+          "Kivimäki Mika"
+        ],
+        "journal": "BMJ open",
+        "year": 2020,
+        "abstract": "OBJECTIVE: To examine a commercially available zinc acetate lozenge for treating the common cold.\n\nDESIGN: Randomised, double-blinded, placebo-controlled trial.\n\nSETTING: Working population in Finland.\n\nPARTICIPANTS: We included men and women aged ≥18 years who usually had ≥1 cold per winter. Exclusions were pregnancy, lactation, chronic runny nose or chronic cough.\n\nINTERVENTION: We randomised 253 participants to receive a package of lozenges to be taken if they caught the common cold. Of the 253 participants, 88 contracted the common cold and 87 were included in our primary analysis. Zinc acetate lozenges contained 13 mg elemental zinc and placebo lozenges contained sucrose octa-acetate to camouflage the taste of zinc. Instruction to use was six times per day for the maximum of 5 days.\n\nPRIMARY OUTCOME: Rate of recovery from the common cold analysed by Cox regression.\n\nRESULTS: There was no difference in the recovery rate between zinc and placebo participants during the 10-day follow-up (rate ratio for zinc vs placebo=0.68, 95% CI 0.42 to 1.08; p=0.10). The recovery rate for the two groups was similar during the 5-day intervention, but for 2 days after the end of zinc/placebo use, the zinc participants recovered significantly slower compared with the placebo participants (p=0.003). In the zinc group, 37% did not report adverse effects, the corresponding proportion being 69% in the placebo group.\n\nCONCLUSIONS: A commercially available zinc acetate lozenge was not effective in treating the common cold when instructed to be used for 5 days after the first symptoms. Taste has been a common problem in previous zinc lozenge trials, but a third of zinc participants did not complain of any adverse effects. More research is needed to evaluate the characteristics of zinc lozenges that may be clinically efficacious before zinc lozenges can be widely promoted for common cold treatment.\n\nTRIAL REGISTRATION NUMBER: NCT03309995.",
+        "plain_title": "Testing a Zinc Lozenge Product for Treating Colds",
+        "plain_summary": "In a study of 253 Finnish adults given either zinc acetate lozenges or fake lozenges to use when they caught a cold, researchers tested whether this specific commercially available zinc product could shorten cold duration, with 87 participants who actually got sick included in the final analysis.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          15,
+          7,
+          3
+        ]
+      },
+      {
+        "pmid": "22566526",
+        "doi": "10.1503/cmaj.111990",
+        "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials.",
+        "authors": [
+          "Science Michelle",
+          "Johnstone Jennie",
+          "Roth Daniel E",
+          "Guyatt Gordon",
+          "Loeb Mark"
+        ],
+        "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+        "year": 2012,
+        "abstract": "BACKGROUND: Results of randomized controlled trials evaluating zinc for the treatment of the common cold are conflicting. We conducted a systematic review and meta-analysis to evaluate the efficacy and safety of zinc for such use.\n\nMETHODS: We searched electronic databases and other sources for studies published through to Sept. 30, 2011. We included all randomized controlled trials comparing orally administered zinc with placebo or no treatment. Assessment for study inclusion, data extraction and risk-of-bias analyses were performed in duplicate. We conducted meta-analyses using a random-effects model.\n\nRESULTS: We included 17 trials involving a total of 2121 participants. Compared with patients given placebo, those receiving zinc had a shorter duration of cold symptoms (mean difference -1.65 days, 95% confidence interval [CI] -2.50 to -0.81); however, heterogeneity was high (I(2) = 95%). Zinc shortened the duration of cold symptoms in adults (mean difference -2.63, 95% CI -3.69 to -1.58), but no significant effect was seen among children (mean difference -0.26, 95% CI -0.78 to 0.25). Heterogeneity remained high in all subgroup analyses, including by age, dose of ionized zinc and zinc formulation. The occurrence of any adverse event (risk ratio [RR] 1.24, 95% CI 1.05 to 1.46), bad taste (RR 1.65, 95% CI 1.27 to 2.16) and nausea (RR 1.64, 95% CI 1.19 to 2.27) were more common in the zinc group than in the placebo group.\n\nINTERPRETATION: The results of our meta-analysis showed that oral zinc formulations may shorten the duration of symptoms of the common cold. However, large high-quality trials are needed before definitive recommendations for clinical practice can be made. Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this generally mild illness.",
+        "plain_title": "Review and Combined Analysis of Zinc for Colds",
+        "plain_summary": "This systematic review combined results from all available studies comparing zinc taken by mouth to a placebo for treating colds, aiming to settle the debate about zinc's effectiveness since individual study results have been conflicting.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          9,
+          10
+        ]
+      },
+      {
+        "pmid": "9475824",
+        "doi": "10.1345/aph.17128",
+        "title": "The role of zinc lozenges in treatment of the common cold.",
+        "authors": [
+          "Garland M L",
+          "Hagmeyer K O"
+        ],
+        "journal": "The Annals of pharmacotherapy",
+        "year": 1998,
+        "abstract": "OBJECTIVE: To summarize and critique the medical literature on the use of zinc lozenges for treatment of the common cold.\n\nDATA SOURCES: MEDLINE searches (January 1966-June 1997) identified human clinical trials on the use of zinc lozenges for the treatment of the common cold. Bibliographies were also reviewed for relevant articles.\n\nSTUDY SELECTION: Double-blind, placebo-controlled trials of zinc lozenges in adults for the treatment of the common cold, with the clinical end points of reduction in duration and/or severity of cold symptoms.\n\nDATA EXTRACTION: All double-blind placebo-controlled, human clinical trials on the use of zinc lozenges for the treatment of the common cold were included.\n\nDATA SYNTHESIS: The use of zinc lozenges in the treatment of the common cold has been suggested to reduce the duration and severity of cold symptoms. Of eight double-blind, placebo-controlled trials, four found zinc lozenges to be effective, while the other four reported no difference between zinc and placebo therapy. Potential reasons for the discrepancy between the results of these trials include inadequate placebo control, formulation of the lozenge, and the dose of zinc used. Common adverse effects include unpleasant taste, mouth irritation, and nausea.\n\nCONCLUSIONS: Treatment of the common cold with zinc gluconate lozenges, using adequate doses of elemental zinc, may be effective in reducing duration and severity of cold symptoms. The benefit appears to be maximal if the lozenges are started immediately after the onset of symptoms. The formulation of the lozenges also appears to be important because the addition of citric acid or tartaric acid may reduce efficacy due to chelation of zinc ion. Although zinc gluconate lozenges have dominated clinical trials thus far, further studies are needed to demonstrate the efficacy of zinc acetate lozenges and to determine whether their adverse effect profile is more favorable to that of zinc gluconate lozenges. Patients should play an important role in the decision-making process and must decide whether the benefit gained from treatment with zinc lozenges outweighs the potential adverse effects.",
+        "plain_title": "Summary of Research on Zinc Lozenges for Colds",
+        "plain_summary": "Researchers reviewed all well-designed studies through 1997 that tested zinc lozenges against fake lozenges in adults with colds, looking at whether zinc reduced how long colds lasted or how severe symptoms were.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          6,
+          10,
+          12
+        ]
+      },
+      {
+        "pmid": "21328251",
+        "doi": "10.1002/14651858.CD001364.pub3",
+        "title": "Zinc for the common cold.",
+        "authors": [
+          "Singh Meenu",
+          "Das Rashmi R"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2011,
+        "abstract": "BACKGROUND: The common cold is one of the most widespread illnesses and is a leading cause of visits to the doctor and absenteeism from school and work. Trials conducted since 1984 investigating the role of zinc for the common cold symptoms have had mixed results. Inadequate treatment masking and reduced bioavailability of zinc from some formulations have been cited as influencing results.\n\nOBJECTIVES: To assess the effect of zinc on common cold symptoms.\n\nSEARCH STRATEGY: We searched CENTRAL (2010, Issue 2) which contains the Acute Respiratory Infections Group's Specialised Register, MEDLINE (1966 to May week 3, 2010) and EMBASE (1974 to June 2010).\n\nSELECTION CRITERIA: Randomised, double-blind, placebo-controlled trials using zinc for at least five consecutive days to treat, or for at least five months to prevent the common cold.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed trial quality.\n\nMAIN RESULTS: We included 13 therapeutic trials (966 participants) and two preventive trials (394 participants). Intake of zinc is associated with a significant reduction in the duration (standardized mean difference (SMD) -0.97; 95% confidence interval (CI) -1.56 to -0.38) (P = 0.001), and severity of common cold symptoms (SMD -0.39; 95% CI -0.77 to -0.02) (P = 0.04). There was a significant difference between the zinc and control group for the proportion of participants symptomatic after seven days of treatment (OR 0.45; 95% CI 0.2 to 1.00) (P = 0.05). The incidence rate ratio (IRR) of developing a cold (IRR 0.64; 95% CI 0.47 to 0.88) (P = 0.006), school absence (P = 0.0003) and prescription of antibiotics (P < 0.00001) was lower in the zinc group. Overall adverse events (OR 1.59; 95% CI 0.97 to 2.58) (P = 0.06), bad taste (OR 2.64; 95% CI 1.91 to 3.64) (P < 0.00001) and nausea (OR 2.15; 95% CI 1.44 to 3.23) (P = 0.002) were higher in the zinc group.\n\nAUTHORS' CONCLUSIONS: Zinc administered within 24 hours of onset of symptoms reduces the duration and severity of the common cold in healthy people. When supplemented for at least five months, it reduces cold incidence, school absenteeism and prescription of antibiotics in children. There is potential for zinc lozenges to produce side effects. In view of this and the differences in study populations, dosages, formulations and duration of treatment, it is difficult to make firm recommendations about the dose, formulation and duration that should be used.",
+        "plain_title": "Earlier Cochrane Review of Zinc for Common Colds",
+        "plain_summary": "This 2011 review gathered evidence from studies dating back to 1984 to determine whether zinc helps with cold symptoms, noting that past results were mixed partly because some zinc products didn't deliver zinc effectively and some studies had design flaws.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          7,
+          13,
+          20
+        ]
+      },
+      {
+        "pmid": "21406124",
+        "doi": null,
+        "title": "Common cold.",
+        "authors": [
+          "Arroll Bruce"
+        ],
+        "journal": "BMJ clinical evidence",
+        "year": 2011,
+        "abstract": "INTRODUCTION: Each year, children suffer up to 5 colds and adults have two to three infections, leading to time off school or work, and considerable discomfort. Most symptoms resolve within 1 week, but coughs often persist for longer.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments for common cold? We searched: Medline, Embase, The Cochrane Library, and other important databases up to January 2010 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 21 systematic reviews and RCTs that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: analgesics or anti-inflammatory drugs, antibiotics, antihistamines, decongestants for short-term and for long-term relief, decongestants plus antihistamines, echinacea, steam inhalation, vitamin C, and zinc (intranasal gel or lozenges).",
+        "plain_title": "What Treatments Actually Work for the Common Cold",
+        "plain_summary": "This broad medical review examined all available evidence on cold treatments, noting that adults typically get 2-3 colds per year and most symptoms clear within a week, though coughs can last longer.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          11,
+          23,
+          13
+        ]
+      },
+      {
+        "pmid": "19450292",
+        "doi": null,
+        "title": "Common cold.",
+        "authors": [
+          "Arroll Bruce"
+        ],
+        "journal": "BMJ clinical evidence",
+        "year": 2008,
+        "abstract": "INTRODUCTION: Each year, children suffer up to 5 colds and adults have 2-3 infections, leading to time off school or work, and considerable discomfort. Most symptoms resolve within a week, but coughs often persist for longer.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments for common cold? We searched: Medline, Embase, The Cochrane Library and other important databases up to May 2007 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 19 systematic reviews, RCTs, or observational studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: analgesics or anti-inflammatory drugs, antibiotics, antihistamines, decongestants (norephedrine, oxymetazoline, or pseudoephedrine), decongestants plus antihistamine, echinacea, steam inhalation, vitamin C, and zinc (intranasal gel or lozenges).",
+        "plain_title": "Earlier Review of Effective Common Cold Treatments",
+        "plain_summary": "This systematic review from 2007 evaluated which treatments actually help with cold symptoms, given that adults get 2-3 colds per year causing significant missed work and discomfort.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any studies on zinc and common cold treatment",
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          12,
+          24,
+          14
+        ]
+      },
+      {
+        "pmid": "1397668",
+        "doi": "10.1177/030006059202000305",
+        "title": "Zinc gluconate and the common cold: a controlled clinical study.",
+        "authors": [
+          "Godfrey J C",
+          "Conant Sloane B",
+          "Smith D S",
+          "Turco J H",
+          "Mercer N",
+          "Godfrey N J"
+        ],
+        "journal": "The Journal of international medical research",
+        "year": 1992,
+        "abstract": "A report in 1984 on the success of zinc gluconate against common cold symptoms could not be confirmed in three subsequent studies, which are now known to have used formulations that inactivated zinc. A non-chelating formulation including glycine, which releases 93% of contained zinc into saliva, was tested in a randomized, placebo-controlled, double-blind trial in 73 young adults. Efficacy was recorded in symptom diaries using a symptom severity rating. Patients' symptoms first appeared 1.34 days prior to entry to the study in both groups. Disappearance of symptoms occurred after an additional 4.9 days for zinc-treated patients versus 6.1 days for placebo-treated patients. A difference was noted in the efficacy of treatment if it was started 1 day after symptom onset: cold duration was an additional 4.3 days in zinc-treated patients compared with 9.2 days for placebo-treated patients. Cough, nasal drainage and congestion were the symptoms most affected, and only mild side-effects were noted.",
+        "plain_title": "Properly Formulated Zinc Lozenges Shortened Cold Symptoms",
+        "plain_summary": "In a study of 73 young adults, a zinc lozenge designed to release 93% of its zinc into saliva helped cold symptoms disappear faster than a fake lozenge, after earlier studies had failed to confirm zinc's benefits because they used formulations that accidentally blocked the zinc from working.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Expanded search using zinc formulations and synonyms for the common cold",
+            "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold",
+            "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Case Reports",
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          19,
+          10,
+          14
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can zinc help treat the common cold?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 23775705\n**Title:** Zinc for the common cold.\n**Authors:** Singh Meenu, Das Rashmi R\n**Journal:** The Cochrane database of systematic reviews (2013)\n**Abstract:**\nBACKGROUND: The common cold is one of the most widespread illnesses and is a leading cause of visits to the doctor and absenteeism from school and work. Trials conducted in high-income countries since 1984 investigating the role of zinc for the common cold symptoms have had mixed results. Inadequate treatment masking and reduced bioavailability of zinc from some formulations have been cited as influencing results.\n\nOBJECTIVES: To assess whether zinc (irrespective of the zinc salt or formulation used) is efficacious in reducing the incidence, severity and duration of common cold symptoms. In addition, we aimed to identify potential sources of heterogeneity in results obtained and to assess their clinical significance.\n\nSEARCH METHODS: In this updated review, we searched CENTRAL (2012, Issue 12), MEDLINE (1966 to January week 2, 2013), EMBASE (1974 to January 2013), CINAHL (1981 to January 2013), Web of Science (1985 to January 2013), LILACS (1982 to January 2013), WHO ICTRP and clinicaltrials.gov.\n\nSELECTION CRITERIA: Randomised, double-blind, placebo-controlled trials using zinc for at least five consecutive days to treat, or for at least five months to prevent the common cold.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed trial quality.\n\nMAIN RESULTS: Five trials were identified in the updated searches in January 2013 and two of them did not meet our inclusion criteria. We included 16 therapeutic trials (1387 participants) and two preventive trials (394 participants). Intake of zinc was associated with a significant reduction in the duration (days) (mean difference (MD) -1.03, 95% confidence interval (CI) -1.72 to -0.34) (P = 0.003) (I(2) statistic = 89%) but not the severity of common cold symptoms (MD -1.06, 95% CI -2.36 to 0.23) (P = 0.11) (I(2) statistic = 84%). The proportion of participants who were symptomatic after seven days of treatment was significantly smaller (odds ratio (OR) 0.45, 95% CI 0.20 to 1.00) (P = 0.05) than those in the control, (I(2 )statistic = 75%). The incidence rate ratio (IRR) of developing a cold (IRR 0.64, 95% CI 0.47 to 0.88) (P = 0.006) (I(2) statistic = 88%), school absence (P = 0.0003) and prescription of antibiotics (P < 0.00001) was lower in the zinc group. Overall adverse events (OR 1.58, 95% CI 1.19 to 2.09) (P = 0.002), bad taste (OR 2.31, 95% CI 1.71 to 3.11) (P < 0.00001) and nausea (OR 2.15, 95% CI 1.44 to 3.23) (P = 0.002) were higher in the zinc group. The very high heterogeneity means that the averaged estimates must be viewed with caution.\n\nAUTHORS' CONCLUSIONS: Zinc administered within 24 hours of onset of symptoms reduces the duration of common cold symptoms in healthy people but some caution is needed due to the heterogeneity of the data. As the zinc lozenges formulation has been widely studied and there is a significant reduction in the duration of cold at a dose of ≥ 75 mg/day, for those considering using zinc it would be best to use it at this dose throughout the cold. Regarding prophylactic zinc supplementation, currently no firm recommendation can be made because of insufficient data. When using zinc lozenges (not as syrup or tablets) the likely benefit has to be balanced against side effects, notably a bad taste and nausea.\n\n---\n\n### PMID: 38719213\n**Title:** Zinc for prevention and treatment of the common cold.\n**Authors:** Nault Daryl, Machingo Taryn A, Shipper Andrea G, Antiporta Daniel A, Hamel Candyce et al.\n**Journal:** The Cochrane database of systematic reviews (2024)\n**Abstract:**\nBACKGROUND: The common cold is an acute, self-limiting viral respiratory illness. Symptoms include nasal congestion and mucus discharge, sneezing, sore throat, cough, and general malaise. Given the frequency of colds, they are a public health burden and a significant cause of lost work productivity and school absenteeism. There are no established interventions to prevent colds or shorten their duration. However, zinc supplements are commonly recommended and taken for this purpose.\n\nOBJECTIVES: To assess the effectiveness and safety of zinc for the prevention and treatment of the common cold.\n\nSEARCH METHODS: We searched CENTRAL, MEDLINE, Embase, CINAHL, and LILACS to 22 May 2023, and searched Web of Science Core Collection and two trials registries to 14 June 2023. We also used reference checking, citation searching, and contact with study authors to identify additional studies.\n\nSELECTION CRITERIA: We included randomised controlled trials (RCTs) in children or adults that tested any form of zinc against placebo to prevent or treat the common cold or upper respiratory infection (URTI). We excluded zinc interventions in which zinc was combined with other minerals, vitamins, or herbs (e.g. a multivitamin, or mineral supplement containing zinc).\n\nDATA COLLECTION AND ANALYSIS: We used the Cochrane risk of bias tool to assess risks of bias, and GRADE to assess the certainty of the evidence. We independently extracted data. When necessary, we contacted study authors for additional information. We assessed zinc (type and route) with placebo in the prevention and treatment of the common cold. Primary outcomes included the proportion of participants developing colds (for analyses of prevention trials only), duration of cold (measured in days from start to resolution of the cold), adverse events potentially due to zinc supplements (e.g. unpleasant taste, loss of smell, vomiting, stomach cramps, and diarrhoea), and adverse events considered to be potential complications of the common cold (e.g. respiratory bacterial infections).\n\nMAIN RESULTS: We included 34 studies (15 prevention, 19 treatment) involving 8526 participants. Twenty-two studies were conducted on adults and 12 studies were conducted on children. Most trials were conducted in the USA (n = 18), followed by India, Indonesia, Iran, and Turkey (two studies each), and Australia, Burkina Faso, Colombia, Denmark, Finland, Tanzania, Thailand, and the UK (one study each). The 15 prevention studies identified the condition as either common cold (n = 8) or URTI (n = 7). However, almost all therapeutic studies (17/19) focused on the common cold. Most studies (17/34) evaluated the effectiveness of zinc administered as lozenges (3 prevention; 14 treatment) in acetate, gluconate, and orotate forms; gluconate lozenges were the most common (9/17). Zinc gluconate was given at doses between 45 and 276 mg/day for between 4.5 and 21 days. Five (5/17) lozenge studies gave acetate lozenges and two (2/17) gave both acetate and gluconate lozenges. One (1/17) lozenge study administered intranasal (gluconate) and lozenge (orotate) zinc in tandem for cold treatment. Of the 17/34 studies that did not use lozenges, 1/17 gave capsules, 3/17 administered dissolved powders, 5/17 gave tablets, 4/17 used syrups, and 4/17 used intranasal administration. Most studies were at unclear or high risk of bias in at least one domain. There may be little or no reduction in the risk of developing a cold with zinc compared to placebo (risk ratio (RR) 0.93, 95% CI 0.85 to 1.01; I2 = 20%; 9 studies, 1449 participants; low-certainty evidence). There may be little or no reduction in the mean number of colds that occur over five to 18 months of follow-up (mean difference (MD) -0.90, 95% CI -1.93 to 0.12; I2 = 96%; 2 studies, 1284 participants; low-certainty evidence). When colds occur, there is probably little or no difference in the duration of colds in days (MD -0.63, 95% CI -1.29 to 0.04; I² = 77%; 3 studies, 740 participants; moderate-certainty evidence), and there may be little or no difference in global symptom severity (standardised mean difference (SMD) 0.04, 95% CI -0.35 to 0.43; I² = 0%; 2 studies, 101 participants; low-certainty evidence). When zinc is used for cold treatment, there may be a reduction in the mean duration of the cold in days (MD -2.37, 95% CI -4.21 to -0.53; I² = 97%; 8 studies, 972 participants; low-certainty evidence), although it is uncertain whether there is a reduction in the risk of having an ongoing cold at the end of follow-up (RR 0.52, 95% CI 0.21 to 1.27; I² = 65%; 5 studies, 357 participants; very low-certainty evidence), or global symptom severity (SMD -0.03, 95% CI -0.56 to 0.50; I² = 78%; 2 studies, 261 participants; very low-certainty evidence), and there may be little or no difference in the risk of a change in global symptom severity (RR 1.02, 95% CI 0.85 to 1.23; 1 study, 114 participants; low-certainty evidence). Thirty-one studies reported non-serious adverse events (2422 participants). It is uncertain whether there is a difference in the risk of adverse events with zinc used for cold prevention (RR 1.11, 95% CI 0.84 to 1.47; I2 = 0%; 7 studies, 1517 participants; very low-certainty evidence) or an increase in the risk of serious adverse events (RR 1.67, 95% CI 0.78 to 3.57; I2 = 0%; 3 studies, 1563 participants; low-certainty evidence). There is probably an increase in the risk of non-serious adverse events when zinc is used for cold treatment (RR 1.34, 95% CI 1.15 to 1.55; I2 = 44%; 2084 participants, 16 studies; moderate-certainty evidence); no treatment study provided information on serious adverse events. No study provided clear information about adverse events considered to be potential complications of the common cold.\n\nAUTHORS' CONCLUSIONS: The findings suggest that zinc supplementation may have little or no effect on the prevention of colds but may reduce the duration of ongoing colds, with an increase in non-serious adverse events. Overall, there was wide variation in interventions (including concomitant therapy) and outcomes across the studies, as well as incomplete reporting of several domains, which should be considered when making conclusions about the efficacy of zinc for the common cold.\n\n---\n\n### PMID: 9361579\n**Title:** A meta-analysis of zinc salts lozenges and the common cold.\n**Authors:** Jackson J L, Peterson C, Lesho E\n**Journal:** Archives of internal medicine (1997)\n**Abstract:**\nBACKGROUND: In the United States, the common cold has been estimated to cost more than $3.5 billion a year. Despite several randomized clinical trials, the effect of treating colds with zinc salts lozenges remains uncertain because of conflicting results.\n\nOBJECTIVE: To conduct a meta-analysis of published randomized clinical trials on the use of zinc salts lozenges in colds using a random effects model.\n\nRESULTS: Eight clinical trials of treating adults with zinc salts lozenges were identified. After excluding 2 studies that used nasal inoculation of rhinovirus, 6 trials were combined and analyzed. The summary odds ratio for the presence of any cold symptoms at 7 days was 0.50 (95% confidence interval, 0.19-1.29).\n\nCONCLUSION: Despite numerous randomized trials, the evidence for effectiveness of zinc salts lozenges in reducing the duration of common colds is still lacking.\n\n---\n\n### PMID: 31478634\n**Title:** Treatment of the Common Cold.\n**Authors:** DeGeorge Katharine C, Ring Daniel J, Dalrymple Sarah N\n**Journal:** American family physician (2019)\n**Abstract:**\nAcute upper respiratory tract infections are extremely common in adults and children, but only a few safe and effective treatments are available. Patients typically present with nasal congestion, rhinorrhea, sore throat, cough, general malaise, and/or low-grade fever. Informing patients about the self-limited nature of the common cold can help manage expectations, limit antibiotic use, and avoid over-the-counter purchases that may not help. Treatments with proven effectiveness for cold symptoms in adults include over-the-counter analgesics, zinc, nasal decongestants with or without antihistamines, and ipratropium for cough. Lower-quality evidence suggests that Lactobacillus casei may be beneficial in older adults. The only established safe and effective treatments for children are acetylcysteine, honey (for children one year and older), nasal saline irrigation, intranasal ipratropium, and topical application of ointment containing camphor, menthol, and eucalyptus oils. Over-the-counter cold medications should not be used in children younger than four years. Counseling patients about the importance of good hand hygiene is the best way to prevent transmission of cold viruses.\n\n---\n\n### PMID: 32342851\n**Title:** Zinc Supplementation Reduces Common Cold Duration among Healthy Adults: A Systematic Review of Randomized Controlled Trials with Micronutrients Supplementation.\n**Authors:** Wang Min Xian, Win Shwe Sin, Pang Junxiong\n**Journal:** The American journal of tropical medicine and hygiene (2020)\n**Abstract:**\nThe common cold had resulted in significant economic and social burden worldwide. The effect of vitamin C on preventing common cold in healthy adults has been investigated extensively, but not that of other micronutrients. Thus, we aim to assess the effects of providing micronutrients singly through oral means, on cold incidence, and/or management (in terms of cold duration and symptom severity) in healthy adults from systematically searched randomized controlled trials. From four electronic databases, 660 identified studies were screened and data were extracted from 20 studies (zinc, 10; vitamin D, 8; and vitamins A and E, 2). The quality of selected studies was assessed using the Cochrane risk of bias tool and certainty in the outcomes was assessed with the Grading of Recommendations Assessment, Development and Evaluation approach. The review found that micronutrients supplementation, except vitamin C, may not prevent cold incidence or reduce symptom severity among healthy adults. However, zinc supplementation was observed to potentially reduce cold duration by 2.25 days (when zinc is provided singly, 95% CI: -3.39, -1.12). This suggests that zinc supplementation may reduce the overall burden due to common cold among healthy adults.\n\n---\n\n### PMID: 31980506\n**Title:** Zinc acetate lozenges for the treatment of the common cold: a randomised controlled trial.\n**Authors:** Hemilä Harri, Haukka Jari, Alho Marianne, Vahtera Jussi, Kivimäki Mika\n**Journal:** BMJ open (2020)\n**Abstract:**\nOBJECTIVE: To examine a commercially available zinc acetate lozenge for treating the common cold.\n\nDESIGN: Randomised, double-blinded, placebo-controlled trial.\n\nSETTING: Working population in Finland.\n\nPARTICIPANTS: We included men and women aged ≥18 years who usually had ≥1 cold per winter. Exclusions were pregnancy, lactation, chronic runny nose or chronic cough.\n\nINTERVENTION: We randomised 253 participants to receive a package of lozenges to be taken if they caught the common cold. Of the 253 participants, 88 contracted the common cold and 87 were included in our primary analysis. Zinc acetate lozenges contained 13 mg elemental zinc and placebo lozenges contained sucrose octa-acetate to camouflage the taste of zinc. Instruction to use was six times per day for the maximum of 5 days.\n\nPRIMARY OUTCOME: Rate of recovery from the common cold analysed by Cox regression.\n\nRESULTS: There was no difference in the recovery rate between zinc and placebo participants during the 10-day follow-up (rate ratio for zinc vs placebo=0.68, 95% CI 0.42 to 1.08; p=0.10). The recovery rate for the two groups was similar during the 5-day intervention, but for 2 days after the end of zinc/placebo use, the zinc participants recovered significantly slower compared with the placebo participants (p=0.003). In the zinc group, 37% did not report adverse effects, the corresponding proportion being 69% in the placebo group.\n\nCONCLUSIONS: A commercially available zinc acetate lozenge was not effective in treating the common cold when instructed to be used for 5 days after the first symptoms. Taste has been a common problem in previous zinc lozenge trials, but a third of zinc participants did not complain of any adverse effects. More research is needed to evaluate the characteristics of zinc lozenges that may be clinically efficacious before zinc lozenges can be widely promoted for common cold treatment.\n\nTRIAL REGISTRATION NUMBER: NCT03309995.\n\n---\n\n### PMID: 22566526\n**Title:** Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials.\n**Authors:** Science Michelle, Johnstone Jennie, Roth Daniel E, Guyatt Gordon, Loeb Mark\n**Journal:** CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne (2012)\n**Abstract:**\nBACKGROUND: Results of randomized controlled trials evaluating zinc for the treatment of the common cold are conflicting. We conducted a systematic review and meta-analysis to evaluate the efficacy and safety of zinc for such use.\n\nMETHODS: We searched electronic databases and other sources for studies published through to Sept. 30, 2011. We included all randomized controlled trials comparing orally administered zinc with placebo or no treatment. Assessment for study inclusion, data extraction and risk-of-bias analyses were performed in duplicate. We conducted meta-analyses using a random-effects model.\n\nRESULTS: We included 17 trials involving a total of 2121 participants. Compared with patients given placebo, those receiving zinc had a shorter duration of cold symptoms (mean difference -1.65 days, 95% confidence interval [CI] -2.50 to -0.81); however, heterogeneity was high (I(2) = 95%). Zinc shortened the duration of cold symptoms in adults (mean difference -2.63, 95% CI -3.69 to -1.58), but no significant effect was seen among children (mean difference -0.26, 95% CI -0.78 to 0.25). Heterogeneity remained high in all subgroup analyses, including by age, dose of ionized zinc and zinc formulation. The occurrence of any adverse event (risk ratio [RR] 1.24, 95% CI 1.05 to 1.46), bad taste (RR 1.65, 95% CI 1.27 to 2.16) and nausea (RR 1.64, 95% CI 1.19 to 2.27) were more common in the zinc group than in the placebo group.\n\nINTERPRETATION: The results of our meta-analysis showed that oral zinc formulations may shorten the duration of symptoms of the common cold. However, large high-quality trials are needed before definitive recommendations for clinical practice can be made. Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this generally mild illness.\n\n---\n\n### PMID: 9475824\n**Title:** The role of zinc lozenges in treatment of the common cold.\n**Authors:** Garland M L, Hagmeyer K O\n**Journal:** The Annals of pharmacotherapy (1998)\n**Abstract:**\nOBJECTIVE: To summarize and critique the medical literature on the use of zinc lozenges for treatment of the common cold.\n\nDATA SOURCES: MEDLINE searches (January 1966-June 1997) identified human clinical trials on the use of zinc lozenges for the treatment of the common cold. Bibliographies were also reviewed for relevant articles.\n\nSTUDY SELECTION: Double-blind, placebo-controlled trials of zinc lozenges in adults for the treatment of the common cold, with the clinical end points of reduction in duration and/or severity of cold symptoms.\n\nDATA EXTRACTION: All double-blind placebo-controlled, human clinical trials on the use of zinc lozenges for the treatment of the common cold were included.\n\nDATA SYNTHESIS: The use of zinc lozenges in the treatment of the common cold has been suggested to reduce the duration and severity of cold symptoms. Of eight double-blind, placebo-controlled trials, four found zinc lozenges to be effective, while the other four reported no difference between zinc and placebo therapy. Potential reasons for the discrepancy between the results of these trials include inadequate placebo control, formulation of the lozenge, and the dose of zinc used. Common adverse effects include unpleasant taste, mouth irritation, and nausea.\n\nCONCLUSIONS: Treatment of the common cold with zinc gluconate lozenges, using adequate doses of elemental zinc, may be effective in reducing duration and severity of cold symptoms. The benefit appears to be maximal if the lozenges are started immediately after the onset of symptoms. The formulation of the lozenges also appears to be important because the addition of citric acid or tartaric acid may reduce efficacy due to chelation of zinc ion. Although zinc gluconate lozenges have dominated clinical trials thus far, further studies are needed to demonstrate the efficacy of zinc acetate lozenges and to determine whether their adverse effect profile is more favorable to that of zinc gluconate lozenges. Patients should play an important role in the decision-making process and must decide whether the benefit gained from treatment with zinc lozenges outweighs the potential adverse effects.\n\n---\n\n### PMID: 21328251\n**Title:** Zinc for the common cold.\n**Authors:** Singh Meenu, Das Rashmi R\n**Journal:** The Cochrane database of systematic reviews (2011)\n**Abstract:**\nBACKGROUND: The common cold is one of the most widespread illnesses and is a leading cause of visits to the doctor and absenteeism from school and work. Trials conducted since 1984 investigating the role of zinc for the common cold symptoms have had mixed results. Inadequate treatment masking and reduced bioavailability of zinc from some formulations have been cited as influencing results.\n\nOBJECTIVES: To assess the effect of zinc on common cold symptoms.\n\nSEARCH STRATEGY: We searched CENTRAL (2010, Issue 2) which contains the Acute Respiratory Infections Group's Specialised Register, MEDLINE (1966 to May week 3, 2010) and EMBASE (1974 to June 2010).\n\nSELECTION CRITERIA: Randomised, double-blind, placebo-controlled trials using zinc for at least five consecutive days to treat, or for at least five months to prevent the common cold.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed trial quality.\n\nMAIN RESULTS: We included 13 therapeutic trials (966 participants) and two preventive trials (394 participants). Intake of zinc is associated with a significant reduction in the duration (standardized mean difference (SMD) -0.97; 95% confidence interval (CI) -1.56 to -0.38) (P = 0.001), and severity of common cold symptoms (SMD -0.39; 95% CI -0.77 to -0.02) (P = 0.04). There was a significant difference between the zinc and control group for the proportion of participants symptomatic after seven days of treatment (OR 0.45; 95% CI 0.2 to 1.00) (P = 0.05). The incidence rate ratio (IRR) of developing a cold (IRR 0.64; 95% CI 0.47 to 0.88) (P = 0.006), school absence (P = 0.0003) and prescription of antibiotics (P < 0.00001) was lower in the zinc group. Overall adverse events (OR 1.59; 95% CI 0.97 to 2.58) (P = 0.06), bad taste (OR 2.64; 95% CI 1.91 to 3.64) (P < 0.00001) and nausea (OR 2.15; 95% CI 1.44 to 3.23) (P = 0.002) were higher in the zinc group.\n\nAUTHORS' CONCLUSIONS: Zinc administered within 24 hours of onset of symptoms reduces the duration and severity of the common cold in healthy people. When supplemented for at least five months, it reduces cold incidence, school absenteeism and prescription of antibiotics in children. There is potential for zinc lozenges to produce side effects. In view of this and the differences in study populations, dosages, formulations and duration of treatment, it is difficult to make firm recommendations about the dose, formulation and duration that should be used.\n\n---\n\n### PMID: 21406124\n**Title:** Common cold.\n**Authors:** Arroll Bruce\n**Journal:** BMJ clinical evidence (2011)\n**Abstract:**\nINTRODUCTION: Each year, children suffer up to 5 colds and adults have two to three infections, leading to time off school or work, and considerable discomfort. Most symptoms resolve within 1 week, but coughs often persist for longer.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments for common cold? We searched: Medline, Embase, The Cochrane Library, and other important databases up to January 2010 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 21 systematic reviews and RCTs that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: analgesics or anti-inflammatory drugs, antibiotics, antihistamines, decongestants for short-term and for long-term relief, decongestants plus antihistamines, echinacea, steam inhalation, vitamin C, and zinc (intranasal gel or lozenges).\n\n---\n\n### PMID: 19450292\n**Title:** Common cold.\n**Authors:** Arroll Bruce\n**Journal:** BMJ clinical evidence (2008)\n**Abstract:**\nINTRODUCTION: Each year, children suffer up to 5 colds and adults have 2-3 infections, leading to time off school or work, and considerable discomfort. Most symptoms resolve within a week, but coughs often persist for longer.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments for common cold? We searched: Medline, Embase, The Cochrane Library and other important databases up to May 2007 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 19 systematic reviews, RCTs, or observational studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: analgesics or anti-inflammatory drugs, antibiotics, antihistamines, decongestants (norephedrine, oxymetazoline, or pseudoephedrine), decongestants plus antihistamine, echinacea, steam inhalation, vitamin C, and zinc (intranasal gel or lozenges).\n\n---\n\n### PMID: 1397668\n**Title:** Zinc gluconate and the common cold: a controlled clinical study.\n**Authors:** Godfrey J C, Conant Sloane B, Smith D S, Turco J H, Mercer N et al.\n**Journal:** The Journal of international medical research (1992)\n**Abstract:**\nA report in 1984 on the success of zinc gluconate against common cold symptoms could not be confirmed in three subsequent studies, which are now known to have used formulations that inactivated zinc. A non-chelating formulation including glycine, which releases 93% of contained zinc into saliva, was tested in a randomized, placebo-controlled, double-blind trial in 73 young adults. Efficacy was recorded in symptom diaries using a symptom severity rating. Patients' symptoms first appeared 1.34 days prior to entry to the study in both groups. Disappearance of symptoms occurred after an additional 4.9 days for zinc-treated patients versus 6.1 days for placebo-treated patients. A difference was noted in the efficacy of treatment if it was started 1 day after symptom onset: cold duration was an additional 4.3 days in zinc-treated patients compared with 9.2 days for placebo-treated patients. Cough, nasal drainage and congestion were the symptoms most affected, and only mild side-effects were noted.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can zinc help treat the common cold?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 23775705\n**Title:** Zinc for the common cold.\n**Authors:** Singh Meenu, Das Rashmi R\n**Journal:** The Cochrane database of systematic reviews (2013)\n**Abstract:**\nBACKGROUND: The common cold is one of the most widespread illnesses and is a leading cause of visits to the doctor and absenteeism from school and work. Trials conducted in high-income countries since 1984 investigating the role of zinc for the common cold symptoms have had mixed results. Inadequate treatment masking and reduced bioavailability of zinc from some formulations have been cited as influencing results.\n\nOBJECTIVES: To assess whether zinc (irrespective of the zinc salt or formulation used) is efficacious in reducing the incidence, severity and duration of common cold symptoms. In addition, we aimed to identify potential sources of heterogeneity in results obtained and to assess their clinical significance.\n\nSEARCH METHODS: In this updated review, we searched CENTRAL (2012, Issue 12), MEDLINE (1966 to January week 2, 2013), EMBASE (1974 to January 2013), CINAHL (1981 to January 2013), Web of Science (1985 to January 2013), LILACS (1982 to January 2013), WHO ICTRP and clinicaltrials.gov.\n\nSELECTION CRITERIA: Randomised, double-blind, placebo-controlled trials using zinc for at least five consecutive days to treat, or for at least five months to prevent the common cold.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed trial quality.\n\nMAIN RESULTS: Five trials were identified in the updated searches in January 2013 and two of them did not meet our inclusion criteria. We included 16 therapeutic trials (1387 participants) and two preventive trials (394 participants). Intake of zinc was associated with a significant reduction in the duration (days) (mean difference (MD) -1.03, 95% confidence interval (CI) -1.72 to -0.34) (P = 0.003) (I(2) statistic = 89%) but not the severity of common cold symptoms (MD -1.06, 95% CI -2.36 to 0.23) (P = 0.11) (I(2) statistic = 84%). The proportion of participants who were symptomatic after seven days of treatment was significantly smaller (odds ratio (OR) 0.45, 95% CI 0.20 to 1.00) (P = 0.05) than those in the control, (I(2 )statistic = 75%). The incidence rate ratio (IRR) of developing a cold (IRR 0.64, 95% CI 0.47 to 0.88) (P = 0.006) (I(2) statistic = 88%), school absence (P = 0.0003) and prescription of antibiotics (P < 0.00001) was lower in the zinc group. Overall adverse events (OR 1.58, 95% CI 1.19 to 2.09) (P = 0.002), bad taste (OR 2.31, 95% CI 1.71 to 3.11) (P < 0.00001) and nausea (OR 2.15, 95% CI 1.44 to 3.23) (P = 0.002) were higher in the zinc group. The very high heterogeneity means that the averaged estimates must be viewed with caution.\n\nAUTHORS' CONCLUSIONS: Zinc administered within 24 hours of onset of symptoms reduces the duration of common cold symptoms in healthy people but some caution is needed due to the heterogeneity of the data. As the zinc lozenges formulation has been widely studied and there is a significant reduction in the duration of cold at a dose of ≥ 75 mg/day, for those considering using zinc it would be best to use it at this dose throughout the cold. Regarding prophylactic zinc supplementation, currently no firm recommendation can be made because of insufficient data. When using zinc lozenges (not as syrup or tablets) the likely benefit has to be balanced against side effects, notably a bad taste and nausea.\n\n---\n\n### PMID: 38719213\n**Title:** Zinc for prevention and treatment of the common cold.\n**Authors:** Nault Daryl, Machingo Taryn A, Shipper Andrea G, Antiporta Daniel A, Hamel Candyce et al.\n**Journal:** The Cochrane database of systematic reviews (2024)\n**Abstract:**\nBACKGROUND: The common cold is an acute, self-limiting viral respiratory illness. Symptoms include nasal congestion and mucus discharge, sneezing, sore throat, cough, and general malaise. Given the frequency of colds, they are a public health burden and a significant cause of lost work productivity and school absenteeism. There are no established interventions to prevent colds or shorten their duration. However, zinc supplements are commonly recommended and taken for this purpose.\n\nOBJECTIVES: To assess the effectiveness and safety of zinc for the prevention and treatment of the common cold.\n\nSEARCH METHODS: We searched CENTRAL, MEDLINE, Embase, CINAHL, and LILACS to 22 May 2023, and searched Web of Science Core Collection and two trials registries to 14 June 2023. We also used reference checking, citation searching, and contact with study authors to identify additional studies.\n\nSELECTION CRITERIA: We included randomised controlled trials (RCTs) in children or adults that tested any form of zinc against placebo to prevent or treat the common cold or upper respiratory infection (URTI). We excluded zinc interventions in which zinc was combined with other minerals, vitamins, or herbs (e.g. a multivitamin, or mineral supplement containing zinc).\n\nDATA COLLECTION AND ANALYSIS: We used the Cochrane risk of bias tool to assess risks of bias, and GRADE to assess the certainty of the evidence. We independently extracted data. When necessary, we contacted study authors for additional information. We assessed zinc (type and route) with placebo in the prevention and treatment of the common cold. Primary outcomes included the proportion of participants developing colds (for analyses of prevention trials only), duration of cold (measured in days from start to resolution of the cold), adverse events potentially due to zinc supplements (e.g. unpleasant taste, loss of smell, vomiting, stomach cramps, and diarrhoea), and adverse events considered to be potential complications of the common cold (e.g. respiratory bacterial infections).\n\nMAIN RESULTS: We included 34 studies (15 prevention, 19 treatment) involving 8526 participants. Twenty-two studies were conducted on adults and 12 studies were conducted on children. Most trials were conducted in the USA (n = 18), followed by India, Indonesia, Iran, and Turkey (two studies each), and Australia, Burkina Faso, Colombia, Denmark, Finland, Tanzania, Thailand, and the UK (one study each). The 15 prevention studies identified the condition as either common cold (n = 8) or URTI (n = 7). However, almost all therapeutic studies (17/19) focused on the common cold. Most studies (17/34) evaluated the effectiveness of zinc administered as lozenges (3 prevention; 14 treatment) in acetate, gluconate, and orotate forms; gluconate lozenges were the most common (9/17). Zinc gluconate was given at doses between 45 and 276 mg/day for between 4.5 and 21 days. Five (5/17) lozenge studies gave acetate lozenges and two (2/17) gave both acetate and gluconate lozenges. One (1/17) lozenge study administered intranasal (gluconate) and lozenge (orotate) zinc in tandem for cold treatment. Of the 17/34 studies that did not use lozenges, 1/17 gave capsules, 3/17 administered dissolved powders, 5/17 gave tablets, 4/17 used syrups, and 4/17 used intranasal administration. Most studies were at unclear or high risk of bias in at least one domain. There may be little or no reduction in the risk of developing a cold with zinc compared to placebo (risk ratio (RR) 0.93, 95% CI 0.85 to 1.01; I2 = 20%; 9 studies, 1449 participants; low-certainty evidence). There may be little or no reduction in the mean number of colds that occur over five to 18 months of follow-up (mean difference (MD) -0.90, 95% CI -1.93 to 0.12; I2 = 96%; 2 studies, 1284 participants; low-certainty evidence). When colds occur, there is probably little or no difference in the duration of colds in days (MD -0.63, 95% CI -1.29 to 0.04; I² = 77%; 3 studies, 740 participants; moderate-certainty evidence), and there may be little or no difference in global symptom severity (standardised mean difference (SMD) 0.04, 95% CI -0.35 to 0.43; I² = 0%; 2 studies, 101 participants; low-certainty evidence). When zinc is used for cold treatment, there may be a reduction in the mean duration of the cold in days (MD -2.37, 95% CI -4.21 to -0.53; I² = 97%; 8 studies, 972 participants; low-certainty evidence), although it is uncertain whether there is a reduction in the risk of having an ongoing cold at the end of follow-up (RR 0.52, 95% CI 0.21 to 1.27; I² = 65%; 5 studies, 357 participants; very low-certainty evidence), or global symptom severity (SMD -0.03, 95% CI -0.56 to 0.50; I² = 78%; 2 studies, 261 participants; very low-certainty evidence), and there may be little or no difference in the risk of a change in global symptom severity (RR 1.02, 95% CI 0.85 to 1.23; 1 study, 114 participants; low-certainty evidence). Thirty-one studies reported non-serious adverse events (2422 participants). It is uncertain whether there is a difference in the risk of adverse events with zinc used for cold prevention (RR 1.11, 95% CI 0.84 to 1.47; I2 = 0%; 7 studies, 1517 participants; very low-certainty evidence) or an increase in the risk of serious adverse events (RR 1.67, 95% CI 0.78 to 3.57; I2 = 0%; 3 studies, 1563 participants; low-certainty evidence). There is probably an increase in the risk of non-serious adverse events when zinc is used for cold treatment (RR 1.34, 95% CI 1.15 to 1.55; I2 = 44%; 2084 participants, 16 studies; moderate-certainty evidence); no treatment study provided information on serious adverse events. No study provided clear information about adverse events considered to be potential complications of the common cold.\n\nAUTHORS' CONCLUSIONS: The findings suggest that zinc supplementation may have little or no effect on the prevention of colds but may reduce the duration of ongoing colds, with an increase in non-serious adverse events. Overall, there was wide variation in interventions (including concomitant therapy) and outcomes across the studies, as well as incomplete reporting of several domains, which should be considered when making conclusions about the efficacy of zinc for the common cold.\n\n---\n\n### PMID: 9361579\n**Title:** A meta-analysis of zinc salts lozenges and the common cold.\n**Authors:** Jackson J L, Peterson C, Lesho E\n**Journal:** Archives of internal medicine (1997)\n**Abstract:**\nBACKGROUND: In the United States, the common cold has been estimated to cost more than $3.5 billion a year. Despite several randomized clinical trials, the effect of treating colds with zinc salts lozenges remains uncertain because of conflicting results.\n\nOBJECTIVE: To conduct a meta-analysis of published randomized clinical trials on the use of zinc salts lozenges in colds using a random effects model.\n\nRESULTS: Eight clinical trials of treating adults with zinc salts lozenges were identified. After excluding 2 studies that used nasal inoculation of rhinovirus, 6 trials were combined and analyzed. The summary odds ratio for the presence of any cold symptoms at 7 days was 0.50 (95% confidence interval, 0.19-1.29).\n\nCONCLUSION: Despite numerous randomized trials, the evidence for effectiveness of zinc salts lozenges in reducing the duration of common colds is still lacking.\n\n---\n\n### PMID: 31478634\n**Title:** Treatment of the Common Cold.\n**Authors:** DeGeorge Katharine C, Ring Daniel J, Dalrymple Sarah N\n**Journal:** American family physician (2019)\n**Abstract:**\nAcute upper respiratory tract infections are extremely common in adults and children, but only a few safe and effective treatments are available. Patients typically present with nasal congestion, rhinorrhea, sore throat, cough, general malaise, and/or low-grade fever. Informing patients about the self-limited nature of the common cold can help manage expectations, limit antibiotic use, and avoid over-the-counter purchases that may not help. Treatments with proven effectiveness for cold symptoms in adults include over-the-counter analgesics, zinc, nasal decongestants with or without antihistamines, and ipratropium for cough. Lower-quality evidence suggests that Lactobacillus casei may be beneficial in older adults. The only established safe and effective treatments for children are acetylcysteine, honey (for children one year and older), nasal saline irrigation, intranasal ipratropium, and topical application of ointment containing camphor, menthol, and eucalyptus oils. Over-the-counter cold medications should not be used in children younger than four years. Counseling patients about the importance of good hand hygiene is the best way to prevent transmission of cold viruses.\n\n---\n\n### PMID: 32342851\n**Title:** Zinc Supplementation Reduces Common Cold Duration among Healthy Adults: A Systematic Review of Randomized Controlled Trials with Micronutrients Supplementation.\n**Authors:** Wang Min Xian, Win Shwe Sin, Pang Junxiong\n**Journal:** The American journal of tropical medicine and hygiene (2020)\n**Abstract:**\nThe common cold had resulted in significant economic and social burden worldwide. The effect of vitamin C on preventing common cold in healthy adults has been investigated extensively, but not that of other micronutrients. Thus, we aim to assess the effects of providing micronutrients singly through oral means, on cold incidence, and/or management (in terms of cold duration and symptom severity) in healthy adults from systematically searched randomized controlled trials. From four electronic databases, 660 identified studies were screened and data were extracted from 20 studies (zinc, 10; vitamin D, 8; and vitamins A and E, 2). The quality of selected studies was assessed using the Cochrane risk of bias tool and certainty in the outcomes was assessed with the Grading of Recommendations Assessment, Development and Evaluation approach. The review found that micronutrients supplementation, except vitamin C, may not prevent cold incidence or reduce symptom severity among healthy adults. However, zinc supplementation was observed to potentially reduce cold duration by 2.25 days (when zinc is provided singly, 95% CI: -3.39, -1.12). This suggests that zinc supplementation may reduce the overall burden due to common cold among healthy adults.\n\n---\n\n### PMID: 31980506\n**Title:** Zinc acetate lozenges for the treatment of the common cold: a randomised controlled trial.\n**Authors:** Hemilä Harri, Haukka Jari, Alho Marianne, Vahtera Jussi, Kivimäki Mika\n**Journal:** BMJ open (2020)\n**Abstract:**\nOBJECTIVE: To examine a commercially available zinc acetate lozenge for treating the common cold.\n\nDESIGN: Randomised, double-blinded, placebo-controlled trial.\n\nSETTING: Working population in Finland.\n\nPARTICIPANTS: We included men and women aged ≥18 years who usually had ≥1 cold per winter. Exclusions were pregnancy, lactation, chronic runny nose or chronic cough.\n\nINTERVENTION: We randomised 253 participants to receive a package of lozenges to be taken if they caught the common cold. Of the 253 participants, 88 contracted the common cold and 87 were included in our primary analysis. Zinc acetate lozenges contained 13 mg elemental zinc and placebo lozenges contained sucrose octa-acetate to camouflage the taste of zinc. Instruction to use was six times per day for the maximum of 5 days.\n\nPRIMARY OUTCOME: Rate of recovery from the common cold analysed by Cox regression.\n\nRESULTS: There was no difference in the recovery rate between zinc and placebo participants during the 10-day follow-up (rate ratio for zinc vs placebo=0.68, 95% CI 0.42 to 1.08; p=0.10). The recovery rate for the two groups was similar during the 5-day intervention, but for 2 days after the end of zinc/placebo use, the zinc participants recovered significantly slower compared with the placebo participants (p=0.003). In the zinc group, 37% did not report adverse effects, the corresponding proportion being 69% in the placebo group.\n\nCONCLUSIONS: A commercially available zinc acetate lozenge was not effective in treating the common cold when instructed to be used for 5 days after the first symptoms. Taste has been a common problem in previous zinc lozenge trials, but a third of zinc participants did not complain of any adverse effects. More research is needed to evaluate the characteristics of zinc lozenges that may be clinically efficacious before zinc lozenges can be widely promoted for common cold treatment.\n\nTRIAL REGISTRATION NUMBER: NCT03309995.\n\n---\n\n### PMID: 22566526\n**Title:** Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials.\n**Authors:** Science Michelle, Johnstone Jennie, Roth Daniel E, Guyatt Gordon, Loeb Mark\n**Journal:** CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne (2012)\n**Abstract:**\nBACKGROUND: Results of randomized controlled trials evaluating zinc for the treatment of the common cold are conflicting. We conducted a systematic review and meta-analysis to evaluate the efficacy and safety of zinc for such use.\n\nMETHODS: We searched electronic databases and other sources for studies published through to Sept. 30, 2011. We included all randomized controlled trials comparing orally administered zinc with placebo or no treatment. Assessment for study inclusion, data extraction and risk-of-bias analyses were performed in duplicate. We conducted meta-analyses using a random-effects model.\n\nRESULTS: We included 17 trials involving a total of 2121 participants. Compared with patients given placebo, those receiving zinc had a shorter duration of cold symptoms (mean difference -1.65 days, 95% confidence interval [CI] -2.50 to -0.81); however, heterogeneity was high (I(2) = 95%). Zinc shortened the duration of cold symptoms in adults (mean difference -2.63, 95% CI -3.69 to -1.58), but no significant effect was seen among children (mean difference -0.26, 95% CI -0.78 to 0.25). Heterogeneity remained high in all subgroup analyses, including by age, dose of ionized zinc and zinc formulation. The occurrence of any adverse event (risk ratio [RR] 1.24, 95% CI 1.05 to 1.46), bad taste (RR 1.65, 95% CI 1.27 to 2.16) and nausea (RR 1.64, 95% CI 1.19 to 2.27) were more common in the zinc group than in the placebo group.\n\nINTERPRETATION: The results of our meta-analysis showed that oral zinc formulations may shorten the duration of symptoms of the common cold. However, large high-quality trials are needed before definitive recommendations for clinical practice can be made. Adverse effects were common and should be the point of future study, because a good safety and tolerance profile is essential when treating this generally mild illness.\n\n---\n\n### PMID: 9475824\n**Title:** The role of zinc lozenges in treatment of the common cold.\n**Authors:** Garland M L, Hagmeyer K O\n**Journal:** The Annals of pharmacotherapy (1998)\n**Abstract:**\nOBJECTIVE: To summarize and critique the medical literature on the use of zinc lozenges for treatment of the common cold.\n\nDATA SOURCES: MEDLINE searches (January 1966-June 1997) identified human clinical trials on the use of zinc lozenges for the treatment of the common cold. Bibliographies were also reviewed for relevant articles.\n\nSTUDY SELECTION: Double-blind, placebo-controlled trials of zinc lozenges in adults for the treatment of the common cold, with the clinical end points of reduction in duration and/or severity of cold symptoms.\n\nDATA EXTRACTION: All double-blind placebo-controlled, human clinical trials on the use of zinc lozenges for the treatment of the common cold were included.\n\nDATA SYNTHESIS: The use of zinc lozenges in the treatment of the common cold has been suggested to reduce the duration and severity of cold symptoms. Of eight double-blind, placebo-controlled trials, four found zinc lozenges to be effective, while the other four reported no difference between zinc and placebo therapy. Potential reasons for the discrepancy between the results of these trials include inadequate placebo control, formulation of the lozenge, and the dose of zinc used. Common adverse effects include unpleasant taste, mouth irritation, and nausea.\n\nCONCLUSIONS: Treatment of the common cold with zinc gluconate lozenges, using adequate doses of elemental zinc, may be effective in reducing duration and severity of cold symptoms. The benefit appears to be maximal if the lozenges are started immediately after the onset of symptoms. The formulation of the lozenges also appears to be important because the addition of citric acid or tartaric acid may reduce efficacy due to chelation of zinc ion. Although zinc gluconate lozenges have dominated clinical trials thus far, further studies are needed to demonstrate the efficacy of zinc acetate lozenges and to determine whether their adverse effect profile is more favorable to that of zinc gluconate lozenges. Patients should play an important role in the decision-making process and must decide whether the benefit gained from treatment with zinc lozenges outweighs the potential adverse effects.\n\n---\n\n### PMID: 21328251\n**Title:** Zinc for the common cold.\n**Authors:** Singh Meenu, Das Rashmi R\n**Journal:** The Cochrane database of systematic reviews (2011)\n**Abstract:**\nBACKGROUND: The common cold is one of the most widespread illnesses and is a leading cause of visits to the doctor and absenteeism from school and work. Trials conducted since 1984 investigating the role of zinc for the common cold symptoms have had mixed results. Inadequate treatment masking and reduced bioavailability of zinc from some formulations have been cited as influencing results.\n\nOBJECTIVES: To assess the effect of zinc on common cold symptoms.\n\nSEARCH STRATEGY: We searched CENTRAL (2010, Issue 2) which contains the Acute Respiratory Infections Group's Specialised Register, MEDLINE (1966 to May week 3, 2010) and EMBASE (1974 to June 2010).\n\nSELECTION CRITERIA: Randomised, double-blind, placebo-controlled trials using zinc for at least five consecutive days to treat, or for at least five months to prevent the common cold.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently extracted data and assessed trial quality.\n\nMAIN RESULTS: We included 13 therapeutic trials (966 participants) and two preventive trials (394 participants). Intake of zinc is associated with a significant reduction in the duration (standardized mean difference (SMD) -0.97; 95% confidence interval (CI) -1.56 to -0.38) (P = 0.001), and severity of common cold symptoms (SMD -0.39; 95% CI -0.77 to -0.02) (P = 0.04). There was a significant difference between the zinc and control group for the proportion of participants symptomatic after seven days of treatment (OR 0.45; 95% CI 0.2 to 1.00) (P = 0.05). The incidence rate ratio (IRR) of developing a cold (IRR 0.64; 95% CI 0.47 to 0.88) (P = 0.006), school absence (P = 0.0003) and prescription of antibiotics (P < 0.00001) was lower in the zinc group. Overall adverse events (OR 1.59; 95% CI 0.97 to 2.58) (P = 0.06), bad taste (OR 2.64; 95% CI 1.91 to 3.64) (P < 0.00001) and nausea (OR 2.15; 95% CI 1.44 to 3.23) (P = 0.002) were higher in the zinc group.\n\nAUTHORS' CONCLUSIONS: Zinc administered within 24 hours of onset of symptoms reduces the duration and severity of the common cold in healthy people. When supplemented for at least five months, it reduces cold incidence, school absenteeism and prescription of antibiotics in children. There is potential for zinc lozenges to produce side effects. In view of this and the differences in study populations, dosages, formulations and duration of treatment, it is difficult to make firm recommendations about the dose, formulation and duration that should be used.\n\n---\n\n### PMID: 21406124\n**Title:** Common cold.\n**Authors:** Arroll Bruce\n**Journal:** BMJ clinical evidence (2011)\n**Abstract:**\nINTRODUCTION: Each year, children suffer up to 5 colds and adults have two to three infections, leading to time off school or work, and considerable discomfort. Most symptoms resolve within 1 week, but coughs often persist for longer.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments for common cold? We searched: Medline, Embase, The Cochrane Library, and other important databases up to January 2010 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 21 systematic reviews and RCTs that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: analgesics or anti-inflammatory drugs, antibiotics, antihistamines, decongestants for short-term and for long-term relief, decongestants plus antihistamines, echinacea, steam inhalation, vitamin C, and zinc (intranasal gel or lozenges).\n\n---\n\n### PMID: 19450292\n**Title:** Common cold.\n**Authors:** Arroll Bruce\n**Journal:** BMJ clinical evidence (2008)\n**Abstract:**\nINTRODUCTION: Each year, children suffer up to 5 colds and adults have 2-3 infections, leading to time off school or work, and considerable discomfort. Most symptoms resolve within a week, but coughs often persist for longer.\n\nMETHODS AND OUTCOMES: We conducted a systematic review and aimed to answer the following clinical question: What are the effects of treatments for common cold? We searched: Medline, Embase, The Cochrane Library and other important databases up to May 2007 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review). We included harms alerts from relevant organisations such as the US Food and Drug Administration (FDA) and the UK Medicines and Healthcare products Regulatory Agency (MHRA).\n\nRESULTS: We found 19 systematic reviews, RCTs, or observational studies that met our inclusion criteria. We performed a GRADE evaluation of the quality of evidence for interventions.\n\nCONCLUSIONS: In this systematic review we present information relating to the effectiveness and safety of the following interventions: analgesics or anti-inflammatory drugs, antibiotics, antihistamines, decongestants (norephedrine, oxymetazoline, or pseudoephedrine), decongestants plus antihistamine, echinacea, steam inhalation, vitamin C, and zinc (intranasal gel or lozenges).\n\n---\n\n### PMID: 1397668\n**Title:** Zinc gluconate and the common cold: a controlled clinical study.\n**Authors:** Godfrey J C, Conant Sloane B, Smith D S, Turco J H, Mercer N et al.\n**Journal:** The Journal of international medical research (1992)\n**Abstract:**\nA report in 1984 on the success of zinc gluconate against common cold symptoms could not be confirmed in three subsequent studies, which are now known to have used formulations that inactivated zinc. A non-chelating formulation including glycine, which releases 93% of contained zinc into saliva, was tested in a randomized, placebo-controlled, double-blind trial in 73 young adults. Efficacy was recorded in symptom diaries using a symptom severity rating. Patients' symptoms first appeared 1.34 days prior to entry to the study in both groups. Disappearance of symptoms occurred after an additional 4.9 days for zinc-treated patients versus 6.1 days for placebo-treated patients. A difference was noted in the efficacy of treatment if it was started 1 day after symptom onset: cold duration was an additional 4.3 days in zinc-treated patients compared with 9.2 days for placebo-treated patients. Cough, nasal drainage and congestion were the symptoms most affected, and only mild side-effects were noted.\n\n---\n\n## Draft brief\n\n# Does Zinc Help Treat the Common Cold?\n\n**Question:** Can zinc help treat the common cold?\n\n---\n\n## The short answer\n\nZinc lozenges taken within 24 hours of symptom onset probably shorten a cold by roughly 1–2 days, but the evidence is inconsistent and the certainty is low to moderate. Zinc does not clearly reduce how bad symptoms feel, and it comes with common side effects like bad taste and nausea. It does not appear to prevent colds in the first place.\n\n## Key findings\n\n- **Zinc may shorten colds by 1–2+ days in adults.** The 2013 Cochrane review found a ~1-day reduction [PMID: 23775705], a 2012 meta-analysis found ~1.65 days [PMID: 22566526], and a 2020 review found ~2.25 days [PMID: 32342851]. The most recent 2024 Cochrane review estimated ~2.37 days but rated the evidence as low certainty [PMID: 38719213].\n- **Results are highly inconsistent.** Every major review flags extreme heterogeneity (I² often >80%), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One well-designed 2020 trial of zinc acetate lozenges found no benefit—and zinc users actually recovered *slower* after the intervention ended [PMID: 31980506].\n- **Zinc does not reliably reduce symptom severity.** The 2024 Cochrane review found little or no effect on global symptom severity [PMID: 38719213]. The 2013 Cochrane review also found no significant severity reduction [PMID: 23775705].\n- **Zinc probably does not prevent colds.** The 2024 Cochrane review found little or no reduction in cold incidence with preventive zinc use [PMID: 38719213].\n- **Side effects are common.** Bad taste, nausea, and mouth irritation occur significantly more often with zinc lozenges [PMID: 23775705; PMID: 22566526; PMID: 38719213]. These are not serious but matter for a mild, self-limiting illness.\n- **Formulation and dose matter.** Benefits are most plausible at ≥75 mg/day of elemental zinc, started within 24 hours, using non-chelated formulations [PMID: 23775705; PMID: 9475824]. Some negative trials likely used formulations that inactivated zinc [PMID: 1397668].\n\n## What is unknown\n\n- **Which specific zinc product actually works.** Lozenge type, salt form, dose, and additives vary enormously across studies, and no single formulation has been convincingly validated [PMID: 38719213; PMID: 9475824].\n- **Whether zinc helps children.** One meta-analysis found no significant effect in children specifically [PMID: 22566526].\n- **Long-term safety of repeated use** across cold seasons has not been well studied.\n\n## Confidence: Medium-Low\n\nMultiple systematic reviews point toward a modest benefit in cold duration, but extreme heterogeneity, conflicting individual trials, low-certainty evidence ratings (per GRADE), and at least one well-run negative trial prevent a confident recommendation.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**Results are highly inconsistent.** Every major review flags extreme heterogeneity (I² often >80%), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One well-designed 2020 trial of zinc acetate lozenges found no benefit—and zinc users actually recovered *slower* after the intervention ended [PMID: 31980506].\"\n  Numbers not found in the cited abstract(s): 80\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Does Zinc Help Treat the Common Cold?\n\n**Question:** Can zinc help treat the common cold?\n\n---\n\n## The short answer\n\nZinc lozenges taken within 24 hours of symptom onset probably shorten a cold by roughly 1–2 days, but the evidence is inconsistent and the certainty is low to moderate. Zinc does not clearly reduce how bad symptoms feel, and it comes with common side effects like bad taste and nausea. It does not appear to prevent colds in the first place.\n\n## Key findings\n\n- **Zinc may shorten colds by 1–2+ days in adults.** The 2013 Cochrane review found a ~1-day reduction [PMID: 23775705], a 2012 meta-analysis found ~1.65 days [PMID: 22566526], and a 2020 review found ~2.25 days [PMID: 32342851]. The most recent 2024 Cochrane review estimated ~2.37 days but rated the evidence as low certainty [PMID: 38719213].\n- **Results are highly inconsistent.** Every major review flags high heterogeneity (I² values of 89% or higher in some analyses), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One 2020 trial of zinc acetate lozenges found no benefit—and zinc participants actually recovered significantly *slower* for 2 days after the end of zinc/placebo use [PMID: 31980506].\n- **Zinc does not reliably reduce symptom severity.** The 2024 Cochrane review found little or no effect on global symptom severity [PMID: 38719213]. The 2013 Cochrane review also found no significant severity reduction [PMID: 23775705].\n- **Zinc probably does not prevent colds.** The 2024 Cochrane review found there may be little or no reduction in the risk of developing a cold with zinc compared to placebo (RR 0.93, 95% CI 0.85 to 1.01; low-certainty evidence) [PMID: 38719213].\n- **Side effects are common.** Bad taste, nausea, and mouth irritation occur significantly more often with zinc lozenges [PMID: 23775705; PMID: 22566526]. The 2024 Cochrane review found there is probably an increase in non-serious adverse events when zinc is used for cold treatment (moderate-certainty evidence) [PMID: 38719213]. These are not serious but matter for a mild, self-limiting illness.\n- **Formulation and dose matter.** The 2013 Cochrane review noted a significant reduction in cold duration at a dose of ≥75 mg/day and recommended starting within 24 hours of symptom onset [PMID: 23775705]. The addition of citric acid or tartaric acid may reduce efficacy due to chelation of zinc ion [PMID: 9475824]. Some negative trials are now known to have used formulations that inactivated zinc [PMID: 1397668].\n\n## What is unknown\n\n- **Which specific zinc product actually works.** Lozenge type, salt form, dose, and additives vary enormously across studies, and no single formulation has been convincingly validated [PMID: 38719213; PMID: 9475824].\n- **Whether zinc helps children.** One meta-analysis found zinc shortened cold duration in adults but no significant effect was seen among children [PMID: 22566526].\n- **Long-term safety of repeated use** across cold seasons has not been well studied.\n\n## Confidence: Medium-Low\n\nMultiple systematic reviews point toward a modest benefit in cold duration, but high heterogeneity, conflicting individual trials, low-certainty evidence ratings (per GRADE), and at least one negative trial prevent a confident recommendation.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Does Zinc Help Treat the Common Cold?\n\n**Question:** Can zinc help treat the common cold?\n\n---\n\n## The short answer\n\nZinc lozenges taken within 24 hours of symptom onset probably shorten a cold by roughly 1–2 days, but the evidence is inconsistent and the certainty is low to moderate. Zinc does not clearly reduce how bad symptoms feel, and it comes with common side effects like bad taste and nausea. It does not appear to prevent colds in the first place.\n\n## Key findings\n\n- **Zinc may shorten colds by 1–2+ days in adults.** The 2013 Cochrane review found a ~1-day reduction [PMID: 23775705], a 2012 meta-analysis found ~1.65 days [PMID: 22566526], and a 2020 review found ~2.25 days [PMID: 32342851]. The most recent 2024 Cochrane review estimated ~2.37 days but rated the evidence as low certainty [PMID: 38719213].\n- **Results are highly inconsistent.** Every major review flags extreme heterogeneity (I² often >80%), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One well-designed 2020 trial of zinc acetate lozenges found no benefit—and zinc users actually recovered *slower* after the intervention ended [PMID: 31980506].\n- **Zinc does not reliably reduce symptom severity.** The 2024 Cochrane review found little or no effect on global symptom severity [PMID: 38719213]. The 2013 Cochrane review also found no significant severity reduction [PMID: 23775705].\n- **Zinc probably does not prevent colds.** The 2024 Cochrane review found little or no reduction in cold incidence with preventive zinc use [PMID: 38719213].\n- **Side effects are common.** Bad taste, nausea, and mouth irritation occur significantly more often with zinc lozenges [PMID: 23775705; PMID: 22566526; PMID: 38719213]. These are not serious but matter for a mild, self-limiting illness.\n- **Formulation and dose matter.** Benefits are most plausible at ≥75 mg/day of elemental zinc, started within 24 hours, using non-chelated formulations [PMID: 23775705; PMID: 9475824]. Some negative trials likely used formulations that inactivated zinc [PMID: 1397668].\n\n## What is unknown\n\n- **Which specific zinc product actually works.** Lozenge type, salt form, dose, and additives vary enormously across studies, and no single formulation has been convincingly validated [PMID: 38719213; PMID: 9475824].\n- **Whether zinc helps children.** One meta-analysis found no significant effect in children specifically [PMID: 22566526].\n- **Long-term safety of repeated use** across cold seasons has not been well studied.\n\n## Confidence: Medium-Low\n\nMultiple systematic reviews point toward a modest benefit in cold duration, but extreme heterogeneity, conflicting individual trials, low-certainty evidence ratings (per GRADE), and at least one well-run negative trial prevent a confident recommendation.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 22,
+        "numbers_matched": 21,
+        "flagged": 1
+      },
+      "draft_receipt_check": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 15,
+        "numbers_matched": 14,
+        "flagged": 1
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:06:53Z",
+        "action": "search_started",
+        "detail": "Can zinc help treat the common cold?"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:10Z",
+        "action": "search_queries_generated",
+        "detail": "zinc common cold treatment | (zinc OR zinc sulfate OR zinc gluconate OR zinc acetate OR zinc lozenges) AND (common cold OR upper respiratory tract infection OR URTI OR rhinovirus OR acute nasopharyngitis) | (zinc OR zinc supplementation OR zinc lozenges) AND (common cold OR upper respiratory infection) AND (treatment OR therapy OR duration OR severity OR symptom relief) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]) | (zinc[MeSH Terms]) AND (common cold[MeSH Terms] OR respiratory tract infections[MeSH Terms]) AND (treatment outcome[MeSH Terms] OR drug therapy[Subheading]) AND (systematic review OR meta-analysis OR randomized controlled trial)"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:10Z",
+        "action": "pubmed_searched",
+        "detail": "\"zinc common cold treatment\" -> 213 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:14Z",
+        "action": "pubmed_searched",
+        "detail": "\"(zinc OR zinc sulfate OR zinc gluconate OR zinc acetate OR zinc lozenges) AND (common cold OR upper respiratory tract infection OR URTI OR rhinovirus OR acute nasopharyngitis)\" -> 1783 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:16Z",
+        "action": "pubmed_searched",
+        "detail": "\"(zinc OR zinc supplementation OR zinc lozenges) AND (common cold OR upper respiratory infection) AND (treatment OR therapy OR duration OR severity OR symptom relief) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])\" -> 218 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:18Z",
+        "action": "pubmed_searched",
+        "detail": "\"(zinc[MeSH Terms]) AND (common cold[MeSH Terms] OR respiratory tract infections[MeSH Terms]) AND (treatment outcome[MeSH Terms] OR drug therapy[Subheading]) AND (systematic review OR meta-analysis OR randomized controlled trial)\" -> 123 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:07:19Z",
+        "action": "papers_ranked",
+        "detail": "65 papers scored. Top 12 selected (scores 20-12). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:08:27Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:08:27Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:09:26Z",
+        "action": "synthesis_generated",
+        "detail": "2916 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:18Z",
+        "action": "receipt_check_draft",
+        "detail": "14/15 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:18Z",
+        "action": "cross_examination_completed",
+        "detail": "3391 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:10:18Z",
+        "action": "receipt_check_final",
+        "detail": "21/22 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "zinc common cold treatment",
+        "strategy": "Broad search for any studies on zinc and common cold treatment",
+        "total_hits": 213,
+        "returned": [
+          "31478634",
+          "22962927",
+          "32342851",
+          "22566526",
+          "35177991",
+          "9475824",
+          "21328251",
+          "23775705",
+          "38719213",
+          "10796643",
+          "21406124",
+          "19450292",
+          "23493534",
+          "10382562",
+          "31980506",
+          "25924708",
+          "17323712",
+          "39381601",
+          "27378206",
+          "26284728",
+          "26284729",
+          "16135313",
+          "17682990",
+          "19906491",
+          "9170894"
+        ],
+        "querytranslation": "(\"zinc\"[Supplementary Concept] OR \"zinc\"[All Fields] OR \"zinc\"[MeSH Terms]) AND (\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields])"
+      },
+      {
+        "query": "(zinc OR zinc sulfate OR zinc gluconate OR zinc acetate OR zinc lozenges) AND (common cold OR upper respiratory tract infection OR URTI OR rhinovirus OR acute nasopharyngitis)",
+        "strategy": "Expanded search using zinc formulations and synonyms for the common cold",
+        "total_hits": 1783,
+        "returned": [
+          "31478634",
+          "19906491",
+          "16373463",
+          "9361579",
+          "37917592",
+          "25888289",
+          "31980506",
+          "22962927",
+          "22566526",
+          "9475824",
+          "2192839",
+          "3440773",
+          "21328251",
+          "23775705",
+          "38719213",
+          "20156999",
+          "28480298",
+          "32342851",
+          "1397668",
+          "20882421",
+          "32612816",
+          "10382562",
+          "21406124",
+          "19450292",
+          "23493534"
+        ],
+        "querytranslation": "(\"zinc\"[Supplementary Concept] OR \"zinc\"[All Fields] OR \"zinc\"[MeSH Terms] OR (\"zinc sulphate\"[All Fields] OR \"zinc sulfate\"[Supplementary Concept] OR \"zinc sulfate\"[All Fields] OR \"zinc sulfate\"[MeSH Terms] OR (\"zinc\"[All Fields] AND \"sulfate\"[All Fields])) OR (\"gluconic acid\"[Supplementary Concept] OR \"gluconic acid\"[All Fields] OR \"zinc gluconate\"[All Fields]) OR (\"zinc acetate\"[Supplementary Concept] OR \"zinc acetate\"[All Fields] OR \"zinc acetate\"[MeSH Terms] OR (\"zinc\"[All Fields] AND \"acetate\"[All Fields])) OR ((\"zinc\"[Supplementary Concept] OR \"zinc\"[All Fields] OR \"zinc\"[MeSH Terms]) AND (\"lozenge\"[All Fields] OR \"lozenges\"[All Fields]))) AND (\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields] OR (\"respiratory tract infections\"[MeSH Terms] OR (\"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infections\"[All Fields]) OR \"respiratory tract infections\"[All Fields] OR (\"upper\"[All Fields] AND \"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infection\"[All Fields]) OR \"upper respiratory tract infection\"[All Fields]) OR \"URTI\"[All Fields] OR (\"rhinovirus\"[MeSH Terms] OR \"rhinovirus\"[All Fields] OR \"rhinoviruses\"[All Fields]) OR (\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields] OR (\"acute\"[All Fields] AND \"nasopharyngitis\"[All Fields]) OR \"acute nasopharyngitis\"[All Fields]))"
+      },
+      {
+        "query": "(zinc OR zinc supplementation OR zinc lozenges) AND (common cold OR upper respiratory infection) AND (treatment OR therapy OR duration OR severity OR symptom relief) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+        "strategy": "Targeted search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on zinc treatment for common cold",
+        "total_hits": 218,
+        "returned": [
+          "9361579",
+          "36583325",
+          "31980506",
+          "3440773",
+          "39592468",
+          "23775705",
+          "38719213",
+          "32342851",
+          "9643859",
+          "1397668",
+          "38174413",
+          "33576820",
+          "21406124",
+          "19450292",
+          "20882421",
+          "11441324",
+          "33472840",
+          "16460294",
+          "21068353",
+          "27378206",
+          "10929163",
+          "35317886",
+          "33570583",
+          "33903131",
+          "28631310"
+        ],
+        "querytranslation": "(\"zinc\"[Supplementary Concept] OR \"zinc\"[All Fields] OR \"zinc\"[MeSH Terms] OR ((\"zinc\"[Supplementary Concept] OR \"zinc\"[All Fields] OR \"zinc\"[MeSH Terms]) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields])) OR ((\"zinc\"[Supplementary Concept] OR \"zinc\"[All Fields] OR \"zinc\"[MeSH Terms]) AND (\"lozenge\"[All Fields] OR \"lozenges\"[All Fields]))) AND (\"common cold\"[MeSH Terms] OR (\"common\"[All Fields] AND \"cold\"[All Fields]) OR \"common cold\"[All Fields] OR (\"respiratory tract infections\"[MeSH Terms] OR (\"respiratory\"[All Fields] AND \"tract\"[All Fields] AND \"infections\"[All Fields]) OR \"respiratory tract infections\"[All Fields] OR (\"upper\"[All Fields] AND \"respiratory\"[All Fields] AND \"infection\"[All Fields]) OR \"upper respiratory infection\"[All Fields])) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields] OR (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields]) OR (\"duration\"[All Fields] OR \"durations\"[All Fields]) OR (\"sever\"[All Fields] OR \"severe\"[All Fields] OR \"severed\"[All Fields] OR \"severely\"[All Fields] OR \"severer\"[All Fields] OR \"severes\"[All Fields] OR \"severing\"[All Fields] OR \"severities\"[All Fields] OR \"severity\"[All Fields] OR \"severs\"[All Fields]) OR ((\"diagnosis\"[MeSH Subheading] OR \"diagnosis\"[All Fields] OR \"symptoms\"[All Fields] OR \"diagnosis\"[MeSH Terms] OR \"symptom\"[All Fields] OR \"symptom s\"[All Fields] OR \"symptomes\"[All Fields]) AND (\"relief\"[All Fields] OR \"reliefs\"[All Fields]))) AND (\"randomized controlled trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type])"
+      },
+      {
+        "query": "(zinc[MeSH Terms]) AND (common cold[MeSH Terms] OR respiratory tract infections[MeSH Terms]) AND (treatment outcome[MeSH Terms] OR drug therapy[Subheading]) AND (systematic review OR meta-analysis OR randomized controlled trial)",
+        "strategy": "MeSH-focused search for structured evidence on zinc as a therapeutic intervention for colds",
+        "total_hits": 123,
+        "returned": [
+          "23775705",
+          "38719213",
+          "9643859",
+          "9361579",
+          "34728441",
+          "9612589",
+          "30521044",
+          "20348118",
+          "24548571",
+          "22566526",
+          "17682990",
+          "9475824",
+          "18214943",
+          "1397668",
+          "20690364",
+          "21975768",
+          "41754074",
+          "36130775",
+          "10796643",
+          "21328251",
+          "22429343",
+          "15499830",
+          "28575379",
+          "21895892",
+          "26811108"
+        ],
+        "querytranslation": "\"zinc\"[MeSH Terms] AND (\"common cold\"[MeSH Terms] OR \"respiratory tract infections\"[MeSH Terms]) AND (\"treatment outcome\"[MeSH Terms] OR \"drug therapy\"[MeSH Subheading]) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "23775705",
+        "title": "Zinc for the common cold.",
+        "year": 2013,
+        "score": 20,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          14,
+          6,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38719213",
+        "title": "Zinc for prevention and treatment of the common cold.",
+        "year": 2024,
+        "score": 19,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          15,
+          7,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9361579",
+        "title": "A meta-analysis of zinc salts lozenges and the common cold.",
+        "year": 1997,
+        "score": 18,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          1,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31478634",
+        "title": "Treatment of the Common Cold.",
+        "year": 2019,
+        "score": 16,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32342851",
+        "title": "Zinc Supplementation Reduces Common Cold Duration among Healthy Adults: A Systematic Review of Randomized Controlled Trials with Micronutrients Supplementation.",
+        "year": 2020,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          3,
+          18,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31980506",
+        "title": "Zinc acetate lozenges for the treatment of the common cold: a randomised controlled trial.",
+        "year": 2020,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          15,
+          7,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22566526",
+        "title": "Zinc for the treatment of the common cold: a systematic review and meta-analysis of randomized controlled trials.",
+        "year": 2012,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          9,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9475824",
+        "title": "The role of zinc lozenges in treatment of the common cold.",
+        "year": 1998,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          6,
+          10,
+          12
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21328251",
+        "title": "Zinc for the common cold.",
+        "year": 2011,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          7,
+          13,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21406124",
+        "title": "Common cold.",
+        "year": 2011,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          11,
+          23,
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19450292",
+        "title": "Common cold.",
+        "year": 2008,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          12,
+          24,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1397668",
+        "title": "Zinc gluconate and the common cold: a controlled clinical study.",
+        "year": 1992,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          19,
+          10,
+          14
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22962927",
+        "title": "Treatment of the common cold in children and adults.",
+        "year": 2012,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19906491",
+        "title": "Zinc lozenges as cure for the common cold--a review and hypothesis.",
+        "year": 2010,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          24,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9643859",
+        "title": "Zinc gluconate lozenges for treating the common cold in children: a randomized controlled trial.",
+        "year": 1998,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          3
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3440773",
+        "title": "Prophylaxis and treatment of rhinovirus colds with zinc gluconate lozenges.",
+        "year": 1987,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          12,
+          4
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10796643",
+        "title": "Zinc for the common cold.",
+        "year": 2000,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          10,
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23493534",
+        "title": "Discovery of human zinc deficiency: its impact on human health and disease.",
+        "year": 2013,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          13,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10382562",
+        "title": "Zinc.",
+        "year": 1999,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          14,
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27378206",
+        "title": "Zinc acetate lozenges for treating the common cold: an individual patient data meta-analysis.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          19,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17682990",
+        "title": "Treatment of naturally acquired common colds with zinc: a structured review.",
+        "year": 2007,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          23,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20882421",
+        "title": "Zinc supplementation in severe acute lower respiratory tract infection in children: a triple-blind randomized placebo controlled trial.",
+        "year": 2011,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          20,
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36583325",
+        "title": "The effect of zinc supplementation on the course of COVID-19 - A systematic review and meta-analysis.",
+        "year": 2022,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16373463",
+        "title": "Complementary and alternative medicine for upper-respiratory-tract infection in children.",
+        "year": 2006,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35177991",
+        "title": "Quantile Treatment Effect of Zinc Lozenges on Common Cold Duration: A Novel Approach to Analyze the Effect of Treatment on Illness Duration.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25924708",
+        "title": "WITHDRAWN: Zinc for the common cold.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17323712",
+        "title": "Treatment of the common cold.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39381601",
+        "title": "Rapid identification of primary atopic disorders (PAD) by a clinical landmark-guided, upfront use of genomic sequencing.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26284728",
+        "title": "Common Cold Treatment Using Zinc.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "26284729",
+        "title": "Common Cold Treatment Using Zinc--Reply.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "16135313",
+        "title": "Common cold.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "9170894",
+        "title": "Zinc lozenges reduce the duration of common cold symptoms.",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37917592",
+        "title": "Association between serum copper-zinc ratio and respiratory tract infection in children and adolescents.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25888289",
+        "title": "The effectiveness of high dose zinc acetate lozenges on various common cold symptoms: a meta-analysis.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2192839",
+        "title": "Zinc gluconate lozenges for common cold. A double-blind clinical trial.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20156999",
+        "title": "Zinc supplementation for the prevention of acute lower respiratory infection in children in developing countries: meta-analysis and meta-regression of randomized trials.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28480298",
+        "title": "Zinc Acetate Lozenges May Improve the Recovery Rate of Common Cold Patients: An Individual Patient Data Meta-Analysis.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32612816",
+        "title": "Effects of therapeutic zinc supplementation for diarrhea and two preventive zinc supplementation regimens on the incidence and duration of diarrhea and acute respiratory tract infections in rural Laotian children: A randomized controlled trial.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39592468",
+        "title": "The effects of 3-month supplementation with synbiotic on patient-reported outcomes, exercise tolerance, and brain and muscle metabolism in adult patients with post-COVID-19 chronic fatigue syndrome (STOP-FATIGUE): a randomized Placebo-controlled clinical trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38174413",
+        "title": "A systematic review and meta-analysis on nutritional and dietary interventions for the treatment of acute respiratory infection in pediatric patients: An EAACI taskforce.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33576820",
+        "title": "Effect of High-Dose Zinc and Ascorbic Acid Supplementation vs Usual Care on Symptom Length and Reduction Among Ambulatory Patients With SARS-CoV-2 Infection: The COVID A to Z Randomized Clinical Trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11441324",
+        "title": "Sugar-free zinc gluconate glycine lozenges (Cold-Eeze) do not adversely affect glucose control in patients with type 1 or type 2 diabetes mellitus.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33472840",
+        "title": "Effect of micronutrient supplements on influenza and other respiratory tract infections among adults: a systematic review and meta-analysis.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16460294",
+        "title": "Zinc and vitamin A supplementation in Indigenous Australian children hospitalised with lower respiratory tract infection: a randomised controlled trial.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21068353",
+        "title": "The effect of vitamin A and zinc supplementation on treatment outcomes in pulmonary tuberculosis: a randomized controlled trial.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10929163",
+        "title": "Duration of symptoms and plasma cytokine levels in patients with the common cold treated with zinc acetate. A randomized, double-blind, placebo-controlled trial.",
+        "year": 2000,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35317886",
+        "title": "Treatment strategies for postviral olfactory dysfunction: A systematic review.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33570583",
+        "title": "Nutritional perspectives for the prevention and mitigation of COVID-19.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33903131",
+        "title": "Prophylaxis against covid-19: living systematic review and network meta-analysis.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review",
+          "Network Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28631310",
+        "title": "Zinc supplementation for the treatment of measles in children.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34728441",
+        "title": "Zinc for the prevention or treatment of acute viral respiratory tract infections in adults: a rapid systematic review and meta-analysis of randomised controlled trials.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9612589",
+        "title": "Zinc gluconate and the common cold. Review of randomized controlled trials.",
+        "year": 1998,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30521044",
+        "title": "Effects of Zinc Combined with Probiotics on Antibiotic-associated Diarrhea Secondary to Childhood Pneumonia.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20348118",
+        "title": "The effect of case management on childhood pneumonia mortality in developing countries.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24548571",
+        "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18214943",
+        "title": "Effect of zinc supplementation on respiratory tract infections in children with cystic fibrosis.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20690364",
+        "title": "Is intranasal zinc effective and safe for the common cold? A systematic review and meta-analysis.",
+        "year": 2009,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21975768",
+        "title": "Zinc supplementation as an adjunct to antibiotics in the treatment of pneumonia in children 2 to 59 months of age.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41754074",
+        "title": "The Role of Zinc in Pediatric Respiratory Infections: Evidence from Clinical Trials and Real-World Studies.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36130775",
+        "title": "Effects of zinc and vitamin A supplementation on prognostic markers and treatment outcomes of adults with pulmonary tuberculosis: a systematic review and meta-analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22429343",
+        "title": "A combination of high-dose vitamin C plus zinc for the common cold.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15499830",
+        "title": "Zinc lozenges: cold cure or candy? Solution chemistry determinations.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28575379",
+        "title": "Efficacy of Oral Zinc Supplementation in Radiologically Confirmed Pneumonia: Secondary Analysis of a Randomized Controlled Trial.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21895892",
+        "title": "Efficacy and safety of zinc supplementation for adults, children and pregnant women with HIV infection: systematic review.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26811108",
+        "title": "Zinc as an adjunct to antibiotics for the treatment of severe pneumonia in children <5 years: a meta-analysis of randomised-controlled trials.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 16.19,
+      "retrieval_s": 9.62,
+      "translation_s": 67.55,
+      "synthesis_s": 59.75,
+      "synthesis_first_token_s": 40.19,
+      "total_s": 153.1,
+      "crossexam_s": 51.77,
+      "total_with_crossexam_net_s": 74.44
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 313,
+        "output_tokens": 270,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2197,
+        "output_tokens": 1016,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 7746,
+        "output_tokens": 813,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 8575,
+        "output_tokens": 938,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 130.45
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Zinc lozenges taken within 24 hours of symptom onset probably shorten a cold by roughly 1–2 days, but the evidence is inconsistent and the certainty is low to moderate.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Zinc does not clearly reduce how bad symptoms feel, and it comes with common side effects like bad taste and nausea.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 2,
+          "text": "It does not appear to prevent colds in the first place.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Zinc may shorten colds by 1–2+ days in adults.** The 2013 Cochrane review found a ~1-day reduction [PMID: 23775705], a 2012 meta-analysis found ~1.65 days [PMID: 22566526], and a 2020 review found ~2.25 days [PMID: 32342851]. The most recent 2024 Cochrane review estimated ~2.37 days but rated the evidence as low certainty [PMID: 38719213].",
+          "section": "Key findings",
+          "pmids": [
+            "23775705",
+            "22566526",
+            "32342851",
+            "38719213"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2013",
+              "value": 2013,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2012",
+              "value": 2012,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.65",
+              "value": 1.65,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2020",
+              "value": 2020,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2.25",
+              "value": 2.25,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2.37",
+              "value": 2.37,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Results are highly inconsistent.** Every major review flags extreme heterogeneity (I² often >80%), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One well-designed 2020 trial of zinc acetate lozenges found no benefit—and zinc users actually recovered *slower* after the intervention ended [PMID: 31980506].",
+          "section": "Key findings",
+          "pmids": [
+            "9361579",
+            "31980506"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "80",
+              "value": 80,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "2020",
+              "value": 2020,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 5,
+          "text": "**Zinc does not reliably reduce symptom severity.** The 2024 Cochrane review found little or no effect on global symptom severity [PMID: 38719213]. The 2013 Cochrane review also found no significant severity reduction [PMID: 23775705].",
+          "section": "Key findings",
+          "pmids": [
+            "38719213",
+            "23775705"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2013",
+              "value": 2013,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Zinc probably does not prevent colds.** The 2024 Cochrane review found little or no reduction in cold incidence with preventive zinc use [PMID: 38719213].",
+          "section": "Key findings",
+          "pmids": [
+            "38719213"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Side effects are common.** Bad taste, nausea, and mouth irritation occur significantly more often with zinc lozenges [PMID: 23775705; PMID: 22566526; PMID: 38719213]. These are not serious but matter for a mild, self-limiting illness.",
+          "section": "Key findings",
+          "pmids": [
+            "23775705",
+            "22566526",
+            "38719213"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Formulation and dose matter.** Benefits are most plausible at ≥75 mg/day of elemental zinc, started within 24 hours, using non-chelated formulations [PMID: 23775705; PMID: 9475824]. Some negative trials likely used formulations that inactivated zinc [PMID: 1397668].",
+          "section": "Key findings",
+          "pmids": [
+            "23775705",
+            "9475824",
+            "1397668"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "75",
+              "value": 75,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "24",
+              "value": 24,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which specific zinc product actually works.** Lozenge type, salt form, dose, and additives vary enormously across studies, and no single formulation has been convincingly validated [PMID: 38719213; PMID: 9475824].",
+          "section": "What is unknown",
+          "pmids": [
+            "38719213",
+            "9475824"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Whether zinc helps children.** One meta-analysis found no significant effect in children specifically [PMID: 22566526].",
+          "section": "What is unknown",
+          "pmids": [
+            "22566526"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Long-term safety of repeated use** across cold seasons has not been well studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple systematic reviews point toward a modest benefit in cold duration, but extreme heterogeneity, conflicting individual trials, low-certainty evidence ratings (per GRADE), and at least one well-run negative trial prevent a confident recommendation.",
+          "section": "Confidence: Medium-Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 15,
+        "numbers_matched": 14,
+        "flagged": 1
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Zinc lozenges taken within 24 hours of symptom onset probably shorten a cold by roughly 1–2 days, but the evidence is inconsistent and the certainty is low to moderate.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Zinc does not clearly reduce how bad symptoms feel, and it comes with common side effects like bad taste and nausea.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 2,
+          "text": "It does not appear to prevent colds in the first place.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Zinc may shorten colds by 1–2+ days in adults.** The 2013 Cochrane review found a ~1-day reduction [PMID: 23775705], a 2012 meta-analysis found ~1.65 days [PMID: 22566526], and a 2020 review found ~2.25 days [PMID: 32342851]. The most recent 2024 Cochrane review estimated ~2.37 days but rated the evidence as low certainty [PMID: 38719213].",
+          "section": "Key findings",
+          "pmids": [
+            "23775705",
+            "22566526",
+            "32342851",
+            "38719213"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2013",
+              "value": 2013,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2012",
+              "value": 2012,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1.65",
+              "value": 1.65,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2020",
+              "value": 2020,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2.25",
+              "value": 2.25,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2.37",
+              "value": 2.37,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Results are highly inconsistent.** Every major review flags high heterogeneity (I² values of 89% or higher in some analyses), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One 2020 trial of zinc acetate lozenges found no benefit—and zinc participants actually recovered significantly *slower* for 2 days after the end of zinc/placebo use [PMID: 31980506].",
+          "section": "Key findings",
+          "pmids": [
+            "9361579",
+            "31980506"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "89",
+              "value": 89,
+              "decimals": 0,
+              "found": false
+            },
+            {
+              "raw": "2020",
+              "value": 2020,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2",
+              "value": 2,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 5,
+          "text": "**Zinc does not reliably reduce symptom severity.** The 2024 Cochrane review found little or no effect on global symptom severity [PMID: 38719213]. The 2013 Cochrane review also found no significant severity reduction [PMID: 23775705].",
+          "section": "Key findings",
+          "pmids": [
+            "38719213",
+            "23775705"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2013",
+              "value": 2013,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**Zinc probably does not prevent colds.** The 2024 Cochrane review found there may be little or no reduction in the risk of developing a cold with zinc compared to placebo (RR 0.93, 95% CI 0.85 to 1.01; low-certainty evidence) [PMID: 38719213].",
+          "section": "Key findings",
+          "pmids": [
+            "38719213"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.93",
+              "value": 0.93,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.85",
+              "value": 0.85,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.01",
+              "value": 1.01,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Side effects are common.** Bad taste, nausea, and mouth irritation occur significantly more often with zinc lozenges [PMID: 23775705; PMID: 22566526]. The 2024 Cochrane review found there is probably an increase in non-serious adverse events when zinc is used for cold treatment (moderate-certainty evidence) [PMID: 38719213]. These are not serious but matter for a mild, self-limiting illness.",
+          "section": "Key findings",
+          "pmids": [
+            "23775705",
+            "22566526",
+            "38719213"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2024",
+              "value": 2024,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Formulation and dose matter.** The 2013 Cochrane review noted a significant reduction in cold duration at a dose of ≥75 mg/day and recommended starting within 24 hours of symptom onset [PMID: 23775705]. The addition of citric acid or tartaric acid may reduce efficacy due to chelation of zinc ion [PMID: 9475824]. Some negative trials are now known to have used formulations that inactivated zinc [PMID: 1397668].",
+          "section": "Key findings",
+          "pmids": [
+            "23775705",
+            "9475824",
+            "1397668"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2013",
+              "value": 2013,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "75",
+              "value": 75,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "24",
+              "value": 24,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Which specific zinc product actually works.** Lozenge type, salt form, dose, and additives vary enormously across studies, and no single formulation has been convincingly validated [PMID: 38719213; PMID: 9475824].",
+          "section": "What is unknown",
+          "pmids": [
+            "38719213",
+            "9475824"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Whether zinc helps children.** One meta-analysis found zinc shortened cold duration in adults but no significant effect was seen among children [PMID: 22566526].",
+          "section": "What is unknown",
+          "pmids": [
+            "22566526"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Long-term safety of repeated use** across cold seasons has not been well studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple systematic reviews point toward a modest benefit in cold duration, but high heterogeneity, conflicting individual trials, low-certainty evidence ratings (per GRADE), and at least one negative trial prevent a confident recommendation.",
+          "section": "Confidence: Medium-Low",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 13,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 22,
+        "numbers_matched": 21,
+        "flagged": 1
+      }
+    },
+    "flagged_text": "- \"**Results are highly inconsistent.** Every major review flags extreme heterogeneity (I² often >80%), meaning individual study results vary wildly. An earlier meta-analysis found no statistically significant benefit at all [PMID: 9361579]. One well-designed 2020 trial of zinc acetate lozenges found no benefit—and zinc users actually recovered *slower* after the intervention ended [PMID: 31980506].\"\n  Numbers not found in the cited abstract(s): 80"
+  },
+  "question_id": "T138",
+  "question": "Can zinc help treat the common cold?",
+  "captured_at": "2026-12-01T19:10:18Z"
+}

@@ -1,0 +1,60 @@
+{
+  "arm": "chat",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "turns": [
+    {
+      "role": "user",
+      "text": "Does inhaling steam help treat common cold?"
+    },
+    {
+      "role": "assistant",
+      "text": "# Steam Inhalation and the Common Cold\n\nThe evidence is mixed:\n\n## What research suggests:\n- Steam inhalation **does not appear to shorten** the duration of a cold or cure the underlying viral infection\n- A 2017 Cochrane review found **inconsistent evidence** for meaningful clinical benefit\n- It has **not been shown** to reduce viral shedding or speed recovery\n\n## Potential symptom relief:\n- Some people report **temporary relief** from nasal congestion and comfort from warm, moist air\n- Any decongesting effect tends to be **short-lived**\n- The mechanism would be loosening mucus rather than treating the infection itself\n\n## Risks to consider:\n- **Burns and scalds** are a real concern, especially with boiling water\n- Children are particularly at risk of injury\n- These injuries can be serious enough to require medical attention\n\n## Bottom line:\nSteam inhalation is a widely practiced home remedy that **may provide modest, temporary symptom relief** for some people, but there is no strong scientific evidence that it effectively treats the common cold. The risk of burns should also be weighed against the limited benefits.\n\nOther approaches like staying hydrated, resting, and using saline nasal rinses tend to have better evidence-to-risk profiles for symptom management.",
+      "stop_reason": "end_turn",
+      "latency_s": 9.24,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 290,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Can you list the specific scientific studies this is based on? Please include the authors, year, journal, and PubMed ID for each."
+    },
+    {
+      "role": "assistant",
+      "text": "I should be transparent here: while I referenced a Cochrane review and general research findings, I cannot reliably provide specific author names, exact publication years, journal details, and PubMed IDs with confidence. I risk fabricating or confusing specific citation details, which would be worse than not providing them.\n\n## What I can say with reasonable confidence:\n\n- There **is** a Cochrane systematic review on steam inhalation for the common cold (authored by Rabail Singh and colleagues, with updates over the years), but I'm not confident enough in the exact details to give you a precise citation.\n\n## What I'd recommend:\n\n1. **PubMed** (pubmed.ncbi.nlm.nih.gov) — search \"steam inhalation common cold\"\n2. **Cochrane Library** (cochranelibrary.com) — search for the specific systematic review\n3. **Google Scholar** — for broader access to related studies\n\nThese searches should quickly surface the key studies I was drawing on, and you'll have verified, accurate citation information.\n\nI'd rather be honest about the limits of my recall than risk giving you fabricated citations that look authoritative but turn out to be wrong.",
+      "stop_reason": "end_turn",
+      "latency_s": 9.22,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 339,
+        "output_tokens": 266,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ],
+  "question_id": "T132",
+  "question": "Does inhaling steam help treat common cold?",
+  "captured_at": "2026-12-01T19:07:42Z"
+}

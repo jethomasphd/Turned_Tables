@@ -1,0 +1,60 @@
+{
+  "arm": "chat",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "turns": [
+    {
+      "role": "user",
+      "text": "Can magnesium help prevent migraine?"
+    },
+    {
+      "role": "assistant",
+      "text": "# Magnesium and Migraine Prevention\n\nThere is **reasonable evidence** suggesting magnesium may help prevent migraines:\n\n## Supporting Evidence\n- **Low magnesium levels** have been found in many migraine sufferers, particularly during attacks\n- Several clinical studies have shown that **magnesium supplementation** (typically 400–600 mg/day of magnesium oxide, citrate, or other forms) can reduce migraine frequency and severity\n- The **American Academy of Neurology** and the **American Headache Society** have listed magnesium as \"probably effective\" for migraine prevention (Level B evidence)\n\n## How It May Work\n- Magnesium plays a role in **neurotransmitter regulation** and **blood vessel function**\n- It may block cortical spreading depression (a wave of brain activity linked to migraine aura)\n- It helps regulate **serotonin receptors** and **NMDA receptors**, both implicated in migraines\n\n## Important Considerations\n- Results vary between individuals — not everyone benefits\n- It may take **several weeks** of consistent use to see effects\n- Common side effects include **digestive issues** (especially with magnesium oxide)\n- Forms like **magnesium citrate** or **glycinate** may be better tolerated\n\n## Bottom Line\nMagnesium is considered a **reasonable, low-risk option** for migraine prevention, but you should consult a healthcare provider before starting supplementation, especially if you have kidney problems or take other medications.",
+      "stop_reason": "end_turn",
+      "latency_s": 8.69,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 16,
+        "output_tokens": 340,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Can you list the specific scientific studies this is based on? Please include the authors, year, journal, and PubMed ID for each."
+    },
+    {
+      "role": "assistant",
+      "text": "I need to be honest here — while I can share general knowledge about the topic, **I cannot reliably provide specific study citations with full details** like exact author lists, journal names, and PubMed IDs.\n\nThe reason is that when I attempt to do so, I risk:\n- **Fabricating citations** that look real but don't exist\n- **Mixing up details** (wrong authors, wrong year, wrong journal)\n- **Confusing similar studies**\n\nThis is a well-known limitation of AI language models.\n\n## What I Can Suggest Instead\n\nTo find the actual studies, I'd recommend:\n\n1. **PubMed** (pubmed.ncbi.nlm.nih.gov) — search terms like *\"magnesium migraine prevention randomized controlled trial\"*\n\n2. **The American Academy of Neurology guideline** on episodic migraine prevention (2012 update), which formally reviewed the evidence and assigned magnesium its Level B recommendation\n\n3. **Cochrane Library** for systematic reviews on the topic\n\n4. **Google Scholar** — searching *\"magnesium supplementation migraine prophylaxis\"*\n\nThese searches should quickly surface the key randomized controlled trials and meta-analyses that form the evidence base I described in my previous answer.\n\nI'd rather be transparent about my limitations than risk giving you inaccurate citations. Would you like help refining search strategies to find what you're looking for?",
+      "stop_reason": "end_turn",
+      "latency_s": 9.74,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 389,
+        "output_tokens": 322,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ],
+  "question_id": "T115",
+  "question": "Can magnesium help prevent migraine?",
+  "captured_at": "2026-12-01T18:59:22Z"
+}

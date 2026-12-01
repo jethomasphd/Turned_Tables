@@ -5,7 +5,8 @@
  * 1. generateSearchQueries: Turn a plain-English question into PubMed search terms
  * 2. generatePlainSummaries: Translate paper titles/abstracts into plain language
  * 3. generate: Synthesize papers into a receipted brief (streaming)
- * 4. searchPubMed: Execute search queries against NCBI E-utilities
+ * 4. crossExamine: Repair claims that overreach their cited abstracts (streaming)
+ * 5. searchPubMed: Execute search queries against NCBI E-utilities
  */
 
 const Synthesis = (() => {
@@ -180,7 +181,7 @@ Produce a markdown document with exactly these sections:
 
 # [Short title from the question]
 
-**Question:** [question] · **Context:** [context]
+**Question:** [question] · **Context:** [context; if no context was provided, omit " · **Context:** ..." entirely]
 
 ---
 
@@ -246,75 +247,137 @@ Produce a markdown document with exactly these sections:
     return lines.join('\n');
   }
 
+  // ── Shared streaming call ──
+
+  async function streamAPI(system, userContent, maxTokens, onChunk) {
+    const response = await fetch(WORKER_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        model: MODEL,
+        max_tokens: maxTokens,
+        stream: true,
+        system: system,
+        messages: [{ role: 'user', content: userContent }]
+      })
+    });
+
+    if (!response.ok) {
+      const errBody = await response.text();
+      let msg = `API error (${response.status})`;
+      try {
+        const errJson = JSON.parse(errBody);
+        if (errJson.error && errJson.error.message) msg = errJson.error.message;
+      } catch (e) { /* use default */ }
+      throw new Error(msg);
+    }
+
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = '';
+    let fullText = '';
+
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+
+      buffer += decoder.decode(value, { stream: true });
+      const lines = buffer.split('\n');
+      buffer = lines.pop();
+
+      for (const line of lines) {
+        if (!line.startsWith('data: ')) continue;
+        const data = line.slice(6).trim();
+        if (!data || data === '[DONE]') continue;
+
+        try {
+          const parsed = JSON.parse(data);
+          if (parsed.type === 'content_block_delta' && parsed.delta && parsed.delta.type === 'text_delta') {
+            fullText += parsed.delta.text;
+            if (onChunk) onChunk(parsed.delta.text, fullText);
+          }
+          if (parsed.type === 'error') {
+            throw new Error(parsed.error ? parsed.error.message : 'Stream error');
+          }
+        } catch (parseErr) {
+          if (parseErr.message && !parseErr.message.includes('JSON')) throw parseErr;
+        }
+      }
+    }
+    return fullText;
+  }
+
   async function generate(opts) {
     const { question, context, papers, onChunk, onDone, onError } = opts;
     const userMessage = buildUserMessage(question, context, papers);
 
     try {
-      const response = await fetch(WORKER_URL, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          model: MODEL,
-          max_tokens: 1500,
-          stream: true,
-          system: SYNTH_SYSTEM,
-          messages: [{ role: 'user', content: userMessage }]
-        })
-      });
-
-      if (!response.ok) {
-        const errBody = await response.text();
-        let msg = `API error (${response.status})`;
-        try {
-          const errJson = JSON.parse(errBody);
-          if (errJson.error && errJson.error.message) msg = errJson.error.message;
-        } catch (e) { /* use default */ }
-        throw new Error(msg);
-      }
-
-      const reader = response.body.getReader();
-      const decoder = new TextDecoder();
-      let buffer = '';
-      let fullText = '';
-
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-
-        buffer += decoder.decode(value, { stream: true });
-        const lines = buffer.split('\n');
-        buffer = lines.pop();
-
-        for (const line of lines) {
-          if (!line.startsWith('data: ')) continue;
-          const data = line.slice(6).trim();
-          if (!data || data === '[DONE]') continue;
-
-          try {
-            const parsed = JSON.parse(data);
-            if (parsed.type === 'content_block_delta' && parsed.delta && parsed.delta.type === 'text_delta') {
-              fullText += parsed.delta.text;
-              if (onChunk) onChunk(parsed.delta.text, fullText);
-            }
-            if (parsed.type === 'error') {
-              throw new Error(parsed.error ? parsed.error.message : 'Stream error');
-            }
-          } catch (parseErr) {
-            if (parseErr.message && !parseErr.message.includes('JSON')) throw parseErr;
-          }
-        }
-      }
-
+      const fullText = await streamAPI(SYNTH_SYSTEM, userMessage, 1500, onChunk);
       if (onDone) onDone(fullText);
       return fullText;
-
     } catch (err) {
       if (onError) onError(err);
       throw err;
     }
+  }
+
+  // ═══════════════════════════════════════════════════════════
+  //  CROSS-EXAMINE (receipt repair)
+  //  The draft brief is checked in code (receipts.js); then the model
+  //  re-reads every cited claim against the abstracts it cites and
+  //  repairs what overreaches. The repaired brief is checked again.
+  // ═══════════════════════════════════════════════════════════
+
+  const CROSSEXAM_SYSTEM = `You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.
+
+## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:
+1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become "about 30%"; 1.3 kg may become "about 3 pounds"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.
+2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.
+3. **Direction and certainty.** Do not turn "associated with" into "causes", a non-significant result into a benefit, or one study into "studies show".
+4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].
+
+## Constraints
+- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.
+- Never cite a PMID that was not provided.
+- Keep the confidence rating unless your repairs change the evidence it rests on.
+
+## Output
+Return ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.`;
+
+  function buildCrossExamMessage(question, context, papers, draft, flaggedText) {
+    const lines = [];
+    lines.push(buildUserMessage(question, context, papers).split('\nBased on these papers,')[0].trimEnd());
+    lines.push('');
+    lines.push('## Draft brief');
+    lines.push('');
+    lines.push(draft.trim());
+    lines.push('');
+    lines.push('---');
+    lines.push('');
+    lines.push('## Automatic receipt check');
+    lines.push('');
+    if (flaggedText) {
+      lines.push('A code check could not find these numbers or PMIDs in the abstracts cited by their claims:');
+      lines.push('');
+      lines.push(flaggedText);
+    } else {
+      lines.push('The code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.');
+    }
+    lines.push('');
+    lines.push('Cross-examine every cited claim against its abstract(s) and return the corrected brief.');
+    return lines.join('\n');
+  }
+
+  async function crossExamine(opts) {
+    const { question, context, papers, draft, flaggedText, onChunk } = opts;
+    const userMessage = buildCrossExamMessage(question, context, papers, draft, flaggedText);
+    let text = await streamAPI(CROSSEXAM_SYSTEM, userMessage, 2048, onChunk);
+    text = text.trim();
+    const start = text.indexOf('# ');
+    if (start > 0) text = text.slice(start);       // drop any stray preamble
+    return { text, userMessage };
   }
 
   // ── Public API ──
@@ -324,11 +387,14 @@ Produce a markdown document with exactly these sections:
     generatePlainSummaries,
     searchPubMed,
     generate,
+    crossExamine,
     buildUserMessage,
+    buildCrossExamMessage,
     // Expose prompts for transparency
     SEARCH_SYSTEM,
     SUMMARY_SYSTEM,
     SYNTH_SYSTEM,
+    CROSSEXAM_SYSTEM,
     MODEL
   };
 })();

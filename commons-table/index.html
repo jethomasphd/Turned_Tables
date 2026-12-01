@@ -296,6 +296,7 @@
     <div id="results-view" class="hidden">
       <div class="step-label">Your Brief</div>
       <div id="brief-out" class="brief-box"></div>
+      <div id="receipt-check" class="receipt-check"></div>
 
       <details class="prompt-peek" style="margin-bottom: 1rem;">
         <summary>See the prompt that generated this brief</summary>
@@ -414,6 +415,10 @@
           <h3>Synthesis</h3>
           <p>This is the core prompt. It governs how the AI reads the papers and writes your brief. Every rule serves a purpose: separating fact from inference, enforcing citations, surfacing disagreement, preventing hallucination.</p>
           <pre id="doc-prompt-synth" class="prompt-display"></pre>
+
+          <h3>Cross-Examination</h3>
+          <p>Before you see the brief, your browser checks every number in every cited claim against the abstract it cites &mdash; in code, not by asking the AI. Then this prompt sends the draft back with the flagged claims, and the AI must make each claim say exactly what its paper says. The repaired brief is checked again, and anything still untraced is underlined for you.</p>
+          <pre id="doc-prompt-crossexam" class="prompt-display"></pre>
         </div>
 
         <!-- Chapter 5: Honest Limits -->
@@ -486,6 +491,7 @@
 
   <script src="js/shoreline.js"></script>
   <script src="js/tablet-press.js"></script>
+  <script src="js/receipts.js"></script>
   <script src="js/synthesis.js"></script>
   <script src="js/app.js"></script>
 </body>

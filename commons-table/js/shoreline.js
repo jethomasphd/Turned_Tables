@@ -11,7 +11,7 @@
 const Shoreline = (() => {
   const EUTILS_BASE = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
   const RATE_LIMIT_MS = 350; // NCBI asks for max 3 requests/sec without API key
-  const CACHE_KEY = 'tables_turned_paper_cache';
+  const CACHE_KEY = 'tables_turned_paper_cache_v2';   // v2 adds publication types + retraction flag
 
   /**
    * Parse a line of input into a PMID.
@@ -198,6 +198,10 @@ const Shoreline = (() => {
         }
       }
 
+      // Publication types (PubMed marks retracted papers "Retracted Publication")
+      const publicationTypes = Array.from(articleEl.querySelectorAll('PublicationType')).map(el => el.textContent.trim());
+      const retracted = publicationTypes.includes('Retracted Publication');
+
       return {
         pmid,
         doi,
@@ -206,6 +210,8 @@ const Shoreline = (() => {
         journal,
         year,
         abstract,
+        publication_types: publicationTypes,
+        retracted,
         role: null,
         witness_line: null,
         disposition: null,

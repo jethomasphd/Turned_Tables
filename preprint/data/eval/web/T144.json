@@ -1,0 +1,800 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "## Can Music Therapy Help Manage Depression?\n\nYes, there is a growing body of evidence suggesting that music therapy can be a beneficial tool in managing depression. Here's what the research shows:\n\n### Evidence of Effectiveness\n\nMusic therapy for depression is likely to be effective for people in decreasing symptoms of depression and anxiety. [1] Music therapy also helps people to function in their everyday life. [1]\n\nA landmark **Cochrane systematic review** — the gold standard for evaluating medical evidence — found that music therapy added to treatment as usual (TAU) provides short-term beneficial effects for people with depression if compared to TAU alone. [1] Music therapy also shows efficacy in decreasing anxiety levels and improving functioning of depressed individuals. [1]\n\nA more recent systematic review and meta-analysis confirmed that music therapy demonstrated significantly better effectiveness in controlling depression compared with both active and passive controls, with statistical significance (P < 0.01). [2] This benefit was consistent regardless of music therapy types, delivery methods, or provider professionalism. [2]\n\n### Key Findings from Clinical Trials\n\n- Individual music therapy combined with standard care is effective for depression among working-age people with depression. [3] This trial has shown that music therapy added to standard care helps people with mild, moderate, or severe depressive episodes to improve their levels of depression as well as anxiety and functioning. [3]\n\n- Moderate-quality evidence shows that music therapy added to standard care is more effective in the first three months than standard care alone for depressive symptoms based on clinician-rated outcomes and patient-reported outcomes. [4]\n\n- In particular, elderly participants showed impressive improvements when they listened to music or participated in music therapy projects. [5]\n\n- Music therapy has demonstrated significant clinical efficacy in improving depressive symptoms, daily living skills, the degree of neurological deficits, and serum 5-hydroxytryptamine (serotonin) levels in individuals with post-stroke depression. [6]\n\n### Broader Psychiatric Benefits\n\nA transdiagnostic meta-review found that the included meta-analyses show that music therapy can be offered as a complementary therapy for several psychiatric disorders (autism, dementia, depression, schizophrenia/psychosis, insomnia, and substance use disorders), and that therapeutically relevant effects may be achieved. [7] Music therapy appears to be an intervention that may improve quality of life and reduce psychiatric symptoms in specific diagnoses and overlapping diagnoses (anxiety and depression). [7]\n\n### Types of Music Therapy\n\nIt is important to differentiate between music therapy and the therapeutic use of music. Music therapy stands for the clinical and evidence-based use of music interventions to accomplish individualized goals within a therapeutic relationship by a credentialed professional who has completed an approved music therapy program. [5] Music therapy is categorised into active music therapy, receptive music therapy, and music medicine. [8]\n\n### Limitations and Caveats\n\n- **Short-term vs. long-term effects**: A significant reduction in anxiety and improvement in functioning was found in the short term (music therapy plus TAU group), but not in the long term. [9] Long-term effects are rarely found in studies investigating follow-up measurements, a trend consistent with previous music therapy research. [10]\n\n- **Need for more research**: We need more evidence looking at longer-term outcomes, comparing music therapy with psychological therapies, and comparing different forms of music therapy. [9]\n\n- This Cochrane review provides low- to moderate-quality evidence that music therapy is a low-cost and low-risk intervention that may be worth adding to standard care for patients with depressive disorders. [4]\n\n### Bottom Line\n\nThe evidence supports music therapy as a **safe, low-cost complementary intervention** for depression. Music therapy added to treatment as usual seems to improve depressive symptoms compared with TAU alone, and music therapy plus TAU is not associated with more or fewer adverse events than TAU alone. [11] While it should not replace standard treatments like psychotherapy or medication, it can be a valuable addition — especially for reducing symptoms in the short term and improving emotional regulation, anxiety, and daily functioning.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression",
+      "title": "Music therapy for depression",
+      "page_age": "530 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500733/",
+      "title": "Reviewing the Effectiveness of Music Interventions in Treating Depression",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12558283/",
+      "title": "The efficacy of music therapy for post-stroke depression: A meta-analysis",
+      "page_age": null
+    },
+    {
+      "rank": 4,
+      "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/individual-music-therapy-for-depression-randomised-controlled-trial/A1CD72904929CECCB956F4F3B09605AF",
+      "title": "Individual music therapy for depression: randomised controlledtrial",
+      "page_age": "3255 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.aafp.org/afp/2020/0301/p273",
+      "title": "Music Therapy for Depression",
+      "page_age": "2466 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11179727/",
+      "title": "Music-based therapeutic interventions for medical school students with emotional regulation and mental health: a pre-post cohort study",
+      "page_age": null
+    },
+    {
+      "rank": 7,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12451534/",
+      "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/brx2.72",
+      "title": "Music therapy for depression: A narrative review - Wang - 2024 - Brain‐X - Wiley Online Library",
+      "page_age": "836 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C",
+      "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+      "page_age": "448 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981",
+      "title": "Music therapy for depression: is it music to our ears?",
+      "page_age": "1013 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression",
+      "title": "Music therapy for depression",
+      "page_age": "530 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004517.pub3/full",
+      "title": "Music therapy for depression - Aalbers, S - 2017",
+      "page_age": "3302 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.researchgate.net/publication/406999873_Music_Therapy_for_Mental_Health_Problems_Review_and_Proposal",
+      "title": "(PDF) Music Therapy for Mental Health Problems: Review and Proposal",
+      "page_age": "334 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2474861/",
+      "title": "The effect of improvisational music therapy on the treatment of depression: protocol for a randomised controlled trial",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/evidence-for-music-therapy-and-music-medicine-in-psychiatry-transdiagnostic-metareview-of-metaanalyses/F9E4A53369277834810C86D1B941CAE0",
+      "title": "Evidence for music therapy and music medicine in psychiatry: transdiagnostic meta-review of meta-analyses",
+      "page_age": "718 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29144545/",
+      "title": "Music therapy for depression - PubMed",
+      "page_age": "3302 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920974/",
+      "title": "Music Therapy for Depression Enhanced With Listening Homework and Slow Paced Breathing: A Randomised Controlled Trial",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981",
+      "title": "Music therapy for depression: is it music to our ears?",
+      "page_age": "1013 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0165032725000114",
+      "title": "Effects of group music therapy on depressive symptoms in women",
+      "page_age": "693 days ago"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C",
+      "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+      "page_age": "448 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression",
+      "title": "Music therapy for depression"
+    },
+    {
+      "n": 2,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C",
+      "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials"
+    },
+    {
+      "n": 3,
+      "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/individual-music-therapy-for-depression-randomised-controlled-trial/A1CD72904929CECCB956F4F3B09605AF",
+      "title": "Individual music therapy for depression: randomised controlledtrial"
+    },
+    {
+      "n": 4,
+      "url": "https://www.aafp.org/afp/2020/0301/p273",
+      "title": "Music Therapy for Depression"
+    },
+    {
+      "n": 5,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500733/",
+      "title": "Reviewing the Effectiveness of Music Interventions in Treating Depression"
+    },
+    {
+      "n": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12558283/",
+      "title": "The efficacy of music therapy for post-stroke depression: A meta-analysis"
+    },
+    {
+      "n": 7,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/evidence-for-music-therapy-and-music-medicine-in-psychiatry-transdiagnostic-metareview-of-metaanalyses/F9E4A53369277834810C86D1B941CAE0",
+      "title": "Evidence for music therapy and music medicine in psychiatry: transdiagnostic meta-review of meta-analyses"
+    },
+    {
+      "n": 8,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12451534/",
+      "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials"
+    },
+    {
+      "n": 9,
+      "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981",
+      "title": "Music therapy for depression: is it music to our ears?"
+    },
+    {
+      "n": 10,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0165032725000114",
+      "title": "Effects of group music therapy on depressive symptoms in women"
+    },
+    {
+      "n": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29144545/",
+      "title": "Music therapy for depression - PubMed"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Music therapy for depression is likely to be effective for people in decreasing symptoms of depression and anxiety.",
+      "cited_text": "Music therapy for depression is likely to be effective for people in decreasing symptoms of depression and anxiety. "
+    },
+    {
+      "n": 1,
+      "text": "Music therapy also helps people to function in their everyday life.",
+      "cited_text": "Music therapy also helps people to function in their everyday life.\n\n"
+    },
+    {
+      "n": 1,
+      "text": "music therapy added to treatment as usual (TAU) provides short-term beneficial effects for people with depression if compared to TAU alone.",
+      "cited_text": "Findings of the present meta-analysis indicate that music therapy added to TAU provides short-term beneficial effects for people with depression if co..."
+    },
+    {
+      "n": 1,
+      "text": "Music therapy also shows efficacy in decreasing anxiety levels and improving functioning of depressed individuals.",
+      "cited_text": "Music therapy also shows efficacy in decreasing anxiety levels and improving functioning of depressed individuals."
+    },
+    {
+      "n": 2,
+      "text": "music therapy demonstrated significantly better effectiveness in controlling depression compared with both active and passive controls, with statistical significance (P < 0.01).",
+      "cited_text": "Music therapy demonstrated significantly better effectiveness in controlling depression compared with both active and passive controls, with statistic..."
+    },
+    {
+      "n": 2,
+      "text": "This benefit was consistent regardless of music therapy types, delivery methods, or provider professionalism.",
+      "cited_text": "# Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials\n\nThis benefit was consistent regardl..."
+    },
+    {
+      "n": 3,
+      "text": "Individual music therapy combined with standard care is effective for depression among working-age people with depression.",
+      "cited_text": "Individual music therapy combined with standard care is effective for depression among working-age people with depression. "
+    },
+    {
+      "n": 3,
+      "text": "This trial has shown that music therapy added to standard care helps people with mild, moderate, or severe depressive episodes to improve their levels of depression as well as anxiety and functioning.",
+      "cited_text": "Fachner, Hargreaves, Miell and MacDonald 10 In recent years, some randomised controlled trials (RCTs), a Cochrane systematic review^ Reference Maratos..."
+    },
+    {
+      "n": 4,
+      "text": "Moderate-quality evidence shows that music therapy added to standard care is more effective in the first three months than standard care alone for depressive symptoms based on clinician-rated outcomes and patient-reported outcomes.",
+      "cited_text": "Moderate-quality evidence shows that music therapy added to standard care is more effective in the first three months than standard care alone for dep..."
+    },
+    {
+      "n": 5,
+      "text": "In particular, elderly participants showed impressive improvements when they listened to music or participated in music therapy projects.",
+      "cited_text": "In particular, elderly participants showed impressive improvements when they listened to music or participated in music therapy projects.\n\n"
+    },
+    {
+      "n": 6,
+      "text": "Music therapy has demonstrated significant clinical efficacy in improving depressive symptoms, daily living skills, the degree of neurological deficits, and serum 5-hydroxytryptamine (serotonin) levels in individuals with post-stroke depression.",
+      "cited_text": "Music therapy has demonstrated significant clinical efficacy in improving depressive symptoms, daily living skills, the degree of neurological deficit..."
+    },
+    {
+      "n": 7,
+      "text": "the included meta-analyses show that music therapy can be offered as a complementary therapy for several psychiatric disorders (autism, dementia, depression, schizophrenia/psychosis, insomnia, and substance use disorders), and that therapeutically relevant effects may be achieved.",
+      "cited_text": "The included meta-analyses show that music therapy can be offered as a complementary therapy for several psychiatric disorders (autism, dementia, depr..."
+    },
+    {
+      "n": 7,
+      "text": "Music therapy appears to be an intervention that may improve quality of life and reduce psychiatric symptoms in specific diagnoses and overlapping diagnoses (anxiety and depression).",
+      "cited_text": "Music therapy appears to be an intervention that may improve quality of life and reduce psychiatric symptoms in specific diagnoses and overlapping dia..."
+    },
+    {
+      "n": 5,
+      "text": "It is important to differentiate between music therapy and the therapeutic use of music. Music therapy stands for the clinical and evidence-based use of music interventions to accomplish individualized goals within a therapeutic relationship by a credentialed professional who has completed an approved music therapy program.",
+      "cited_text": "### Distinction between the terms “Music Therapy [MT]” and “Music Medicine [MM]”\n\nIt is important to differentiate between music therapy and the thera..."
+    },
+    {
+      "n": 8,
+      "text": "Music therapy is categorised into active music therapy, receptive music therapy, and music medicine.",
+      "cited_text": "^ Music therapy is categorised into active music therapy, receptive music therapy and music medicine.\n\n"
+    },
+    {
+      "n": 9,
+      "text": "A significant reduction in anxiety and improvement in functioning was found in the short term (music therapy plus TAU group), but not in the long term.",
+      "cited_text": "A significant reduction in anxiety and improvement in functioning was found in the short term (music therapy plus TAU group), but not in the long term..."
+    },
+    {
+      "n": 10,
+      "text": "Long-term effects are rarely found in studies investigating follow-up measurements, a trend consistent with previous music therapy research.",
+      "cited_text": "Long-term effects are rarely found in studies investigating follow-up measurements, a trend consistent with previous MT research (Aalbers et al., 2017..."
+    },
+    {
+      "n": 9,
+      "text": "We need more evidence looking at longer-term outcomes, comparing music therapy with psychological therapies, and comparing different forms of music therapy.",
+      "cited_text": "We need more evidence looking at longer-term outcomes, comparing music therapy with psychological therapies and comparing different forms of music the..."
+    },
+    {
+      "n": 4,
+      "text": "This Cochrane review provides low- to moderate-quality evidence that music therapy is a low-cost and low-risk intervention that may be worth adding to standard care for patients with depressive disorders.",
+      "cited_text": "However, this Cochrane review provides low- to moderate-quality evidence that music therapy is a low-cost and low-risk intervention that may be worth ..."
+    },
+    {
+      "n": 11,
+      "text": "Music therapy added to treatment as usual seems to improve depressive symptoms compared with TAU alone, and music therapy plus TAU is not associated with more or fewer adverse events than TAU alone.",
+      "cited_text": "Music therapy added to treatment as usual (TAU) seems to improve depressive symptoms compared with TAU alone. Additionally, music therapy plus TAU is ..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 25.89,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 17043,
+      "output_tokens": 1270,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01Lq3A6vXLrJvmk5JszLP3pw",
+        "input": {
+          "query": "music therapy for depression effectiveness"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01KHUe9mruriDbKzFaZdMEEf",
+        "input": {
+          "query": "music therapy depression research evidence"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "530 days ago",
+            "title": "Music therapy for depression",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression"
+          },
+          {
+            "title": "Reviewing the Effectiveness of Music Interventions in Treating Depression",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500733/"
+          },
+          {
+            "title": "The efficacy of music therapy for post-stroke depression: A meta-analysis",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12558283/"
+          },
+          {
+            "page_age": "3255 days ago",
+            "title": "Individual music therapy for depression: randomised controlledtrial",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/individual-music-therapy-for-depression-randomised-controlled-trial/A1CD72904929CECCB956F4F3B09605AF"
+          },
+          {
+            "page_age": "2466 days ago",
+            "title": "Music Therapy for Depression",
+            "type": "web_search_result",
+            "url": "https://www.aafp.org/afp/2020/0301/p273"
+          },
+          {
+            "title": "Music-based therapeutic interventions for medical school students with emotional regulation and mental health: a pre-post cohort study",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11179727/"
+          },
+          {
+            "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12451534/"
+          },
+          {
+            "page_age": "836 days ago",
+            "title": "Music therapy for depression: A narrative review - Wang - 2024 - Brain‐X - Wiley Online Library",
+            "type": "web_search_result",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/brx2.72"
+          },
+          {
+            "page_age": "448 days ago",
+            "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C"
+          },
+          {
+            "page_age": "1013 days ago",
+            "title": "Music therapy for depression: is it music to our ears?",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01Lq3A6vXLrJvmk5JszLP3pw",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "530 days ago",
+            "title": "Music therapy for depression",
+            "type": "web_search_result",
+            "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression"
+          },
+          {
+            "page_age": "3302 days ago",
+            "title": "Music therapy for depression - Aalbers, S - 2017",
+            "type": "web_search_result",
+            "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004517.pub3/full"
+          },
+          {
+            "page_age": "334 days ago",
+            "title": "(PDF) Music Therapy for Mental Health Problems: Review and Proposal",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/406999873_Music_Therapy_for_Mental_Health_Problems_Review_and_Proposal"
+          },
+          {
+            "title": "The effect of improvisational music therapy on the treatment of depression: protocol for a randomised controlled trial",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2474861/"
+          },
+          {
+            "page_age": "718 days ago",
+            "title": "Evidence for music therapy and music medicine in psychiatry: transdiagnostic meta-review of meta-analyses",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/evidence-for-music-therapy-and-music-medicine-in-psychiatry-transdiagnostic-metareview-of-metaanalyses/F9E4A53369277834810C86D1B941CAE0"
+          },
+          {
+            "page_age": "3302 days ago",
+            "title": "Music therapy for depression - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29144545/"
+          },
+          {
+            "title": "Music Therapy for Depression Enhanced With Listening Homework and Slow Paced Breathing: A Randomised Controlled Trial",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920974/"
+          },
+          {
+            "page_age": "1013 days ago",
+            "title": "Music therapy for depression: is it music to our ears?",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981"
+          },
+          {
+            "page_age": "693 days ago",
+            "title": "Effects of group music therapy on depressive symptoms in women",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0165032725000114"
+          },
+          {
+            "page_age": "448 days ago",
+            "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01KHUe9mruriDbKzFaZdMEEf",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Can Music Therapy Help Manage Depression?\n\nYes, there is a growing body of evidence suggesting that music therapy can be a beneficial tool in managing depression. Here's what the research shows:\n\n### Evidence of Effectiveness\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy for depression is likely to be effective for people in decreasing symptoms of depression and anxiety. ",
+            "title": "Music therapy for depression",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression"
+          }
+        ],
+        "text": "Music therapy for depression is likely to be effective for people in decreasing symptoms of depression and anxiety.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy also helps people to function in their everyday life.\n\n",
+            "title": "Music therapy for depression",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression"
+          }
+        ],
+        "text": "Music therapy also helps people to function in their everyday life.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA landmark **Cochrane systematic review** — the gold standard for evaluating medical evidence — found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Findings of the present meta-analysis indicate that music therapy added to TAU provides short-term beneficial effects for people with depression if co...",
+            "title": "Music therapy for depression",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression"
+          }
+        ],
+        "text": "music therapy added to treatment as usual (TAU) provides short-term beneficial effects for people with depression if compared to TAU alone.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy also shows efficacy in decreasing anxiety levels and improving functioning of depressed individuals.",
+            "title": "Music therapy for depression",
+            "type": "web_search_result_location",
+            "url": "https://www.cochrane.org/evidence/CD004517_music-therapy-depression"
+          }
+        ],
+        "text": "Music therapy also shows efficacy in decreasing anxiety levels and improving functioning of depressed individuals.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nA more recent systematic review and meta-analysis confirmed that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy demonstrated significantly better effectiveness in controlling depression compared with both active and passive controls, with statistic...",
+            "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C"
+          }
+        ],
+        "text": "music therapy demonstrated significantly better effectiveness in controlling depression compared with both active and passive controls, with statistical significance (P < 0.01).",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials\n\nThis benefit was consistent regardl...",
+            "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/music-therapy-for-patients-with-depression-systematic-review-and-metaanalysis-of-randomised-controlled-trials/AD9B45562D2499DCCE0D4C4B10C2287C"
+          }
+        ],
+        "text": "This benefit was consistent regardless of music therapy types, delivery methods, or provider professionalism.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Key Findings from Clinical Trials\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Individual music therapy combined with standard care is effective for depression among working-age people with depression. ",
+            "title": "Individual music therapy for depression: randomised controlledtrial",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/individual-music-therapy-for-depression-randomised-controlled-trial/A1CD72904929CECCB956F4F3B09605AF"
+          }
+        ],
+        "text": "Individual music therapy combined with standard care is effective for depression among working-age people with depression.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Fachner, Hargreaves, Miell and MacDonald 10 In recent years, some randomised controlled trials (RCTs), a Cochrane systematic review^ Reference Maratos...",
+            "title": "Individual music therapy for depression: randomised controlledtrial",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/individual-music-therapy-for-depression-randomised-controlled-trial/A1CD72904929CECCB956F4F3B09605AF"
+          }
+        ],
+        "text": "This trial has shown that music therapy added to standard care helps people with mild, moderate, or severe depressive episodes to improve their levels of depression as well as anxiety and functioning.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Moderate-quality evidence shows that music therapy added to standard care is more effective in the first three months than standard care alone for dep...",
+            "title": "Music Therapy for Depression",
+            "type": "web_search_result_location",
+            "url": "https://www.aafp.org/afp/2020/0301/p273"
+          }
+        ],
+        "text": "Moderate-quality evidence shows that music therapy added to standard care is more effective in the first three months than standard care alone for depressive symptoms based on clinician-rated outcomes and patient-reported outcomes.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "In particular, elderly participants showed impressive improvements when they listened to music or participated in music therapy projects.\n\n",
+            "title": "Reviewing the Effectiveness of Music Interventions in Treating Depression",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500733/"
+          }
+        ],
+        "text": "In particular, elderly participants showed impressive improvements when they listened to music or participated in music therapy projects.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy has demonstrated significant clinical efficacy in improving depressive symptoms, daily living skills, the degree of neurological deficit...",
+            "title": "The efficacy of music therapy for post-stroke depression: A meta-analysis",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12558283/"
+          }
+        ],
+        "text": "Music therapy has demonstrated significant clinical efficacy in improving depressive symptoms, daily living skills, the degree of neurological deficits, and serum 5-hydroxytryptamine (serotonin) levels in individuals with post-stroke depression.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Broader Psychiatric Benefits\n\nA transdiagnostic meta-review found that ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The included meta-analyses show that music therapy can be offered as a complementary therapy for several psychiatric disorders (autism, dementia, depr...",
+            "title": "Evidence for music therapy and music medicine in psychiatry: transdiagnostic meta-review of meta-analyses",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/evidence-for-music-therapy-and-music-medicine-in-psychiatry-transdiagnostic-metareview-of-metaanalyses/F9E4A53369277834810C86D1B941CAE0"
+          }
+        ],
+        "text": "the included meta-analyses show that music therapy can be offered as a complementary therapy for several psychiatric disorders (autism, dementia, depression, schizophrenia/psychosis, insomnia, and substance use disorders), and that therapeutically relevant effects may be achieved.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy appears to be an intervention that may improve quality of life and reduce psychiatric symptoms in specific diagnoses and overlapping dia...",
+            "title": "Evidence for music therapy and music medicine in psychiatry: transdiagnostic meta-review of meta-analyses",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/evidence-for-music-therapy-and-music-medicine-in-psychiatry-transdiagnostic-metareview-of-metaanalyses/F9E4A53369277834810C86D1B941CAE0"
+          }
+        ],
+        "text": "Music therapy appears to be an intervention that may improve quality of life and reduce psychiatric symptoms in specific diagnoses and overlapping diagnoses (anxiety and depression).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Types of Music Therapy\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Distinction between the terms “Music Therapy [MT]” and “Music Medicine [MM]”\n\nIt is important to differentiate between music therapy and the thera...",
+            "title": "Reviewing the Effectiveness of Music Interventions in Treating Depression",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5500733/"
+          }
+        ],
+        "text": "It is important to differentiate between music therapy and the therapeutic use of music. Music therapy stands for the clinical and evidence-based use of music interventions to accomplish individualized goals within a therapeutic relationship by a credentialed professional who has completed an approved music therapy program.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "^ Music therapy is categorised into active music therapy, receptive music therapy and music medicine.\n\n",
+            "title": "Music therapy for patients with depression: systematic review and meta-analysis of randomised controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12451534/"
+          }
+        ],
+        "text": "Music therapy is categorised into active music therapy, receptive music therapy, and music medicine.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Limitations and Caveats\n\n- **Short-term vs. long-term effects**: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A significant reduction in anxiety and improvement in functioning was found in the short term (music therapy plus TAU group), but not in the long term...",
+            "title": "Music therapy for depression: is it music to our ears?",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981"
+          }
+        ],
+        "text": "A significant reduction in anxiety and improvement in functioning was found in the short term (music therapy plus TAU group), but not in the long term.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Long-term effects are rarely found in studies investigating follow-up measurements, a trend consistent with previous MT research (Aalbers et al., 2017...",
+            "title": "Effects of group music therapy on depressive symptoms in women",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0165032725000114"
+          }
+        ],
+        "text": "Long-term effects are rarely found in studies investigating follow-up measurements, a trend consistent with previous music therapy research.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- **Need for more research**: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "We need more evidence looking at longer-term outcomes, comparing music therapy with psychological therapies and comparing different forms of music the...",
+            "title": "Music therapy for depression: is it music to our ears?",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/bjpsych-advances/article/music-therapy-for-depression-is-it-music-to-our-ears/7FF0F5A2EAD13D8B161A454A624B1981"
+          }
+        ],
+        "text": "We need more evidence looking at longer-term outcomes, comparing music therapy with psychological therapies, and comparing different forms of music therapy.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "However, this Cochrane review provides low- to moderate-quality evidence that music therapy is a low-cost and low-risk intervention that may be worth ...",
+            "title": "Music Therapy for Depression",
+            "type": "web_search_result_location",
+            "url": "https://www.aafp.org/afp/2020/0301/p273"
+          }
+        ],
+        "text": "This Cochrane review provides low- to moderate-quality evidence that music therapy is a low-cost and low-risk intervention that may be worth adding to standard care for patients with depressive disorders.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\nThe evidence supports music therapy as a **safe, low-cost complementary intervention** for depression. ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Music therapy added to treatment as usual (TAU) seems to improve depressive symptoms compared with TAU alone. Additionally, music therapy plus TAU is ...",
+            "title": "Music therapy for depression - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29144545/"
+          }
+        ],
+        "text": "Music therapy added to treatment as usual seems to improve depressive symptoms compared with TAU alone, and music therapy plus TAU is not associated with more or fewer adverse events than TAU alone.",
+        "type": "text"
+      },
+      {
+        "text": " While it should not replace standard treatments like psychotherapy or medication, it can be a valuable addition — especially for reducing symptoms in the short term and improving emotional regulation, anxiety, and daily functioning.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T144",
+  "question": "Can music therapy help manage depression?",
+  "captured_at": "2026-12-01T19:13:30Z"
+}

@@ -1,0 +1,2320 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can magnesium help prevent migraine?",
+    "session": {
+      "id": "798d993c-45a7-439d-8f1c-57f5d2c07046",
+      "created": "2026-12-01T18:56:23Z",
+      "sealed": "2026-12-01T18:58:09Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can magnesium help prevent migraine?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "magnesium migraine prevention",
+          "strategy": "Broad search for any literature on magnesium and migraine prevention"
+        },
+        {
+          "query": "(magnesium OR magnesium oxide OR magnesium citrate OR magnesium sulfate) AND (migraine OR migraine disorders[MeSH]) AND (prevention OR prophylaxis OR preventive)",
+          "strategy": "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+        },
+        {
+          "query": "(magnesium OR magnesium supplementation) AND (migraine disorders[MeSH]) AND (prophylaxis OR prevention) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+          "strategy": "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis"
+        },
+        {
+          "query": "(magnesium deficiency OR magnesium supplementation) AND (migraine OR headache) AND (frequency OR severity OR reduction) AND (clinical trial OR double-blind OR placebo)",
+          "strategy": "Search targeting clinical trials examining the effect of magnesium on migraine frequency and severity outcomes"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "26752497",
+        "doi": null,
+        "title": "Effects of Intravenous and Oral Magnesium on Reducing Migraine: A Meta-analysis of Randomized Controlled Trials.",
+        "authors": [
+          "Chiu Hsiao-Yean",
+          "Yeh Tu-Hsueh",
+          "Huang Yin-Cheng",
+          "Chen Pin-Yuan"
+        ],
+        "journal": "Pain physician",
+        "year": 2016,
+        "abstract": "BACKGROUND: Migraine attack has been associated with magnesium deficiency. Previous studies investigating the effect of intravenous and oral magnesium on acute migraine attacks and the prevention of migraine have produced equivocal findings.\n\nOBJECTIVE: To evaluate the effects of intravenous magnesium on acute migraine attacks and oral magnesium supplements on migraine prophylaxis.\n\nSTUDY DESIGN: A meta-analysis of randomized controlled trials (RCTs). Electronic databases, namely EMBASE, PubMed, the Wanfang Data Chinese Database, and the China Knowledge Resource Integrated Database were searched from inception to February 24, 2015.\n\nMETHODS: This review was conducted according to the guidelines of the PRISMA. Only RCTs evaluating the effects of intravenous or oral magnesium on migraine compared with a control group were included.\n\nRESULTS: A total of 21 studies were included. Of which, 11 studies investigated the effects of intravenous magnesium on acute migraine (948 participants) and 10 examined the effects of oral magnesium on migraine prophylaxis (789 participants). Intravenous magnesium significantly relieved acute migraine within 15 - 45 minutes, 120 minutes, and 24 hours after the initial infusion (Odd ratios [ORs] = 0.23, 0.20, and 0.25, respectively). Oral magnesium significantly alleviated the frequency and intensity of migraine (ORs = 0.20 and 0.27).\n\nLIMITATIONS: Some of the included studies did not adopt adequate randomization methods.\n\nCONCLUSIONS: Intravenous magnesium reduces acute migraine attacks within 15 - 45 minutes, 120 minutes, and 24 hours after the initial infusion and oral magnesium alleviates the frequency and intensity of migraine. Intravenous and oral magnesium should be adapted as parts of multimodal approach to reduce migraine.",
+        "plain_title": "Can Magnesium Reduce or Prevent Migraines? A Combined Study Review",
+        "plain_summary": "This review combined results from multiple high-quality studies and found that magnesium given through an IV can help relieve acute migraine attacks, and magnesium taken by mouth may help prevent migraines, though earlier individual studies had shown mixed results.",
+        "selected": true,
+        "ranking": {
+          "score": 22,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis",
+            "Search targeting clinical trials examining the effect of magnesium on migraine frequency and severity outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          17,
+          3,
+          1
+        ]
+      },
+      {
+        "pmid": "39404918",
+        "doi": "10.1007/s10072-024-07794-0",
+        "title": "Effects of selected dietary supplements on migraine prophylaxis: A systematic review and dose-response meta-analysis of randomized controlled trials.",
+        "authors": [
+          "Talandashti Mahtab Karami",
+          "Shahinfar Hossein",
+          "Delgarm Pedram",
+          "Jazayeri Shima"
+        ],
+        "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+        "year": 2025,
+        "abstract": "BACKGROUND: The existing evidence on the effect of dietary supplements for preventing migraines has generated conflicting results.\n\nMETHODS: We assessed alterations in migraine clinical features corresponding to the intake of dietary supplements. Our main outcomes included the frequency (number of attacks), duration (in hours), the severity (intensity) and the monthly migraine days. Using a dose-response meta-analysis, we estimated the dose-dependent impact. The certainty of evidence was evaluated using the GRADE tool.\n\nRESULTS: Finally, twenty-two trials were included in the systematic review and meta-analysis. Magnesium supplementation reduced migraine attacks (mean difference (MD) = -2.51), severity (MD = -0.88), and the monthly migraine days (MD = -1.66) compared with the control group. CoQ10 decreased the frequency (MD = -1.73), severity (MD = -1.35), and duration of migraine (MD = -1.72). Riboflavin decreased attack frequency (MD = -1.34). Alpha-lipoic acid decreased attack frequency (MD = -1.24) and severity (MD = -0.38). Probiotics decreased the frequency (MD = -1.16), severity (MD = -1.07) and the monthly migraine days (MD = -3.02). Vitamin D reduced migraine frequency (MD = -1.69) and the monthly migraine days (MD = -2.41). In adults, compared with placebo, these supplements did not significantly affect other outcomes, and omega-3 supplementation did not yield a statistically significant reduction in any of these outcomes.\n\nCONCLUSION: The use of certain dietary supplements has resulted in a significant decrease in migraine prophylaxis. Further clinical trials of high quality appear to be beneficial.",
+        "plain_title": "Do Dietary Supplements Help Prevent Migraines at Certain Doses?",
+        "plain_summary": "This review analyzed 22 studies on dietary supplements (including magnesium and others) for migraine prevention, looking at how different doses affect migraine frequency, duration, severity, and number of migraine days per month, though results across studies have been conflicting.",
+        "selected": true,
+        "ranking": {
+          "score": 22,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis",
+            "Search targeting clinical trials examining the effect of magnesium on migraine frequency and severity outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          22,
+          18,
+          2,
+          2
+        ]
+      },
+      {
+        "pmid": "25916335",
+        "doi": "10.1186/s10194-015-0516-6",
+        "title": "Improvement of migraine symptoms with a proprietary supplement containing riboflavin, magnesium and Q10: a randomized, placebo-controlled, double-blind, multicenter trial.",
+        "authors": [
+          "Gaul Charly",
+          "Diener Hans-Christoph",
+          "Danesch Ulrich"
+        ],
+        "journal": "The journal of headache and pain",
+        "year": 2015,
+        "abstract": "BACKGROUND: Non-medical, non-pharmacological and pharmacological treatments are recommended for the prevention of migraine. The purpose of this randomized double-blind placebo controlled, multicenter trial was to evaluate the efficacy of a proprietary nutritional supplement containing a fixed combination of magnesium, riboflavin and Q10 as prophylactic treatment for migraine.\n\nMETHODS: 130 adult migraineurs (age 18 - 65 years) with ≥ three migraine attacks per month were randomized into two treatment groups: dietary supplementation or placebo in a double-blind fashion. The treatment period was 3 months following a 4 week baseline period without prophylactic treatment. Patients were assessed before randomization and at the end of the 3-month-treatment-phase for days with migraine, migraine pain, burden of disease (HIT-6) and subjective evaluation of efficacy.\n\nRESULTS: Migraine days per month declined from 6.2 days during the baseline period to 4.4 days at the end of the treatment with the supplement and from 6.2.days to 5.2 days in the placebo group (p = 0.23 compared to placebo). The intensity of migraine pain was significantly reduced in the supplement group compared to placebo (p = 0.03). The sum score of the HIT-6 questionnaire was reduced by 4.8 points from 61.9 to 57.1 compared to 2 points in the placebo-group (p = 0.01). The evaluation of efficacy by the patient was better in the supplementation group compared to placebo (p = 0.01).\n\nCONCLUSIONS: Treatment with a proprietary supplement containing magnesium, riboflavin and Q10 (Migravent® in Germany, Dolovent® in USA) had an impact on migraine frequency which showed a trend towards statistical significance. Migraine symptoms and burden of disease, however, were statistically significantly reduced compared to placebo in patients with migraine attacks.",
+        "plain_title": "Supplement Combining Magnesium, Riboflavin, and Q10 for Migraines",
+        "plain_summary": "In a rigorous trial of 130 adults who had three or more migraines per month, a supplement combining magnesium, vitamin B2, and coenzyme Q10 was tested against a dummy pill to see if it could reduce migraine symptoms as a preventive treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 18,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis",
+            "Search targeting clinical trials examining the effect of magnesium on migraine frequency and severity outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          23,
+          8,
+          3
+        ]
+      },
+      {
+        "pmid": "29131326",
+        "doi": "10.1111/head.13217",
+        "title": "Magnesium in Migraine Prophylaxis-Is There an Evidence-Based Rationale? A Systematic Review.",
+        "authors": [
+          "von Luckner Alexander",
+          "Riederer Franz"
+        ],
+        "journal": "Headache",
+        "year": 2018,
+        "abstract": "OBJECTIVE: The primary objective was to systematically evaluate the existing evidence base on magnesium in migraine prophylaxis.\n\nMETHODS: The search for clinical trials published from 1990 to 2016 was separately conducted by AvL and FR using standard search terms as well as MeSh terms on PubMed and EMBASE. Randomized, double-blind, placebo-controlled trials investigating prophylactic magnesium administration in migraineurs aged 18-65 were considered eligible. In a mutual effort, the studies found were sorted and analyzed under consideration of the guidelines for controlled trials for drugs in migraine by the International Headache Society and using predefined eligibility criteria. The resulting clinical trials were jointly analyzed by FR and AvL applying the evidence classification scheme by the American Academy of Neurology and the Cochrane bias tool to assess the evidence-base. In accordance with the guidelines for controlled trials, the number of migraine days and number of migraine attacks were chosen as primary efficacy parameters. The present review was not registered.\n\nRESULTS: Out of 204 search results, five clinical trials fulfilling the selection procedure were found. One out of two Class I evidence trials showed a significant reduction of the number of migraine attacks compared with placebo, while two out of three Class III trials evinced a statistically significant reduction of the primary efficacy parameters compared with placebo.\n\nCONCLUSION: This systematic review provides Grade C (possibly effective) evidence for prevention of migraine with magnesium. Prophylactic treatment of migraine by means of high levels of magnesium dicitrate (600 mg) seems to be a safe and cost efficient strategy in clinical use.",
+        "plain_title": "Is There Good Evidence for Magnesium Preventing Migraines?",
+        "plain_summary": "This systematic review examined all high-quality studies from 1990 to 2016 that tested whether taking magnesium regularly could prevent migraines in adults, aiming to determine if the scientific evidence is strong enough to support this use.",
+        "selected": true,
+        "ranking": {
+          "score": 17,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          4,
+          13,
+          1
+        ]
+      },
+      {
+        "pmid": "40005053",
+        "doi": "10.3390/nu17040725",
+        "title": "Magnesium and Migraine.",
+        "authors": [
+          "Dominguez Ligia J",
+          "Veronese Nicola",
+          "Sabico Shaun",
+          "Al-Daghri Nasser M",
+          "Barbagallo Mario"
+        ],
+        "journal": "Nutrients",
+        "year": 2025,
+        "abstract": "Migraine is a widespread and intricate neurological condition that involves various factors and is marked by recurring headache episodes. Migraine is among the ten neurological conditions accounting for the greatest disability in the whole population, the leading cause of disability for children and adolescents aged 5-19 years, and the second cause of disability for adults aged 20-59 years. Magnesium deficiency is also a very common condition resulting from diverse reasons, including insufficient dietary consumption or increased loss through the gastrointestinal or renal system. Accumulated evidence from case reports, case-control studies, observational studies, and randomized, placebo-controlled trials has shown the effectiveness of magnesium supplementation in alleviating migraine, both acutely and chronically. Mechanisms that may help explain these results include the potential link between magnesium deficit and spreading cortical depression, vascular changes, oxidative stress, chronic inflammation, nervous excitation, neurotransmitter release, and electrolyte imbalances. This article aims to provide a comprehensive review of the available evidence on the links between magnesium and migraine, considering the role of magnesium in the pathogenesis of migraine and the utility of magnesium in its prevention and treatment.",
+        "plain_title": "Understanding the Link Between Magnesium and Migraines",
+        "plain_summary": "This overview explains that magnesium deficiency is very common and that growing evidence connects low magnesium levels to migraines, which are a leading cause of disability in people aged 5 to 59 years old.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "26404370",
+        "doi": "10.3390/nu7095388",
+        "title": "Magnesium in Prevention and Therapy.",
+        "authors": [
+          "Gröber Uwe",
+          "Schmidt Joachim",
+          "Kisters Klaus"
+        ],
+        "journal": "Nutrients",
+        "year": 2015,
+        "abstract": "Magnesium is the fourth most abundant mineral in the body. It has been recognized as a cofactor for more than 300 enzymatic reactions, where it is crucial for adenosine triphosphate (ATP) metabolism. Magnesium is required for DNA and RNA synthesis, reproduction, and protein synthesis. Moreover, magnesium is essential for the regulation of muscular contraction, blood pressure, insulin metabolism, cardiac excitability, vasomotor tone, nerve transmission and neuromuscular conduction. Imbalances in magnesium status-primarily hypomagnesemia as it is seen more common than hypermagnesemia-might result in unwanted neuromuscular, cardiac or nervous disorders. Based on magnesium's many functions within the human body, it plays an important role in prevention and treatment of many diseases. Low levels of magnesium have been associated with a number of chronic diseases, such as Alzheimer's disease, insulin resistance and type-2 diabetes mellitus, hypertension, cardiovascular disease (e.g., stroke), migraine headaches, and attention deficit hyperactivity disorder (ADHD).",
+        "plain_title": "Magnesium's Role in Preventing and Treating Many Conditions",
+        "plain_summary": "This broad review explains that magnesium is essential for over 300 bodily processes including muscle function, blood pressure, and nerve signaling, and that low magnesium levels (which are more common than high levels) may contribute to various health problems.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          2
+        ]
+      },
+      {
+        "pmid": "23674807",
+        "doi": "10.3945/an.112.003483",
+        "title": "Magnesium in disease prevention and overall health.",
+        "authors": [
+          "Volpe Stella Lucia"
+        ],
+        "journal": "Advances in nutrition (Bethesda, Md.)",
+        "year": 2013,
+        "abstract": "Magnesium is the fourth most abundant mineral and the second most abundant intracellular divalent cation and has been recognized as a cofactor for >300 metabolic reactions in the body. Some of the processes in which magnesium is a cofactor include, but are not limited to, protein synthesis, cellular energy production and storage, reproduction, DNA and RNA synthesis, and stabilizing mitochondrial membranes. Magnesium also plays a critical role in nerve transmission, cardiac excitability, neuromuscular conduction, muscular contraction, vasomotor tone, blood pressure, and glucose and insulin metabolism. Because of magnesium's many functions within the body, it plays a major role in disease prevention and overall health. Low levels of magnesium have been associated with a number of chronic diseases including migraine headaches, Alzheimer's disease, cerebrovascular accident (stroke), hypertension, cardiovascular disease, and type 2 diabetes mellitus. Good food sources of magnesium include unrefined (whole) grains, spinach, nuts, legumes, and white potatoes (tubers). This review presents recent research in the areas of magnesium and chronic disease, with the goal of emphasizing magnesium's role in disease prevention and overall health.",
+        "plain_title": "Magnesium's Wide-Ranging Importance for Overall Body Health",
+        "plain_summary": "This review describes how magnesium is involved in over 300 body processes—including energy production, nerve signaling, blood pressure, and blood sugar control—and that not getting enough may contribute to numerous health conditions.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          10
+        ]
+      },
+      {
+        "pmid": "28392498",
+        "doi": "10.1684/mrh.2017.0419",
+        "title": "Magnesium in the gynecological practice: a literature review.",
+        "authors": [
+          "Parazzini Fabio",
+          "Di Martino Mirella",
+          "Pellegrino Paolo"
+        ],
+        "journal": "Magnesium research",
+        "year": 2017,
+        "abstract": "A growing amount of evidence suggests that magnesium deficiency may play an important role in several clinical conditions concerning women health such as premenstrual syndrome, dysmenorrhea, and postmenopausal symptoms. A number of studies highlighted a positive correlation between magnesium administration and relief or prevention of these symptoms, thus suggesting that magnesium supplementation may represent a viable treatment for these conditions. Despite this amount of evidence describing the efficacy of magnesium, few and un-systematize data are available about the pharmacological mechanism of this ion for these conditions. Herein, we review and systematize the available evidence about the use of oral magnesium supplementation in several gynecological conditions and discuss the pharmacological mechanisms that characterize these interventions. The picture that emerges indicates that magnesium supplementation is effective in the prevention of dysmenorrhea, premenstrual syndrome, and menstrual migraine and in the prevention of climacteric symptoms.",
+        "plain_title": "Magnesium May Help Women's Health Issues Including Migraines",
+        "plain_summary": "Growing evidence suggests that magnesium supplements may help relieve or prevent women's health conditions such as PMS, menstrual pain, and menopausal symptoms, though more research is needed on how it works and how best to use it.",
+        "selected": true,
+        "ranking": {
+          "score": 10,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          3
+        ]
+      },
+      {
+        "pmid": "32718032",
+        "doi": "10.3390/nu12082184",
+        "title": "Magnesium and Pain.",
+        "authors": [
+          "Shin Hyun-Jung",
+          "Na Hyo-Seok",
+          "Do Sang-Hwan"
+        ],
+        "journal": "Nutrients",
+        "year": 2020,
+        "abstract": "In terms of antinociceptive action, the main mode of action of magnesium involves its antagonist action at the N-methyl-d-aspartate (NMDA) receptor, which prevents central sensitization and attenuates preexisting pain hypersensitivity. Given the pivotal function of NMDA receptors in pain transduction, magnesium has been investigated in a variety of pain conditions. The oral and parenteral administration of magnesium via the intravenous, intrathecal, or epidural route may alleviate pain and perioperative anesthetic and analgesic requirements. These beneficial effects of magnesium therapy have also been reported in patients with neuropathic pain, such as malignancy-related neurologic symptoms, diabetic neuropathy, postherpetic neuralgia, and chemotherapy-induced peripheral neuropathy. In addition, magnesium treatment is reportedly able to alleviate fibromyalgia, dysmenorrhea, headaches, and acute migraine attacks. Although magnesium plays an evolving role in pain management, better understanding of the mechanism underlying its antinociceptive action and additional clinical studies is required to clarify its role as an adjuvant analgesic.",
+        "plain_title": "How Magnesium Helps Reduce Pain in Various Conditions",
+        "plain_summary": "Magnesium can reduce pain by blocking a specific brain receptor (called NMDA) that amplifies pain signals, and studies show it may help with various pain conditions when given by mouth or through an IV.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          9,
+          4
+        ]
+      },
+      {
+        "pmid": "22895810",
+        "doi": "10.1007/s12011-012-9487-5",
+        "title": "The effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation in migraine prophylaxis.",
+        "authors": [
+          "Tarighat Esfanjani Ali",
+          "Mahdavi Reza",
+          "Ebrahimi Mameghani Mehrangiz",
+          "Talebi Mahnaz",
+          "Nikniaz Zeinab",
+          "Safaiyan Abdolrasool"
+        ],
+        "journal": "Biological trace element research",
+        "year": 2012,
+        "abstract": "Given the conflicting results about the positive effects of magnesium and L-carnitine and as there is no report concerning concurrent supplementation of magnesium and L-carnitine on migraine prophylaxis, the effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation on migraine indicators were assessed. In this clinical trial, 133 migrainous patients were randomly assigned into three intervention groups: magnesium oxide (500 mg/day), L-carnitine (500 mg/day), and Mg-L-carnitine (500 mg/day magnesium and 500 mg/day L-carnitine), and a control group. After 12 weeks of supplementation, the checklist of migraine indicators including migraine attacks/month, migraine days/month, and headache severity was completed, and serum concentrations of magnesium and L-carnitine were measured by atomic absorption spectrophotometry and enzymatic UV test, respectively. The results showed a significant reduction in all migraine indicators in all studied groups (p < 0.05). The ANOVA results showed a significant reduction in migraine frequency across various supplemented and control groups (p = 0.008). By separating the effects of magnesium supplementation from other confounding factors such as routine treatments using the repeated measures and nested model, it was clarified that magnesium supplementation had a significant effect on all migraine indicators. Oral supplementation with magnesium oxide and L-carnitine and concurrent supplementation of Mg-L-carnitine besides routine treatments could be effective in migraine prophylaxis; however, larger trials are needed to confirm these preliminary findings.",
+        "plain_title": "Magnesium and L-Carnitine Tested for Migraine Prevention Together",
+        "plain_summary": "In a 12-week trial of 133 migraine patients, researchers tested magnesium (500 mg/day), L-carnitine (500 mg/day), or both combined to see which approach best reduced migraine symptoms compared to no treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis",
+            "Search targeting clinical trials examining the effect of magnesium on migraine frequency and severity outcomes"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          10
+        ]
+      },
+      {
+        "pmid": "41216917",
+        "doi": "10.1002/14651858.CD016307",
+        "title": "Magnesium supplementation for migraine prophylaxis.",
+        "authors": [
+          "Rodriguez Juan Pablo",
+          "Quarteroni Estefania",
+          "Varela Lucia B",
+          "Escobar Liquitay Camila Micaela",
+          "Garegnani Luis I"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2025,
+        "abstract": "This is a protocol for a Cochrane Review (intervention). The objectives are as follows: To evaluate the benefits and harms of magnesium supplementation for preventing episodic or chronic migraine in children and adults compared to usual pharmacological treatment or placebo. Secondary objective To evaluate the benefits and harms of magnesium supplementation in different groups, specifically in terms of equity-related characteristics such as economic status, age, or sex.",
+        "plain_title": "Major Review of Magnesium for Migraine Prevention Underway",
+        "plain_summary": "A Cochrane Review (considered the gold standard of medical evidence reviews) is being planned to thoroughly evaluate whether magnesium supplements help prevent migraines in both children and adults, and whether benefits differ by age, sex, or income level.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          12
+        ]
+      },
+      {
+        "pmid": "26252585",
+        "doi": "10.1212/CON.0000000000000199",
+        "title": "Preventive Migraine Treatment.",
+        "authors": [
+          "Silberstein Stephen D"
+        ],
+        "journal": "Continuum (Minneapolis, Minn.)",
+        "year": 2015,
+        "abstract": "PURPOSE OF REVIEW: This article reviews the evidence base for the preventive treatment of migraine.\n\nRECENT FINDINGS: Evidence-based guidelines for the preventive treatment of migraine have recently been published by the American Academy of Neurology (AAN) and the Canadian Headache Society (CHS), providing valuable guidance for clinicians. Strong evidence exists to support the use of metoprolol, timolol, propranolol, divalproex sodium, sodium valproate, and topiramate for migraine prevention, according to the AAN. Based on best available evidence, adverse event profile, and expert consensus, topiramate, propranolol, nadolol, metoprolol, amitriptyline, gabapentin, candesartan, Petasites (butterbur), riboflavin, coenzyme Q10, and magnesium citrate received a strong recommendation for use from the CHS.\n\nSUMMARY: Migraine preventive drug treatments are underutilized in clinical practice. Principles of preventive treatment are important to improve compliance, minimize side effects, and improve patient outcomes. Choice of preventive treatment of migraine should be based on the presence of comorbid and coexistent illness, patient preference, reproductive potential and planning, and best available evidence.",
+        "plain_title": "Overview of Proven Treatments for Preventing Migraines",
+        "plain_summary": "According to major medical guidelines, the strongest evidence for migraine prevention supports certain blood pressure and seizure medications, though experts also consider supplements and other options based on the best available evidence and side-effect profiles.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on magnesium and migraine prevention",
+            "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          7
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can magnesium help prevent migraine?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 26752497\n**Title:** Effects of Intravenous and Oral Magnesium on Reducing Migraine: A Meta-analysis of Randomized Controlled Trials.\n**Authors:** Chiu Hsiao-Yean, Yeh Tu-Hsueh, Huang Yin-Cheng, Chen Pin-Yuan\n**Journal:** Pain physician (2016)\n**Abstract:**\nBACKGROUND: Migraine attack has been associated with magnesium deficiency. Previous studies investigating the effect of intravenous and oral magnesium on acute migraine attacks and the prevention of migraine have produced equivocal findings.\n\nOBJECTIVE: To evaluate the effects of intravenous magnesium on acute migraine attacks and oral magnesium supplements on migraine prophylaxis.\n\nSTUDY DESIGN: A meta-analysis of randomized controlled trials (RCTs). Electronic databases, namely EMBASE, PubMed, the Wanfang Data Chinese Database, and the China Knowledge Resource Integrated Database were searched from inception to February 24, 2015.\n\nMETHODS: This review was conducted according to the guidelines of the PRISMA. Only RCTs evaluating the effects of intravenous or oral magnesium on migraine compared with a control group were included.\n\nRESULTS: A total of 21 studies were included. Of which, 11 studies investigated the effects of intravenous magnesium on acute migraine (948 participants) and 10 examined the effects of oral magnesium on migraine prophylaxis (789 participants). Intravenous magnesium significantly relieved acute migraine within 15 - 45 minutes, 120 minutes, and 24 hours after the initial infusion (Odd ratios [ORs] = 0.23, 0.20, and 0.25, respectively). Oral magnesium significantly alleviated the frequency and intensity of migraine (ORs = 0.20 and 0.27).\n\nLIMITATIONS: Some of the included studies did not adopt adequate randomization methods.\n\nCONCLUSIONS: Intravenous magnesium reduces acute migraine attacks within 15 - 45 minutes, 120 minutes, and 24 hours after the initial infusion and oral magnesium alleviates the frequency and intensity of migraine. Intravenous and oral magnesium should be adapted as parts of multimodal approach to reduce migraine.\n\n---\n\n### PMID: 39404918\n**Title:** Effects of selected dietary supplements on migraine prophylaxis: A systematic review and dose-response meta-analysis of randomized controlled trials.\n**Authors:** Talandashti Mahtab Karami, Shahinfar Hossein, Delgarm Pedram, Jazayeri Shima\n**Journal:** Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology (2025)\n**Abstract:**\nBACKGROUND: The existing evidence on the effect of dietary supplements for preventing migraines has generated conflicting results.\n\nMETHODS: We assessed alterations in migraine clinical features corresponding to the intake of dietary supplements. Our main outcomes included the frequency (number of attacks), duration (in hours), the severity (intensity) and the monthly migraine days. Using a dose-response meta-analysis, we estimated the dose-dependent impact. The certainty of evidence was evaluated using the GRADE tool.\n\nRESULTS: Finally, twenty-two trials were included in the systematic review and meta-analysis. Magnesium supplementation reduced migraine attacks (mean difference (MD) = -2.51), severity (MD = -0.88), and the monthly migraine days (MD = -1.66) compared with the control group. CoQ10 decreased the frequency (MD = -1.73), severity (MD = -1.35), and duration of migraine (MD = -1.72). Riboflavin decreased attack frequency (MD = -1.34). Alpha-lipoic acid decreased attack frequency (MD = -1.24) and severity (MD = -0.38). Probiotics decreased the frequency (MD = -1.16), severity (MD = -1.07) and the monthly migraine days (MD = -3.02). Vitamin D reduced migraine frequency (MD = -1.69) and the monthly migraine days (MD = -2.41). In adults, compared with placebo, these supplements did not significantly affect other outcomes, and omega-3 supplementation did not yield a statistically significant reduction in any of these outcomes.\n\nCONCLUSION: The use of certain dietary supplements has resulted in a significant decrease in migraine prophylaxis. Further clinical trials of high quality appear to be beneficial.\n\n---\n\n### PMID: 25916335\n**Title:** Improvement of migraine symptoms with a proprietary supplement containing riboflavin, magnesium and Q10: a randomized, placebo-controlled, double-blind, multicenter trial.\n**Authors:** Gaul Charly, Diener Hans-Christoph, Danesch Ulrich\n**Journal:** The journal of headache and pain (2015)\n**Abstract:**\nBACKGROUND: Non-medical, non-pharmacological and pharmacological treatments are recommended for the prevention of migraine. The purpose of this randomized double-blind placebo controlled, multicenter trial was to evaluate the efficacy of a proprietary nutritional supplement containing a fixed combination of magnesium, riboflavin and Q10 as prophylactic treatment for migraine.\n\nMETHODS: 130 adult migraineurs (age 18 - 65 years) with ≥ three migraine attacks per month were randomized into two treatment groups: dietary supplementation or placebo in a double-blind fashion. The treatment period was 3 months following a 4 week baseline period without prophylactic treatment. Patients were assessed before randomization and at the end of the 3-month-treatment-phase for days with migraine, migraine pain, burden of disease (HIT-6) and subjective evaluation of efficacy.\n\nRESULTS: Migraine days per month declined from 6.2 days during the baseline period to 4.4 days at the end of the treatment with the supplement and from 6.2.days to 5.2 days in the placebo group (p = 0.23 compared to placebo). The intensity of migraine pain was significantly reduced in the supplement group compared to placebo (p = 0.03). The sum score of the HIT-6 questionnaire was reduced by 4.8 points from 61.9 to 57.1 compared to 2 points in the placebo-group (p = 0.01). The evaluation of efficacy by the patient was better in the supplementation group compared to placebo (p = 0.01).\n\nCONCLUSIONS: Treatment with a proprietary supplement containing magnesium, riboflavin and Q10 (Migravent® in Germany, Dolovent® in USA) had an impact on migraine frequency which showed a trend towards statistical significance. Migraine symptoms and burden of disease, however, were statistically significantly reduced compared to placebo in patients with migraine attacks.\n\n---\n\n### PMID: 29131326\n**Title:** Magnesium in Migraine Prophylaxis-Is There an Evidence-Based Rationale? A Systematic Review.\n**Authors:** von Luckner Alexander, Riederer Franz\n**Journal:** Headache (2018)\n**Abstract:**\nOBJECTIVE: The primary objective was to systematically evaluate the existing evidence base on magnesium in migraine prophylaxis.\n\nMETHODS: The search for clinical trials published from 1990 to 2016 was separately conducted by AvL and FR using standard search terms as well as MeSh terms on PubMed and EMBASE. Randomized, double-blind, placebo-controlled trials investigating prophylactic magnesium administration in migraineurs aged 18-65 were considered eligible. In a mutual effort, the studies found were sorted and analyzed under consideration of the guidelines for controlled trials for drugs in migraine by the International Headache Society and using predefined eligibility criteria. The resulting clinical trials were jointly analyzed by FR and AvL applying the evidence classification scheme by the American Academy of Neurology and the Cochrane bias tool to assess the evidence-base. In accordance with the guidelines for controlled trials, the number of migraine days and number of migraine attacks were chosen as primary efficacy parameters. The present review was not registered.\n\nRESULTS: Out of 204 search results, five clinical trials fulfilling the selection procedure were found. One out of two Class I evidence trials showed a significant reduction of the number of migraine attacks compared with placebo, while two out of three Class III trials evinced a statistically significant reduction of the primary efficacy parameters compared with placebo.\n\nCONCLUSION: This systematic review provides Grade C (possibly effective) evidence for prevention of migraine with magnesium. Prophylactic treatment of migraine by means of high levels of magnesium dicitrate (600 mg) seems to be a safe and cost efficient strategy in clinical use.\n\n---\n\n### PMID: 40005053\n**Title:** Magnesium and Migraine.\n**Authors:** Dominguez Ligia J, Veronese Nicola, Sabico Shaun, Al-Daghri Nasser M, Barbagallo Mario\n**Journal:** Nutrients (2025)\n**Abstract:**\nMigraine is a widespread and intricate neurological condition that involves various factors and is marked by recurring headache episodes. Migraine is among the ten neurological conditions accounting for the greatest disability in the whole population, the leading cause of disability for children and adolescents aged 5-19 years, and the second cause of disability for adults aged 20-59 years. Magnesium deficiency is also a very common condition resulting from diverse reasons, including insufficient dietary consumption or increased loss through the gastrointestinal or renal system. Accumulated evidence from case reports, case-control studies, observational studies, and randomized, placebo-controlled trials has shown the effectiveness of magnesium supplementation in alleviating migraine, both acutely and chronically. Mechanisms that may help explain these results include the potential link between magnesium deficit and spreading cortical depression, vascular changes, oxidative stress, chronic inflammation, nervous excitation, neurotransmitter release, and electrolyte imbalances. This article aims to provide a comprehensive review of the available evidence on the links between magnesium and migraine, considering the role of magnesium in the pathogenesis of migraine and the utility of magnesium in its prevention and treatment.\n\n---\n\n### PMID: 26404370\n**Title:** Magnesium in Prevention and Therapy.\n**Authors:** Gröber Uwe, Schmidt Joachim, Kisters Klaus\n**Journal:** Nutrients (2015)\n**Abstract:**\nMagnesium is the fourth most abundant mineral in the body. It has been recognized as a cofactor for more than 300 enzymatic reactions, where it is crucial for adenosine triphosphate (ATP) metabolism. Magnesium is required for DNA and RNA synthesis, reproduction, and protein synthesis. Moreover, magnesium is essential for the regulation of muscular contraction, blood pressure, insulin metabolism, cardiac excitability, vasomotor tone, nerve transmission and neuromuscular conduction. Imbalances in magnesium status-primarily hypomagnesemia as it is seen more common than hypermagnesemia-might result in unwanted neuromuscular, cardiac or nervous disorders. Based on magnesium's many functions within the human body, it plays an important role in prevention and treatment of many diseases. Low levels of magnesium have been associated with a number of chronic diseases, such as Alzheimer's disease, insulin resistance and type-2 diabetes mellitus, hypertension, cardiovascular disease (e.g., stroke), migraine headaches, and attention deficit hyperactivity disorder (ADHD).\n\n---\n\n### PMID: 23674807\n**Title:** Magnesium in disease prevention and overall health.\n**Authors:** Volpe Stella Lucia\n**Journal:** Advances in nutrition (Bethesda, Md.) (2013)\n**Abstract:**\nMagnesium is the fourth most abundant mineral and the second most abundant intracellular divalent cation and has been recognized as a cofactor for >300 metabolic reactions in the body. Some of the processes in which magnesium is a cofactor include, but are not limited to, protein synthesis, cellular energy production and storage, reproduction, DNA and RNA synthesis, and stabilizing mitochondrial membranes. Magnesium also plays a critical role in nerve transmission, cardiac excitability, neuromuscular conduction, muscular contraction, vasomotor tone, blood pressure, and glucose and insulin metabolism. Because of magnesium's many functions within the body, it plays a major role in disease prevention and overall health. Low levels of magnesium have been associated with a number of chronic diseases including migraine headaches, Alzheimer's disease, cerebrovascular accident (stroke), hypertension, cardiovascular disease, and type 2 diabetes mellitus. Good food sources of magnesium include unrefined (whole) grains, spinach, nuts, legumes, and white potatoes (tubers). This review presents recent research in the areas of magnesium and chronic disease, with the goal of emphasizing magnesium's role in disease prevention and overall health.\n\n---\n\n### PMID: 28392498\n**Title:** Magnesium in the gynecological practice: a literature review.\n**Authors:** Parazzini Fabio, Di Martino Mirella, Pellegrino Paolo\n**Journal:** Magnesium research (2017)\n**Abstract:**\nA growing amount of evidence suggests that magnesium deficiency may play an important role in several clinical conditions concerning women health such as premenstrual syndrome, dysmenorrhea, and postmenopausal symptoms. A number of studies highlighted a positive correlation between magnesium administration and relief or prevention of these symptoms, thus suggesting that magnesium supplementation may represent a viable treatment for these conditions. Despite this amount of evidence describing the efficacy of magnesium, few and un-systematize data are available about the pharmacological mechanism of this ion for these conditions. Herein, we review and systematize the available evidence about the use of oral magnesium supplementation in several gynecological conditions and discuss the pharmacological mechanisms that characterize these interventions. The picture that emerges indicates that magnesium supplementation is effective in the prevention of dysmenorrhea, premenstrual syndrome, and menstrual migraine and in the prevention of climacteric symptoms.\n\n---\n\n### PMID: 32718032\n**Title:** Magnesium and Pain.\n**Authors:** Shin Hyun-Jung, Na Hyo-Seok, Do Sang-Hwan\n**Journal:** Nutrients (2020)\n**Abstract:**\nIn terms of antinociceptive action, the main mode of action of magnesium involves its antagonist action at the N-methyl-d-aspartate (NMDA) receptor, which prevents central sensitization and attenuates preexisting pain hypersensitivity. Given the pivotal function of NMDA receptors in pain transduction, magnesium has been investigated in a variety of pain conditions. The oral and parenteral administration of magnesium via the intravenous, intrathecal, or epidural route may alleviate pain and perioperative anesthetic and analgesic requirements. These beneficial effects of magnesium therapy have also been reported in patients with neuropathic pain, such as malignancy-related neurologic symptoms, diabetic neuropathy, postherpetic neuralgia, and chemotherapy-induced peripheral neuropathy. In addition, magnesium treatment is reportedly able to alleviate fibromyalgia, dysmenorrhea, headaches, and acute migraine attacks. Although magnesium plays an evolving role in pain management, better understanding of the mechanism underlying its antinociceptive action and additional clinical studies is required to clarify its role as an adjuvant analgesic.\n\n---\n\n### PMID: 22895810\n**Title:** The effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation in migraine prophylaxis.\n**Authors:** Tarighat Esfanjani Ali, Mahdavi Reza, Ebrahimi Mameghani Mehrangiz, Talebi Mahnaz, Nikniaz Zeinab et al.\n**Journal:** Biological trace element research (2012)\n**Abstract:**\nGiven the conflicting results about the positive effects of magnesium and L-carnitine and as there is no report concerning concurrent supplementation of magnesium and L-carnitine on migraine prophylaxis, the effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation on migraine indicators were assessed. In this clinical trial, 133 migrainous patients were randomly assigned into three intervention groups: magnesium oxide (500 mg/day), L-carnitine (500 mg/day), and Mg-L-carnitine (500 mg/day magnesium and 500 mg/day L-carnitine), and a control group. After 12 weeks of supplementation, the checklist of migraine indicators including migraine attacks/month, migraine days/month, and headache severity was completed, and serum concentrations of magnesium and L-carnitine were measured by atomic absorption spectrophotometry and enzymatic UV test, respectively. The results showed a significant reduction in all migraine indicators in all studied groups (p < 0.05). The ANOVA results showed a significant reduction in migraine frequency across various supplemented and control groups (p = 0.008). By separating the effects of magnesium supplementation from other confounding factors such as routine treatments using the repeated measures and nested model, it was clarified that magnesium supplementation had a significant effect on all migraine indicators. Oral supplementation with magnesium oxide and L-carnitine and concurrent supplementation of Mg-L-carnitine besides routine treatments could be effective in migraine prophylaxis; however, larger trials are needed to confirm these preliminary findings.\n\n---\n\n### PMID: 41216917\n**Title:** Magnesium supplementation for migraine prophylaxis.\n**Authors:** Rodriguez Juan Pablo, Quarteroni Estefania, Varela Lucia B, Escobar Liquitay Camila Micaela, Garegnani Luis I\n**Journal:** The Cochrane database of systematic reviews (2025)\n**Abstract:**\nThis is a protocol for a Cochrane Review (intervention). The objectives are as follows: To evaluate the benefits and harms of magnesium supplementation for preventing episodic or chronic migraine in children and adults compared to usual pharmacological treatment or placebo. Secondary objective To evaluate the benefits and harms of magnesium supplementation in different groups, specifically in terms of equity-related characteristics such as economic status, age, or sex.\n\n---\n\n### PMID: 26252585\n**Title:** Preventive Migraine Treatment.\n**Authors:** Silberstein Stephen D\n**Journal:** Continuum (Minneapolis, Minn.) (2015)\n**Abstract:**\nPURPOSE OF REVIEW: This article reviews the evidence base for the preventive treatment of migraine.\n\nRECENT FINDINGS: Evidence-based guidelines for the preventive treatment of migraine have recently been published by the American Academy of Neurology (AAN) and the Canadian Headache Society (CHS), providing valuable guidance for clinicians. Strong evidence exists to support the use of metoprolol, timolol, propranolol, divalproex sodium, sodium valproate, and topiramate for migraine prevention, according to the AAN. Based on best available evidence, adverse event profile, and expert consensus, topiramate, propranolol, nadolol, metoprolol, amitriptyline, gabapentin, candesartan, Petasites (butterbur), riboflavin, coenzyme Q10, and magnesium citrate received a strong recommendation for use from the CHS.\n\nSUMMARY: Migraine preventive drug treatments are underutilized in clinical practice. Principles of preventive treatment are important to improve compliance, minimize side effects, and improve patient outcomes. Choice of preventive treatment of migraine should be based on the presence of comorbid and coexistent illness, patient preference, reproductive potential and planning, and best available evidence.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can magnesium help prevent migraine?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 26752497\n**Title:** Effects of Intravenous and Oral Magnesium on Reducing Migraine: A Meta-analysis of Randomized Controlled Trials.\n**Authors:** Chiu Hsiao-Yean, Yeh Tu-Hsueh, Huang Yin-Cheng, Chen Pin-Yuan\n**Journal:** Pain physician (2016)\n**Abstract:**\nBACKGROUND: Migraine attack has been associated with magnesium deficiency. Previous studies investigating the effect of intravenous and oral magnesium on acute migraine attacks and the prevention of migraine have produced equivocal findings.\n\nOBJECTIVE: To evaluate the effects of intravenous magnesium on acute migraine attacks and oral magnesium supplements on migraine prophylaxis.\n\nSTUDY DESIGN: A meta-analysis of randomized controlled trials (RCTs). Electronic databases, namely EMBASE, PubMed, the Wanfang Data Chinese Database, and the China Knowledge Resource Integrated Database were searched from inception to February 24, 2015.\n\nMETHODS: This review was conducted according to the guidelines of the PRISMA. Only RCTs evaluating the effects of intravenous or oral magnesium on migraine compared with a control group were included.\n\nRESULTS: A total of 21 studies were included. Of which, 11 studies investigated the effects of intravenous magnesium on acute migraine (948 participants) and 10 examined the effects of oral magnesium on migraine prophylaxis (789 participants). Intravenous magnesium significantly relieved acute migraine within 15 - 45 minutes, 120 minutes, and 24 hours after the initial infusion (Odd ratios [ORs] = 0.23, 0.20, and 0.25, respectively). Oral magnesium significantly alleviated the frequency and intensity of migraine (ORs = 0.20 and 0.27).\n\nLIMITATIONS: Some of the included studies did not adopt adequate randomization methods.\n\nCONCLUSIONS: Intravenous magnesium reduces acute migraine attacks within 15 - 45 minutes, 120 minutes, and 24 hours after the initial infusion and oral magnesium alleviates the frequency and intensity of migraine. Intravenous and oral magnesium should be adapted as parts of multimodal approach to reduce migraine.\n\n---\n\n### PMID: 39404918\n**Title:** Effects of selected dietary supplements on migraine prophylaxis: A systematic review and dose-response meta-analysis of randomized controlled trials.\n**Authors:** Talandashti Mahtab Karami, Shahinfar Hossein, Delgarm Pedram, Jazayeri Shima\n**Journal:** Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology (2025)\n**Abstract:**\nBACKGROUND: The existing evidence on the effect of dietary supplements for preventing migraines has generated conflicting results.\n\nMETHODS: We assessed alterations in migraine clinical features corresponding to the intake of dietary supplements. Our main outcomes included the frequency (number of attacks), duration (in hours), the severity (intensity) and the monthly migraine days. Using a dose-response meta-analysis, we estimated the dose-dependent impact. The certainty of evidence was evaluated using the GRADE tool.\n\nRESULTS: Finally, twenty-two trials were included in the systematic review and meta-analysis. Magnesium supplementation reduced migraine attacks (mean difference (MD) = -2.51), severity (MD = -0.88), and the monthly migraine days (MD = -1.66) compared with the control group. CoQ10 decreased the frequency (MD = -1.73), severity (MD = -1.35), and duration of migraine (MD = -1.72). Riboflavin decreased attack frequency (MD = -1.34). Alpha-lipoic acid decreased attack frequency (MD = -1.24) and severity (MD = -0.38). Probiotics decreased the frequency (MD = -1.16), severity (MD = -1.07) and the monthly migraine days (MD = -3.02). Vitamin D reduced migraine frequency (MD = -1.69) and the monthly migraine days (MD = -2.41). In adults, compared with placebo, these supplements did not significantly affect other outcomes, and omega-3 supplementation did not yield a statistically significant reduction in any of these outcomes.\n\nCONCLUSION: The use of certain dietary supplements has resulted in a significant decrease in migraine prophylaxis. Further clinical trials of high quality appear to be beneficial.\n\n---\n\n### PMID: 25916335\n**Title:** Improvement of migraine symptoms with a proprietary supplement containing riboflavin, magnesium and Q10: a randomized, placebo-controlled, double-blind, multicenter trial.\n**Authors:** Gaul Charly, Diener Hans-Christoph, Danesch Ulrich\n**Journal:** The journal of headache and pain (2015)\n**Abstract:**\nBACKGROUND: Non-medical, non-pharmacological and pharmacological treatments are recommended for the prevention of migraine. The purpose of this randomized double-blind placebo controlled, multicenter trial was to evaluate the efficacy of a proprietary nutritional supplement containing a fixed combination of magnesium, riboflavin and Q10 as prophylactic treatment for migraine.\n\nMETHODS: 130 adult migraineurs (age 18 - 65 years) with ≥ three migraine attacks per month were randomized into two treatment groups: dietary supplementation or placebo in a double-blind fashion. The treatment period was 3 months following a 4 week baseline period without prophylactic treatment. Patients were assessed before randomization and at the end of the 3-month-treatment-phase for days with migraine, migraine pain, burden of disease (HIT-6) and subjective evaluation of efficacy.\n\nRESULTS: Migraine days per month declined from 6.2 days during the baseline period to 4.4 days at the end of the treatment with the supplement and from 6.2.days to 5.2 days in the placebo group (p = 0.23 compared to placebo). The intensity of migraine pain was significantly reduced in the supplement group compared to placebo (p = 0.03). The sum score of the HIT-6 questionnaire was reduced by 4.8 points from 61.9 to 57.1 compared to 2 points in the placebo-group (p = 0.01). The evaluation of efficacy by the patient was better in the supplementation group compared to placebo (p = 0.01).\n\nCONCLUSIONS: Treatment with a proprietary supplement containing magnesium, riboflavin and Q10 (Migravent® in Germany, Dolovent® in USA) had an impact on migraine frequency which showed a trend towards statistical significance. Migraine symptoms and burden of disease, however, were statistically significantly reduced compared to placebo in patients with migraine attacks.\n\n---\n\n### PMID: 29131326\n**Title:** Magnesium in Migraine Prophylaxis-Is There an Evidence-Based Rationale? A Systematic Review.\n**Authors:** von Luckner Alexander, Riederer Franz\n**Journal:** Headache (2018)\n**Abstract:**\nOBJECTIVE: The primary objective was to systematically evaluate the existing evidence base on magnesium in migraine prophylaxis.\n\nMETHODS: The search for clinical trials published from 1990 to 2016 was separately conducted by AvL and FR using standard search terms as well as MeSh terms on PubMed and EMBASE. Randomized, double-blind, placebo-controlled trials investigating prophylactic magnesium administration in migraineurs aged 18-65 were considered eligible. In a mutual effort, the studies found were sorted and analyzed under consideration of the guidelines for controlled trials for drugs in migraine by the International Headache Society and using predefined eligibility criteria. The resulting clinical trials were jointly analyzed by FR and AvL applying the evidence classification scheme by the American Academy of Neurology and the Cochrane bias tool to assess the evidence-base. In accordance with the guidelines for controlled trials, the number of migraine days and number of migraine attacks were chosen as primary efficacy parameters. The present review was not registered.\n\nRESULTS: Out of 204 search results, five clinical trials fulfilling the selection procedure were found. One out of two Class I evidence trials showed a significant reduction of the number of migraine attacks compared with placebo, while two out of three Class III trials evinced a statistically significant reduction of the primary efficacy parameters compared with placebo.\n\nCONCLUSION: This systematic review provides Grade C (possibly effective) evidence for prevention of migraine with magnesium. Prophylactic treatment of migraine by means of high levels of magnesium dicitrate (600 mg) seems to be a safe and cost efficient strategy in clinical use.\n\n---\n\n### PMID: 40005053\n**Title:** Magnesium and Migraine.\n**Authors:** Dominguez Ligia J, Veronese Nicola, Sabico Shaun, Al-Daghri Nasser M, Barbagallo Mario\n**Journal:** Nutrients (2025)\n**Abstract:**\nMigraine is a widespread and intricate neurological condition that involves various factors and is marked by recurring headache episodes. Migraine is among the ten neurological conditions accounting for the greatest disability in the whole population, the leading cause of disability for children and adolescents aged 5-19 years, and the second cause of disability for adults aged 20-59 years. Magnesium deficiency is also a very common condition resulting from diverse reasons, including insufficient dietary consumption or increased loss through the gastrointestinal or renal system. Accumulated evidence from case reports, case-control studies, observational studies, and randomized, placebo-controlled trials has shown the effectiveness of magnesium supplementation in alleviating migraine, both acutely and chronically. Mechanisms that may help explain these results include the potential link between magnesium deficit and spreading cortical depression, vascular changes, oxidative stress, chronic inflammation, nervous excitation, neurotransmitter release, and electrolyte imbalances. This article aims to provide a comprehensive review of the available evidence on the links between magnesium and migraine, considering the role of magnesium in the pathogenesis of migraine and the utility of magnesium in its prevention and treatment.\n\n---\n\n### PMID: 26404370\n**Title:** Magnesium in Prevention and Therapy.\n**Authors:** Gröber Uwe, Schmidt Joachim, Kisters Klaus\n**Journal:** Nutrients (2015)\n**Abstract:**\nMagnesium is the fourth most abundant mineral in the body. It has been recognized as a cofactor for more than 300 enzymatic reactions, where it is crucial for adenosine triphosphate (ATP) metabolism. Magnesium is required for DNA and RNA synthesis, reproduction, and protein synthesis. Moreover, magnesium is essential for the regulation of muscular contraction, blood pressure, insulin metabolism, cardiac excitability, vasomotor tone, nerve transmission and neuromuscular conduction. Imbalances in magnesium status-primarily hypomagnesemia as it is seen more common than hypermagnesemia-might result in unwanted neuromuscular, cardiac or nervous disorders. Based on magnesium's many functions within the human body, it plays an important role in prevention and treatment of many diseases. Low levels of magnesium have been associated with a number of chronic diseases, such as Alzheimer's disease, insulin resistance and type-2 diabetes mellitus, hypertension, cardiovascular disease (e.g., stroke), migraine headaches, and attention deficit hyperactivity disorder (ADHD).\n\n---\n\n### PMID: 23674807\n**Title:** Magnesium in disease prevention and overall health.\n**Authors:** Volpe Stella Lucia\n**Journal:** Advances in nutrition (Bethesda, Md.) (2013)\n**Abstract:**\nMagnesium is the fourth most abundant mineral and the second most abundant intracellular divalent cation and has been recognized as a cofactor for >300 metabolic reactions in the body. Some of the processes in which magnesium is a cofactor include, but are not limited to, protein synthesis, cellular energy production and storage, reproduction, DNA and RNA synthesis, and stabilizing mitochondrial membranes. Magnesium also plays a critical role in nerve transmission, cardiac excitability, neuromuscular conduction, muscular contraction, vasomotor tone, blood pressure, and glucose and insulin metabolism. Because of magnesium's many functions within the body, it plays a major role in disease prevention and overall health. Low levels of magnesium have been associated with a number of chronic diseases including migraine headaches, Alzheimer's disease, cerebrovascular accident (stroke), hypertension, cardiovascular disease, and type 2 diabetes mellitus. Good food sources of magnesium include unrefined (whole) grains, spinach, nuts, legumes, and white potatoes (tubers). This review presents recent research in the areas of magnesium and chronic disease, with the goal of emphasizing magnesium's role in disease prevention and overall health.\n\n---\n\n### PMID: 28392498\n**Title:** Magnesium in the gynecological practice: a literature review.\n**Authors:** Parazzini Fabio, Di Martino Mirella, Pellegrino Paolo\n**Journal:** Magnesium research (2017)\n**Abstract:**\nA growing amount of evidence suggests that magnesium deficiency may play an important role in several clinical conditions concerning women health such as premenstrual syndrome, dysmenorrhea, and postmenopausal symptoms. A number of studies highlighted a positive correlation between magnesium administration and relief or prevention of these symptoms, thus suggesting that magnesium supplementation may represent a viable treatment for these conditions. Despite this amount of evidence describing the efficacy of magnesium, few and un-systematize data are available about the pharmacological mechanism of this ion for these conditions. Herein, we review and systematize the available evidence about the use of oral magnesium supplementation in several gynecological conditions and discuss the pharmacological mechanisms that characterize these interventions. The picture that emerges indicates that magnesium supplementation is effective in the prevention of dysmenorrhea, premenstrual syndrome, and menstrual migraine and in the prevention of climacteric symptoms.\n\n---\n\n### PMID: 32718032\n**Title:** Magnesium and Pain.\n**Authors:** Shin Hyun-Jung, Na Hyo-Seok, Do Sang-Hwan\n**Journal:** Nutrients (2020)\n**Abstract:**\nIn terms of antinociceptive action, the main mode of action of magnesium involves its antagonist action at the N-methyl-d-aspartate (NMDA) receptor, which prevents central sensitization and attenuates preexisting pain hypersensitivity. Given the pivotal function of NMDA receptors in pain transduction, magnesium has been investigated in a variety of pain conditions. The oral and parenteral administration of magnesium via the intravenous, intrathecal, or epidural route may alleviate pain and perioperative anesthetic and analgesic requirements. These beneficial effects of magnesium therapy have also been reported in patients with neuropathic pain, such as malignancy-related neurologic symptoms, diabetic neuropathy, postherpetic neuralgia, and chemotherapy-induced peripheral neuropathy. In addition, magnesium treatment is reportedly able to alleviate fibromyalgia, dysmenorrhea, headaches, and acute migraine attacks. Although magnesium plays an evolving role in pain management, better understanding of the mechanism underlying its antinociceptive action and additional clinical studies is required to clarify its role as an adjuvant analgesic.\n\n---\n\n### PMID: 22895810\n**Title:** The effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation in migraine prophylaxis.\n**Authors:** Tarighat Esfanjani Ali, Mahdavi Reza, Ebrahimi Mameghani Mehrangiz, Talebi Mahnaz, Nikniaz Zeinab et al.\n**Journal:** Biological trace element research (2012)\n**Abstract:**\nGiven the conflicting results about the positive effects of magnesium and L-carnitine and as there is no report concerning concurrent supplementation of magnesium and L-carnitine on migraine prophylaxis, the effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation on migraine indicators were assessed. In this clinical trial, 133 migrainous patients were randomly assigned into three intervention groups: magnesium oxide (500 mg/day), L-carnitine (500 mg/day), and Mg-L-carnitine (500 mg/day magnesium and 500 mg/day L-carnitine), and a control group. After 12 weeks of supplementation, the checklist of migraine indicators including migraine attacks/month, migraine days/month, and headache severity was completed, and serum concentrations of magnesium and L-carnitine were measured by atomic absorption spectrophotometry and enzymatic UV test, respectively. The results showed a significant reduction in all migraine indicators in all studied groups (p < 0.05). The ANOVA results showed a significant reduction in migraine frequency across various supplemented and control groups (p = 0.008). By separating the effects of magnesium supplementation from other confounding factors such as routine treatments using the repeated measures and nested model, it was clarified that magnesium supplementation had a significant effect on all migraine indicators. Oral supplementation with magnesium oxide and L-carnitine and concurrent supplementation of Mg-L-carnitine besides routine treatments could be effective in migraine prophylaxis; however, larger trials are needed to confirm these preliminary findings.\n\n---\n\n### PMID: 41216917\n**Title:** Magnesium supplementation for migraine prophylaxis.\n**Authors:** Rodriguez Juan Pablo, Quarteroni Estefania, Varela Lucia B, Escobar Liquitay Camila Micaela, Garegnani Luis I\n**Journal:** The Cochrane database of systematic reviews (2025)\n**Abstract:**\nThis is a protocol for a Cochrane Review (intervention). The objectives are as follows: To evaluate the benefits and harms of magnesium supplementation for preventing episodic or chronic migraine in children and adults compared to usual pharmacological treatment or placebo. Secondary objective To evaluate the benefits and harms of magnesium supplementation in different groups, specifically in terms of equity-related characteristics such as economic status, age, or sex.\n\n---\n\n### PMID: 26252585\n**Title:** Preventive Migraine Treatment.\n**Authors:** Silberstein Stephen D\n**Journal:** Continuum (Minneapolis, Minn.) (2015)\n**Abstract:**\nPURPOSE OF REVIEW: This article reviews the evidence base for the preventive treatment of migraine.\n\nRECENT FINDINGS: Evidence-based guidelines for the preventive treatment of migraine have recently been published by the American Academy of Neurology (AAN) and the Canadian Headache Society (CHS), providing valuable guidance for clinicians. Strong evidence exists to support the use of metoprolol, timolol, propranolol, divalproex sodium, sodium valproate, and topiramate for migraine prevention, according to the AAN. Based on best available evidence, adverse event profile, and expert consensus, topiramate, propranolol, nadolol, metoprolol, amitriptyline, gabapentin, candesartan, Petasites (butterbur), riboflavin, coenzyme Q10, and magnesium citrate received a strong recommendation for use from the CHS.\n\nSUMMARY: Migraine preventive drug treatments are underutilized in clinical practice. Principles of preventive treatment are important to improve compliance, minimize side effects, and improve patient outcomes. Choice of preventive treatment of migraine should be based on the presence of comorbid and coexistent illness, patient preference, reproductive potential and planning, and best available evidence.\n\n---\n\n## Draft brief\n\n# Magnesium for Migraine Prevention\n\n**Question:** Can magnesium help prevent migraine?\n\n---\n\n## The short answer\n\nYes, magnesium likely helps prevent migraine. Multiple meta-analyses of randomized controlled trials show that oral magnesium supplements reduce both the frequency and intensity of migraine attacks [PMID: 26752497, PMID: 39404918]. The evidence is consistent enough that Canadian headache guidelines give magnesium citrate a strong recommendation for migraine prevention [PMID: 26252585], though a rigorous systematic review rated it only \"possibly effective\" (Grade C) due to limited high-quality trials [PMID: 29131326].\n\n## Key findings\n\n- **Oral magnesium reduces migraine frequency and severity.** A meta-analysis of 10 trials (789 participants) found significant reductions in both attack frequency (OR = 0.20) and intensity (OR = 0.27) [PMID: 26752497].\n- **A dose-response meta-analysis confirmed the benefit.** Magnesium cut attacks by about 2.5 per month, reduced severity, and decreased monthly migraine days by ~1.7 days versus placebo [PMID: 39404918].\n- **However, the quality of individual trials is mixed.** A systematic review of five placebo-controlled trials found only one of two high-quality studies showed significant benefit; the evidence grade was C — \"possibly effective\" [PMID: 29131326].\n- **600 mg magnesium dicitrate appears to be the best-studied dose** and is considered safe and cost-effective [PMID: 29131326]. Magnesium oxide at 500 mg/day also showed benefit in one trial [PMID: 22895810].\n- **A combination supplement (magnesium + riboflavin + CoQ10)** significantly reduced migraine pain intensity and disability scores versus placebo, though the reduction in migraine days narrowly missed statistical significance [PMID: 25916335].\n- **The Canadian Headache Society gives magnesium citrate a strong recommendation** for migraine prevention alongside established drugs like topiramate and propranolol [PMID: 26252585].\n\n## What is unknown\n\n- **Optimal dose, form, and duration** are not firmly established. Different trials used different magnesium salts (oxide, citrate, dicitrate) making direct comparisons difficult [PMID: 29131326].\n- **Who benefits most** is unclear — no good data on whether baseline magnesium levels predict response, or how results differ by age, sex, or migraine subtype. A Cochrane review protocol has been registered to address this but is not yet completed [PMID: 41216917].\n- **Long-term safety and effectiveness** beyond 3–4 months of supplementation have not been well studied.\n\n## Confidence: Medium\n\nMultiple meta-analyses agree on the direction of benefit, but the underlying trials are small, use varying magnesium forms and doses, and some have methodological weaknesses. The upcoming Cochrane review should provide a more definitive answer.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Magnesium for Migraine Prevention\n\n**Question:** Can magnesium help prevent migraine?\n\n---\n\n## The short answer\n\nYes, magnesium likely helps prevent migraine. Multiple meta-analyses of randomized controlled trials show that oral magnesium supplements reduce both the frequency and intensity of migraine attacks [PMID: 26752497, PMID: 39404918]. The evidence is consistent enough that Canadian headache guidelines give magnesium citrate a strong recommendation for migraine prevention [PMID: 26252585], though a rigorous systematic review rated it only \"possibly effective\" (Grade C) due to limited high-quality trials [PMID: 29131326].\n\n## Key findings\n\n- **Oral magnesium reduces migraine frequency and severity.** A meta-analysis of 10 trials (789 participants) found significant reductions in both attack frequency (OR = 0.20) and intensity (OR = 0.27) [PMID: 26752497].\n- **A dose-response meta-analysis confirmed the benefit.** Magnesium supplementation reduced migraine attacks (MD = −2.51), severity (MD = −0.88), and monthly migraine days (MD = −1.66) compared with control [PMID: 39404918].\n- **However, the quality of individual trials is mixed.** A systematic review of five placebo-controlled trials found only one of two Class I evidence trials showed a significant reduction in migraine attacks; the evidence grade was C — \"possibly effective\" [PMID: 29131326].\n- **600 mg magnesium dicitrate appears to be the best-studied dose** and is considered safe and cost-effective [PMID: 29131326]. Magnesium oxide at 500 mg/day also showed significant effects on migraine indicators in one trial of 133 migraineurs [PMID: 22895810].\n- **A combination supplement (magnesium + riboflavin + CoQ10)** significantly reduced migraine pain intensity and disability scores (HIT-6) versus placebo in 130 adult migraineurs, though the reduction in migraine days did not reach statistical significance (p = 0.23 vs. placebo) [PMID: 25916335].\n- **The Canadian Headache Society gives magnesium citrate a strong recommendation** for migraine prevention alongside established drugs like topiramate and propranolol [PMID: 26252585].\n\n## What is unknown\n\n- **Optimal dose, form, and duration** are not firmly established. Different trials used different magnesium salts (oxide, citrate, dicitrate) making direct comparisons difficult [PMID: 29131326].\n- **Who benefits most** is unclear — no good data on whether baseline magnesium levels predict response, or how results differ by age, sex, or migraine subtype. A Cochrane review protocol has been registered to address these questions but is not yet completed [PMID: 41216917].\n- **Long-term safety and effectiveness** beyond 3–4 months of supplementation have not been well studied.\n\n## Confidence: Medium\n\nMultiple meta-analyses agree on the direction of benefit, but the underlying trials are small, use varying magnesium forms and doses, and some have methodological weaknesses. The upcoming Cochrane review should provide a more definitive answer.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Magnesium for Migraine Prevention\n\n**Question:** Can magnesium help prevent migraine?\n\n---\n\n## The short answer\n\nYes, magnesium likely helps prevent migraine. Multiple meta-analyses of randomized controlled trials show that oral magnesium supplements reduce both the frequency and intensity of migraine attacks [PMID: 26752497, PMID: 39404918]. The evidence is consistent enough that Canadian headache guidelines give magnesium citrate a strong recommendation for migraine prevention [PMID: 26252585], though a rigorous systematic review rated it only \"possibly effective\" (Grade C) due to limited high-quality trials [PMID: 29131326].\n\n## Key findings\n\n- **Oral magnesium reduces migraine frequency and severity.** A meta-analysis of 10 trials (789 participants) found significant reductions in both attack frequency (OR = 0.20) and intensity (OR = 0.27) [PMID: 26752497].\n- **A dose-response meta-analysis confirmed the benefit.** Magnesium cut attacks by about 2.5 per month, reduced severity, and decreased monthly migraine days by ~1.7 days versus placebo [PMID: 39404918].\n- **However, the quality of individual trials is mixed.** A systematic review of five placebo-controlled trials found only one of two high-quality studies showed significant benefit; the evidence grade was C — \"possibly effective\" [PMID: 29131326].\n- **600 mg magnesium dicitrate appears to be the best-studied dose** and is considered safe and cost-effective [PMID: 29131326]. Magnesium oxide at 500 mg/day also showed benefit in one trial [PMID: 22895810].\n- **A combination supplement (magnesium + riboflavin + CoQ10)** significantly reduced migraine pain intensity and disability scores versus placebo, though the reduction in migraine days narrowly missed statistical significance [PMID: 25916335].\n- **The Canadian Headache Society gives magnesium citrate a strong recommendation** for migraine prevention alongside established drugs like topiramate and propranolol [PMID: 26252585].\n\n## What is unknown\n\n- **Optimal dose, form, and duration** are not firmly established. Different trials used different magnesium salts (oxide, citrate, dicitrate) making direct comparisons difficult [PMID: 29131326].\n- **Who benefits most** is unclear — no good data on whether baseline magnesium levels predict response, or how results differ by age, sex, or migraine subtype. A Cochrane review protocol has been registered to address this but is not yet completed [PMID: 41216917].\n- **Long-term safety and effectiveness** beyond 3–4 months of supplementation have not been well studied.\n\n## Confidence: Medium\n\nMultiple meta-analyses agree on the direction of benefit, but the underlying trials are small, use varying magnesium forms and doses, and some have methodological weaknesses. The upcoming Cochrane review should provide a more definitive answer.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 13,
+        "numbers_matched": 13,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 8,
+        "numbers_matched": 8,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:56:23Z",
+        "action": "search_started",
+        "detail": "Can magnesium help prevent migraine?"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:45Z",
+        "action": "search_queries_generated",
+        "detail": "magnesium migraine prevention | (magnesium OR magnesium oxide OR magnesium citrate OR magnesium sulfate) AND (migraine OR migraine disorders[MeSH]) AND (prevention OR prophylaxis OR preventive) | (magnesium OR magnesium supplementation) AND (migraine disorders[MeSH]) AND (prophylaxis OR prevention) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]) | (magnesium deficiency OR magnesium supplementation) AND (migraine OR headache) AND (frequency OR severity OR reduction) AND (clinical trial OR double-blind OR placebo)"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:46Z",
+        "action": "pubmed_searched",
+        "detail": "\"magnesium migraine prevention\" -> 157 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:47Z",
+        "action": "pubmed_searched",
+        "detail": "\"(magnesium OR magnesium oxide OR magnesium citrate OR magnesium sulfate) AND (migraine OR migraine disorders[MeSH]) AND (prevention OR prophylaxis OR preventive)\" -> 180 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:48Z",
+        "action": "pubmed_searched",
+        "detail": "\"(magnesium OR magnesium supplementation) AND (migraine disorders[MeSH]) AND (prophylaxis OR prevention) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])\" -> 16 total, fetched 16"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:49Z",
+        "action": "pubmed_searched",
+        "detail": "\"(magnesium deficiency OR magnesium supplementation) AND (migraine OR headache) AND (frequency OR severity OR reduction) AND (clinical trial OR double-blind OR placebo)\" -> 17 total, fetched 17"
+      },
+      {
+        "timestamp": "2026-12-01T18:56:50Z",
+        "action": "papers_ranked",
+        "detail": "51 papers scored. Top 12 selected (scores 22-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:57:27Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:57:27Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:09Z",
+        "action": "synthesis_generated",
+        "detail": "2881 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:22Z",
+        "action": "receipt_check_draft",
+        "detail": "8/8 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:22Z",
+        "action": "cross_examination_completed",
+        "detail": "3048 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:58:22Z",
+        "action": "receipt_check_final",
+        "detail": "13/13 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "magnesium migraine prevention",
+        "strategy": "Broad search for any literature on magnesium and migraine prevention",
+        "total_hits": 157,
+        "returned": [
+          "40005053",
+          "26404370",
+          "23674807",
+          "29131326",
+          "28392498",
+          "41216917",
+          "26252585",
+          "26752497",
+          "32718032",
+          "30600979",
+          "25540137",
+          "40378325",
+          "40647320",
+          "19621856",
+          "29882776",
+          "41305676",
+          "25916335",
+          "10065508",
+          "30198804",
+          "39853578",
+          "39539367",
+          "39404918",
+          "39467289",
+          "36695287",
+          "31691193"
+        ],
+        "querytranslation": "(\"magnesium\"[Supplementary Concept] OR \"magnesium\"[All Fields] OR \"magnesium\"[MeSH Terms] OR \"magnesium s\"[All Fields] OR \"magnesiums\"[All Fields]) AND (\"migrain\"[All Fields] OR \"migraine disorders\"[MeSH Terms] OR (\"migraine\"[All Fields] AND \"disorders\"[All Fields]) OR \"migraine disorders\"[All Fields] OR \"migraine\"[All Fields] OR \"migraines\"[All Fields] OR \"migraine s\"[All Fields] OR \"migraineous\"[All Fields] OR \"migrainers\"[All Fields] OR \"migrainous\"[All Fields]) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields])"
+      },
+      {
+        "query": "(magnesium OR magnesium oxide OR magnesium citrate OR magnesium sulfate) AND (migraine OR migraine disorders[MeSH]) AND (prevention OR prophylaxis OR preventive)",
+        "strategy": "Targeted search using magnesium forms, MeSH terms, and prevention-related keywords",
+        "total_hits": 180,
+        "returned": [
+          "40005053",
+          "26404370",
+          "28392498",
+          "32718032",
+          "40378325",
+          "25540137",
+          "26252585",
+          "30600979",
+          "19621856",
+          "23674807",
+          "29882776",
+          "41216917",
+          "29131326",
+          "41305676",
+          "30198804",
+          "39853578",
+          "26752497",
+          "39404918",
+          "40647320",
+          "10463349",
+          "8792038",
+          "8291477",
+          "25916335",
+          "39467289",
+          "36695287"
+        ],
+        "querytranslation": "(\"magnesium\"[Supplementary Concept] OR \"magnesium\"[All Fields] OR \"magnesium\"[MeSH Terms] OR \"magnesium s\"[All Fields] OR \"magnesiums\"[All Fields] OR (\"magnesium oxide\"[Supplementary Concept] OR \"magnesium oxide\"[All Fields] OR \"magnesium oxide\"[MeSH Terms] OR (\"magnesium\"[All Fields] AND \"oxide\"[All Fields])) OR (\"magnesium citrate\"[Supplementary Concept] OR \"magnesium citrate\"[All Fields]) OR (\"magnesium sulphate\"[All Fields] OR \"magnesium sulfate\"[Supplementary Concept] OR \"magnesium sulfate\"[All Fields] OR \"magnesium sulfate\"[MeSH Terms] OR (\"magnesium\"[All Fields] AND \"sulfate\"[All Fields]))) AND (\"migrain\"[All Fields] OR \"migraine disorders\"[MeSH Terms] OR (\"migraine\"[All Fields] AND \"disorders\"[All Fields]) OR \"migraine disorders\"[All Fields] OR \"migraine\"[All Fields] OR \"migraines\"[All Fields] OR \"migraine s\"[All Fields] OR \"migraineous\"[All Fields] OR \"migrainers\"[All Fields] OR \"migrainous\"[All Fields] OR \"migraine disorders\"[MeSH Terms]) AND (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields] OR (\"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prophylaxis\"[All Fields] OR \"prophylaxies\"[All Fields] OR \"prophylaxy\"[All Fields]) OR (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields]))"
+      },
+      {
+        "query": "(magnesium OR magnesium supplementation) AND (migraine disorders[MeSH]) AND (prophylaxis OR prevention) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+        "strategy": "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on magnesium for migraine prophylaxis",
+        "total_hits": 16,
+        "returned": [
+          "29131326",
+          "39404918",
+          "26752497",
+          "22895810",
+          "12786918",
+          "30764890",
+          "8792038",
+          "25916335",
+          "41998499",
+          "33827421",
+          "24875925",
+          "8902254",
+          "18705538",
+          "7959501",
+          "15447697",
+          "30798472"
+        ],
+        "querytranslation": "(\"magnesium\"[Supplementary Concept] OR \"magnesium\"[All Fields] OR \"magnesium\"[MeSH Terms] OR \"magnesium s\"[All Fields] OR \"magnesiums\"[All Fields] OR ((\"magnesium\"[Supplementary Concept] OR \"magnesium\"[All Fields] OR \"magnesium\"[MeSH Terms] OR \"magnesium s\"[All Fields] OR \"magnesiums\"[All Fields]) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields]))) AND \"migraine disorders\"[MeSH Terms] AND (\"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prophylaxis\"[All Fields] OR \"prophylaxies\"[All Fields] OR \"prophylaxy\"[All Fields] OR (\"prevent\"[All Fields] OR \"preventability\"[All Fields] OR \"preventable\"[All Fields] OR \"preventative\"[All Fields] OR \"preventatively\"[All Fields] OR \"preventatives\"[All Fields] OR \"prevented\"[All Fields] OR \"preventing\"[All Fields] OR \"prevention and control\"[MeSH Subheading] OR (\"prevention\"[All Fields] AND \"control\"[All Fields]) OR \"prevention and control\"[All Fields] OR \"prevention\"[All Fields] OR \"prevention s\"[All Fields] OR \"preventions\"[All Fields] OR \"preventive\"[All Fields] OR \"preventively\"[All Fields] OR \"preventives\"[All Fields] OR \"prevents\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type])"
+      },
+      {
+        "query": "(magnesium deficiency OR magnesium supplementation) AND (migraine OR headache) AND (frequency OR severity OR reduction) AND (clinical trial OR double-blind OR placebo)",
+        "strategy": "Search targeting clinical trials examining the effect of magnesium on migraine frequency and severity outcomes",
+        "total_hits": 17,
+        "returned": [
+          "26752497",
+          "39404918",
+          "25916335",
+          "9523054",
+          "30684032",
+          "17977161",
+          "35112219",
+          "1860787",
+          "36747270",
+          "22895810",
+          "34444861",
+          "18705538",
+          "8984087",
+          "33375459",
+          "11251702",
+          "14572304",
+          "6684167"
+        ],
+        "querytranslation": "(\"magnesium deficiency\"[MeSH Terms] OR (\"magnesium\"[All Fields] AND \"deficiency\"[All Fields]) OR \"magnesium deficiency\"[All Fields] OR ((\"magnesium\"[Supplementary Concept] OR \"magnesium\"[All Fields] OR \"magnesium\"[MeSH Terms] OR \"magnesium s\"[All Fields] OR \"magnesiums\"[All Fields]) AND (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields]))) AND (\"migrain\"[All Fields] OR \"migraine disorders\"[MeSH Terms] OR (\"migraine\"[All Fields] AND \"disorders\"[All Fields]) OR \"migraine disorders\"[All Fields] OR \"migraine\"[All Fields] OR \"migraines\"[All Fields] OR \"migraine s\"[All Fields] OR \"migraineous\"[All Fields] OR \"migrainers\"[All Fields] OR \"migrainous\"[All Fields] OR (\"headache\"[MeSH Terms] OR \"headache\"[All Fields] OR \"headaches\"[All Fields] OR \"headache s\"[All Fields])) AND (\"epidemiology\"[MeSH Subheading] OR \"epidemiology\"[All Fields] OR \"frequency\"[All Fields] OR \"epidemiology\"[MeSH Terms] OR \"frequence\"[All Fields] OR \"frequences\"[All Fields] OR \"frequencies\"[All Fields] OR (\"sever\"[All Fields] OR \"severe\"[All Fields] OR \"severed\"[All Fields] OR \"severely\"[All Fields] OR \"severer\"[All Fields] OR \"severes\"[All Fields] OR \"severing\"[All Fields] OR \"severities\"[All Fields] OR \"severity\"[All Fields] OR \"severs\"[All Fields]) OR (\"reduction\"[All Fields] OR \"reductions\"[All Fields])) AND (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields] OR (\"double blind method\"[MeSH Terms] OR (\"double blind\"[All Fields] AND \"method\"[All Fields]) OR \"double blind method\"[All Fields] OR (\"double\"[All Fields] AND \"blind\"[All Fields]) OR \"double blind\"[All Fields]) OR (\"placeboes\"[All Fields] OR \"placebos\"[Supplementary Concept] OR \"placebos\"[All Fields] OR \"placebo\"[All Fields] OR \"placebos\"[MeSH Terms]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "26752497",
+        "title": "Effects of Intravenous and Oral Magnesium on Reducing Migraine: A Meta-analysis of Randomized Controlled Trials.",
+        "year": 2016,
+        "score": 22,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          17,
+          3,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39404918",
+        "title": "Effects of selected dietary supplements on migraine prophylaxis: A systematic review and dose-response meta-analysis of randomized controlled trials.",
+        "year": 2025,
+        "score": 22,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          22,
+          18,
+          2,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25916335",
+        "title": "Improvement of migraine symptoms with a proprietary supplement containing riboflavin, magnesium and Q10: a randomized, placebo-controlled, double-blind, multicenter trial.",
+        "year": 2015,
+        "score": 18,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          23,
+          8,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29131326",
+        "title": "Magnesium in Migraine Prophylaxis-Is There an Evidence-Based Rationale? A Systematic Review.",
+        "year": 2018,
+        "score": 17,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          4,
+          13,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40005053",
+        "title": "Magnesium and Migraine.",
+        "year": 2025,
+        "score": 16,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26404370",
+        "title": "Magnesium in Prevention and Therapy.",
+        "year": 2015,
+        "score": 14,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23674807",
+        "title": "Magnesium in disease prevention and overall health.",
+        "year": 2013,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          3,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28392498",
+        "title": "Magnesium in the gynecological practice: a literature review.",
+        "year": 2017,
+        "score": 10,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32718032",
+        "title": "Magnesium and Pain.",
+        "year": 2020,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          9,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22895810",
+        "title": "The effects of magnesium, L-carnitine, and concurrent magnesium-L-carnitine supplementation in migraine prophylaxis.",
+        "year": 2012,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          10
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41216917",
+        "title": "Magnesium supplementation for migraine prophylaxis.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          12
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26252585",
+        "title": "Preventive Migraine Treatment.",
+        "year": 2015,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30600979",
+        "title": "Migraine Headache Prophylaxis.",
+        "year": 2019,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          10,
+          8
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25540137",
+        "title": "Magnesium in man: implications for health and disease.",
+        "year": 2015,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          11,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40378325",
+        "title": "Migraine Headache Prophylaxis.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          12,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40647320",
+        "title": "The Role of Magnesium in Depression, Migraine, Alzheimer's Disease, and Cognitive Health: A Comprehensive Review.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          13,
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19621856",
+        "title": "Therapeutic uses of magnesium.",
+        "year": 2009,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          14,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29882776",
+        "title": "The Role of Magnesium in Neurological Disorders.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          15,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41305676",
+        "title": "Magnesium: Health Effects, Deficiency Burden, and Future Public Health Directions.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          16,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30198804",
+        "title": "Treating status migrainosus in the emergency setting: what is the best strategy?",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          19,
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39853578",
+        "title": "Nutraceuticals and Headache 2024: Riboflavin, Coenzyme Q10, Feverfew, Magnesium, Melatonin, and Butterbur.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          20,
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39467289",
+        "title": "2023 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for the Management of Headache.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          23,
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36695287",
+        "title": "Migraine treatment in pregnancy: A survey of comfort and treatment practices of women's healthcare providers.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          24,
+          25
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8792038",
+        "title": "Prophylaxis of migraine with oral magnesium: results from a prospective, multi-center, placebo-controlled and double-blind randomized study.",
+        "year": 1996,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          21,
+          7
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18705538",
+        "title": "The effects of magnesium prophylaxis in migraine without aura.",
+        "year": 2008,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          13,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9523054",
+        "title": "Role of magnesium in the pathogenesis and treatment of migraines.",
+        "year": 1998,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10065508",
+        "title": "[Migraine and prevention of migraine: the value of magnesium].",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39539367",
+        "title": "Practical supplements for prevention and management of migraine attacks: a narrative review.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31691193",
+        "title": "The Role of Magnesium in Pathophysiology and Migraine Treatment.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10463349",
+        "title": "Antimigraine drugs.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8291477",
+        "title": "Migraine and pregnancy.",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12786918",
+        "title": "Oral magnesium oxide prophylaxis of frequent migrainous headache in children: a randomized, double-blind, placebo-controlled trial.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30764890",
+        "title": "Vitamins and Minerals for Migraine Prophylaxis: A Systematic Review and Meta-analysis.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41998499",
+        "title": "Sex-specific management of migraine a systematic review and consensus statement from the European Headache Federation (EHF).",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Consensus Statement"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33827421",
+        "title": "Comparative study of magnesium, sodium valproate, and concurrent magnesium-sodium valproate therapy in the prevention of migraine headaches: a randomized controlled double-blind trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24875925",
+        "title": "Canadian Headache Society systematic review and recommendations on the treatment of migraine pain in emergency settings.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8902254",
+        "title": "Magnesium in the prophylaxis of migraine--a double-blind placebo-controlled study.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7959501",
+        "title": "[Magnesium in migraine. Results of a multicenter pilot study].",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "English Abstract",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15447697",
+        "title": "A combination of riboflavin, magnesium, and feverfew for migraine prophylaxis: a randomized trial.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30798472",
+        "title": "The efficacy of magnesium oxide and sodium valproate in prevention of migraine headache: a randomized, controlled, double-blind, crossover study.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30684032",
+        "title": "Magnesium and health outcomes: an umbrella review of systematic reviews and meta-analyses of observational and intervention studies.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17977161",
+        "title": "Menstrually related migraine: breaking the cycle in your clinical practice.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35112219",
+        "title": "Artificial intelligence analysis to explore synchronize exercise, cobalamin, and magnesium as new actors to therapeutic of migraine symptoms: a randomized, placebo-controlled trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1860787",
+        "title": "Magnesium prophylaxis of menstrual migraine: effects on intracellular magnesium.",
+        "year": 1991,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36747270",
+        "title": "The effect of vitamin D and magnesium supplementation on clinical symptoms and serum inflammatory and oxidative stress markers in patients with COVID-19: a structured summary of a study protocol for a randomized controlled trial.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34444861",
+        "title": "Migraine and Its Association with Hyperactivity of Cell Membranes in the Course of Latent Magnesium Deficiency-Preliminary Study of the Importance of the Latent Tetany Presence in the Migraine Pathogenesis.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8984087",
+        "title": "Intravenous magnesium sulfate rapidly alleviates headaches of various types.",
+        "year": 1996,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33375459",
+        "title": "Open Label Prospective Experience of Supplementation with a Fixed Combination of Magnesium, Vitamin B2, Feverfew, Andrographis Paniculata and Coenzyme Q10 for Episodic Migraine Prophylaxis.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11251702",
+        "title": "Efficacy of intravenous magnesium sulfate in the treatment of acute migraine attacks.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14572304",
+        "title": "Effect of magnesium, high altitude and acute mountain sickness on blood flow velocity in the middle cerebral artery.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6684167",
+        "title": "Nutritional factors in the etiology of the premenstrual tension syndromes.",
+        "year": 1983,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 22.73,
+      "retrieval_s": 4.33,
+      "translation_s": 37.28,
+      "synthesis_s": 41.99,
+      "synthesis_first_token_s": 23.38,
+      "total_s": 106.33,
+      "crossexam_s": 13.15,
+      "total_with_crossexam_net_s": 63.82
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 314,
+        "output_tokens": 258,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2251,
+        "output_tokens": 1089,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 5304,
+        "output_tokens": 730,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 5938,
+        "output_tokens": 785,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 55.67
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Yes, magnesium likely helps prevent migraine.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Multiple meta-analyses of randomized controlled trials show that oral magnesium supplements reduce both the frequency and intensity of migraine attacks [PMID: 26752497, PMID: 39404918].",
+          "section": "The short answer",
+          "pmids": [
+            "26752497",
+            "39404918"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "The evidence is consistent enough that Canadian headache guidelines give magnesium citrate a strong recommendation for migraine prevention [PMID: 26252585], though a rigorous systematic review rated it only \"possibly effective\" (Grade C) due to limited high-quality trials [PMID: 29131326].",
+          "section": "The short answer",
+          "pmids": [
+            "26252585",
+            "29131326"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Oral magnesium reduces migraine frequency and severity.** A meta-analysis of 10 trials (789 participants) found significant reductions in both attack frequency (OR = 0.20) and intensity (OR = 0.27) [PMID: 26752497].",
+          "section": "Key findings",
+          "pmids": [
+            "26752497"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "789",
+              "value": 789,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.20",
+              "value": 0.2,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.27",
+              "value": 0.27,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**A dose-response meta-analysis confirmed the benefit.** Magnesium cut attacks by about 2.5 per month, reduced severity, and decreased monthly migraine days by ~1.7 days versus placebo [PMID: 39404918].",
+          "section": "Key findings",
+          "pmids": [
+            "39404918"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2.5",
+              "value": 2.5,
+              "decimals": 1,
+              "found": true
+            },
+            {
+              "raw": "1.7",
+              "value": 1.7,
+              "decimals": 1,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**However, the quality of individual trials is mixed.** A systematic review of five placebo-controlled trials found only one of two high-quality studies showed significant benefit; the evidence grade was C — \"possibly effective\" [PMID: 29131326].",
+          "section": "Key findings",
+          "pmids": [
+            "29131326"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**600 mg magnesium dicitrate appears to be the best-studied dose** and is considered safe and cost-effective [PMID: 29131326]. Magnesium oxide at 500 mg/day also showed benefit in one trial [PMID: 22895810].",
+          "section": "Key findings",
+          "pmids": [
+            "29131326",
+            "22895810"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "600",
+              "value": 600,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "500",
+              "value": 500,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**A combination supplement (magnesium + riboflavin + CoQ10)** significantly reduced migraine pain intensity and disability scores versus placebo, though the reduction in migraine days narrowly missed statistical significance [PMID: 25916335].",
+          "section": "Key findings",
+          "pmids": [
+            "25916335"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**The Canadian Headache Society gives magnesium citrate a strong recommendation** for migraine prevention alongside established drugs like topiramate and propranolol [PMID: 26252585].",
+          "section": "Key findings",
+          "pmids": [
+            "26252585"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Optimal dose, form, and duration** are not firmly established. Different trials used different magnesium salts (oxide, citrate, dicitrate) making direct comparisons difficult [PMID: 29131326].",
+          "section": "What is unknown",
+          "pmids": [
+            "29131326"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Who benefits most** is unclear — no good data on whether baseline magnesium levels predict response, or how results differ by age, sex, or migraine subtype. A Cochrane review protocol has been registered to address this but is not yet completed [PMID: 41216917].",
+          "section": "What is unknown",
+          "pmids": [
+            "41216917"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Long-term safety and effectiveness** beyond 3–4 months of supplementation have not been well studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple meta-analyses agree on the direction of benefit, but the underlying trials are small, use varying magnesium forms and doses, and some have methodological weaknesses.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The upcoming Cochrane review should provide a more definitive answer.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 8,
+        "numbers_matched": 8,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Yes, magnesium likely helps prevent migraine.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Multiple meta-analyses of randomized controlled trials show that oral magnesium supplements reduce both the frequency and intensity of migraine attacks [PMID: 26752497, PMID: 39404918].",
+          "section": "The short answer",
+          "pmids": [
+            "26752497",
+            "39404918"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "The evidence is consistent enough that Canadian headache guidelines give magnesium citrate a strong recommendation for migraine prevention [PMID: 26252585], though a rigorous systematic review rated it only \"possibly effective\" (Grade C) due to limited high-quality trials [PMID: 29131326].",
+          "section": "The short answer",
+          "pmids": [
+            "26252585",
+            "29131326"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Oral magnesium reduces migraine frequency and severity.** A meta-analysis of 10 trials (789 participants) found significant reductions in both attack frequency (OR = 0.20) and intensity (OR = 0.27) [PMID: 26752497].",
+          "section": "Key findings",
+          "pmids": [
+            "26752497"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "789",
+              "value": 789,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.20",
+              "value": 0.2,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.27",
+              "value": 0.27,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**A dose-response meta-analysis confirmed the benefit.** Magnesium supplementation reduced migraine attacks (MD = −2.51), severity (MD = −0.88), and monthly migraine days (MD = −1.66) compared with control [PMID: 39404918].",
+          "section": "Key findings",
+          "pmids": [
+            "39404918"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "2.51",
+              "value": 2.51,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.88",
+              "value": 0.88,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "1.66",
+              "value": 1.66,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**However, the quality of individual trials is mixed.** A systematic review of five placebo-controlled trials found only one of two Class I evidence trials showed a significant reduction in migraine attacks; the evidence grade was C — \"possibly effective\" [PMID: 29131326].",
+          "section": "Key findings",
+          "pmids": [
+            "29131326"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**600 mg magnesium dicitrate appears to be the best-studied dose** and is considered safe and cost-effective [PMID: 29131326]. Magnesium oxide at 500 mg/day also showed significant effects on migraine indicators in one trial of 133 migraineurs [PMID: 22895810].",
+          "section": "Key findings",
+          "pmids": [
+            "29131326",
+            "22895810"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "600",
+              "value": 600,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "500",
+              "value": 500,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "133",
+              "value": 133,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**A combination supplement (magnesium + riboflavin + CoQ10)** significantly reduced migraine pain intensity and disability scores (HIT-6) versus placebo in 130 adult migraineurs, though the reduction in migraine days did not reach statistical significance (p = 0.23 vs. placebo) [PMID: 25916335].",
+          "section": "Key findings",
+          "pmids": [
+            "25916335"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "6",
+              "value": 6,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "130",
+              "value": 130,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.23",
+              "value": 0.23,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**The Canadian Headache Society gives magnesium citrate a strong recommendation** for migraine prevention alongside established drugs like topiramate and propranolol [PMID: 26252585].",
+          "section": "Key findings",
+          "pmids": [
+            "26252585"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Optimal dose, form, and duration** are not firmly established. Different trials used different magnesium salts (oxide, citrate, dicitrate) making direct comparisons difficult [PMID: 29131326].",
+          "section": "What is unknown",
+          "pmids": [
+            "29131326"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Who benefits most** is unclear — no good data on whether baseline magnesium levels predict response, or how results differ by age, sex, or migraine subtype. A Cochrane review protocol has been registered to address these questions but is not yet completed [PMID: 41216917].",
+          "section": "What is unknown",
+          "pmids": [
+            "41216917"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Long-term safety and effectiveness** beyond 3–4 months of supplementation have not been well studied.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "Multiple meta-analyses agree on the direction of benefit, but the underlying trials are small, use varying magnesium forms and doses, and some have methodological weaknesses.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The upcoming Cochrane review should provide a more definitive answer.",
+          "section": "Confidence: Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 13,
+        "numbers_matched": 13,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T115",
+  "question": "Can magnesium help prevent migraine?",
+  "captured_at": "2026-12-01T18:58:22Z"
+}

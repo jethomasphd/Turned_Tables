@@ -1,0 +1,447 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Yes, **Dupixent (dupilumab) can treat eczema**. Here are the key details:\n\n## FDA-Approved for Eczema\n\nDupixent (dupilumab) is an FDA-approved prescription medication that is primarily used to treat moderate-to-severe eczema, or atopic dermatitis, in adults and children ages 6 months and older. [1] Dupilumab first gained FDA approval on March 28, 2017, for eczema, [2] and it was the first ever biologic approved for eczema. [3]\n\n## Who Is It For?\n\nDupixent is FDA-approved to treat moderate to severe eczema in adults, children, and infants who aren't getting better with other eczema medications or who can't take other types of eczema medications. [4]\n\n## How It Works\n\nIt works by blocking specific proteins in the immune system that cause swelling and irritation. [5] Dupixent works to decrease that inflammatory response and improve eczema symptoms. [4] Dupixent works under the skin, continuously treating eczema—even between flare-ups. [6]\n\n## How Effective Is It?\n\nIn clinical trials, patients with eczema who took Dupixent saw a meaningful improvement in their symptoms compared to those who took the placebo. After 16 weeks, nearly half of those with moderate to severe atopic dermatitis had at least a 75% improvement in their symptoms after taking Dupixent, and those improvements largely held up over time. [7]\n\n## How Quickly Does It Work?\n\nDupixent typically starts working in 2–4 weeks for conditions like eczema, asthma, and nasal polyps. [2]\n\n## Important Caveats\n\nDupixent is not a cure for eczema; however, it does effectively reduce symptoms in the majority of people prescribed it. Dupixent significantly reduces itching, skin appearance, the frequency of eczema flares, sleep, and quality of life in most people. [2]\n\nOften, people use Dupixent along with topical corticosteroids that they apply to their skin to treat atopic dermatitis. [5]\n\nAs with any prescription medication, you should consult with a healthcare provider to determine if Dupixent is appropriate for your situation.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.goodrx.com/dupixent/dupixent-uses",
+      "title": "What Is Dupixent (dupulimab) Used for? - GoodRx",
+      "page_age": "213 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://plushcare.com/eczema-treatment-online/dupixent",
+      "title": "Dupixent for Eczema: How it works, alternatives, and help with referrals",
+      "page_age": "611 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.dupixent.com/atopicdermatitis/",
+      "title": "DUPIXENT® (dupilumab) for Moderate-to-Severe Eczema that is Uncontrolled",
+      "page_age": "1498 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.dupixent.com/atopicdermatitis/why-dupixent/how-dupixent-works",
+      "title": "How DUPIXENT® (dupilumab) Works for Eczema",
+      "page_age": null
+    },
+    {
+      "rank": 5,
+      "url": "https://www.drugs.com/dupixent.html",
+      "title": "Dupixent: Uses, Dosage, Side Effects, Warnings - Drugs.com",
+      "page_age": "72 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.drugs.com/dupilumab.html",
+      "title": "Dupilumab (Dupixent): Uses, Dosage, Side Effects, Warnings - Drugs.com",
+      "page_age": "40 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.goodrx.com/conditions/eczema/biologics-for-eczema",
+      "title": "Biologics for Eczema: A Comparison of Dupixent, Adbry, and More - GoodRx",
+      "page_age": "263 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.medicalnewstoday.com/articles/drugs-dupixent",
+      "title": "Dupixent (dupilumab) injections: Uses, side effects, dosage, and cost",
+      "page_age": "235 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.webmd.com/skin-problems-and-treatments/eczema/features/dupixent-expert-perspective",
+      "title": "Dupixent: An Expert's Perspective",
+      "page_age": "55 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://plushcare.com/eczema-treatment-online/dupixent",
+      "title": "Dupixent for Eczema: How it works, alternatives, and help with referrals"
+    },
+    {
+      "n": 2,
+      "url": "https://www.drugs.com/dupilumab.html",
+      "title": "Dupilumab (Dupixent): Uses, Dosage, Side Effects, Warnings - Drugs.com"
+    },
+    {
+      "n": 3,
+      "url": "https://www.goodrx.com/conditions/eczema/biologics-for-eczema",
+      "title": "Biologics for Eczema: A Comparison of Dupixent, Adbry, and More - GoodRx"
+    },
+    {
+      "n": 4,
+      "url": "https://www.goodrx.com/dupixent/dupixent-uses",
+      "title": "What Is Dupixent (dupulimab) Used for? - GoodRx"
+    },
+    {
+      "n": 5,
+      "url": "https://www.medicalnewstoday.com/articles/drugs-dupixent",
+      "title": "Dupixent (dupilumab) injections: Uses, side effects, dosage, and cost"
+    },
+    {
+      "n": 6,
+      "url": "https://www.dupixent.com/atopicdermatitis/why-dupixent/how-dupixent-works",
+      "title": "How DUPIXENT® (dupilumab) Works for Eczema"
+    },
+    {
+      "n": 7,
+      "url": "https://www.webmd.com/skin-problems-and-treatments/eczema/features/dupixent-expert-perspective",
+      "title": "Dupixent: An Expert's Perspective"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Dupixent (dupilumab) is an FDA-approved prescription medication that is primarily used to treat moderate-to-severe eczema, or atopic dermatitis, in adults and children ages 6 months and older.",
+      "cited_text": "Dupixent (dupilumab) is an FDA-approved prescription medication that is **primarily used to treat moderate to severe eczema**, or atopic dermatitis, i..."
+    },
+    {
+      "n": 2,
+      "text": "Dupilumab first gained FDA approval on March 28, 2017, for eczema,",
+      "cited_text": "Dupilumab first gained FDA approval on March 28, 2017, for eczema. "
+    },
+    {
+      "n": 3,
+      "text": "and it was the first ever biologic approved for eczema.",
+      "cited_text": "It was also the first ever biologic approved for eczema.\n\n"
+    },
+    {
+      "n": 4,
+      "text": "Dupixent is FDA-approved to treat moderate to severe eczema in adults, children, and infants who aren't getting better with other eczema medications or who can't take other types of eczema medications.",
+      "cited_text": "Dupixent is FDA-approved to treat moderate to severe eczema in adults, children, and infants who:\n\n- Aren’t getting better with other eczema medicatio..."
+    },
+    {
+      "n": 5,
+      "text": "It works by blocking specific proteins in the immune system that cause swelling and irritation.",
+      "cited_text": "It works by blocking specific proteins in the immune system that cause swelling and irritation."
+    },
+    {
+      "n": 4,
+      "text": "Dupixent works to decrease that inflammatory response and improve eczema symptoms.",
+      "cited_text": "### Eczema\n\nDupixent works to decrease that inflammatory response and improve eczema symptoms.\n\n"
+    },
+    {
+      "n": 6,
+      "text": "Dupixent works under the skin, continuously treating eczema—even between flare-ups.",
+      "cited_text": "**DUPIXENT works under the skin, continuously treating eczema—even between flare-ups."
+    },
+    {
+      "n": 7,
+      "text": "In clinical trials, patients with eczema who took Dupixent saw a meaningful improvement in their symptoms compared to those who took the placebo. After 16 weeks, nearly half of those with moderate to severe atopic dermatitis had at least a 75% improvement in their symptoms after taking Dupixent, and those improvements largely held up over time.",
+      "cited_text": "# Dupixent: An Expert's Perspective\nIn clinical trials, patients with eczema who took Dupixent saw a meaningful improvement in their symptoms compared..."
+    },
+    {
+      "n": 2,
+      "text": "Dupixent typically starts working in 2–4 weeks for conditions like eczema, asthma, and nasal polyps.",
+      "cited_text": "Dupixent typically starts working in 2–4 weeks for conditions like eczema, asthma, and nasal polyps.\n\n"
+    },
+    {
+      "n": 2,
+      "text": "Dupixent is not a cure for eczema; however, it does effectively reduce symptoms in the majority of people prescribed it. Dupixent significantly reduces itching, skin appearance, the frequency of eczema flares, sleep, and quality of life in most people.",
+      "cited_text": "Dupixent is not a cure for eczema; however, it does effectively reduce symptoms in the majority of people prescribed it. Dupixent significantly reduce..."
+    },
+    {
+      "n": 5,
+      "text": "Often, people use Dupixent along with topical corticosteroids that they apply to their skin to treat atopic dermatitis.",
+      "cited_text": "Often, people use Dupixent along with topical corticosteroids that they apply to their skin to treat atopic dermatitis. "
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 14.39,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 11589,
+      "output_tokens": 751,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01THVbKvmeLHhb8NhqWwBmSH",
+        "input": {
+          "query": "Dupixent treat eczema"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "213 days ago",
+            "title": "What Is Dupixent (dupulimab) Used for? - GoodRx",
+            "type": "web_search_result",
+            "url": "https://www.goodrx.com/dupixent/dupixent-uses"
+          },
+          {
+            "page_age": "611 days ago",
+            "title": "Dupixent for Eczema: How it works, alternatives, and help with referrals",
+            "type": "web_search_result",
+            "url": "https://plushcare.com/eczema-treatment-online/dupixent"
+          },
+          {
+            "page_age": "1498 days ago",
+            "title": "DUPIXENT® (dupilumab) for Moderate-to-Severe Eczema that is Uncontrolled",
+            "type": "web_search_result",
+            "url": "https://www.dupixent.com/atopicdermatitis/"
+          },
+          {
+            "title": "How DUPIXENT® (dupilumab) Works for Eczema",
+            "type": "web_search_result",
+            "url": "https://www.dupixent.com/atopicdermatitis/why-dupixent/how-dupixent-works"
+          },
+          {
+            "page_age": "72 days ago",
+            "title": "Dupixent: Uses, Dosage, Side Effects, Warnings - Drugs.com",
+            "type": "web_search_result",
+            "url": "https://www.drugs.com/dupixent.html"
+          },
+          {
+            "page_age": "40 days ago",
+            "title": "Dupilumab (Dupixent): Uses, Dosage, Side Effects, Warnings - Drugs.com",
+            "type": "web_search_result",
+            "url": "https://www.drugs.com/dupilumab.html"
+          },
+          {
+            "page_age": "263 days ago",
+            "title": "Biologics for Eczema: A Comparison of Dupixent, Adbry, and More - GoodRx",
+            "type": "web_search_result",
+            "url": "https://www.goodrx.com/conditions/eczema/biologics-for-eczema"
+          },
+          {
+            "page_age": "235 days ago",
+            "title": "Dupixent (dupilumab) injections: Uses, side effects, dosage, and cost",
+            "type": "web_search_result",
+            "url": "https://www.medicalnewstoday.com/articles/drugs-dupixent"
+          },
+          {
+            "page_age": "55 days ago",
+            "title": "Dupixent: An Expert's Perspective",
+            "type": "web_search_result",
+            "url": "https://www.webmd.com/skin-problems-and-treatments/eczema/features/dupixent-expert-perspective"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01THVbKvmeLHhb8NhqWwBmSH",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "Yes, **Dupixent (dupilumab) can treat eczema**. Here are the key details:\n\n## FDA-Approved for Eczema\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Dupixent (dupilumab) is an FDA-approved prescription medication that is **primarily used to treat moderate to severe eczema**, or atopic dermatitis, i...",
+            "title": "Dupixent for Eczema: How it works, alternatives, and help with referrals",
+            "type": "web_search_result_location",
+            "url": "https://plushcare.com/eczema-treatment-online/dupixent"
+          }
+        ],
+        "text": "Dupixent (dupilumab) is an FDA-approved prescription medication that is primarily used to treat moderate-to-severe eczema, or atopic dermatitis, in adults and children ages 6 months and older.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Dupilumab first gained FDA approval on March 28, 2017, for eczema. ",
+            "title": "Dupilumab (Dupixent): Uses, Dosage, Side Effects, Warnings - Drugs.com",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/dupilumab.html"
+          }
+        ],
+        "text": "Dupilumab first gained FDA approval on March 28, 2017, for eczema,",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "It was also the first ever biologic approved for eczema.\n\n",
+            "title": "Biologics for Eczema: A Comparison of Dupixent, Adbry, and More - GoodRx",
+            "type": "web_search_result_location",
+            "url": "https://www.goodrx.com/conditions/eczema/biologics-for-eczema"
+          }
+        ],
+        "text": "and it was the first ever biologic approved for eczema.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Who Is It For?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Dupixent is FDA-approved to treat moderate to severe eczema in adults, children, and infants who:\n\n- Aren’t getting better with other eczema medicatio...",
+            "title": "What Is Dupixent (dupulimab) Used for? - GoodRx",
+            "type": "web_search_result_location",
+            "url": "https://www.goodrx.com/dupixent/dupixent-uses"
+          }
+        ],
+        "text": "Dupixent is FDA-approved to treat moderate to severe eczema in adults, children, and infants who aren't getting better with other eczema medications or who can't take other types of eczema medications.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## How It Works\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "It works by blocking specific proteins in the immune system that cause swelling and irritation.",
+            "title": "Dupixent (dupilumab) injections: Uses, side effects, dosage, and cost",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/drugs-dupixent"
+          }
+        ],
+        "text": "It works by blocking specific proteins in the immune system that cause swelling and irritation.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Eczema\n\nDupixent works to decrease that inflammatory response and improve eczema symptoms.\n\n",
+            "title": "What Is Dupixent (dupulimab) Used for? - GoodRx",
+            "type": "web_search_result_location",
+            "url": "https://www.goodrx.com/dupixent/dupixent-uses"
+          }
+        ],
+        "text": "Dupixent works to decrease that inflammatory response and improve eczema symptoms.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**DUPIXENT works under the skin, continuously treating eczema—even between flare-ups.",
+            "title": "How DUPIXENT® (dupilumab) Works for Eczema",
+            "type": "web_search_result_location",
+            "url": "https://www.dupixent.com/atopicdermatitis/why-dupixent/how-dupixent-works"
+          }
+        ],
+        "text": "Dupixent works under the skin, continuously treating eczema—even between flare-ups.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## How Effective Is It?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Dupixent: An Expert's Perspective\nIn clinical trials, patients with eczema who took Dupixent saw a meaningful improvement in their symptoms compared...",
+            "title": "Dupixent: An Expert's Perspective",
+            "type": "web_search_result_location",
+            "url": "https://www.webmd.com/skin-problems-and-treatments/eczema/features/dupixent-expert-perspective"
+          }
+        ],
+        "text": "In clinical trials, patients with eczema who took Dupixent saw a meaningful improvement in their symptoms compared to those who took the placebo. After 16 weeks, nearly half of those with moderate to severe atopic dermatitis had at least a 75% improvement in their symptoms after taking Dupixent, and those improvements largely held up over time.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## How Quickly Does It Work?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Dupixent typically starts working in 2–4 weeks for conditions like eczema, asthma, and nasal polyps.\n\n",
+            "title": "Dupilumab (Dupixent): Uses, Dosage, Side Effects, Warnings - Drugs.com",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/dupilumab.html"
+          }
+        ],
+        "text": "Dupixent typically starts working in 2–4 weeks for conditions like eczema, asthma, and nasal polyps.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Important Caveats\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Dupixent is not a cure for eczema; however, it does effectively reduce symptoms in the majority of people prescribed it. Dupixent significantly reduce...",
+            "title": "Dupilumab (Dupixent): Uses, Dosage, Side Effects, Warnings - Drugs.com",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/dupilumab.html"
+          }
+        ],
+        "text": "Dupixent is not a cure for eczema; however, it does effectively reduce symptoms in the majority of people prescribed it. Dupixent significantly reduces itching, skin appearance, the frequency of eczema flares, sleep, and quality of life in most people.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Often, people use Dupixent along with topical corticosteroids that they apply to their skin to treat atopic dermatitis. ",
+            "title": "Dupixent (dupilumab) injections: Uses, side effects, dosage, and cost",
+            "type": "web_search_result_location",
+            "url": "https://www.medicalnewstoday.com/articles/drugs-dupixent"
+          }
+        ],
+        "text": "Often, people use Dupixent along with topical corticosteroids that they apply to their skin to treat atopic dermatitis.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nAs with any prescription medication, you should consult with a healthcare provider to determine if Dupixent is appropriate for your situation.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T118",
+  "question": "Can dupixent treat eczema?",
+  "captured_at": "2026-12-01T19:02:18Z"
+}

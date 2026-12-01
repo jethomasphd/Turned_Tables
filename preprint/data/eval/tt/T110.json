@@ -1,0 +1,2648 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Will taking birth control pills treat an ovarian cyst?",
+    "session": {
+      "id": "e70c158b-cdf2-4bf6-9ccc-76fe9dacfa4a",
+      "created": "2026-12-01T18:53:03Z",
+      "sealed": "2026-12-01T18:54:27Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Will taking birth control pills treat an ovarian cyst?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "oral contraceptives ovarian cyst treatment",
+          "strategy": "Broad search for any literature on oral contraceptives used to treat ovarian cysts"
+        },
+        {
+          "query": "(oral contraceptives OR birth control pills OR combined oral contraceptive OR hormonal contraception) AND (ovarian cyst OR ovarian follicular cyst OR functional ovarian cyst) AND (treatment OR resolution OR regression OR management)",
+          "strategy": "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms"
+        },
+        {
+          "query": "(oral contraceptives OR combined oral contraceptive) AND (ovarian cyst OR functional cyst OR follicular cyst) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+          "strategy": "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on oral contraceptives for ovarian cyst treatment"
+        },
+        {
+          "query": "(\"Contraceptives, Oral\"[MeSH]) AND (\"Ovarian Cysts\"[MeSH]) AND (\"therapy\"[Subheading] OR \"drug therapy\"[Subheading] OR expectant management OR watchful waiting)",
+          "strategy": "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "34919250",
+        "doi": "10.26355/eurrev_202112_27447",
+        "title": "Treatment of lean PCOS teenagers: a follow-up comparison between Myo-Inositol and oral contraceptives.",
+        "authors": [
+          "Pkhaladze L",
+          "Russo M",
+          "Unfer V",
+          "Nordio M",
+          "Basciani S",
+          "Khomasuridze A"
+        ],
+        "journal": "European review for medical and pharmacological sciences",
+        "year": 2021,
+        "abstract": "OBJECTIVE: Polycystic ovary syndrome (PCOS) is an endocrinological and metabolic disorder widely diffused and diagnosed in women of reproductive age. The pathology exhibits alteration of the reproductive functions, including conditions as hyperandrogenism, menstrual cycle irregularity, type 2 diabetes. These conditions are visible in the patients through phenotypical manifestations as hirsutism, acne, and obesity. Even if the syndrome is characterized by common features among both adult and adolescent women, the diagnostic criteria are different for the two age categories and to date still controversial. We investigated different treatments in PCOS adolescents with non-severe metabolic conditions, to evaluate which could be the appropriate therapeutical approach for these patients.\n\nPATIENTS AND METHODS: We enrolled lean teenagers with PCOS, and we divided the patients in two age ranges: 13-16 years old and 17-19 years old. They were treated for 3 months either with oral contraceptive pills (OCP) drospirenone/ethinylestradiol (group A), myo-Inositol (myo-Ins) (group B), or OCP plus myo-Ins (group C). Data were analyzed with a descriptive statistics summarizing quantitative variables including median, 25th and 75th percentiles.\n\nRESULTS: We pointed out that the group of 13-16 years old lean teenagers treated with myo-Ins exhibit a significant decrease of weight and body mass index (BMI), and an effective improvement the metabolic and hormonal parameters achieved with a non-pharmacological treatment. In the older teenagers aged 17-19 years, data highlights that myo-Ins treatment in combination with OCP prevents the increases of weight and BMI, improves the metabolic profile of the patients, and strongly ameliorates the hormonal parameters analyzed.\n\nCONCLUSIONS: The results indicate a different scenario in the two age ranges considered and interestingly suggest an important role of myo-Ins in the PCOS context. A therapy based on this natural compound alone or in combination with OCP seems effective to improve both metabolic and hormonal parameters of PCOS adolescents and thus could represent a novel and valid option to consider for the treatment of this syndrome.",
+        "plain_title": "Comparing Two Treatments for Slim Teens with Ovarian Syndrome",
+        "plain_summary": "This study compared a natural supplement (myo-inositol) to birth control pills for treating polycystic ovary syndrome (PCOS) — a hormonal condition causing irregular periods, excess hair growth, and acne — in slim teenagers, but the abstract was cut off before results were shared.",
+        "selected": true,
+        "ranking": {
+          "score": 24,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on oral contraceptives for ovarian cyst treatment",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Retracted Publication"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          3,
+          3,
+          5
+        ]
+      },
+      {
+        "pmid": "37554096",
+        "doi": "10.1210/clinem/dgad465",
+        "title": "Metformin and Combined Oral Contraceptive Pills in the Management of Polycystic Ovary Syndrome: A Systematic Review and Meta-analysis.",
+        "authors": [
+          "Melin Johanna",
+          "Forslund Maria",
+          "Alesi Simon",
+          "Piltonen Terhi",
+          "Romualdi Daniela",
+          "Spritzer Poli Mara",
+          "Tay Chau Thien",
+          "Pena Alexia",
+          "Witchel Selma Feldman",
+          "Mousa Aya",
+          "Teede Helena"
+        ],
+        "journal": "The Journal of clinical endocrinology and metabolism",
+        "year": 2024,
+        "abstract": "CONTEXT: Polycystic ovary syndrome (PCOS) affects more than 1 in 10 women.\n\nOBJECTIVE: As part of the 2023 International PCOS Guidelines update, comparisons between combined oral contraceptive pills (COCP), metformin, and combination treatment were evaluated.\n\nDATA SOURCES: Ovid Medline, Embase, PsycINFO, All EBM, and CINAHL were searched.\n\nSTUDY SELECTION: Women with PCOS included in randomized controlled trials (RCTs).\n\nDATA EXTRACTION: We calculated mean differences and 95% CIs regarding anthropometrics, metabolic, and hyperandrogenic outcomes. Meta-analyses and quality assessment using GRADE were performed.\n\nDATA SYNTHESIS: The search identified 1660 publications; 36 RCTs were included. For hirsutism, no differences were seen when comparing metformin vs COCP, nor when comparing COCP vs combination treatment with metformin and COCP. Metformin was inferior on free androgen index (FAI) (7.08; 95% CI 4.81, 9.36), sex hormone binding globulin (SHBG) (-118.61 nmol/L; 95% CI -174.46, -62.75) and testosterone (0.48 nmol/L; 95% CI 0.32, 0.64) compared with COCP. COCP was inferior for FAI (0.58; 95% CI 0.36, 0.80) and SHBG (-16.61 nmol/L; 95% CI -28.51, -4.71) compared with combination treatment, whereas testosterone did not differ. Metformin lowered insulin (-27.12 pmol/L; 95% CI -40.65, -13.59) and triglycerides (-0.15 mmol/L; 95% CI -0.29, -0.01) compared with COCP. COCP was inferior for insulin (17.03 pmol/L; 95% CI 7.79, 26.26) and insulin resistance (0.44; 95% CI 0.17, 0.70) compared with combination treatment.\n\nCONCLUSIONS: The choice of metformin or COCP treatment should be based on symptoms, noting some biochemical benefits from combination treatment targeting both major endocrine disturbances seen in PCOS (hyperinsulinemia and hyperandrogenism).",
+        "plain_title": "Birth Control Pills Versus Metformin for Polycystic Ovary Syndrome",
+        "plain_summary": "This large review of clinical trials compared birth control pills, the diabetes drug metformin, and a combination of both for managing PCOS symptoms like excess male hormones and metabolic problems, as part of updated international treatment guidelines.",
+        "selected": true,
+        "ranking": {
+          "score": 21,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on oral contraceptives for ovarian cyst treatment",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "pmid": "18064932",
+        "doi": null,
+        "title": "[Hirsutism].",
+        "authors": [
+          "van Zuuren E J",
+          "Pijl H"
+        ],
+        "journal": "Nederlands tijdschrift voor geneeskunde",
+        "year": 2007,
+        "abstract": "--Hirsutism, defined as excessive growth of terminal hair in a male-type pattern, is prevalent in women and is most often a feature of androgen excess, associated with polycystic ovary syndrome (PCOS). Idiopathic hirsutism is the second most common cause. In a small minority of cases, hirsutism is the result of a serious adrenal or ovarian disorder. --The primary aim of diagnostic procedures is to establish or exclude underlying pathology. In the case ofhirsutism, i.e. a modified Ferriman and Gallwey score > 6, analysis of circulating androgen levels and other relevant endocrine parameters is indicated. --Adrenal or ovarian pathologies require primary therapy. --Hirsutism in women with PCOS, or without measurable changes in plasma androgen levels, can be treated with drugs either inhibiting ovarian or adrenal androgen production, blocking androgen receptors or inhibiting 5alpha-reductase in the hair follicle. --Spironolactone or cyproterone acetate combined with an oral contraceptive is the safest and most effective therapeutic approach. --Weight loss is an important part of the treatment of obese, hirsute women with PCOS.",
+        "plain_title": "Understanding and Treating Excessive Hair Growth in Women",
+        "plain_summary": "This article reviews the causes and diagnosis of hirsutism (excessive male-pattern hair growth in women), noting that polycystic ovary syndrome is the most common cause and that testing hormone levels helps rule out more serious conditions.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          6,
+          3
+        ]
+      },
+      {
+        "pmid": "27406348",
+        "doi": "10.1056/NEJMcp1514916",
+        "title": "CLINICAL PRACTICE. Polycystic Ovary Syndrome.",
+        "authors": [
+          "McCartney Christopher R",
+          "Marshall John C"
+        ],
+        "journal": "The New England journal of medicine",
+        "year": 2016,
+        "abstract": "A 22-year-old woman reports having hirsutism and irregular menses. She describes unpredictable and infrequent menses (five or six per year) since menarche at 11 years of age. Dark, coarse facial hair began to develop at 13 years of age. The symptoms worsened after she gained weight in college. The physical examination includes a body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) of 29, blood pressure of 135/85 mm Hg, and moderate hirsutism without virilization. Laboratory tests reveal a total testosterone level of 65 ng per deciliter (2.3 nmol per liter) (assay reference range, 14 to 53 ng per deciliter [0.5 to 1.8 nmol per liter]), calculated free testosterone level of 15.3 pg per milliliter (53.1 pmol per liter) (assay reference range, 0.6 to 6.8 pg per milliliter [2.1 to 23.6 pmol per liter]), and glycated hemoglobin level of 5.7% (normal value, ≤5.6%). How should this case be evaluated and managed?",
+        "plain_title": "How Doctors Diagnose and Treat Polycystic Ovary Syndrome",
+        "plain_summary": "Using a real patient example of a 22-year-old woman with irregular periods, excess facial hair, and weight gain, this clinical guide walks through how PCOS is identified and managed.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 2,
+          "strategies_matched": [
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          2,
+          1
+        ]
+      },
+      {
+        "pmid": "31361105",
+        "doi": null,
+        "title": "Hirsutism in Women.",
+        "authors": [
+          "Matheson Eric",
+          "Bain Jennifer"
+        ],
+        "journal": "American family physician",
+        "year": 2019,
+        "abstract": "Hirsutism is the excessive growth of terminal hair in a typical male pattern in a female. It is often a sign of excessive androgen levels. Although many conditions can lead to hirsutism, polycystic ovary syndrome and idiopathic hyperandrogenism account for more than 85% of cases. Less common causes include idiopathic hirsutism, nonclassic congenital adrenal hyperplasia, androgen-secreting tumors, medications, hyperprolactinemia, thyroid disorders, and Cushing syndrome. Women with an abnormal hirsutism score based on the Ferriman-Gallwey scoring system should be evaluated for elevated androgen levels. Women with rapid onset of hirsutism over a few months or signs of virilization are at high risk of having an androgen-secreting tumor. Hirsutism may be treated with pharmacologic agents and/or hair removal. Recommended pharmacologic therapies include combined oral contraceptives, finasteride, spironolactone, and topical eflornithine. Because of the length of the hair growth cycle, therapies should be tried for at least six months before switching treatments. Hair removal methods such as shaving, waxing, and plucking may be effective, but their effects are temporary. Photoepilation and electrolysis are somewhat effective for long-term hair removal but are expensive.",
+        "plain_title": "Causes and Evaluation of Excess Hair Growth in Women",
+        "plain_summary": "This review explains that over 85% of excessive male-pattern hair growth in women is caused by either polycystic ovary syndrome or unexplained high levels of male hormones, and outlines how doctors should evaluate and treat it.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          2,
+          2
+        ]
+      },
+      {
+        "pmid": "35040896",
+        "doi": "10.1001/jama.2021.23769",
+        "title": "Diagnosis and Treatment of Polycystic Ovary Syndrome.",
+        "authors": [
+          "Huddleston Heather G",
+          "Dokras Anuja"
+        ],
+        "journal": "JAMA",
+        "year": 2022,
+        "abstract": null,
+        "plain_title": "Guide to Identifying and Treating Polycystic Ovary Syndrome",
+        "plain_summary": "This paper provides an overview of how doctors diagnose and treat PCOS, a common hormonal condition affecting women's periods, fertility, and metabolism.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "pmid": "27926971",
+        "doi": "10.1055/s-0036-1597126",
+        "title": "Management of Endometriomas.",
+        "authors": [
+          "Muzii Ludovico",
+          "Di Tucci Chiara",
+          "Di Feliciantonio Mara",
+          "Galati Giulia",
+          "Verrelli Ludovica",
+          "Donato Violante Di",
+          "Marchetti Claudia",
+          "Panici Pierluigi Benedetti"
+        ],
+        "journal": "Seminars in reproductive medicine",
+        "year": 2017,
+        "abstract": "Ovarian endometriomas affect 17 to 44% of women with endometriosis, and are often associated with pelvic pain and infertility. Treatment options include expectant management, medical and/or surgical treatment, and in vitro fertilization and embryo transfer (IVF-ET). The choice of treatment depends mostly on the associated symptoms. In most cases, surgery is the preferred choice, since endometriomas do not respond to medical treatment, which may only treat associated pain. In case of infertility, IVF-ET may be a suitable alternative to surgery, particularly when there is no associated pain. According to the best available scientific evidence, laparoscopic excision of the endometrioma wall should be considered the procedure of choice. Concerns have been raised as to the possibility that surgical excision may damage the ovarian reserve, but recent evidences demonstrate that part of the damage may be due to the presence of the endometrioma itself. Indication to surgical treatment should balance the possible risks of damaging the ovarian reserve with the advantages of surgery in terms of satisfactory pain relief rates and pregnancy rates, and of obtaining tissue specimen for ruling out the rare cases of unexpected ovarian malignancy. A score system to guide the clinician in the decision to perform or withhold surgery is presented.",
+        "plain_title": "How to Treat Cysts Caused by Endometriosis on Ovaries",
+        "plain_summary": "This review found that ovarian cysts caused by endometriosis (a condition where uterine-like tissue grows outside the uterus) usually need surgery because medication alone doesn't shrink them, though it can help with pain; fertility treatments may be an alternative when pain isn't an issue.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          9,
+          12,
+          6
+        ]
+      },
+      {
+        "pmid": "27244814",
+        "doi": "10.1542/peds.2015-4089",
+        "title": "Metformin or Oral Contraceptives for Adolescents With Polycystic Ovarian Syndrome: A Meta-analysis.",
+        "authors": [
+          "Al Khalifah Reem A",
+          "Florez Ivan D",
+          "Dennis Brittany",
+          "Thabane Lehana",
+          "Bassilious Ereny"
+        ],
+        "journal": "Pediatrics",
+        "year": 2016,
+        "abstract": "BACKGROUND: Polycystic ovarian syndrome (PCOS) is a common disease. There is limited evidence to support various treatment choices. This leads to variable treatment practices.\n\nOBJECTIVES: To conduct a systematic review and meta-analysis of randomized controlled trials (RCTs) to evaluate the use of metformin versus oral contraceptive pills (OCPs) for the treatment of PCOS in adolescents aged 11 to 19 years.\n\nDATA SOURCES: We performed literature searches through Ovid Medline, Ovid Embase, Cochrane Central Register of Controlled Trials, and gray literature resources, up to January 29, 2015.\n\nSTUDY SELECTION AND DATA EXTRACTION: Two reviewers screened titles and abstracts of identified citations, assessed full text eligibility, and extracted information from eligible trials.\n\nRESULTS: Four RCTs met the inclusion and exclusion criteria. The reviewed evidence came from 170 patients. Overall, OCP treatment resulted in modest improvement in menstrual cycle frequency (weighted mean difference [WMD] = 0.27, P < .01, 95% confidence interval [CI] -0.33 to -0.21) and mild reduction of acne scores (WMD = 0.3, P = .02, 95% CI 0.05 to 0.55). While metformin resulted in greater BMI reduction (WMD = -4.02, P < .01, 95% CI -5.23 to -2.81) it was associated with decreased dysglycemia prevalence (risk ratio: 0.41, P = .02, 95% CI 0.19 to 0.86) and improved total cholesterol and low-density lipoprotein levels. Metformin and OCPs were similar in terms of impact on hirsutism.\n\nCONCLUSIONS AND LIMITATIONS: Current evidence is derived from very low to low quality evidence. Therefore, treatment choice should be guided by patient values and preferences while balancing potential side effects. Future high quality RCTs are needed to address several questions for the treatment of adolescents with PCOS.",
+        "plain_title": "Metformin Versus Birth Control Pills for Teens with PCOS",
+        "plain_summary": "This review of clinical trials compared the diabetes drug metformin to birth control pills for treating polycystic ovary syndrome in adolescents aged 11 to 19, aiming to clarify which treatment works better for this age group.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on oral contraceptives for ovarian cyst treatment"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          13,
+          14,
+          13
+        ]
+      },
+      {
+        "pmid": "38355887",
+        "doi": "10.1111/obr.13704",
+        "title": "Anti-obesity pharmacological agents for polycystic ovary syndrome: A systematic review and meta-analysis to inform the 2023 international evidence-based guideline.",
+        "authors": [
+          "Goldberg Alyse",
+          "Graca Sandro",
+          "Liu Jing",
+          "Rao Vibhuti",
+          "Witchel Selma Feldman",
+          "Pena Alexia",
+          "Li Rong",
+          "Mousa Aya",
+          "Tay Chau Thien",
+          "Pattuwage Loyal",
+          "Teede Helena",
+          "Yildiz Bulent O",
+          "Ee Carolyn"
+        ],
+        "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+        "year": 2024,
+        "abstract": "This systematic review and meta-analysis evaluated the efficacy of anti-obesity agents for hormonal, reproductive, metabolic, and psychological outcomes in polycystic ovary syndrome (PCOS) to inform the 2023 update of the International Evidence-based Guideline on PCOS. We searched Medline, EMBASE, PsycInfo, and CINAHL until July 2022 with a 10-year limit to focus on newer agents. Eleven trials (545 and 451 participants in intervention and control arms respectively, 12 comparisons) were included. On descriptive analyses, most agents improved anthropometric outcomes; liraglutide, semaglutide and orlistat appeared superior to placebo for anthropometric outcomes. Meta-analyses were possible for two comparisons (exenatide vs. metformin and orlistat + combined oral contraceptive pill [COCP] vs. COCP alone). On meta-analysis, no differences were identified between exenatide versus metformin for anthropometric, biochemical hyperandrogenism, and metabolic outcomes, other than lower fasting blood glucose more with metformin than exenatide (MD: 0.10 mmol/L, CI 0.02-0.17, I2 = 18%, 2 trials). Orlistat + COCP did not improve metabolic outcomes compared with COCP alone (fasting insulin MD: -8.65 pmol/L, -33.55 to 16.26, I2 = 67%, 2 trials). Published data examining the effects of anti-obesity agents in women with PCOS are very limited. The role of these agents in PCOS should be a high priority for future research.",
+        "plain_title": "Weight Loss Medications Tested for Polycystic Ovary Syndrome",
+        "plain_summary": "A review of 11 clinical trials found that newer weight-loss drugs like liraglutide and semaglutide showed promise in improving body measurements and other outcomes in women with PCOS.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+            "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on oral contraceptives for ovarian cyst treatment",
+            "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          10,
+          6,
+          12
+        ]
+      },
+      {
+        "pmid": "41016921",
+        "doi": "10.1007/s00737-025-01628-4",
+        "title": "Oral contraceptive treatment improves cognitive performance in polycystic ovarian syndrome (PCOS) patients.",
+        "authors": [
+          "Kumari Saloni",
+          "Manna Soumen",
+          "Marwah Sheeba",
+          "Ahluwalia Himani",
+          "Panwar Shweta"
+        ],
+        "journal": "Archives of women's mental health",
+        "year": 2025,
+        "abstract": "PURPOSE: Oral contraceptives (OCs) are commonly used for the treatment of polycystic ovarian syndrome (PCOS). However, the therapeutic effects of OCs on cognitive function have not been explored extensively. This study aimed to determine the changes in cognitive function in PCOS patients treated with three cycles of combined oral contraceptives (COCs) containing estrogen and progesterone.\n\nMETHODS: Drug-naive PCOS patients (N = 35), aged 18-35 years, were evaluated at baseline and three months after treatment with COC containing levonorgestrel (0.15 mg) plus ethinyl estradiol (30 µg). Working memory (WM), attention, and executive function domains of cognition were assessed using the auditory and visual digit span test (DST), continuous performance test-identical pair (CPT-IP), and trail-making test (TMT), respectively.\n\nRESULTS: The DST results showed improvements in the maximal digit span (ML) of the auditory (p = 0.0039) and visual (p = 0.0005) WM tasks after treatment. Improvements were also observed in the mean span (MS) of the auditory (Cohen's d = 0.94, p = 0.0009) and visual (Cohen's d = 0.90, p < 0.0001) DST after treatment. In CPT-IP test, the mean reaction time (RT) of hit rate (Cohen's d = 0.64, p = 0.01) and random errors (Cohen's d = 0.64, p = 0.01) showed a significant decrease after treatment. After treatment, TMT showed a significant decrease in all parameters, except trail 1 errors (p = 0.1079).\n\nCONCLUSIONS: This preliminary study suggests that three months of COCs treatment in PCOS patients improves cognitive performance in the domains of WM, attention, and executive function. However, the lack of a control group and short follow-up period limits the strength of our findings.",
+        "plain_title": "Birth Control Pills May Improve Thinking Skills in PCOS Patients",
+        "plain_summary": "In a study of 35 women with PCOS, taking a combined birth control pill for three months appeared to improve mental abilities like memory and attention, suggesting the pills may have brain-related benefits beyond their usual hormonal effects.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          8,
+          4
+        ]
+      },
+      {
+        "pmid": "24782304",
+        "doi": "10.1002/14651858.CD006134.pub5",
+        "title": "Oral contraceptives for functional ovarian cysts.",
+        "authors": [
+          "Grimes David A",
+          "Jones LaShawn B",
+          "Lopez Laureen M",
+          "Schulz Kenneth F"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2014,
+        "abstract": "BACKGROUND: Functional ovarian cysts are a common gynecological problem among women of reproductive age worldwide. When large, persistent, or painful, these cysts may require operations, sometimes resulting in removal of the ovary. Since early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s.\n\nOBJECTIVES: This review examined all randomized controlled trials that studied oral contraceptives as therapy for functional ovarian cysts.\n\nSEARCH METHODS: In March 2014, we searched the databases of CENTRAL, PubMed, EMBASE, and POPLINE, as well as clinical trials databases (ClinicalTrials.gov and ICTRP). We also examined the reference lists of articles. For the initial review, we wrote to authors of identified trials to seek articles we had missed.\n\nSELECTION CRITERIA: We included randomized controlled trials in any language that included oral contraceptives used for treatment and not prevention of functional ovarian cysts. Criteria for diagnosis of cysts were those used by authors of trials.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently abstracted data from the articles. One entered the data into RevMan and a second verified accuracy of data entry. For dichotomous outcomes, we computed the Mantel-Haenszel odds ratio with 95% confidence interval (CI). For continuous outcomes, we calculated the mean difference with 95% CI.\n\nMAIN RESULTS: We identified eight randomized controlled trials from four countries; the studies included a total of 686 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.\n\nAUTHORS' CONCLUSIONS: Although widely used for treating functional ovarian cysts, combined oral contraceptives appear to be of no benefit. Watchful waiting for two or three cycles is appropriate. Should cysts persist, surgical management is often indicated.",
+        "plain_title": "Birth Control Pills Do Not Help Treat Ovarian Cysts",
+        "plain_summary": "This review of all available clinical trials found that although birth control pills were widely believed to treat functional ovarian cysts (common fluid-filled sacs on the ovary), the evidence shows they do not actually speed up cyst resolution compared to doing nothing.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          13
+        ]
+      },
+      {
+        "pmid": "19370628",
+        "doi": "10.1002/14651858.CD006134.pub3",
+        "title": "Oral contraceptives for functional ovarian cysts.",
+        "authors": [
+          "Grimes David A",
+          "Jones Lashawn B",
+          "Lopez Laureen M",
+          "Schulz Kenneth F"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2009,
+        "abstract": "BACKGROUND: Functional ovarian cysts are a common gynecological problem among women of reproductive age worldwide. When large, persistent, or painful, these cysts may require operations, sometimes resulting in removal of the ovary. Since early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s.\n\nOBJECTIVES: This review examined all randomized controlled trials that studied oral contraceptives as therapy for functional ovarian cysts.\n\nSEARCH STRATEGY: We searched the databases of CENTRAL, MEDLINE, POPLINE, and EMBASE, as well as clinical trials databases (ClinicalTrials.gov and ICTRP). We also examined the reference lists of articles and wrote to authors of identified trials to seek articles we had missed.\n\nSELECTION CRITERIA: We included randomized controlled trials in any language that included oral contraceptives used for treatment and not prevention of functional ovarian cysts. Criteria for diagnosis of cysts were those used by authors of trials.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently abstracted data from the articles. One entered the data into RevMan and a second verified accuracy of data entry. For dichotomous outcomes, we used Peto odds ratios with 95% confidence intervals (CI). For continuous outcomes, we calculated mean differences with 95% CI.\n\nMAIN RESULTS: We identified seven randomized controlled trials from four countries; the studies included a total of 500 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.\n\nAUTHORS' CONCLUSIONS: Although widely used for treating functional ovarian cysts, combined oral contraceptives appear to be of no benefit. Watchful waiting for two or three cycles is appropriate. Should cysts persist, surgical management is often indicated.",
+        "plain_title": "Earlier Review Confirms Birth Control Pills Don't Cure Ovarian Cysts",
+        "plain_summary": "This earlier version of a systematic review of clinical trials similarly concluded that despite decades of common medical practice, birth control pills do not help existing functional ovarian cysts go away faster than simply waiting.",
+        "selected": true,
+        "ranking": {
+          "score": 8,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+            "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          19
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Will taking birth control pills treat an ovarian cyst?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 34919250\n**Title:** Treatment of lean PCOS teenagers: a follow-up comparison between Myo-Inositol and oral contraceptives.\n**Authors:** Pkhaladze L, Russo M, Unfer V, Nordio M, Basciani S et al.\n**Journal:** European review for medical and pharmacological sciences (2021)\n**Abstract:**\nOBJECTIVE: Polycystic ovary syndrome (PCOS) is an endocrinological and metabolic disorder widely diffused and diagnosed in women of reproductive age. The pathology exhibits alteration of the reproductive functions, including conditions as hyperandrogenism, menstrual cycle irregularity, type 2 diabetes. These conditions are visible in the patients through phenotypical manifestations as hirsutism, acne, and obesity. Even if the syndrome is characterized by common features among both adult and adolescent women, the diagnostic criteria are different for the two age categories and to date still controversial. We investigated different treatments in PCOS adolescents with non-severe metabolic conditions, to evaluate which could be the appropriate therapeutical approach for these patients.\n\nPATIENTS AND METHODS: We enrolled lean teenagers with PCOS, and we divided the patients in two age ranges: 13-16 years old and 17-19 years old. They were treated for 3 months either with oral contraceptive pills (OCP) drospirenone/ethinylestradiol (group A), myo-Inositol (myo-Ins) (group B), or OCP plus myo-Ins (group C). Data were analyzed with a descriptive statistics summarizing quantitative variables including median, 25th and 75th percentiles.\n\nRESULTS: We pointed out that the group of 13-16 years old lean teenagers treated with myo-Ins exhibit a significant decrease of weight and body mass index (BMI), and an effective improvement the metabolic and hormonal parameters achieved with a non-pharmacological treatment. In the older teenagers aged 17-19 years, data highlights that myo-Ins treatment in combination with OCP prevents the increases of weight and BMI, improves the metabolic profile of the patients, and strongly ameliorates the hormonal parameters analyzed.\n\nCONCLUSIONS: The results indicate a different scenario in the two age ranges considered and interestingly suggest an important role of myo-Ins in the PCOS context. A therapy based on this natural compound alone or in combination with OCP seems effective to improve both metabolic and hormonal parameters of PCOS adolescents and thus could represent a novel and valid option to consider for the treatment of this syndrome.\n\n---\n\n### PMID: 37554096\n**Title:** Metformin and Combined Oral Contraceptive Pills in the Management of Polycystic Ovary Syndrome: A Systematic Review and Meta-analysis.\n**Authors:** Melin Johanna, Forslund Maria, Alesi Simon, Piltonen Terhi, Romualdi Daniela et al.\n**Journal:** The Journal of clinical endocrinology and metabolism (2024)\n**Abstract:**\nCONTEXT: Polycystic ovary syndrome (PCOS) affects more than 1 in 10 women.\n\nOBJECTIVE: As part of the 2023 International PCOS Guidelines update, comparisons between combined oral contraceptive pills (COCP), metformin, and combination treatment were evaluated.\n\nDATA SOURCES: Ovid Medline, Embase, PsycINFO, All EBM, and CINAHL were searched.\n\nSTUDY SELECTION: Women with PCOS included in randomized controlled trials (RCTs).\n\nDATA EXTRACTION: We calculated mean differences and 95% CIs regarding anthropometrics, metabolic, and hyperandrogenic outcomes. Meta-analyses and quality assessment using GRADE were performed.\n\nDATA SYNTHESIS: The search identified 1660 publications; 36 RCTs were included. For hirsutism, no differences were seen when comparing metformin vs COCP, nor when comparing COCP vs combination treatment with metformin and COCP. Metformin was inferior on free androgen index (FAI) (7.08; 95% CI 4.81, 9.36), sex hormone binding globulin (SHBG) (-118.61 nmol/L; 95% CI -174.46, -62.75) and testosterone (0.48 nmol/L; 95% CI 0.32, 0.64) compared with COCP. COCP was inferior for FAI (0.58; 95% CI 0.36, 0.80) and SHBG (-16.61 nmol/L; 95% CI -28.51, -4.71) compared with combination treatment, whereas testosterone did not differ. Metformin lowered insulin (-27.12 pmol/L; 95% CI -40.65, -13.59) and triglycerides (-0.15 mmol/L; 95% CI -0.29, -0.01) compared with COCP. COCP was inferior for insulin (17.03 pmol/L; 95% CI 7.79, 26.26) and insulin resistance (0.44; 95% CI 0.17, 0.70) compared with combination treatment.\n\nCONCLUSIONS: The choice of metformin or COCP treatment should be based on symptoms, noting some biochemical benefits from combination treatment targeting both major endocrine disturbances seen in PCOS (hyperinsulinemia and hyperandrogenism).\n\n---\n\n### PMID: 18064932\n**Title:** [Hirsutism].\n**Authors:** van Zuuren E J, Pijl H\n**Journal:** Nederlands tijdschrift voor geneeskunde (2007)\n**Abstract:**\n--Hirsutism, defined as excessive growth of terminal hair in a male-type pattern, is prevalent in women and is most often a feature of androgen excess, associated with polycystic ovary syndrome (PCOS). Idiopathic hirsutism is the second most common cause. In a small minority of cases, hirsutism is the result of a serious adrenal or ovarian disorder. --The primary aim of diagnostic procedures is to establish or exclude underlying pathology. In the case ofhirsutism, i.e. a modified Ferriman and Gallwey score > 6, analysis of circulating androgen levels and other relevant endocrine parameters is indicated. --Adrenal or ovarian pathologies require primary therapy. --Hirsutism in women with PCOS, or without measurable changes in plasma androgen levels, can be treated with drugs either inhibiting ovarian or adrenal androgen production, blocking androgen receptors or inhibiting 5alpha-reductase in the hair follicle. --Spironolactone or cyproterone acetate combined with an oral contraceptive is the safest and most effective therapeutic approach. --Weight loss is an important part of the treatment of obese, hirsute women with PCOS.\n\n---\n\n### PMID: 27406348\n**Title:** CLINICAL PRACTICE. Polycystic Ovary Syndrome.\n**Authors:** McCartney Christopher R, Marshall John C\n**Journal:** The New England journal of medicine (2016)\n**Abstract:**\nA 22-year-old woman reports having hirsutism and irregular menses. She describes unpredictable and infrequent menses (five or six per year) since menarche at 11 years of age. Dark, coarse facial hair began to develop at 13 years of age. The symptoms worsened after she gained weight in college. The physical examination includes a body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) of 29, blood pressure of 135/85 mm Hg, and moderate hirsutism without virilization. Laboratory tests reveal a total testosterone level of 65 ng per deciliter (2.3 nmol per liter) (assay reference range, 14 to 53 ng per deciliter [0.5 to 1.8 nmol per liter]), calculated free testosterone level of 15.3 pg per milliliter (53.1 pmol per liter) (assay reference range, 0.6 to 6.8 pg per milliliter [2.1 to 23.6 pmol per liter]), and glycated hemoglobin level of 5.7% (normal value, ≤5.6%). How should this case be evaluated and managed?\n\n---\n\n### PMID: 31361105\n**Title:** Hirsutism in Women.\n**Authors:** Matheson Eric, Bain Jennifer\n**Journal:** American family physician (2019)\n**Abstract:**\nHirsutism is the excessive growth of terminal hair in a typical male pattern in a female. It is often a sign of excessive androgen levels. Although many conditions can lead to hirsutism, polycystic ovary syndrome and idiopathic hyperandrogenism account for more than 85% of cases. Less common causes include idiopathic hirsutism, nonclassic congenital adrenal hyperplasia, androgen-secreting tumors, medications, hyperprolactinemia, thyroid disorders, and Cushing syndrome. Women with an abnormal hirsutism score based on the Ferriman-Gallwey scoring system should be evaluated for elevated androgen levels. Women with rapid onset of hirsutism over a few months or signs of virilization are at high risk of having an androgen-secreting tumor. Hirsutism may be treated with pharmacologic agents and/or hair removal. Recommended pharmacologic therapies include combined oral contraceptives, finasteride, spironolactone, and topical eflornithine. Because of the length of the hair growth cycle, therapies should be tried for at least six months before switching treatments. Hair removal methods such as shaving, waxing, and plucking may be effective, but their effects are temporary. Photoepilation and electrolysis are somewhat effective for long-term hair removal but are expensive.\n\n---\n\n### PMID: 35040896\n**Title:** Diagnosis and Treatment of Polycystic Ovary Syndrome.\n**Authors:** Huddleston Heather G, Dokras Anuja\n**Journal:** JAMA (2022)\n**Abstract:** Not available.\n\n---\n\n### PMID: 27926971\n**Title:** Management of Endometriomas.\n**Authors:** Muzii Ludovico, Di Tucci Chiara, Di Feliciantonio Mara, Galati Giulia, Verrelli Ludovica et al.\n**Journal:** Seminars in reproductive medicine (2017)\n**Abstract:**\nOvarian endometriomas affect 17 to 44% of women with endometriosis, and are often associated with pelvic pain and infertility. Treatment options include expectant management, medical and/or surgical treatment, and in vitro fertilization and embryo transfer (IVF-ET). The choice of treatment depends mostly on the associated symptoms. In most cases, surgery is the preferred choice, since endometriomas do not respond to medical treatment, which may only treat associated pain. In case of infertility, IVF-ET may be a suitable alternative to surgery, particularly when there is no associated pain. According to the best available scientific evidence, laparoscopic excision of the endometrioma wall should be considered the procedure of choice. Concerns have been raised as to the possibility that surgical excision may damage the ovarian reserve, but recent evidences demonstrate that part of the damage may be due to the presence of the endometrioma itself. Indication to surgical treatment should balance the possible risks of damaging the ovarian reserve with the advantages of surgery in terms of satisfactory pain relief rates and pregnancy rates, and of obtaining tissue specimen for ruling out the rare cases of unexpected ovarian malignancy. A score system to guide the clinician in the decision to perform or withhold surgery is presented.\n\n---\n\n### PMID: 27244814\n**Title:** Metformin or Oral Contraceptives for Adolescents With Polycystic Ovarian Syndrome: A Meta-analysis.\n**Authors:** Al Khalifah Reem A, Florez Ivan D, Dennis Brittany, Thabane Lehana, Bassilious Ereny\n**Journal:** Pediatrics (2016)\n**Abstract:**\nBACKGROUND: Polycystic ovarian syndrome (PCOS) is a common disease. There is limited evidence to support various treatment choices. This leads to variable treatment practices.\n\nOBJECTIVES: To conduct a systematic review and meta-analysis of randomized controlled trials (RCTs) to evaluate the use of metformin versus oral contraceptive pills (OCPs) for the treatment of PCOS in adolescents aged 11 to 19 years.\n\nDATA SOURCES: We performed literature searches through Ovid Medline, Ovid Embase, Cochrane Central Register of Controlled Trials, and gray literature resources, up to January 29, 2015.\n\nSTUDY SELECTION AND DATA EXTRACTION: Two reviewers screened titles and abstracts of identified citations, assessed full text eligibility, and extracted information from eligible trials.\n\nRESULTS: Four RCTs met the inclusion and exclusion criteria. The reviewed evidence came from 170 patients. Overall, OCP treatment resulted in modest improvement in menstrual cycle frequency (weighted mean difference [WMD] = 0.27, P < .01, 95% confidence interval [CI] -0.33 to -0.21) and mild reduction of acne scores (WMD = 0.3, P = .02, 95% CI 0.05 to 0.55). While metformin resulted in greater BMI reduction (WMD = -4.02, P < .01, 95% CI -5.23 to -2.81) it was associated with decreased dysglycemia prevalence (risk ratio: 0.41, P = .02, 95% CI 0.19 to 0.86) and improved total cholesterol and low-density lipoprotein levels. Metformin and OCPs were similar in terms of impact on hirsutism.\n\nCONCLUSIONS AND LIMITATIONS: Current evidence is derived from very low to low quality evidence. Therefore, treatment choice should be guided by patient values and preferences while balancing potential side effects. Future high quality RCTs are needed to address several questions for the treatment of adolescents with PCOS.\n\n---\n\n### PMID: 38355887\n**Title:** Anti-obesity pharmacological agents for polycystic ovary syndrome: A systematic review and meta-analysis to inform the 2023 international evidence-based guideline.\n**Authors:** Goldberg Alyse, Graca Sandro, Liu Jing, Rao Vibhuti, Witchel Selma Feldman et al.\n**Journal:** Obesity reviews : an official journal of the International Association for the Study of Obesity (2024)\n**Abstract:**\nThis systematic review and meta-analysis evaluated the efficacy of anti-obesity agents for hormonal, reproductive, metabolic, and psychological outcomes in polycystic ovary syndrome (PCOS) to inform the 2023 update of the International Evidence-based Guideline on PCOS. We searched Medline, EMBASE, PsycInfo, and CINAHL until July 2022 with a 10-year limit to focus on newer agents. Eleven trials (545 and 451 participants in intervention and control arms respectively, 12 comparisons) were included. On descriptive analyses, most agents improved anthropometric outcomes; liraglutide, semaglutide and orlistat appeared superior to placebo for anthropometric outcomes. Meta-analyses were possible for two comparisons (exenatide vs. metformin and orlistat + combined oral contraceptive pill [COCP] vs. COCP alone). On meta-analysis, no differences were identified between exenatide versus metformin for anthropometric, biochemical hyperandrogenism, and metabolic outcomes, other than lower fasting blood glucose more with metformin than exenatide (MD: 0.10 mmol/L, CI 0.02-0.17, I2 = 18%, 2 trials). Orlistat + COCP did not improve metabolic outcomes compared with COCP alone (fasting insulin MD: -8.65 pmol/L, -33.55 to 16.26, I2 = 67%, 2 trials). Published data examining the effects of anti-obesity agents in women with PCOS are very limited. The role of these agents in PCOS should be a high priority for future research.\n\n---\n\n### PMID: 41016921\n**Title:** Oral contraceptive treatment improves cognitive performance in polycystic ovarian syndrome (PCOS) patients.\n**Authors:** Kumari Saloni, Manna Soumen, Marwah Sheeba, Ahluwalia Himani, Panwar Shweta\n**Journal:** Archives of women's mental health (2025)\n**Abstract:**\nPURPOSE: Oral contraceptives (OCs) are commonly used for the treatment of polycystic ovarian syndrome (PCOS). However, the therapeutic effects of OCs on cognitive function have not been explored extensively. This study aimed to determine the changes in cognitive function in PCOS patients treated with three cycles of combined oral contraceptives (COCs) containing estrogen and progesterone.\n\nMETHODS: Drug-naive PCOS patients (N = 35), aged 18-35 years, were evaluated at baseline and three months after treatment with COC containing levonorgestrel (0.15 mg) plus ethinyl estradiol (30 µg). Working memory (WM), attention, and executive function domains of cognition were assessed using the auditory and visual digit span test (DST), continuous performance test-identical pair (CPT-IP), and trail-making test (TMT), respectively.\n\nRESULTS: The DST results showed improvements in the maximal digit span (ML) of the auditory (p = 0.0039) and visual (p = 0.0005) WM tasks after treatment. Improvements were also observed in the mean span (MS) of the auditory (Cohen's d = 0.94, p = 0.0009) and visual (Cohen's d = 0.90, p < 0.0001) DST after treatment. In CPT-IP test, the mean reaction time (RT) of hit rate (Cohen's d = 0.64, p = 0.01) and random errors (Cohen's d = 0.64, p = 0.01) showed a significant decrease after treatment. After treatment, TMT showed a significant decrease in all parameters, except trail 1 errors (p = 0.1079).\n\nCONCLUSIONS: This preliminary study suggests that three months of COCs treatment in PCOS patients improves cognitive performance in the domains of WM, attention, and executive function. However, the lack of a control group and short follow-up period limits the strength of our findings.\n\n---\n\n### PMID: 24782304\n**Title:** Oral contraceptives for functional ovarian cysts.\n**Authors:** Grimes David A, Jones LaShawn B, Lopez Laureen M, Schulz Kenneth F\n**Journal:** The Cochrane database of systematic reviews (2014)\n**Abstract:**\nBACKGROUND: Functional ovarian cysts are a common gynecological problem among women of reproductive age worldwide. When large, persistent, or painful, these cysts may require operations, sometimes resulting in removal of the ovary. Since early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s.\n\nOBJECTIVES: This review examined all randomized controlled trials that studied oral contraceptives as therapy for functional ovarian cysts.\n\nSEARCH METHODS: In March 2014, we searched the databases of CENTRAL, PubMed, EMBASE, and POPLINE, as well as clinical trials databases (ClinicalTrials.gov and ICTRP). We also examined the reference lists of articles. For the initial review, we wrote to authors of identified trials to seek articles we had missed.\n\nSELECTION CRITERIA: We included randomized controlled trials in any language that included oral contraceptives used for treatment and not prevention of functional ovarian cysts. Criteria for diagnosis of cysts were those used by authors of trials.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently abstracted data from the articles. One entered the data into RevMan and a second verified accuracy of data entry. For dichotomous outcomes, we computed the Mantel-Haenszel odds ratio with 95% confidence interval (CI). For continuous outcomes, we calculated the mean difference with 95% CI.\n\nMAIN RESULTS: We identified eight randomized controlled trials from four countries; the studies included a total of 686 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.\n\nAUTHORS' CONCLUSIONS: Although widely used for treating functional ovarian cysts, combined oral contraceptives appear to be of no benefit. Watchful waiting for two or three cycles is appropriate. Should cysts persist, surgical management is often indicated.\n\n---\n\n### PMID: 19370628\n**Title:** Oral contraceptives for functional ovarian cysts.\n**Authors:** Grimes David A, Jones Lashawn B, Lopez Laureen M, Schulz Kenneth F\n**Journal:** The Cochrane database of systematic reviews (2009)\n**Abstract:**\nBACKGROUND: Functional ovarian cysts are a common gynecological problem among women of reproductive age worldwide. When large, persistent, or painful, these cysts may require operations, sometimes resulting in removal of the ovary. Since early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s.\n\nOBJECTIVES: This review examined all randomized controlled trials that studied oral contraceptives as therapy for functional ovarian cysts.\n\nSEARCH STRATEGY: We searched the databases of CENTRAL, MEDLINE, POPLINE, and EMBASE, as well as clinical trials databases (ClinicalTrials.gov and ICTRP). We also examined the reference lists of articles and wrote to authors of identified trials to seek articles we had missed.\n\nSELECTION CRITERIA: We included randomized controlled trials in any language that included oral contraceptives used for treatment and not prevention of functional ovarian cysts. Criteria for diagnosis of cysts were those used by authors of trials.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently abstracted data from the articles. One entered the data into RevMan and a second verified accuracy of data entry. For dichotomous outcomes, we used Peto odds ratios with 95% confidence intervals (CI). For continuous outcomes, we calculated mean differences with 95% CI.\n\nMAIN RESULTS: We identified seven randomized controlled trials from four countries; the studies included a total of 500 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.\n\nAUTHORS' CONCLUSIONS: Although widely used for treating functional ovarian cysts, combined oral contraceptives appear to be of no benefit. Watchful waiting for two or three cycles is appropriate. Should cysts persist, surgical management is often indicated.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Will taking birth control pills treat an ovarian cyst?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 34919250\n**Title:** Treatment of lean PCOS teenagers: a follow-up comparison between Myo-Inositol and oral contraceptives.\n**Authors:** Pkhaladze L, Russo M, Unfer V, Nordio M, Basciani S et al.\n**Journal:** European review for medical and pharmacological sciences (2021)\n**Abstract:**\nOBJECTIVE: Polycystic ovary syndrome (PCOS) is an endocrinological and metabolic disorder widely diffused and diagnosed in women of reproductive age. The pathology exhibits alteration of the reproductive functions, including conditions as hyperandrogenism, menstrual cycle irregularity, type 2 diabetes. These conditions are visible in the patients through phenotypical manifestations as hirsutism, acne, and obesity. Even if the syndrome is characterized by common features among both adult and adolescent women, the diagnostic criteria are different for the two age categories and to date still controversial. We investigated different treatments in PCOS adolescents with non-severe metabolic conditions, to evaluate which could be the appropriate therapeutical approach for these patients.\n\nPATIENTS AND METHODS: We enrolled lean teenagers with PCOS, and we divided the patients in two age ranges: 13-16 years old and 17-19 years old. They were treated for 3 months either with oral contraceptive pills (OCP) drospirenone/ethinylestradiol (group A), myo-Inositol (myo-Ins) (group B), or OCP plus myo-Ins (group C). Data were analyzed with a descriptive statistics summarizing quantitative variables including median, 25th and 75th percentiles.\n\nRESULTS: We pointed out that the group of 13-16 years old lean teenagers treated with myo-Ins exhibit a significant decrease of weight and body mass index (BMI), and an effective improvement the metabolic and hormonal parameters achieved with a non-pharmacological treatment. In the older teenagers aged 17-19 years, data highlights that myo-Ins treatment in combination with OCP prevents the increases of weight and BMI, improves the metabolic profile of the patients, and strongly ameliorates the hormonal parameters analyzed.\n\nCONCLUSIONS: The results indicate a different scenario in the two age ranges considered and interestingly suggest an important role of myo-Ins in the PCOS context. A therapy based on this natural compound alone or in combination with OCP seems effective to improve both metabolic and hormonal parameters of PCOS adolescents and thus could represent a novel and valid option to consider for the treatment of this syndrome.\n\n---\n\n### PMID: 37554096\n**Title:** Metformin and Combined Oral Contraceptive Pills in the Management of Polycystic Ovary Syndrome: A Systematic Review and Meta-analysis.\n**Authors:** Melin Johanna, Forslund Maria, Alesi Simon, Piltonen Terhi, Romualdi Daniela et al.\n**Journal:** The Journal of clinical endocrinology and metabolism (2024)\n**Abstract:**\nCONTEXT: Polycystic ovary syndrome (PCOS) affects more than 1 in 10 women.\n\nOBJECTIVE: As part of the 2023 International PCOS Guidelines update, comparisons between combined oral contraceptive pills (COCP), metformin, and combination treatment were evaluated.\n\nDATA SOURCES: Ovid Medline, Embase, PsycINFO, All EBM, and CINAHL were searched.\n\nSTUDY SELECTION: Women with PCOS included in randomized controlled trials (RCTs).\n\nDATA EXTRACTION: We calculated mean differences and 95% CIs regarding anthropometrics, metabolic, and hyperandrogenic outcomes. Meta-analyses and quality assessment using GRADE were performed.\n\nDATA SYNTHESIS: The search identified 1660 publications; 36 RCTs were included. For hirsutism, no differences were seen when comparing metformin vs COCP, nor when comparing COCP vs combination treatment with metformin and COCP. Metformin was inferior on free androgen index (FAI) (7.08; 95% CI 4.81, 9.36), sex hormone binding globulin (SHBG) (-118.61 nmol/L; 95% CI -174.46, -62.75) and testosterone (0.48 nmol/L; 95% CI 0.32, 0.64) compared with COCP. COCP was inferior for FAI (0.58; 95% CI 0.36, 0.80) and SHBG (-16.61 nmol/L; 95% CI -28.51, -4.71) compared with combination treatment, whereas testosterone did not differ. Metformin lowered insulin (-27.12 pmol/L; 95% CI -40.65, -13.59) and triglycerides (-0.15 mmol/L; 95% CI -0.29, -0.01) compared with COCP. COCP was inferior for insulin (17.03 pmol/L; 95% CI 7.79, 26.26) and insulin resistance (0.44; 95% CI 0.17, 0.70) compared with combination treatment.\n\nCONCLUSIONS: The choice of metformin or COCP treatment should be based on symptoms, noting some biochemical benefits from combination treatment targeting both major endocrine disturbances seen in PCOS (hyperinsulinemia and hyperandrogenism).\n\n---\n\n### PMID: 18064932\n**Title:** [Hirsutism].\n**Authors:** van Zuuren E J, Pijl H\n**Journal:** Nederlands tijdschrift voor geneeskunde (2007)\n**Abstract:**\n--Hirsutism, defined as excessive growth of terminal hair in a male-type pattern, is prevalent in women and is most often a feature of androgen excess, associated with polycystic ovary syndrome (PCOS). Idiopathic hirsutism is the second most common cause. In a small minority of cases, hirsutism is the result of a serious adrenal or ovarian disorder. --The primary aim of diagnostic procedures is to establish or exclude underlying pathology. In the case ofhirsutism, i.e. a modified Ferriman and Gallwey score > 6, analysis of circulating androgen levels and other relevant endocrine parameters is indicated. --Adrenal or ovarian pathologies require primary therapy. --Hirsutism in women with PCOS, or without measurable changes in plasma androgen levels, can be treated with drugs either inhibiting ovarian or adrenal androgen production, blocking androgen receptors or inhibiting 5alpha-reductase in the hair follicle. --Spironolactone or cyproterone acetate combined with an oral contraceptive is the safest and most effective therapeutic approach. --Weight loss is an important part of the treatment of obese, hirsute women with PCOS.\n\n---\n\n### PMID: 27406348\n**Title:** CLINICAL PRACTICE. Polycystic Ovary Syndrome.\n**Authors:** McCartney Christopher R, Marshall John C\n**Journal:** The New England journal of medicine (2016)\n**Abstract:**\nA 22-year-old woman reports having hirsutism and irregular menses. She describes unpredictable and infrequent menses (five or six per year) since menarche at 11 years of age. Dark, coarse facial hair began to develop at 13 years of age. The symptoms worsened after she gained weight in college. The physical examination includes a body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) of 29, blood pressure of 135/85 mm Hg, and moderate hirsutism without virilization. Laboratory tests reveal a total testosterone level of 65 ng per deciliter (2.3 nmol per liter) (assay reference range, 14 to 53 ng per deciliter [0.5 to 1.8 nmol per liter]), calculated free testosterone level of 15.3 pg per milliliter (53.1 pmol per liter) (assay reference range, 0.6 to 6.8 pg per milliliter [2.1 to 23.6 pmol per liter]), and glycated hemoglobin level of 5.7% (normal value, ≤5.6%). How should this case be evaluated and managed?\n\n---\n\n### PMID: 31361105\n**Title:** Hirsutism in Women.\n**Authors:** Matheson Eric, Bain Jennifer\n**Journal:** American family physician (2019)\n**Abstract:**\nHirsutism is the excessive growth of terminal hair in a typical male pattern in a female. It is often a sign of excessive androgen levels. Although many conditions can lead to hirsutism, polycystic ovary syndrome and idiopathic hyperandrogenism account for more than 85% of cases. Less common causes include idiopathic hirsutism, nonclassic congenital adrenal hyperplasia, androgen-secreting tumors, medications, hyperprolactinemia, thyroid disorders, and Cushing syndrome. Women with an abnormal hirsutism score based on the Ferriman-Gallwey scoring system should be evaluated for elevated androgen levels. Women with rapid onset of hirsutism over a few months or signs of virilization are at high risk of having an androgen-secreting tumor. Hirsutism may be treated with pharmacologic agents and/or hair removal. Recommended pharmacologic therapies include combined oral contraceptives, finasteride, spironolactone, and topical eflornithine. Because of the length of the hair growth cycle, therapies should be tried for at least six months before switching treatments. Hair removal methods such as shaving, waxing, and plucking may be effective, but their effects are temporary. Photoepilation and electrolysis are somewhat effective for long-term hair removal but are expensive.\n\n---\n\n### PMID: 35040896\n**Title:** Diagnosis and Treatment of Polycystic Ovary Syndrome.\n**Authors:** Huddleston Heather G, Dokras Anuja\n**Journal:** JAMA (2022)\n**Abstract:** Not available.\n\n---\n\n### PMID: 27926971\n**Title:** Management of Endometriomas.\n**Authors:** Muzii Ludovico, Di Tucci Chiara, Di Feliciantonio Mara, Galati Giulia, Verrelli Ludovica et al.\n**Journal:** Seminars in reproductive medicine (2017)\n**Abstract:**\nOvarian endometriomas affect 17 to 44% of women with endometriosis, and are often associated with pelvic pain and infertility. Treatment options include expectant management, medical and/or surgical treatment, and in vitro fertilization and embryo transfer (IVF-ET). The choice of treatment depends mostly on the associated symptoms. In most cases, surgery is the preferred choice, since endometriomas do not respond to medical treatment, which may only treat associated pain. In case of infertility, IVF-ET may be a suitable alternative to surgery, particularly when there is no associated pain. According to the best available scientific evidence, laparoscopic excision of the endometrioma wall should be considered the procedure of choice. Concerns have been raised as to the possibility that surgical excision may damage the ovarian reserve, but recent evidences demonstrate that part of the damage may be due to the presence of the endometrioma itself. Indication to surgical treatment should balance the possible risks of damaging the ovarian reserve with the advantages of surgery in terms of satisfactory pain relief rates and pregnancy rates, and of obtaining tissue specimen for ruling out the rare cases of unexpected ovarian malignancy. A score system to guide the clinician in the decision to perform or withhold surgery is presented.\n\n---\n\n### PMID: 27244814\n**Title:** Metformin or Oral Contraceptives for Adolescents With Polycystic Ovarian Syndrome: A Meta-analysis.\n**Authors:** Al Khalifah Reem A, Florez Ivan D, Dennis Brittany, Thabane Lehana, Bassilious Ereny\n**Journal:** Pediatrics (2016)\n**Abstract:**\nBACKGROUND: Polycystic ovarian syndrome (PCOS) is a common disease. There is limited evidence to support various treatment choices. This leads to variable treatment practices.\n\nOBJECTIVES: To conduct a systematic review and meta-analysis of randomized controlled trials (RCTs) to evaluate the use of metformin versus oral contraceptive pills (OCPs) for the treatment of PCOS in adolescents aged 11 to 19 years.\n\nDATA SOURCES: We performed literature searches through Ovid Medline, Ovid Embase, Cochrane Central Register of Controlled Trials, and gray literature resources, up to January 29, 2015.\n\nSTUDY SELECTION AND DATA EXTRACTION: Two reviewers screened titles and abstracts of identified citations, assessed full text eligibility, and extracted information from eligible trials.\n\nRESULTS: Four RCTs met the inclusion and exclusion criteria. The reviewed evidence came from 170 patients. Overall, OCP treatment resulted in modest improvement in menstrual cycle frequency (weighted mean difference [WMD] = 0.27, P < .01, 95% confidence interval [CI] -0.33 to -0.21) and mild reduction of acne scores (WMD = 0.3, P = .02, 95% CI 0.05 to 0.55). While metformin resulted in greater BMI reduction (WMD = -4.02, P < .01, 95% CI -5.23 to -2.81) it was associated with decreased dysglycemia prevalence (risk ratio: 0.41, P = .02, 95% CI 0.19 to 0.86) and improved total cholesterol and low-density lipoprotein levels. Metformin and OCPs were similar in terms of impact on hirsutism.\n\nCONCLUSIONS AND LIMITATIONS: Current evidence is derived from very low to low quality evidence. Therefore, treatment choice should be guided by patient values and preferences while balancing potential side effects. Future high quality RCTs are needed to address several questions for the treatment of adolescents with PCOS.\n\n---\n\n### PMID: 38355887\n**Title:** Anti-obesity pharmacological agents for polycystic ovary syndrome: A systematic review and meta-analysis to inform the 2023 international evidence-based guideline.\n**Authors:** Goldberg Alyse, Graca Sandro, Liu Jing, Rao Vibhuti, Witchel Selma Feldman et al.\n**Journal:** Obesity reviews : an official journal of the International Association for the Study of Obesity (2024)\n**Abstract:**\nThis systematic review and meta-analysis evaluated the efficacy of anti-obesity agents for hormonal, reproductive, metabolic, and psychological outcomes in polycystic ovary syndrome (PCOS) to inform the 2023 update of the International Evidence-based Guideline on PCOS. We searched Medline, EMBASE, PsycInfo, and CINAHL until July 2022 with a 10-year limit to focus on newer agents. Eleven trials (545 and 451 participants in intervention and control arms respectively, 12 comparisons) were included. On descriptive analyses, most agents improved anthropometric outcomes; liraglutide, semaglutide and orlistat appeared superior to placebo for anthropometric outcomes. Meta-analyses were possible for two comparisons (exenatide vs. metformin and orlistat + combined oral contraceptive pill [COCP] vs. COCP alone). On meta-analysis, no differences were identified between exenatide versus metformin for anthropometric, biochemical hyperandrogenism, and metabolic outcomes, other than lower fasting blood glucose more with metformin than exenatide (MD: 0.10 mmol/L, CI 0.02-0.17, I2 = 18%, 2 trials). Orlistat + COCP did not improve metabolic outcomes compared with COCP alone (fasting insulin MD: -8.65 pmol/L, -33.55 to 16.26, I2 = 67%, 2 trials). Published data examining the effects of anti-obesity agents in women with PCOS are very limited. The role of these agents in PCOS should be a high priority for future research.\n\n---\n\n### PMID: 41016921\n**Title:** Oral contraceptive treatment improves cognitive performance in polycystic ovarian syndrome (PCOS) patients.\n**Authors:** Kumari Saloni, Manna Soumen, Marwah Sheeba, Ahluwalia Himani, Panwar Shweta\n**Journal:** Archives of women's mental health (2025)\n**Abstract:**\nPURPOSE: Oral contraceptives (OCs) are commonly used for the treatment of polycystic ovarian syndrome (PCOS). However, the therapeutic effects of OCs on cognitive function have not been explored extensively. This study aimed to determine the changes in cognitive function in PCOS patients treated with three cycles of combined oral contraceptives (COCs) containing estrogen and progesterone.\n\nMETHODS: Drug-naive PCOS patients (N = 35), aged 18-35 years, were evaluated at baseline and three months after treatment with COC containing levonorgestrel (0.15 mg) plus ethinyl estradiol (30 µg). Working memory (WM), attention, and executive function domains of cognition were assessed using the auditory and visual digit span test (DST), continuous performance test-identical pair (CPT-IP), and trail-making test (TMT), respectively.\n\nRESULTS: The DST results showed improvements in the maximal digit span (ML) of the auditory (p = 0.0039) and visual (p = 0.0005) WM tasks after treatment. Improvements were also observed in the mean span (MS) of the auditory (Cohen's d = 0.94, p = 0.0009) and visual (Cohen's d = 0.90, p < 0.0001) DST after treatment. In CPT-IP test, the mean reaction time (RT) of hit rate (Cohen's d = 0.64, p = 0.01) and random errors (Cohen's d = 0.64, p = 0.01) showed a significant decrease after treatment. After treatment, TMT showed a significant decrease in all parameters, except trail 1 errors (p = 0.1079).\n\nCONCLUSIONS: This preliminary study suggests that three months of COCs treatment in PCOS patients improves cognitive performance in the domains of WM, attention, and executive function. However, the lack of a control group and short follow-up period limits the strength of our findings.\n\n---\n\n### PMID: 24782304\n**Title:** Oral contraceptives for functional ovarian cysts.\n**Authors:** Grimes David A, Jones LaShawn B, Lopez Laureen M, Schulz Kenneth F\n**Journal:** The Cochrane database of systematic reviews (2014)\n**Abstract:**\nBACKGROUND: Functional ovarian cysts are a common gynecological problem among women of reproductive age worldwide. When large, persistent, or painful, these cysts may require operations, sometimes resulting in removal of the ovary. Since early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s.\n\nOBJECTIVES: This review examined all randomized controlled trials that studied oral contraceptives as therapy for functional ovarian cysts.\n\nSEARCH METHODS: In March 2014, we searched the databases of CENTRAL, PubMed, EMBASE, and POPLINE, as well as clinical trials databases (ClinicalTrials.gov and ICTRP). We also examined the reference lists of articles. For the initial review, we wrote to authors of identified trials to seek articles we had missed.\n\nSELECTION CRITERIA: We included randomized controlled trials in any language that included oral contraceptives used for treatment and not prevention of functional ovarian cysts. Criteria for diagnosis of cysts were those used by authors of trials.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently abstracted data from the articles. One entered the data into RevMan and a second verified accuracy of data entry. For dichotomous outcomes, we computed the Mantel-Haenszel odds ratio with 95% confidence interval (CI). For continuous outcomes, we calculated the mean difference with 95% CI.\n\nMAIN RESULTS: We identified eight randomized controlled trials from four countries; the studies included a total of 686 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.\n\nAUTHORS' CONCLUSIONS: Although widely used for treating functional ovarian cysts, combined oral contraceptives appear to be of no benefit. Watchful waiting for two or three cycles is appropriate. Should cysts persist, surgical management is often indicated.\n\n---\n\n### PMID: 19370628\n**Title:** Oral contraceptives for functional ovarian cysts.\n**Authors:** Grimes David A, Jones Lashawn B, Lopez Laureen M, Schulz Kenneth F\n**Journal:** The Cochrane database of systematic reviews (2009)\n**Abstract:**\nBACKGROUND: Functional ovarian cysts are a common gynecological problem among women of reproductive age worldwide. When large, persistent, or painful, these cysts may require operations, sometimes resulting in removal of the ovary. Since early oral contraceptives were associated with a reduced incidence of functional ovarian cysts, many clinicians inferred that birth control pills could be used to treat cysts as well. This became a common clinical practice in the early 1970s.\n\nOBJECTIVES: This review examined all randomized controlled trials that studied oral contraceptives as therapy for functional ovarian cysts.\n\nSEARCH STRATEGY: We searched the databases of CENTRAL, MEDLINE, POPLINE, and EMBASE, as well as clinical trials databases (ClinicalTrials.gov and ICTRP). We also examined the reference lists of articles and wrote to authors of identified trials to seek articles we had missed.\n\nSELECTION CRITERIA: We included randomized controlled trials in any language that included oral contraceptives used for treatment and not prevention of functional ovarian cysts. Criteria for diagnosis of cysts were those used by authors of trials.\n\nDATA COLLECTION AND ANALYSIS: Two authors independently abstracted data from the articles. One entered the data into RevMan and a second verified accuracy of data entry. For dichotomous outcomes, we used Peto odds ratios with 95% confidence intervals (CI). For continuous outcomes, we calculated mean differences with 95% CI.\n\nMAIN RESULTS: We identified seven randomized controlled trials from four countries; the studies included a total of 500 women. Treatment with combined oral contraceptives did not hasten resolution of functional ovarian cysts in any trial. This held true for cysts that occurred spontaneously as well as those that developed after ovulation induction. Most cysts resolved without treatment within a few cycles; persistent cysts tended to be pathological (e.g., endometrioma or para-ovarian cyst) and not physiological.\n\nAUTHORS' CONCLUSIONS: Although widely used for treating functional ovarian cysts, combined oral contraceptives appear to be of no benefit. Watchful waiting for two or three cycles is appropriate. Should cysts persist, surgical management is often indicated.\n\n---\n\n## Draft brief\n\n# Birth Control Pills Do Not Treat Ovarian Cysts\n\n**Question:** Will taking birth control pills treat an ovarian cyst?\n\n---\n\n## The short answer\n\nNo. Birth control pills do not speed up the resolution of functional ovarian cysts. Two Cochrane systematic reviews — the gold standard of medical evidence — examined all available randomized controlled trials and found that oral contraceptives offered no benefit over simply waiting [PMID: 24782304] [PMID: 19370628]. Most functional cysts resolve on their own within two to three menstrual cycles without any treatment.\n\n## Key findings\n\n- **Eight randomized trials (686 women) found no benefit.** Combined oral contraceptives did not hasten cyst resolution in any trial, whether cysts arose spontaneously or after fertility treatment [PMID: 24782304].\n- **The earlier version of the same review (7 trials, 500 women) reached the identical conclusion.** This finding has been consistent across multiple updates [PMID: 19370628].\n- **Most functional cysts disappear on their own.** Cysts that persist beyond a few cycles tend to be something other than simple functional cysts — such as endometriomas — and often need surgical evaluation [PMID: 24782304].\n- **The myth started in the 1970s.** Early oral contraceptives were linked to *fewer new cysts forming* (prevention), and clinicians incorrectly assumed pills could also *treat existing cysts*. The evidence does not support that leap [PMID: 24782304] [PMID: 19370628].\n- **Endometriomas (cysts from endometriosis) also do not respond to medical treatment.** Surgery is typically preferred; medication may only help with associated pain [PMID: 27926971].\n- **Birth control pills are useful for other ovarian conditions** — notably managing symptoms of polycystic ovary syndrome (irregular periods, excess hair growth, acne) — but that is a different situation from treating a cyst [PMID: 37554096] [PMID: 27244814].\n\n## What is unknown\n\n- **Whether pills reduce the risk of *new* cysts forming** after an existing one resolves — the provided studies focused on treatment, not prevention.\n- **Optimal management of large or symptomatic cysts** — the evidence says \"watch and wait,\" but guidance on when to escalate to surgery is less standardized.\n\n## Confidence: High\n\nTwo Cochrane reviews covering eight randomized trials consistently show no benefit. No contradicting evidence was found in the provided papers. This is a well-settled question.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Birth Control Pills Do Not Treat Ovarian Cysts\n\n**Question:** Will taking birth control pills treat an ovarian cyst?\n\n---\n\n## The short answer\n\nNo. Birth control pills do not speed up the resolution of functional ovarian cysts. Two Cochrane systematic reviews — the gold standard of medical evidence — examined all available randomized controlled trials and found that oral contraceptives offered no benefit over simply waiting [PMID: 24782304] [PMID: 19370628]. Most functional cysts resolve on their own within a few menstrual cycles without any treatment.\n\n## Key findings\n\n- **Eight randomized trials (686 women) found no benefit.** Combined oral contraceptives did not hasten cyst resolution in any trial, whether cysts arose spontaneously or after ovulation induction [PMID: 24782304].\n- **The earlier version of the same review (7 trials, 500 women) reached the identical conclusion.** This finding has been consistent across multiple updates [PMID: 19370628].\n- **Most functional cysts disappear on their own.** Cysts that persist beyond a few cycles tend to be pathological (e.g., endometrioma or para-ovarian cyst) rather than physiological, and often require surgical management [PMID: 24782304].\n- **The myth started in the 1970s.** Early oral contraceptives were associated with a *reduced incidence* of functional ovarian cysts (prevention), and clinicians incorrectly inferred that pills could also *treat existing cysts*. The evidence does not support that inference [PMID: 24782304] [PMID: 19370628].\n- **Endometriomas (cysts from endometriosis) also do not respond to medical treatment.** Surgery is typically the preferred choice; medical treatment may only treat associated pain [PMID: 27926971].\n- **Birth control pills are useful for other ovarian conditions** — notably managing symptoms of polycystic ovary syndrome (PCOS), such as hyperandrogenism — but that is a different situation from treating a cyst [PMID: 37554096] [PMID: 27244814].\n\n## What is unknown\n\n- **Whether pills reduce the risk of *new* cysts forming** after an existing one resolves — the provided studies focused on treatment, not prevention.\n- **Optimal management of large or symptomatic cysts** — the evidence says \"watchful waiting for two or three cycles is appropriate,\" but guidance on when to escalate to surgery is less standardized [PMID: 24782304].\n\n## Confidence: High\n\nTwo Cochrane reviews covering eight randomized trials consistently show no benefit. No contradicting evidence was found in the provided papers. This is a well-settled question.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Birth Control Pills Do Not Treat Ovarian Cysts\n\n**Question:** Will taking birth control pills treat an ovarian cyst?\n\n---\n\n## The short answer\n\nNo. Birth control pills do not speed up the resolution of functional ovarian cysts. Two Cochrane systematic reviews — the gold standard of medical evidence — examined all available randomized controlled trials and found that oral contraceptives offered no benefit over simply waiting [PMID: 24782304] [PMID: 19370628]. Most functional cysts resolve on their own within two to three menstrual cycles without any treatment.\n\n## Key findings\n\n- **Eight randomized trials (686 women) found no benefit.** Combined oral contraceptives did not hasten cyst resolution in any trial, whether cysts arose spontaneously or after fertility treatment [PMID: 24782304].\n- **The earlier version of the same review (7 trials, 500 women) reached the identical conclusion.** This finding has been consistent across multiple updates [PMID: 19370628].\n- **Most functional cysts disappear on their own.** Cysts that persist beyond a few cycles tend to be something other than simple functional cysts — such as endometriomas — and often need surgical evaluation [PMID: 24782304].\n- **The myth started in the 1970s.** Early oral contraceptives were linked to *fewer new cysts forming* (prevention), and clinicians incorrectly assumed pills could also *treat existing cysts*. The evidence does not support that leap [PMID: 24782304] [PMID: 19370628].\n- **Endometriomas (cysts from endometriosis) also do not respond to medical treatment.** Surgery is typically preferred; medication may only help with associated pain [PMID: 27926971].\n- **Birth control pills are useful for other ovarian conditions** — notably managing symptoms of polycystic ovary syndrome (irregular periods, excess hair growth, acne) — but that is a different situation from treating a cyst [PMID: 37554096] [PMID: 27244814].\n\n## What is unknown\n\n- **Whether pills reduce the risk of *new* cysts forming** after an existing one resolves — the provided studies focused on treatment, not prevention.\n- **Optimal management of large or symptomatic cysts** — the evidence says \"watch and wait,\" but guidance on when to escalate to surgery is less standardized.\n\n## Confidence: High\n\nTwo Cochrane reviews covering eight randomized trials consistently show no benefit. No contradicting evidence was found in the provided papers. This is a well-settled question.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 14,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 4,
+        "numbers_matched": 4,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 14,
+        "cited": 7,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 4,
+        "numbers_matched": 4,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:53:03Z",
+        "action": "search_started",
+        "detail": "Will taking birth control pills treat an ovarian cyst?"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:10Z",
+        "action": "search_queries_generated",
+        "detail": "oral contraceptives ovarian cyst treatment | (oral contraceptives OR birth control pills OR combined oral contraceptive OR hormonal contraception) AND (ovarian cyst OR ovarian follicular cyst OR functional ovarian cyst) AND (treatment OR resolution OR regression OR management) | (oral contraceptives OR combined oral contraceptive) AND (ovarian cyst OR functional cyst OR follicular cyst) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt]) | (\"Contraceptives, Oral\"[MeSH]) AND (\"Ovarian Cysts\"[MeSH]) AND (\"therapy\"[Subheading] OR \"drug therapy\"[Subheading] OR expectant management OR watchful waiting)"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:13Z",
+        "action": "pubmed_searched",
+        "detail": "\"oral contraceptives ovarian cyst treatment\" -> 883 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:25Z",
+        "action": "pubmed_searched",
+        "detail": "\"(oral contraceptives OR birth control pills OR combined oral contraceptive OR hormonal contraception) AND (ovarian cyst OR ovarian follicular cyst OR functional ovarian cyst) AND (treatment OR resolution OR regression OR management)\" -> 1000 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:34Z",
+        "action": "pubmed_searched",
+        "detail": "\"(oral contraceptives OR combined oral contraceptive) AND (ovarian cyst OR functional cyst OR follicular cyst) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])\" -> 252 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:43Z",
+        "action": "pubmed_searched",
+        "detail": "\"(\"Contraceptives, Oral\"[MeSH]) AND (\"Ovarian Cysts\"[MeSH]) AND (\"therapy\"[Subheading] OR \"drug therapy\"[Subheading] OR expectant management OR watchful waiting)\" -> 515 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:47Z",
+        "action": "papers_ranked",
+        "detail": "71 papers scored. Top 12 selected (scores 24-8). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:54:09Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:09Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:27Z",
+        "action": "synthesis_generated",
+        "detail": "2498 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:56Z",
+        "action": "receipt_check_draft",
+        "detail": "4/4 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:56Z",
+        "action": "cross_examination_completed",
+        "detail": "2605 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:56Z",
+        "action": "receipt_check_final",
+        "detail": "4/4 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "oral contraceptives ovarian cyst treatment",
+        "strategy": "Broad search for any literature on oral contraceptives used to treat ovarian cysts",
+        "total_hits": 883,
+        "returned": [
+          "34919250",
+          "31361105",
+          "18064932",
+          "35040896",
+          "24782304",
+          "19370628",
+          "17054275",
+          "41016921",
+          "27926971",
+          "21901701",
+          "15482002",
+          "33683076",
+          "27244814",
+          "40538799",
+          "15788499",
+          "16354894",
+          "15790599",
+          "4590322",
+          "11219247",
+          "25003228",
+          "25368921",
+          "3111618",
+          "10370713",
+          "10376864",
+          "18007129"
+        ],
+        "querytranslation": "(\"contraceptives oral\"[Supplementary Concept] OR \"contraceptives oral\"[All Fields] OR \"oral contraceptives\"[All Fields] OR \"contraceptives, oral\"[MeSH Terms] OR (\"contraceptives\"[All Fields] AND \"oral\"[All Fields]) OR (\"oral\"[All Fields] AND \"contraceptives\"[All Fields])) AND (\"ovarian cysts\"[MeSH Terms] OR (\"ovarian\"[All Fields] AND \"cysts\"[All Fields]) OR \"ovarian cysts\"[All Fields] OR (\"ovarian\"[All Fields] AND \"cyst\"[All Fields]) OR \"ovarian cyst\"[All Fields]) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields])"
+      },
+      {
+        "query": "(oral contraceptives OR birth control pills OR combined oral contraceptive OR hormonal contraception) AND (ovarian cyst OR ovarian follicular cyst OR functional ovarian cyst) AND (treatment OR resolution OR regression OR management)",
+        "strategy": "Targeted search using synonyms for birth control pills and ovarian cysts with treatment-related terms",
+        "total_hits": 1000,
+        "returned": [
+          "37554096",
+          "27406348",
+          "34919250",
+          "41016921",
+          "35040896",
+          "18064932",
+          "27817838",
+          "41721710",
+          "1604074",
+          "38355887",
+          "40514618",
+          "27926971",
+          "24782304",
+          "27244814",
+          "41359669",
+          "39408349",
+          "7766340",
+          "25056245",
+          "19370628",
+          "17054275",
+          "24002409",
+          "39026022",
+          "36939017",
+          "14715122",
+          "35302695"
+        ],
+        "querytranslation": "(\"contraceptives oral\"[Supplementary Concept] OR \"contraceptives oral\"[All Fields] OR \"oral contraceptives\"[All Fields] OR \"contraceptives, oral\"[MeSH Terms] OR (\"contraceptives\"[All Fields] AND \"oral\"[All Fields]) OR (\"oral\"[All Fields] AND \"contraceptives\"[All Fields]) OR (\"contraceptives oral\"[Supplementary Concept] OR \"contraceptives oral\"[All Fields] OR \"birth control pills\"[All Fields] OR \"contraceptives, oral\"[MeSH Terms] OR (\"contraceptives\"[All Fields] AND \"oral\"[All Fields]) OR \"oral contraceptives\"[All Fields] OR (\"birth\"[All Fields] AND \"control\"[All Fields] AND \"pills\"[All Fields])) OR (\"contraceptives oral combined\"[Pharmacological Action] OR \"contraceptives oral combined\"[Supplementary Concept] OR \"contraceptives oral combined\"[All Fields] OR \"combined oral contraceptive\"[All Fields] OR \"contraceptives, oral, combined\"[MeSH Terms] OR (\"contraceptives\"[All Fields] AND \"oral\"[All Fields] AND \"combined\"[All Fields]) OR \"combined oral contraceptives\"[All Fields] OR (\"combined\"[All Fields] AND \"oral\"[All Fields] AND \"contraceptive\"[All Fields])) OR (\"hormonal contraception\"[MeSH Terms] OR (\"hormonal\"[All Fields] AND \"contraception\"[All Fields]) OR \"hormonal contraception\"[All Fields])) AND (\"ovarian cysts\"[MeSH Terms] OR (\"ovarian\"[All Fields] AND \"cysts\"[All Fields]) OR \"ovarian cysts\"[All Fields] OR (\"ovarian\"[All Fields] AND \"cyst\"[All Fields]) OR \"ovarian cyst\"[All Fields] OR ((\"ovarian\"[All Fields] OR \"ovarians\"[All Fields]) AND (\"follicular cyst\"[MeSH Terms] OR (\"follicular\"[All Fields] AND \"cyst\"[All Fields]) OR \"follicular cyst\"[All Fields])) OR ((\"functional\"[All Fields] OR \"functional s\"[All Fields] OR \"functionalities\"[All Fields] OR \"functionality\"[All Fields] OR \"functionalization\"[All Fields] OR \"functionalizations\"[All Fields] OR \"functionalize\"[All Fields] OR \"functionalized\"[All Fields] OR \"functionalizes\"[All Fields] OR \"functionalizing\"[All Fields] OR \"functionally\"[All Fields] OR \"functionals\"[All Fields] OR \"functioned\"[All Fields] OR \"functioning\"[All Fields] OR \"functionings\"[All Fields] OR \"functions\"[All Fields] OR \"physiology\"[MeSH Subheading] OR \"physiology\"[All Fields] OR \"function\"[All Fields] OR \"physiology\"[MeSH Terms]) AND (\"ovarian cysts\"[MeSH Terms] OR (\"ovarian\"[All Fields] AND \"cysts\"[All Fields]) OR \"ovarian cysts\"[All Fields] OR (\"ovarian\"[All Fields] AND \"cyst\"[All Fields]) OR \"ovarian cyst\"[All Fields]))) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields] OR (\"resolution\"[All Fields] OR \"resolutions\"[All Fields]) OR (\"regression, psychology\"[MeSH Terms] OR (\"regression\"[All Fields] AND \"psychology\"[All Fields]) OR \"psychology regression\"[All Fields] OR \"regression\"[All Fields] OR \"regressions\"[All Fields]) OR (\"manage\"[All Fields] OR \"managed\"[All Fields] OR \"management s\"[All Fields] OR \"managements\"[All Fields] OR \"manager\"[All Fields] OR \"manager s\"[All Fields] OR \"managers\"[All Fields] OR \"manages\"[All Fields] OR \"managing\"[All Fields] OR \"managment\"[All Fields] OR \"organization and administration\"[MeSH Terms] OR (\"organization\"[All Fields] AND \"administration\"[All Fields]) OR \"organization and administration\"[All Fields] OR \"management\"[All Fields] OR \"disease management\"[MeSH Terms] OR (\"disease\"[All Fields] AND \"management\"[All Fields]) OR \"disease management\"[All Fields]))"
+      },
+      {
+        "query": "(oral contraceptives OR combined oral contraceptive) AND (ovarian cyst OR functional cyst OR follicular cyst) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR systematic review[pt])",
+        "strategy": "Focused search for high-quality evidence (RCTs, meta-analyses, systematic reviews) on oral contraceptives for ovarian cyst treatment",
+        "total_hits": 252,
+        "returned": [
+          "37554096",
+          "27457513",
+          "34919250",
+          "41701618",
+          "25670222",
+          "38355887",
+          "27061572",
+          "38630483",
+          "36383189",
+          "35291014",
+          "36799083",
+          "28314837",
+          "27244814",
+          "32162237",
+          "37440702",
+          "30940512",
+          "31790999",
+          "31087796",
+          "23503972",
+          "21975784",
+          "41359669",
+          "39026022",
+          "38154770",
+          "30412108",
+          "39408349"
+        ],
+        "querytranslation": "(\"contraceptives oral\"[Supplementary Concept] OR \"contraceptives oral\"[All Fields] OR \"oral contraceptives\"[All Fields] OR \"contraceptives, oral\"[MeSH Terms] OR (\"contraceptives\"[All Fields] AND \"oral\"[All Fields]) OR (\"oral\"[All Fields] AND \"contraceptives\"[All Fields]) OR (\"contraceptives oral combined\"[Pharmacological Action] OR \"contraceptives oral combined\"[Supplementary Concept] OR \"contraceptives oral combined\"[All Fields] OR \"combined oral contraceptive\"[All Fields] OR \"contraceptives, oral, combined\"[MeSH Terms] OR (\"contraceptives\"[All Fields] AND \"oral\"[All Fields] AND \"combined\"[All Fields]) OR \"combined oral contraceptives\"[All Fields] OR (\"combined\"[All Fields] AND \"oral\"[All Fields] AND \"contraceptive\"[All Fields]))) AND (\"ovarian cysts\"[MeSH Terms] OR (\"ovarian\"[All Fields] AND \"cysts\"[All Fields]) OR \"ovarian cysts\"[All Fields] OR (\"ovarian\"[All Fields] AND \"cyst\"[All Fields]) OR \"ovarian cyst\"[All Fields] OR ((\"functional\"[All Fields] OR \"functional s\"[All Fields] OR \"functionalities\"[All Fields] OR \"functionality\"[All Fields] OR \"functionalization\"[All Fields] OR \"functionalizations\"[All Fields] OR \"functionalize\"[All Fields] OR \"functionalized\"[All Fields] OR \"functionalizes\"[All Fields] OR \"functionalizing\"[All Fields] OR \"functionally\"[All Fields] OR \"functionals\"[All Fields] OR \"functioned\"[All Fields] OR \"functioning\"[All Fields] OR \"functionings\"[All Fields] OR \"functions\"[All Fields] OR \"physiology\"[MeSH Subheading] OR \"physiology\"[All Fields] OR \"function\"[All Fields] OR \"physiology\"[MeSH Terms]) AND (\"cysts\"[MeSH Terms] OR \"cysts\"[All Fields] OR \"cyst\"[All Fields] OR \"neurofibroma\"[MeSH Terms] OR \"neurofibroma\"[All Fields] OR \"neurofibromas\"[All Fields] OR \"tumor s\"[All Fields] OR \"tumoral\"[All Fields] OR \"tumorous\"[All Fields] OR \"tumour\"[All Fields] OR \"neoplasms\"[MeSH Terms] OR \"neoplasms\"[All Fields] OR \"tumor\"[All Fields] OR \"tumour s\"[All Fields] OR \"tumoural\"[All Fields] OR \"tumourous\"[All Fields] OR \"tumours\"[All Fields] OR \"tumors\"[All Fields])) OR (\"follicular cyst\"[MeSH Terms] OR (\"follicular\"[All Fields] AND \"cyst\"[All Fields]) OR \"follicular cyst\"[All Fields])) AND (\"randomized controlled trial\"[Publication Type] OR \"meta-analysis\"[Publication Type] OR \"systematic review\"[Publication Type])"
+      },
+      {
+        "query": "(\"Contraceptives, Oral\"[MeSH]) AND (\"Ovarian Cysts\"[MeSH]) AND (\"therapy\"[Subheading] OR \"drug therapy\"[Subheading] OR expectant management OR watchful waiting)",
+        "strategy": "MeSH-based search comparing oral contraceptive therapy versus expectant management for ovarian cysts",
+        "total_hits": 515,
+        "returned": [
+          "27406348",
+          "31361105",
+          "18064932",
+          "37554096",
+          "34919250",
+          "27926971",
+          "35040896",
+          "15788499",
+          "16354894",
+          "4590322",
+          "10370713",
+          "38355887",
+          "26486483",
+          "29309285",
+          "28274354",
+          "7704720",
+          "37440702",
+          "16772160",
+          "14644838",
+          "14644809",
+          "40048067",
+          "11531609",
+          "17885457",
+          "23685395",
+          "17261574"
+        ],
+        "querytranslation": "\"contraceptives, oral\"[MeSH Terms] AND \"Ovarian Cysts\"[MeSH Terms] AND (\"therapy\"[MeSH Subheading] OR \"drug therapy\"[MeSH Subheading] OR (\"watchful waiting\"[MeSH Terms] OR (\"watchful\"[All Fields] AND \"waiting\"[All Fields]) OR \"watchful waiting\"[All Fields] OR (\"expectant\"[All Fields] AND \"management\"[All Fields]) OR \"expectant management\"[All Fields]) OR (\"watchful waiting\"[MeSH Terms] OR (\"watchful\"[All Fields] AND \"waiting\"[All Fields]) OR \"watchful waiting\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "34919250",
+        "title": "Treatment of lean PCOS teenagers: a follow-up comparison between Myo-Inositol and oral contraceptives.",
+        "year": 2021,
+        "score": 24,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          3,
+          3,
+          5
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Retracted Publication"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37554096",
+        "title": "Metformin and Combined Oral Contraceptive Pills in the Management of Polycystic Ovary Syndrome: A Systematic Review and Meta-analysis.",
+        "year": 2024,
+        "score": 21,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          1,
+          4
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18064932",
+        "title": "[Hirsutism].",
+        "year": 2007,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          3,
+          6,
+          3
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27406348",
+        "title": "CLINICAL PRACTICE. Polycystic Ovary Syndrome.",
+        "year": 2016,
+        "score": 15,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          2,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31361105",
+        "title": "Hirsutism in Women.",
+        "year": 2019,
+        "score": 14,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          2,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35040896",
+        "title": "Diagnosis and Treatment of Polycystic Ovary Syndrome.",
+        "year": 2022,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          5,
+          7
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "27926971",
+        "title": "Management of Endometriomas.",
+        "year": 2017,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          9,
+          12,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27244814",
+        "title": "Metformin or Oral Contraceptives for Adolescents With Polycystic Ovarian Syndrome: A Meta-analysis.",
+        "year": 2016,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          13,
+          14,
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38355887",
+        "title": "Anti-obesity pharmacological agents for polycystic ovary syndrome: A systematic review and meta-analysis to inform the 2023 international evidence-based guideline.",
+        "year": 2024,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          10,
+          6,
+          12
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41016921",
+        "title": "Oral contraceptive treatment improves cognitive performance in polycystic ovarian syndrome (PCOS) patients.",
+        "year": 2025,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          8,
+          4
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24782304",
+        "title": "Oral contraceptives for functional ovarian cysts.",
+        "year": 2014,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          5,
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19370628",
+        "title": "Oral contraceptives for functional ovarian cysts.",
+        "year": 2009,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          6,
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17054275",
+        "title": "Oral contraceptives for functional ovarian cysts.",
+        "year": 2006,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          7,
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15788499",
+        "title": "Polycystic ovary syndrome.",
+        "year": 2005,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          15,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "16354894",
+        "title": "Clinical practice. Hirsutism.",
+        "year": 2005,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          16,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "4590322",
+        "title": "Luteal phase insufficiency.",
+        "year": 1973,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          18,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "10370713",
+        "title": "Polycystic ovary syndrome.",
+        "year": 1999,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          23,
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41359669",
+        "title": "Impact of combined hormonal contraceptives and metformin on metabolic syndrome in women with hyperandrogenic polycystic ovary syndrome and obesity: The COMET-PCOS randomized clinical trial.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          15,
+          21
+        ],
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39408349",
+        "title": "Gut Microbiota and Oral Contraceptive Use in Women with Polycystic Ovary Syndrome: A Systematic Review.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          16,
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39026022",
+        "title": "Combined oral contraceptive use and obesity in women with polycystic ovary syndrome. A meta-analysis of randomized clinical trials.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          2
+        ],
+        "positions": [
+          22,
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37440702",
+        "title": "Different kinds of oral contraceptive pills in polycystic ovary syndrome: a systematic review and meta-analysis.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          15,
+          17
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27457513",
+        "title": "EULAR recommendations for women's health and the management of family planning, assisted reproduction, pregnancy and menopause in patients with systemic lupus erythematosus and/or antiphospholipid syndrome.",
+        "year": 2017,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Consensus Statement",
+          "Journal Article",
+          "Practice Guideline",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41701618",
+        "title": "GLP-1 receptor agonist treatment in women with polycystic ovary syndrome-a systematic review and meta-analysis.",
+        "year": 2026,
+        "score": 5,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21901701",
+        "title": "Oral contraceptives for functional ovarian cysts.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15482002",
+        "title": "Long-cycle treatment with oral contraceptives.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33683076",
+        "title": "Adding Combined Oral Contraceptives or Metformin to Laser Treatment in Polycystic Ovarian Syndrome Hirsute Patients.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40538799",
+        "title": "Effect of pre-treatment with oral short-acting contraceptives on assisted reproductive technology outcomes in patients with polycystic ovary syndrome: a meta-analysis.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15790599",
+        "title": "Combined oral contraceptives in the treatment of polycystic ovary syndrome.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11219247",
+        "title": "Oral contraceptives: current status.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25003228",
+        "title": "Oral contraceptives in polycystic ovary syndrome.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25368921",
+        "title": "Oral contraceptives are not an effective treatment for ovarian cysts.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "3111618",
+        "title": "Ovarian neoplasms, functional ovarian cysts, and oral contraceptives.",
+        "year": 1987,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10376864",
+        "title": "Comparison of ovarian electrocautery and oral contraceptives in the treatment of hyperandrogenism in women with polycystic ovary syndrome.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18007129",
+        "title": "Polycystic ovarian syndrome--prognosis and treatment outcomes.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27817838",
+        "title": "Noncontraceptive use of oral combined hormonal contraceptives in polycystic ovary syndrome-risks versus benefits.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41721710",
+        "title": "Combined oral contraceptives and pharmacokinetic drug interactions: impact on efficacy and safety.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1604074",
+        "title": "[Hormonal contraception].",
+        "year": 1992,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40514618",
+        "title": "Impact of oral contraceptive use on muscle mass and strength in women with PCOS.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7766340",
+        "title": "The combined oral contraceptive. Risks and adverse effects in perspective.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25056245",
+        "title": "Combined oral contraceptives: health benefits beyond contraception.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24002409",
+        "title": "Combined oral contraceptives in polycystic ovary syndrome - indications and cautions.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36939017",
+        "title": "Combined oral contraceptive pill compared with no medical treatment in the management of polycystic ovary syndrome: A systematic review.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14715122",
+        "title": "Ovarian follicular development during the use of oral contraception: a review.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35302695",
+        "title": "Effects of oral contraceptives plus orlistat in patients with polycystic ovary syndrome and overweight/obesity: A meta-analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25670222",
+        "title": "Myo-inositol vs. D-chiro inositol in PCOS treatment.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27061572",
+        "title": "Review of the Gene-Environment Interaction Literature in Cancer: What Do We Know?",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38630483",
+        "title": "Laser and Light-Based Therapies for Hirsutism Management in Women With Polycystic Ovarian Syndrome: A Systematic Review.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36383189",
+        "title": "Contraceptives and cancer risks in BRCA1/2 pathogenic variant carriers: a systematic review and meta-analysis.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35291014",
+        "title": "A Systematic Review and Meta-Analysis of Smoking and Circulating Sex Hormone Levels Among Premenopausal Women.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36799083",
+        "title": "Oral contraceptives (OCs) in combination with metformin versus OCs alone on metabolism in nonobese polycystic ovary syndrome: A meta-analysis and systematic review of randomized controlled trials.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28314837",
+        "title": "Risk-Reducing Strategies for Ovarian Cancer in BRCA Mutation Carriers: A Balancing Act.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32162237",
+        "title": "A Systematic Review and Meta-analysis of the Adverse Effects of Levonorgestrel Emergency Oral Contraceptive.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30940512",
+        "title": "Effect of chlormadinone acetate versus drospirenone-containing oral contraceptives on the endocrinal features of women with polycystic ovary syndrome: Systematic review and meta-analysis of randomized clinical trials.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31790999",
+        "title": "Association between polycystic ovary syndrome and venous thromboembolism: A systematic review and meta-analysis.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31087796",
+        "title": "Effect of the combined oral contraceptive pill and/or metformin in the management of polycystic ovary syndrome: A systematic review with meta-analyses.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23503972",
+        "title": "Ovarian epithelial tumors and reproductive factors: a systematic review.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21975784",
+        "title": "Statins for women with polycystic ovary syndrome not actively trying to conceive.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38154770",
+        "title": "Antimüllerian hormone level predicts ovulation in women with polycystic ovary syndrome treated with clomiphene and metformin.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30412108",
+        "title": "Oriental herbal medicine and moxibustion for polycystic ovary syndrome: A meta-analysis.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "26486483",
+        "title": "[Polycystic ovary syndrome].",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29309285",
+        "title": "Addressing Obesity in Clinical Gynecology Practice.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28274354",
+        "title": "Hormonal therapies for acne.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "7704720",
+        "title": "Polycystic ovary syndrome.",
+        "year": 1994,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "16772160",
+        "title": "Treatment of PCOS in adolescence.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14644838",
+        "title": "The management of polycystic ovary syndrome.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14644809",
+        "title": "Polycystic ovary syndrome in adolescence.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40048067",
+        "title": "Acute pancreatitis caused by oral contraceptives.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Case Reports",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11531609",
+        "title": "Clinical management of PCOS.",
+        "year": 2001,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17885457",
+        "title": "Bariatric surgery and adolescent gynecology.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23685395",
+        "title": "Steroids pretreatment in assisted reproduction cycles.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17261574",
+        "title": "Metformin versus oral contraceptive pill in polycystic ovary syndrome: a Cochrane review.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 6.61,
+      "retrieval_s": 37.06,
+      "translation_s": 22.1,
+      "synthesis_s": 17.52,
+      "synthesis_first_token_s": 1.74,
+      "total_s": 83.29,
+      "crossexam_s": 29.07,
+      "total_with_crossexam_net_s": 91.18
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 317,
+        "output_tokens": 294,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2282,
+        "output_tokens": 1055,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6186,
+        "output_tokens": 616,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6706,
+        "output_tokens": 652,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 21.19
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Birth control pills do not speed up the resolution of functional ovarian cysts.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Two Cochrane systematic reviews — the gold standard of medical evidence — examined all available randomized controlled trials and found that oral contraceptives offered no benefit over simply waiting [PMID: 24782304] [PMID: 19370628].",
+          "section": "The short answer",
+          "pmids": [
+            "24782304",
+            "19370628"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Most functional cysts resolve on their own within two to three menstrual cycles without any treatment.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Eight randomized trials (686 women) found no benefit.** Combined oral contraceptives did not hasten cyst resolution in any trial, whether cysts arose spontaneously or after fertility treatment [PMID: 24782304].",
+          "section": "Key findings",
+          "pmids": [
+            "24782304"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "686",
+              "value": 686,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**The earlier version of the same review (7 trials, 500 women) reached the identical conclusion.** This finding has been consistent across multiple updates [PMID: 19370628].",
+          "section": "Key findings",
+          "pmids": [
+            "19370628"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "7",
+              "value": 7,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "500",
+              "value": 500,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Most functional cysts disappear on their own.** Cysts that persist beyond a few cycles tend to be something other than simple functional cysts — such as endometriomas — and often need surgical evaluation [PMID: 24782304].",
+          "section": "Key findings",
+          "pmids": [
+            "24782304"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**The myth started in the 1970s.** Early oral contraceptives were linked to *fewer new cysts forming* (prevention), and clinicians incorrectly assumed pills could also *treat existing cysts*. The evidence does not support that leap [PMID: 24782304] [PMID: 19370628].",
+          "section": "Key findings",
+          "pmids": [
+            "24782304",
+            "19370628"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1970",
+              "value": 1970,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Endometriomas (cysts from endometriosis) also do not respond to medical treatment.** Surgery is typically preferred; medication may only help with associated pain [PMID: 27926971].",
+          "section": "Key findings",
+          "pmids": [
+            "27926971"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Birth control pills are useful for other ovarian conditions** — notably managing symptoms of polycystic ovary syndrome (irregular periods, excess hair growth, acne) — but that is a different situation from treating a cyst [PMID: 37554096] [PMID: 27244814].",
+          "section": "Key findings",
+          "pmids": [
+            "37554096",
+            "27244814"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Whether pills reduce the risk of *new* cysts forming** after an existing one resolves — the provided studies focused on treatment, not prevention.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal management of large or symptomatic cysts** — the evidence says \"watch and wait,\" but guidance on when to escalate to surgery is less standardized.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 11,
+          "text": "Two Cochrane reviews covering eight randomized trials consistently show no benefit.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "No contradicting evidence was found in the provided papers.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "This is a well-settled question.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 7,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 4,
+        "numbers_matched": 4,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Birth control pills do not speed up the resolution of functional ovarian cysts.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "Two Cochrane systematic reviews — the gold standard of medical evidence — examined all available randomized controlled trials and found that oral contraceptives offered no benefit over simply waiting [PMID: 24782304] [PMID: 19370628].",
+          "section": "The short answer",
+          "pmids": [
+            "24782304",
+            "19370628"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "Most functional cysts resolve on their own within a few menstrual cycles without any treatment.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 3,
+          "text": "**Eight randomized trials (686 women) found no benefit.** Combined oral contraceptives did not hasten cyst resolution in any trial, whether cysts arose spontaneously or after ovulation induction [PMID: 24782304].",
+          "section": "Key findings",
+          "pmids": [
+            "24782304"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "686",
+              "value": 686,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**The earlier version of the same review (7 trials, 500 women) reached the identical conclusion.** This finding has been consistent across multiple updates [PMID: 19370628].",
+          "section": "Key findings",
+          "pmids": [
+            "19370628"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "7",
+              "value": 7,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "500",
+              "value": 500,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Most functional cysts disappear on their own.** Cysts that persist beyond a few cycles tend to be pathological (e.g., endometrioma or para-ovarian cyst) rather than physiological, and often require surgical management [PMID: 24782304].",
+          "section": "Key findings",
+          "pmids": [
+            "24782304"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**The myth started in the 1970s.** Early oral contraceptives were associated with a *reduced incidence* of functional ovarian cysts (prevention), and clinicians incorrectly inferred that pills could also *treat existing cysts*. The evidence does not support that inference [PMID: 24782304] [PMID: 19370628].",
+          "section": "Key findings",
+          "pmids": [
+            "24782304",
+            "19370628"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1970",
+              "value": 1970,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Endometriomas (cysts from endometriosis) also do not respond to medical treatment.** Surgery is typically the preferred choice; medical treatment may only treat associated pain [PMID: 27926971].",
+          "section": "Key findings",
+          "pmids": [
+            "27926971"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Birth control pills are useful for other ovarian conditions** — notably managing symptoms of polycystic ovary syndrome (PCOS), such as hyperandrogenism — but that is a different situation from treating a cyst [PMID: 37554096] [PMID: 27244814].",
+          "section": "Key findings",
+          "pmids": [
+            "37554096",
+            "27244814"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Whether pills reduce the risk of *new* cysts forming** after an existing one resolves — the provided studies focused on treatment, not prevention.",
+          "section": "What is unknown",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal management of large or symptomatic cysts** — the evidence says \"watchful waiting for two or three cycles is appropriate,\" but guidance on when to escalate to surgery is less standardized [PMID: 24782304].",
+          "section": "What is unknown",
+          "pmids": [
+            "24782304"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "Two Cochrane reviews covering eight randomized trials consistently show no benefit.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "No contradicting evidence was found in the provided papers.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "This is a well-settled question.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 8,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 4,
+        "numbers_matched": 4,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T110",
+  "question": "Will taking birth control pills treat an ovarian cyst?",
+  "captured_at": "2026-12-01T18:54:56Z"
+}

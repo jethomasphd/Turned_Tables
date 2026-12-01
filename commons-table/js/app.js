@@ -18,6 +18,10 @@ const App = (() => {
     selectedPMIDs: new Set(),
     papers: [],
     briefMarkdown: null,
+    draftMarkdown: null,
+    receiptCheck: null,
+    draftReceiptCheck: null,
+    crossExamUserMessage: '',
     synthUserMessage: '',
     provenance: []
   };
@@ -267,6 +271,8 @@ const App = (() => {
     if (searchEl && !searchEl.textContent) searchEl.textContent = Synthesis.SEARCH_SYSTEM;
     if (summaryEl && !summaryEl.textContent) summaryEl.textContent = Synthesis.SUMMARY_SYSTEM;
     if (synthEl && !synthEl.textContent) synthEl.textContent = Synthesis.SYNTH_SYSTEM;
+    const crossEl = $('doc-prompt-crossexam');
+    if (crossEl && !crossEl.textContent) crossEl.textContent = Synthesis.CROSSEXAM_SYSTEM;
   }
 
   // ═══════════════════════════════════════════════════════════
@@ -395,7 +401,10 @@ const App = (() => {
       // Store and move to curate
       state.allFoundPapers = cappedPapers;
       state.plainSummaries = summaries;
-      state.selectedPMIDs = new Set(cappedPapers.map(p => p.pmid));
+      // Retracted papers are shown, flagged, and start deselected; the reader can still choose them.
+      state.selectedPMIDs = new Set(cappedPapers.filter(p => !p.retracted).map(p => p.pmid));
+      const nRetracted = cappedPapers.filter(p => p.retracted).length;
+      if (nRetracted) logProv('retracted_papers_flagged', nRetracted + ' retracted paper(s) shown but deselected');
 
       // Populate search prompt display
       const searchPromptEl = $('search-prompt-display');
@@ -482,7 +491,7 @@ const App = (() => {
 
       state.allFoundPapers = result.papers;
       state.plainSummaries = summaries;
-      state.selectedPMIDs = new Set(result.papers.map(p => p.pmid));
+      state.selectedPMIDs = new Set(result.papers.filter(p => !p.retracted).map(p => p.pmid));
       state.searchQueries = [{ query: '(user-provided links)', strategy: 'Direct entry' }];
 
       const evoQ = $('evolution-question');
@@ -551,11 +560,14 @@ const App = (() => {
       const overlapBadge = p._overlap > 1
         ? `<span class="curate-overlap" title="Found in ${p._overlap} of ${state.searchQueries.length} search strategies">${p._overlap}/${state.searchQueries.length} strategies</span>`
         : '';
+      const retractedBadge = p.retracted
+        ? `<span class="curate-retracted" title="PubMed marks this paper as retracted. It starts deselected.">Retracted</span>`
+        : '';
       const topHtml = `
         <div class="curate-card-top" data-action="toggle">
           <div class="curate-check">${selected ? '\u2713' : ''}</div>
           <div class="curate-info">
-            <div class="curate-plain-title">${escapeHtml(displayTitle)}${overlapBadge}</div>
+            <div class="curate-plain-title">${escapeHtml(displayTitle)}${retractedBadge}${overlapBadge}</div>
             ${plainSummary ? `<div class="curate-plain-summary">${escapeHtml(plainSummary)}</div>` : ''}
             ${plainTitle ? `<div class="curate-technical-title">${escapeHtml(p.title)}</div>` : ''}
             <div class="curate-meta">${escapeHtml(meta)}</div>
@@ -678,17 +690,10 @@ const App = (() => {
           streamOut.scrollTop = streamOut.scrollHeight;
         },
         onDone(fullText) {
+          state.draftMarkdown = fullText;
           state.briefMarkdown = fullText;
           logProv('synthesis_generated', fullText.length + ' chars, ' + selected.length + ' papers');
           if (streamNotice) streamNotice.classList.remove('visible');
-
-          setTimeout(() => {
-            hide($('processing-view'));
-            show($('results-view'));
-            renderBrief(fullText);
-            renderProvenance();
-            window.scrollTo(0, 0);
-          }, 500);
         },
         onError(err) {
           procStatus.textContent = 'Synthesis failed: ' + err.message;
@@ -701,21 +706,107 @@ const App = (() => {
           }, 3000);
         }
       });
-    } catch (err) { /* handled in onError */ }
+    } catch (err) { return; /* handled in onError */ }
+
+    // ── Cross-Examine: check every receipt in code, then repair what overreaches ──
+    const readerText = state.question + ' ' + (state.context || '');
+    const draftCheck = Receipts.check(state.draftMarkdown, selected, readerText);
+    state.draftReceiptCheck = draftCheck.summary;
+    logProv('receipt_check_draft', draftCheck.summary.numbers_matched + '/' + draftCheck.summary.numbers +
+      ' numbers traced to cited abstracts; ' + draftCheck.summary.flagged + ' claims flagged');
+
+    procStatus.textContent = 'Cross-examining every receipt against its abstract...';
+    try {
+      const result = await Synthesis.crossExamine({
+        question: state.question,
+        context: state.context,
+        papers: selected,
+        draft: state.draftMarkdown,
+        flaggedText: Receipts.flaggedForPrompt(draftCheck),
+        onChunk(chunk, full) {
+          streamOut.textContent = full;
+          streamOut.scrollTop = streamOut.scrollHeight;
+        }
+      });
+      if (result.text && result.text.length > 200) {
+        state.briefMarkdown = result.text;
+        state.crossExamUserMessage = result.userMessage;
+        logProv('cross_examination_completed', result.text.length + ' chars');
+      }
+    } catch (err) {
+      // The draft stands; the reader still sees the receipt check and its flags.
+      logProv('cross_examination_failed', err.message);
+    }
+
+    const finalCheck = Receipts.check(state.briefMarkdown, selected, readerText);
+    state.receiptCheck = finalCheck;
+    logProv('receipt_check_final', finalCheck.summary.numbers_matched + '/' + finalCheck.summary.numbers +
+      ' numbers traced to cited abstracts; ' + finalCheck.summary.flagged + ' claims flagged');
+
+    setTimeout(() => {
+      hide($('processing-view'));
+      show($('results-view'));
+      renderBrief(state.briefMarkdown, finalCheck);
+      renderReceiptCheck(finalCheck, state.draftReceiptCheck);
+      renderProvenance();
+      window.scrollTo(0, 0);
+    }, 400);
+  }
+
+  // ═══════════════════════════════════════════════════════════
+  //  RECEIPT CHECK PANEL
+  // ═══════════════════════════════════════════════════════════
+
+  function renderReceiptCheck(report, draftSummary) {
+    const el = $('receipt-check');
+    if (!el || !report) return;
+    const s = report.summary;
+    const unmatched = s.numbers - s.numbers_matched;
+    let html = '<div class="receipt-head">Receipt check</div>';
+    html += '<div class="receipt-row"><span class="receipt-num">' + s.cited + '/' + s.claims + '</span> statements cite a paper you selected' +
+      (s.unwitnessed ? ' &middot; <span class="receipt-num">' + s.unwitnessed + '</span> marked unwitnessed' : '') + '</div>';
+    html += '<div class="receipt-row"><span class="receipt-num">' + s.numbers_matched + '/' + s.numbers + '</span> numbers found in the abstracts they cite' +
+      (unmatched ? ' &middot; <span class="num-unverified">underlined</span> numbers were not found: check them yourself' : '') + '</div>';
+    if (s.retracted_cited) {
+      html += '<div class="receipt-row receipt-warn">' + s.retracted_cited + ' statement(s) cite a paper PubMed marks as retracted</div>';
+    }
+    if (draftSummary && state.draftMarkdown !== state.briefMarkdown) {
+      html += '<div class="receipt-row receipt-dim">First draft: ' + draftSummary.numbers_matched + '/' + draftSummary.numbers +
+        ' numbers traced, ' + draftSummary.flagged + ' claims flagged, then cross-examined. ' +
+        '<a href="#" id="toggle-draft">Show first draft</a></div>';
+    }
+    html += '<div class="receipt-row receipt-dim">Checked in your browser, by code, not by the AI.</div>';
+    el.innerHTML = html;
+    const t = $('toggle-draft');
+    if (t) {
+      let showingDraft = false;
+      t.addEventListener('click', (e) => {
+        e.preventDefault();
+        showingDraft = !showingDraft;
+        const md = showingDraft ? state.draftMarkdown : state.briefMarkdown;
+        renderBrief(md, Receipts.check(md, state.papers, state.question + ' ' + (state.context || '')));
+        t.textContent = showingDraft ? 'Show cross-examined brief' : 'Show first draft';
+      });
+    }
   }
 
   // ═══════════════════════════════════════════════════════════
   //  BRIEF RENDERER
   // ═══════════════════════════════════════════════════════════
 
-  function renderBrief(markdown) {
+  function renderBrief(markdown, report) {
     const container = $('brief-out');
     const lines = markdown.split('\n');
     const html = [];
     let inUl = false;
     let inOl = false;
+    // numbers the receipt check could not trace, keyed by the claim text they sit in
+    const flagged = report ? report.claims.filter(c => c.numbers.some(n => !n.found)) : [];
+    let lineFlags = [];
 
     for (const line of lines) {
+      lineFlags = flagged.filter(c => line.includes(c.text.slice(0, 40)))
+        .flatMap(c => c.numbers.filter(n => !n.found).map(n => n.raw));
       if (line.startsWith('### ')) { closeList(); html.push('<h3>' + inline(line.slice(4)) + '</h3>'); }
       else if (line.startsWith('## ')) { closeList(); html.push('<h2>' + inline(line.slice(3)) + '</h2>'); }
       else if (line.startsWith('# ')) { closeList(); html.push('<h1>' + inline(line.slice(2)) + '</h1>'); }
@@ -741,6 +832,11 @@ const App = (() => {
     }
 
     function inline(text) {
+      for (const raw of new Set(lineFlags)) {
+        const esc = raw.replace(/\./g, '\\.');
+        text = text.replace(new RegExp('(?<![\\w.:])' + esc + '(?![\\w]|\\.\\d)(?![^\\[]*\\])', 'g'),
+          '<span class="num-unverified" title="Not found in the cited abstract">' + raw + '</span>');
+      }
       return linkPmids(text
         .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
         .replace(/\*(.+?)\*/g, '<em>$1</em>'), ' target="_blank" rel="noopener"')
@@ -885,6 +981,10 @@ ${htmlContent}
       synthUserMessage: state.synthUserMessage,
       provenance: state.provenance,
       briefMarkdown: state.briefMarkdown,
+      draftMarkdown: state.draftMarkdown,
+      crossExamUserMessage: state.crossExamUserMessage,
+      receiptCheck: state.receiptCheck ? state.receiptCheck.summary : null,
+      draftReceiptCheck: state.draftReceiptCheck,
       status: 'sealed'
     });
     logProv('tablet_exported', 'JSON');
@@ -911,6 +1011,10 @@ ${htmlContent}
     state.plainSummaries = [];
     state.selectedPMIDs = new Set();
     state.briefMarkdown = null;
+    state.draftMarkdown = null;
+    state.receiptCheck = null;
+    state.draftReceiptCheck = null;
+    state.crossExamUserMessage = '';
     state.searchQueries = [];
     state.synthUserMessage = '';
     state.provenance = [];

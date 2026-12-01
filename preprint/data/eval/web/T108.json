@@ -1,0 +1,403 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Let me search for the latest medical evidence on this topic.No, **starving a fever is not effective** — it is a myth that has been thoroughly debunked by modern medicine.\n\n## The Origin of the Saying\n\nThe adage comes from a 1574 dictionary by English writer John Withals, who wrote, \"fasting is a great remedy of fever.\" This was in keeping with the standard for treating patients at the time, when physicians would starve or bleed someone with a fever to \"cool\" the body. They also called for feeding a person with a cold to \"warm\" them. [1]\n\n## What Does the Evidence Say?\n\nAccording to Dr. Adenike Sulaiman, a family medicine resident with Clarkson Family Medicine, there is no medical evidence backing this claim. [2] Research has debunked the idea that you need to starve a fever. [3]\n\nIn fact, the opposite is true: there is no scientific evidence to support avoiding food during a fever. Inadequate nutrition can weaken immunity and delay healing. [4]\n\n## Why You Should Eat During a Fever\n\nWhile recovering from illness, the body requires energy (calories). Perhaps even more so with a fever, because the demand for energy grows with each increased degree of temperature. So, it is important to eat what you can when you feel up to it. [5]\n\n\"We want our immune systems to get rid of the cold, get rid of the fever, and our immune system is based on proteins,\" according to Quatrara from UVA. [1]\n\n## What Should You Do Instead?\n\n- **Stay hydrated.** \"Both fevers and colds can cause dehydration,\" explains Dr. Rachel Dawkins from Johns Hopkins All Children's Hospital. [6]\n- **Eat what you can.** If you do feel hungry, there's no medical reason to deprive yourself of food. If you've been off your food for a while or are experiencing nausea, diarrhea, or vomiting, it might be best to start with bland foods like plain toast. [6]\n- **Rest.** The consensus in the medical community — whether fighting a cold or a fever — is that the best cure is to stay hydrated and get plenty of rest, allowing your body to fight off the illness. [5]\n\nIn short: feed a cold, **and** feed a fever. Your body needs fuel to fight infection, not deprivation.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.nebraskamed.com/health/healthy-lifestyle/primary-care/should-you-starve-a-fever-and-feed-a-cold",
+      "title": "Should you starve a fever and feed a cold?",
+      "page_age": "246 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.goodrx.com/conditions/fever/feed-cold-starve-fever",
+      "title": "Health Debunked: No Need to Feed a Cold or Starve a Fever",
+      "page_age": "354 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.republicworld.com/health/feed-a-cold-starve-a-fever-medical-myth-or-fact",
+      "title": "Feed A Cold, Starve A Fever: Medical Myth Or Fact?",
+      "page_age": "343 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.sjhsyr.org/newsroom/blog-articles/nutrition-mythbusters-feed-cold-starve-fever",
+      "title": "Nutrition Mythbusters",
+      "page_age": "978 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://news.virginia.edu/content/should-you-feed-cold-and-starve-fever",
+      "title": "Should you feed a cold and starve a fever? - UVA Today",
+      "page_age": "327 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://medicalxpress.com/news/2026-01-cold-starve-fever.html",
+      "title": "Should you really 'feed a cold and starve a fever?'",
+      "page_age": "327 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://en.wikipedia.org/wiki/Feed_a_cold,_starve_a_fever",
+      "title": "Feed a cold, starve a fever",
+      "page_age": null
+    },
+    {
+      "rank": 8,
+      "url": "https://www.iflscience.com/feed-a-cold-starve-a-fever-whats-the-science-behind-the-saying-72539",
+      "title": "“Feed A Cold, Starve A Fever”: What’s The Science Behind The Saying?",
+      "page_age": "1047 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9215765/",
+      "title": "Feeding the Sick",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://news.virginia.edu/content/should-you-feed-cold-and-starve-fever",
+      "title": "Should you feed a cold and starve a fever? - UVA Today"
+    },
+    {
+      "n": 2,
+      "url": "https://www.nebraskamed.com/health/healthy-lifestyle/primary-care/should-you-starve-a-fever-and-feed-a-cold",
+      "title": "Should you starve a fever and feed a cold?"
+    },
+    {
+      "n": 3,
+      "url": "https://www.goodrx.com/conditions/fever/feed-cold-starve-fever",
+      "title": "Health Debunked: No Need to Feed a Cold or Starve a Fever"
+    },
+    {
+      "n": 4,
+      "url": "https://www.republicworld.com/health/feed-a-cold-starve-a-fever-medical-myth-or-fact",
+      "title": "Feed A Cold, Starve A Fever: Medical Myth Or Fact?"
+    },
+    {
+      "n": 5,
+      "url": "https://www.sjhsyr.org/newsroom/blog-articles/nutrition-mythbusters-feed-cold-starve-fever",
+      "title": "Nutrition Mythbusters"
+    },
+    {
+      "n": 6,
+      "url": "https://www.iflscience.com/feed-a-cold-starve-a-fever-whats-the-science-behind-the-saying-72539",
+      "title": "“Feed A Cold, Starve A Fever”: What’s The Science Behind The Saying?"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "The adage comes from a 1574 dictionary by English writer John Withals, who wrote, \"fasting is a great remedy of fever.\" This was in keeping with the standard for treating patients at the time, when physicians would starve or bleed someone with a fever to \"cool\" the body. They also called for feeding a person with a cold to \"warm\" them.",
+      "cited_text": "## Trending\nThe adage comes from a 1574 dictionary by English writer John Withals, who wrote, “fasting is a great remedy of fever.” That is in keeping..."
+    },
+    {
+      "n": 2,
+      "text": "According to Dr. Adenike Sulaiman, a family medicine resident with Clarkson Family Medicine, there is no medical evidence backing this claim.",
+      "cited_text": "According to Adenike Sulaiman, MBBS, MPH, a family medicine resident with Clarkson Family Medicine at the Old Market Health Center, **there is no medi..."
+    },
+    {
+      "n": 3,
+      "text": "Research has debunked the idea that you need to starve a fever.",
+      "cited_text": "Research has debunked the idea that you need to starve a fever.\n\n"
+    },
+    {
+      "n": 4,
+      "text": "there is no scientific evidence to support avoiding food during a fever. Inadequate nutrition can weaken immunity and delay healing.",
+      "cited_text": "… **There is no scientific evidence to support avoiding food during a fever** or overeating during a cold. In fact, inadequate nutrition can weaken im..."
+    },
+    {
+      "n": 5,
+      "text": "While recovering from illness, the body requires energy (calories). Perhaps even more so with a fever, because the demand for energy grows with each increased degree of temperature. So, it is important to eat what you can when you feel up to it.",
+      "cited_text": "However, while recovering from illness the body does require energy (calories). Perhaps even more so with a fever, because the demand for energy grows..."
+    },
+    {
+      "n": 1,
+      "text": "\"We want our immune systems to get rid of the cold, get rid of the fever, and our immune system is based on proteins,\" according to Quatrara from UVA.",
+      "cited_text": "“We want our immune systems to get rid of the cold, get rid of the fever, and our immune system is based on proteins,” she said."
+    },
+    {
+      "n": 6,
+      "text": "\"Both fevers and colds can cause dehydration,\" explains Dr. Rachel Dawkins from Johns Hopkins All Children's Hospital.",
+      "cited_text": "“Both fevers and colds can cause dehydration,” explains Dr Rachel Dawkins from Johns Hopkins All Children’s Hospital.\n\n"
+    },
+    {
+      "n": 6,
+      "text": "If you do feel hungry, there's no medical reason to deprive yourself of food. If you've been off your food for a while or are experiencing nausea, diarrhea, or vomiting, it might be best to start with bland foods like plain toast.",
+      "cited_text": "Eating may be the last thing on your mind when you’re running a temperature, but if you do feel hungry there’s no medical reason to deprive yourself o..."
+    },
+    {
+      "n": 5,
+      "text": "The consensus in the medical community — whether fighting a cold or a fever — is that the best cure is to stay hydrated and get plenty of rest, allowing your body to fight off the illness.",
+      "cited_text": "Consensus in the medical community – whether fighting a cold or a fever – is the best cure is to stay hydrated and get plenty of rest, allowing your b..."
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 21.49,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 11436,
+      "output_tokens": 740,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nLet me search for the latest medical evidence on this topic.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_01LLBAF3ni5oM1rtMZVoSUKL",
+        "input": {
+          "query": "starve a fever medical evidence"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "246 days ago",
+            "title": "Should you starve a fever and feed a cold?",
+            "type": "web_search_result",
+            "url": "https://www.nebraskamed.com/health/healthy-lifestyle/primary-care/should-you-starve-a-fever-and-feed-a-cold"
+          },
+          {
+            "page_age": "354 days ago",
+            "title": "Health Debunked: No Need to Feed a Cold or Starve a Fever",
+            "type": "web_search_result",
+            "url": "https://www.goodrx.com/conditions/fever/feed-cold-starve-fever"
+          },
+          {
+            "page_age": "343 days ago",
+            "title": "Feed A Cold, Starve A Fever: Medical Myth Or Fact?",
+            "type": "web_search_result",
+            "url": "https://www.republicworld.com/health/feed-a-cold-starve-a-fever-medical-myth-or-fact"
+          },
+          {
+            "page_age": "978 days ago",
+            "title": "Nutrition Mythbusters",
+            "type": "web_search_result",
+            "url": "https://www.sjhsyr.org/newsroom/blog-articles/nutrition-mythbusters-feed-cold-starve-fever"
+          },
+          {
+            "page_age": "327 days ago",
+            "title": "Should you feed a cold and starve a fever? - UVA Today",
+            "type": "web_search_result",
+            "url": "https://news.virginia.edu/content/should-you-feed-cold-and-starve-fever"
+          },
+          {
+            "page_age": "327 days ago",
+            "title": "Should you really 'feed a cold and starve a fever?'",
+            "type": "web_search_result",
+            "url": "https://medicalxpress.com/news/2026-01-cold-starve-fever.html"
+          },
+          {
+            "title": "Feed a cold, starve a fever",
+            "type": "web_search_result",
+            "url": "https://en.wikipedia.org/wiki/Feed_a_cold,_starve_a_fever"
+          },
+          {
+            "page_age": "1047 days ago",
+            "title": "“Feed A Cold, Starve A Fever”: What’s The Science Behind The Saying?",
+            "type": "web_search_result",
+            "url": "https://www.iflscience.com/feed-a-cold-starve-a-fever-whats-the-science-behind-the-saying-72539"
+          },
+          {
+            "title": "Feeding the Sick",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9215765/"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01LLBAF3ni5oM1rtMZVoSUKL",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "No, **starving a fever is not effective** — it is a myth that has been thoroughly debunked by modern medicine.\n\n## The Origin of the Saying\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Trending\nThe adage comes from a 1574 dictionary by English writer John Withals, who wrote, “fasting is a great remedy of fever.” That is in keeping...",
+            "title": "Should you feed a cold and starve a fever? - UVA Today",
+            "type": "web_search_result_location",
+            "url": "https://news.virginia.edu/content/should-you-feed-cold-and-starve-fever"
+          }
+        ],
+        "text": "The adage comes from a 1574 dictionary by English writer John Withals, who wrote, \"fasting is a great remedy of fever.\" This was in keeping with the standard for treating patients at the time, when physicians would starve or bleed someone with a fever to \"cool\" the body. They also called for feeding a person with a cold to \"warm\" them.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## What Does the Evidence Say?\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "According to Adenike Sulaiman, MBBS, MPH, a family medicine resident with Clarkson Family Medicine at the Old Market Health Center, **there is no medi...",
+            "title": "Should you starve a fever and feed a cold?",
+            "type": "web_search_result_location",
+            "url": "https://www.nebraskamed.com/health/healthy-lifestyle/primary-care/should-you-starve-a-fever-and-feed-a-cold"
+          }
+        ],
+        "text": "According to Dr. Adenike Sulaiman, a family medicine resident with Clarkson Family Medicine, there is no medical evidence backing this claim.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Research has debunked the idea that you need to starve a fever.\n\n",
+            "title": "Health Debunked: No Need to Feed a Cold or Starve a Fever",
+            "type": "web_search_result_location",
+            "url": "https://www.goodrx.com/conditions/fever/feed-cold-starve-fever"
+          }
+        ],
+        "text": "Research has debunked the idea that you need to starve a fever.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nIn fact, the opposite is true: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "… **There is no scientific evidence to support avoiding food during a fever** or overeating during a cold. In fact, inadequate nutrition can weaken im...",
+            "title": "Feed A Cold, Starve A Fever: Medical Myth Or Fact?",
+            "type": "web_search_result_location",
+            "url": "https://www.republicworld.com/health/feed-a-cold-starve-a-fever-medical-myth-or-fact"
+          }
+        ],
+        "text": "there is no scientific evidence to support avoiding food during a fever. Inadequate nutrition can weaken immunity and delay healing.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Why You Should Eat During a Fever\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "However, while recovering from illness the body does require energy (calories). Perhaps even more so with a fever, because the demand for energy grows...",
+            "title": "Nutrition Mythbusters",
+            "type": "web_search_result_location",
+            "url": "https://www.sjhsyr.org/newsroom/blog-articles/nutrition-mythbusters-feed-cold-starve-fever"
+          }
+        ],
+        "text": "While recovering from illness, the body requires energy (calories). Perhaps even more so with a fever, because the demand for energy grows with each increased degree of temperature. So, it is important to eat what you can when you feel up to it.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "“We want our immune systems to get rid of the cold, get rid of the fever, and our immune system is based on proteins,” she said.",
+            "title": "Should you feed a cold and starve a fever? - UVA Today",
+            "type": "web_search_result_location",
+            "url": "https://news.virginia.edu/content/should-you-feed-cold-and-starve-fever"
+          }
+        ],
+        "text": "\"We want our immune systems to get rid of the cold, get rid of the fever, and our immune system is based on proteins,\" according to Quatrara from UVA.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## What Should You Do Instead?\n\n- **Stay hydrated.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "“Both fevers and colds can cause dehydration,” explains Dr Rachel Dawkins from Johns Hopkins All Children’s Hospital.\n\n",
+            "title": "“Feed A Cold, Starve A Fever”: What’s The Science Behind The Saying?",
+            "type": "web_search_result_location",
+            "url": "https://www.iflscience.com/feed-a-cold-starve-a-fever-whats-the-science-behind-the-saying-72539"
+          }
+        ],
+        "text": "\"Both fevers and colds can cause dehydration,\" explains Dr. Rachel Dawkins from Johns Hopkins All Children's Hospital.",
+        "type": "text"
+      },
+      {
+        "text": "\n- **Eat what you can.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Eating may be the last thing on your mind when you’re running a temperature, but if you do feel hungry there’s no medical reason to deprive yourself o...",
+            "title": "“Feed A Cold, Starve A Fever”: What’s The Science Behind The Saying?",
+            "type": "web_search_result_location",
+            "url": "https://www.iflscience.com/feed-a-cold-starve-a-fever-whats-the-science-behind-the-saying-72539"
+          }
+        ],
+        "text": "If you do feel hungry, there's no medical reason to deprive yourself of food. If you've been off your food for a while or are experiencing nausea, diarrhea, or vomiting, it might be best to start with bland foods like plain toast.",
+        "type": "text"
+      },
+      {
+        "text": "\n- **Rest.** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Consensus in the medical community – whether fighting a cold or a fever – is the best cure is to stay hydrated and get plenty of rest, allowing your b...",
+            "title": "Nutrition Mythbusters",
+            "type": "web_search_result_location",
+            "url": "https://www.sjhsyr.org/newsroom/blog-articles/nutrition-mythbusters-feed-cold-starve-fever"
+          }
+        ],
+        "text": "The consensus in the medical community — whether fighting a cold or a fever — is that the best cure is to stay hydrated and get plenty of rest, allowing your body to fight off the illness.",
+        "type": "text"
+      },
+      {
+        "text": "\n\nIn short: feed a cold, **and** feed a fever. Your body needs fuel to fight infection, not deprivation.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T108",
+  "question": "Is starving a fever effective?",
+  "captured_at": "2026-12-01T18:58:25Z"
+}

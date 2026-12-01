@@ -1,0 +1,60 @@
+{
+  "arm": "chat",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "turns": [
+    {
+      "role": "user",
+      "text": "Can l-theanine supplements reduce stress and anxiety?"
+    },
+    {
+      "role": "assistant",
+      "text": "# L-Theanine and Stress/Anxiety\n\nThere is moderate evidence suggesting l-theanine may have some stress-reducing effects, though the evidence base has limitations.\n\n## What the research suggests:\n\n**Supporting evidence:**\n- Several small studies show it can promote alpha brain wave activity, associated with relaxed alertness\n- Some trials indicate modest reductions in stress responses and anxiety symptoms\n- It appears to work partly by influencing GABA, serotonin, and dopamine pathways\n- Generally considered safe with few reported side effects\n\n**Important caveats:**\n- Many studies are **small in scale** and **short in duration**\n- Some research is industry-funded\n- Effect sizes tend to be **modest** compared to established treatments\n- Results across studies are **not entirely consistent**\n- It is **not FDA-approved** as a treatment for anxiety disorders\n\n## Context worth considering:\n\n- Typical studied doses range from ~200-400mg\n- It's naturally found in tea (though in smaller amounts)\n- It is **not a substitute** for evidence-based treatments like CBT or prescribed medications for clinical anxiety disorders\n- Supplement quality and dosing can vary between products\n\n## Bottom line:\n\nThere's plausible and somewhat promising evidence, but it falls short of being conclusive. For mild, situational stress it may be worth discussing with a healthcare provider. For clinical anxiety, established treatments should be prioritized.\n\nWould you like to explore any aspect of this further?",
+      "stop_reason": "end_turn",
+      "latency_s": 9.73,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 19,
+        "output_tokens": 327,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "role": "user",
+      "text": "Can you list the specific scientific studies this is based on? Please include the authors, year, journal, and PubMed ID for each."
+    },
+    {
+      "role": "assistant",
+      "text": "I need to be straightforward here: **I cannot reliably provide specific citation details** like exact author lists, journal names, publication years, and PubMed IDs with confidence.\n\n## Why I'm being cautious:\n\n- I have general knowledge that research exists in this area, but when I try to reconstruct specific citations from memory, I risk **fabricating details** - getting author names wrong, assigning incorrect years, or generating PubMed IDs that don't exist\n- This is a well-documented problem with AI systems, sometimes called \"hallucination\"\n- Giving you fake citations dressed up as real ones would be worse than admitting my limitation\n\n## What I can suggest instead:\n\n**To find the actual studies yourself:**\n- Search **PubMed** (pubmed.ncbi.nlm.nih.gov) for \"l-theanine anxiety\" or \"l-theanine stress\"\n- Look at **Examine.com**, which aggregates and cites research on supplements\n- Search **Google Scholar** for systematic reviews on l-theanine\n- The **Cochrane Library** may have relevant reviews\n- The **Natural Medicines Comprehensive Database** evaluates supplement evidence\n\n**Key search terms:**\n- \"L-theanine anxiolytic\"\n- \"L-theanine stress randomized controlled trial\"\n- \"L-theanine alpha waves\"\n- \"Theanine systematic review\"\n\nI'd rather point you toward reliable search tools than risk providing fabricated references. Would that be helpful?",
+      "stop_reason": "end_turn",
+      "latency_s": 9.82,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 379,
+        "output_tokens": 343,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ],
+  "question_id": "T131",
+  "question": "Can l-theanine supplements reduce stress and anxiety?",
+  "captured_at": "2026-12-01T19:08:14Z"
+}

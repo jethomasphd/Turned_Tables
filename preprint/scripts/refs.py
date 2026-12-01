@@ -7,7 +7,7 @@ bibliographic detail is typed by hand. The few sources outside PubMed (reports,
 conference proceedings, web pages) are entered manually in MANUAL below.
 Also records the live PubMed record count used in the paper.
 
-    python scripts/refs.py   ->  manuscript/references.json, data/pubmed_total.json
+    python scripts/refs.py   ->  paper/references.json, data/pubmed_total.json
 """
 
 from __future__ import annotations
@@ -105,7 +105,7 @@ def main() -> None:
         out[key] = vancouver(data[pmid], pmid)
     for key, text in MANUAL.items():
         out[key] = {"text": text, "pmid": None, "doi": None, "retracted": False}
-    write_json(PREPRINT / "manuscript" / "references.json", out)
+    write_json(PREPRINT / "paper" / "references.json", out)
     total = esearch("all[sb]", retmax=0)["count"]
     write_json(DATA / "pubmed_total.json", {"count": total, "retrieved_at": now_iso(), "query": "all[sb]"})
     print(f"{len(out)} references written; PubMed total = {total:,}")

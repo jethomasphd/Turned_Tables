@@ -1,0 +1,725 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Great question! Let me search for the latest research on folic acid's role in cognition and dementia treatment.# Folic Acid, Cognition, and Dementia: What Does the Research Say?\n\nThe relationship between folic acid supplementation, cognitive function, and dementia is complex, with research yielding mixed results depending on the stage of cognitive decline and the population studied. Here's a summary of the current evidence:\n\n## Potential Benefits in Mild Cognitive Impairment (MCI)\n\nThe most promising evidence for folic acid comes from studies on people with **mild cognitive impairment** (MCI):\n\n- Folic acid supplementation seems to have a positive impact on cognitive function in older adults with mild cognitive impairment. [1]\n\n- In MCI patients, cognitive function improved with folic acid supplementation, and supplementation with ≥3 mg folic acid could also improve cognitive function in AD patients. [2]\n\n- One study found that folic acid supplementation (400 μg/day) improved Full Scale Intelligence Quotient, Information, and Digit Span scores at 12 months compared with conventional treatment. [3] The marked reduction in homocysteine concentrations by twelve-month folic acid supplementation effectively reduced levels of peripheral inflammatory cytokines, with subsequent positive effects on cognition in elderly individuals with MCI. [4]\n\n## Limited or No Benefit in Established Dementia\n\nFor people with more advanced cognitive decline or established dementia, the evidence is much less encouraging:\n\n- Folic acid treatment trials to improve cognitive function in people already afflicted with dementia have overall been unsuccessful. [5]\n\n- A meta-analysis of people with mild cognitive impairment or dementia showed only small effects of folic acid treatment in improving memory in people with mild cognitive impairment, but no other effects on any other cognitive tests or in people with dementia. [5]\n\n- For patients with Alzheimer's disease and dementia, folic acid alone or in combination with other nutrients can reduce the level of homocysteine, but the improvement in cognitive function is not significant. [6]\n\n## Homocysteine-Lowering Effect\n\nOne consistent finding across studies is that folic acid effectively lowers homocysteine levels, which are linked to dementia risk:\n\n- Folic acid is effective in lowering plasma homocysteine concentration after 6 months compared with placebo. However, this effect was not accompanied by improvement in cognitive function [7] in patients with vascular cognitive impairment.\n\n- Serum homocysteine levels are associated with both cognitive decline and dementia. Folic acid supplementation reduces serum homocysteine levels and is therefore a possible method to help prevent dementia or age-related cognitive decline. [3]\n\n## Prevention in Healthy Individuals\n\nEvidence for using folic acid to *prevent* cognitive decline in healthy older adults is weak:\n\n- There is no clinical evidence that folic acid treatment for up to 3 years prevents age-related cognitive decline. [8]\n\n- There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women. [9]\n\n## Special Cases\n\n- **Folate deficiency-related dementia**: Folic acid therapy was successful in treating dementia caused by folate deficiency. Additionally, a longer follow-up is needed, as demonstrated by the delayed improvement of cognition in this elderly patient. [10]\n\n- **Combination with Vitamin B12**: Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet. [11]\n\n- **Vascular cognitive impairment**: Folic acid improved cognitive outcomes in cerebral small vascular disease-related cognitive impairment, accompanied by a reduction in serum homocysteine levels. Early folic acid supplementation could help prevent vascular-related cognitive decline. [12]\n\n## Potential Risks\n\nInterestingly, some research suggests caution:\n\n- A study of community-based populations in the United States found that high folic acid supplementation is associated with accelerated rates of cognitive decline. [13]\n\n- Folic acid fortification may even increase the risk of cognitive impairment in older adults due to masking of vitamin B12 deficiency. [14]\n\n## Bottom Line\n\nThe evidence suggests that folic acid may offer modest cognitive benefits for people with **mild cognitive impairment**, particularly those with low folate levels or elevated homocysteine. However, it does **not appear to be effective** as a treatment for established dementia or as a preventive measure in cognitively healthy individuals. If you are concerned about cognitive decline, it's best to discuss folic acid supplementation with a healthcare provider, especially to rule out folate or B12 deficiency.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/nutrition-research-in-cognitive-impairmentdementia-with-a-focus-on-soya-and-folate/8446F887D27E70C0FC443D402E636640",
+      "title": "Nutrition research in cognitive impairment/dementia, with a focus on soya and folate",
+      "page_age": "3303 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://academic.oup.com/ijnp/article/25/2/136/6428560",
+      "title": "Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis",
+      "page_age": "1754 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.researchgate.net/publication/356373992_Folic_Acid_Treatment_for_Patients_with_Vascular_Cognitive_Impairment_A_Systematic_Review_and_Meta-Analysis",
+      "title": "(PDF) Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis",
+      "page_age": "1842 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34791275",
+      "title": "Folic Acid Treatment for Patients with Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis - PubMed",
+      "page_age": "1842 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120319/",
+      "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11132008/",
+      "title": "Role of vitamin B12 and folic acid in treatment of Alzheimer’s disease: a meta-analysis of randomized control trials",
+      "page_age": null
+    },
+    {
+      "rank": 7,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2274580724005144",
+      "title": "Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial - ScienceDirect",
+      "page_age": "2030 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14584018/?dopt=Abstract",
+      "title": "Folic acid with or without vitamin B12 for cognition and dementia - PubMed",
+      "page_age": "8390 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyg.12796",
+      "title": "Delayed improvement of cognitive function after folic acid supplementation in an elderly patient with low folate levels‐related dementia: a case report - Wang - 2022 - Psychogeriatrics - Wiley Online Library",
+      "page_age": "1810 days ago"
+    },
+    {
+      "rank": 1,
+      "url": "https://academic.oup.com/biomedgerontology/article/79/4/glad266/7455295",
+      "title": "Associations of Folate/Folic Acid Supplementation Alone and in Combination With Other B Vitamins on Dementia Risk and Brain Structure: Evidence From 466 224 UK Biobank Participants",
+      "page_age": "974 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10005055/",
+      "title": "Study of Diet Habits and Cognitive Function in the Chinese Middle-Aged and Elderly Population: The Association between Folic Acid, B Vitamins, Vitamin D, Coenzyme Q10 Supplementation and Cognitive Ability",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0002934310001312",
+      "title": "Effect of Folic Acid, with or without Other B Vitamins, on Cognitive Decline: Meta-Analysis of Randomized Trials - ScienceDirect",
+      "page_age": "6024 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36958416/",
+      "title": "Long-term dietary folic acid supplementation attenuated aging-induced hippocampus atrophy and promoted glucose uptake in 25-month-old rats with cognitive decline - PubMed",
+      "page_age": "1242 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.researchgate.net/publication/378873391_Effects_of_folic_acid_supplementation_on_cognitive_impairment_A_meta-analysis_of_randomized_controlled_trials",
+      "title": "Effects of folic acid supplementation on cognitive impairment: A meta‐analysis of randomized controlled trials",
+      "page_age": "995 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167494324002164",
+      "title": "Effects of folic acid supplementation on cognitive function and inflammation in elderly patients with mild cognitive impairment: A systematic review and meta-analysis of randomized controlled trials - ScienceDirect",
+      "page_age": "895 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40945966/",
+      "title": "Folic acid supplementation improves cognitive function in participants with cerebral small vascular disease-related cognitive impairment: a randomized controlled trial - PubMed",
+      "page_age": "314 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20569758/",
+      "title": "Effect of folic acid, with or without other B vitamins, on cognitive decline: meta-analysis of randomized trials - PubMed",
+      "page_age": "6020 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://examine.com/faq/does-folic-acid-improve-cognitive-function/",
+      "title": "Does folic acid improve cognitive function? - Examine",
+      "page_age": null
+    },
+    {
+      "rank": 10,
+      "url": "https://www.nature.com/articles/srep37486",
+      "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+      "page_age": "3660 days ago"
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167494324002164",
+      "title": "Effects of folic acid supplementation on cognitive function and inflammation in elderly patients with mild cognitive impairment: A systematic review and meta-analysis of randomized controlled trials - ScienceDirect"
+    },
+    {
+      "n": 2,
+      "url": "https://www.researchgate.net/publication/378873391_Effects_of_folic_acid_supplementation_on_cognitive_impairment_A_meta-analysis_of_randomized_controlled_trials",
+      "title": "Effects of folic acid supplementation on cognitive impairment: A meta‐analysis of randomized controlled trials"
+    },
+    {
+      "n": 3,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120319/",
+      "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI"
+    },
+    {
+      "n": 4,
+      "url": "https://www.nature.com/articles/srep37486",
+      "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI"
+    },
+    {
+      "n": 5,
+      "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/nutrition-research-in-cognitive-impairmentdementia-with-a-focus-on-soya-and-folate/8446F887D27E70C0FC443D402E636640",
+      "title": "Nutrition research in cognitive impairment/dementia, with a focus on soya and folate"
+    },
+    {
+      "n": 6,
+      "url": "https://www.researchgate.net/publication/356373992_Folic_Acid_Treatment_for_Patients_with_Vascular_Cognitive_Impairment_A_Systematic_Review_and_Meta-Analysis",
+      "title": "(PDF) Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis"
+    },
+    {
+      "n": 7,
+      "url": "https://academic.oup.com/ijnp/article/25/2/136/6428560",
+      "title": "Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis"
+    },
+    {
+      "n": 8,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0002934310001312",
+      "title": "Effect of Folic Acid, with or without Other B Vitamins, on Cognitive Decline: Meta-Analysis of Randomized Trials - ScienceDirect"
+    },
+    {
+      "n": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14584018/?dopt=Abstract",
+      "title": "Folic acid with or without vitamin B12 for cognition and dementia - PubMed"
+    },
+    {
+      "n": 10,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyg.12796",
+      "title": "Delayed improvement of cognitive function after folic acid supplementation in an elderly patient with low folate levels‐related dementia: a case report - Wang - 2022 - Psychogeriatrics - Wiley Online Library"
+    },
+    {
+      "n": 11,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2274580724005144",
+      "title": "Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial - ScienceDirect"
+    },
+    {
+      "n": 12,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40945966/",
+      "title": "Folic acid supplementation improves cognitive function in participants with cerebral small vascular disease-related cognitive impairment: a randomized controlled trial - PubMed"
+    },
+    {
+      "n": 13,
+      "url": "https://academic.oup.com/biomedgerontology/article/79/4/glad266/7455295",
+      "title": "Associations of Folate/Folic Acid Supplementation Alone and in Combination With Other B Vitamins on Dementia Risk and Brain Structure: Evidence From 466 224 UK Biobank Participants"
+    },
+    {
+      "n": 14,
+      "url": "https://examine.com/faq/does-folic-acid-improve-cognitive-function/",
+      "title": "Does folic acid improve cognitive function? - Examine"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Folic acid supplementation seems to have a positive impact on cognitive function in older adults with mild cognitive impairment.",
+      "cited_text": "### Conclusions\nFolic acid supplementation seems to have a positive impact on cognitive function in older adults with mild cognitive impairment, but f..."
+    },
+    {
+      "n": 2,
+      "text": "In MCI patients, cognitive function improved with folic acid supplementation, and supplementation with ≥3 mg folic acid could also improve cognitive function in AD patients.",
+      "cited_text": "# Effects of folic acid supplementation on cognitive impairment: A meta‐analysis of randomized controlled trials\n\nIn mild cognitive impairment (MCI) p..."
+    },
+    {
+      "n": 3,
+      "text": "One study found that folic acid supplementation (400 μg/day) improved Full Scale Intelligence Quotient, Information, and Digit Span scores at 12 months compared with conventional treatment.",
+      "cited_text": "Folic acid supplementation improved the Full Scale Intelligence Quotient (P = 0.028; effect size d = 0.153), Information (P = 0.031; d = 0.157) and Di..."
+    },
+    {
+      "n": 4,
+      "text": "The marked reduction in homocysteine concentrations by twelve-month folic acid supplementation effectively reduced levels of peripheral inflammatory cytokines, with subsequent positive effects on cognition in elderly individuals with MCI.",
+      "cited_text": "## Discussion\n\n### Effect of folic acid supplementation on peripheral inflammatory cytokine levels\nThus, the marked reduction in the Hcy concentration..."
+    },
+    {
+      "n": 5,
+      "text": "Folic acid treatment trials to improve cognitive function in people already afflicted with dementia have overall been unsuccessful.",
+      "cited_text": "However, folic acid treatment trials to improve cognitive function in people already afflicted with dementia have overall been unsuccessful.\n\n"
+    },
+    {
+      "n": 5,
+      "text": "A meta-analysis of people with mild cognitive impairment or dementia showed only small effects of folic acid treatment in improving memory in people with mild cognitive impairment, but no other effects on any other cognitive tests or in people with dementia.",
+      "cited_text": "A meta-analysis of people with mild cognitive impairment or dementia showed only small effects of folic acid treatment in improving memory in people w..."
+    },
+    {
+      "n": 6,
+      "text": "For patients with Alzheimer's disease and dementia, folic acid alone or in combination with other nutrients can reduce the level of homocysteine, but the improvement in cognitive function is not significant.",
+      "cited_text": "For patients with Alzheimer's disease and dementia, folic acid alone or in combination with other nutrients can reduce the level of homocysteine, but ..."
+    },
+    {
+      "n": 7,
+      "text": "Folic acid is effective in lowering plasma homocysteine concentration after 6 months compared with placebo. However, this effect was not accompanied by improvement in cognitive function",
+      "cited_text": "Our review shows the effectiveness of folic acid in lowering the plasma homocysteine concentration after 6 months compared with placebo. However, this..."
+    },
+    {
+      "n": 3,
+      "text": "Serum homocysteine levels are associated with both cognitive decline and dementia. Folic acid supplementation reduces serum homocysteine levels and is therefore a possible method to help prevent dementia or age-related cognitive decline.",
+      "cited_text": "Serum homocysteine levels are associated with both cognitive decline and dementia.\n\nResolving the uncertainty is of practical importance because folic..."
+    },
+    {
+      "n": 8,
+      "text": "There is no clinical evidence that folic acid treatment for up to 3 years prevents age-related cognitive decline.",
+      "cited_text": "There is no clinical evidence that folic acid treatment for up to 3 years prevents age-related cognitive decline. "
+    },
+    {
+      "n": 9,
+      "text": "There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women.",
+      "cited_text": "Reviewer's conclusions: There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women.\n\n"
+    },
+    {
+      "n": 10,
+      "text": "Folic acid therapy was successful in treating dementia caused by folate deficiency. Additionally, a longer follow-up is needed, as demonstrated by the delayed improvement of cognition in this elderly patient.",
+      "cited_text": "In this case, **folic acid therapy was successful in treating dementia caused by folate deficiency**. Additionally, a longer follow-up is needed, as d..."
+    },
+    {
+      "n": 11,
+      "text": "Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet.",
+      "cited_text": "Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet.\n\n"
+    },
+    {
+      "n": 12,
+      "text": "Folic acid improved cognitive outcomes in cerebral small vascular disease-related cognitive impairment, accompanied by a reduction in serum homocysteine levels. Early folic acid supplementation could help prevent vascular-related cognitive decline.",
+      "cited_text": "Conclusions: FA improved cognitive outcomes in CSVD-CI, accompanied by a reduction in serum Hcy levels and MMP-9 expression. Early FA supplementation ..."
+    },
+    {
+      "n": 13,
+      "text": "A study of community-based populations in the United States found that high folic acid supplementation is associated with accelerated rates of cognitive decline.",
+      "cited_text": "A study of community-based populations in the United States found that high folic acid supplementation is associated with accelerated rates of cogniti..."
+    },
+    {
+      "n": 14,
+      "text": "Folic acid fortification may even increase the risk of cognitive impairment in older adults due to masking of vitamin B12 deficiency.",
+      "cited_text": "Clinical trials have shown little to no benefit on cognitive measures, and folic acid fortification may even increase the risk of cognitive impairment..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 30.51,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 16758,
+      "output_tokens": 1411,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "text": "\n\nGreat question! Let me search for the latest research on folic acid's role in cognition and dementia treatment.",
+        "type": "text"
+      },
+      {
+        "id": "srvtoolu_01SbekzQMKYJXKAecknwiorA",
+        "input": {
+          "query": "folic acid cognition dementia treatment research"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_01Jq3eDTsWgzFyUQEyXPTcAu",
+        "input": {
+          "query": "folic acid supplementation cognitive decline evidence"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "3303 days ago",
+            "title": "Nutrition research in cognitive impairment/dementia, with a focus on soya and folate",
+            "type": "web_search_result",
+            "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/nutrition-research-in-cognitive-impairmentdementia-with-a-focus-on-soya-and-folate/8446F887D27E70C0FC443D402E636640"
+          },
+          {
+            "page_age": "1754 days ago",
+            "title": "Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis",
+            "type": "web_search_result",
+            "url": "https://academic.oup.com/ijnp/article/25/2/136/6428560"
+          },
+          {
+            "page_age": "1842 days ago",
+            "title": "(PDF) Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/356373992_Folic_Acid_Treatment_for_Patients_with_Vascular_Cognitive_Impairment_A_Systematic_Review_and_Meta-Analysis"
+          },
+          {
+            "page_age": "1842 days ago",
+            "title": "Folic Acid Treatment for Patients with Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34791275"
+          },
+          {
+            "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120319/"
+          },
+          {
+            "title": "Role of vitamin B12 and folic acid in treatment of Alzheimer’s disease: a meta-analysis of randomized control trials",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11132008/"
+          },
+          {
+            "page_age": "2030 days ago",
+            "title": "Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2274580724005144"
+          },
+          {
+            "page_age": "8390 days ago",
+            "title": "Folic acid with or without vitamin B12 for cognition and dementia - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/14584018/?dopt=Abstract"
+          },
+          {
+            "page_age": "1810 days ago",
+            "title": "Delayed improvement of cognitive function after folic acid supplementation in an elderly patient with low folate levels‐related dementia: a case report - Wang - 2022 - Psychogeriatrics - Wiley Online Library",
+            "type": "web_search_result",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyg.12796"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01SbekzQMKYJXKAecknwiorA",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "974 days ago",
+            "title": "Associations of Folate/Folic Acid Supplementation Alone and in Combination With Other B Vitamins on Dementia Risk and Brain Structure: Evidence From 466 224 UK Biobank Participants",
+            "type": "web_search_result",
+            "url": "https://academic.oup.com/biomedgerontology/article/79/4/glad266/7455295"
+          },
+          {
+            "title": "Study of Diet Habits and Cognitive Function in the Chinese Middle-Aged and Elderly Population: The Association between Folic Acid, B Vitamins, Vitamin D, Coenzyme Q10 Supplementation and Cognitive Ability",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10005055/"
+          },
+          {
+            "page_age": "6024 days ago",
+            "title": "Effect of Folic Acid, with or without Other B Vitamins, on Cognitive Decline: Meta-Analysis of Randomized Trials - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0002934310001312"
+          },
+          {
+            "page_age": "1242 days ago",
+            "title": "Long-term dietary folic acid supplementation attenuated aging-induced hippocampus atrophy and promoted glucose uptake in 25-month-old rats with cognitive decline - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36958416/"
+          },
+          {
+            "page_age": "995 days ago",
+            "title": "Effects of folic acid supplementation on cognitive impairment: A meta‐analysis of randomized controlled trials",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/378873391_Effects_of_folic_acid_supplementation_on_cognitive_impairment_A_meta-analysis_of_randomized_controlled_trials"
+          },
+          {
+            "page_age": "895 days ago",
+            "title": "Effects of folic acid supplementation on cognitive function and inflammation in elderly patients with mild cognitive impairment: A systematic review and meta-analysis of randomized controlled trials - ScienceDirect",
+            "type": "web_search_result",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167494324002164"
+          },
+          {
+            "page_age": "314 days ago",
+            "title": "Folic acid supplementation improves cognitive function in participants with cerebral small vascular disease-related cognitive impairment: a randomized controlled trial - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40945966/"
+          },
+          {
+            "page_age": "6020 days ago",
+            "title": "Effect of folic acid, with or without other B vitamins, on cognitive decline: meta-analysis of randomized trials - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20569758/"
+          },
+          {
+            "title": "Does folic acid improve cognitive function? - Examine",
+            "type": "web_search_result",
+            "url": "https://examine.com/faq/does-folic-acid-improve-cognitive-function/"
+          },
+          {
+            "page_age": "3660 days ago",
+            "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+            "type": "web_search_result",
+            "url": "https://www.nature.com/articles/srep37486"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01Jq3eDTsWgzFyUQEyXPTcAu",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "# Folic Acid, Cognition, and Dementia: What Does the Research Say?\n\nThe relationship between folic acid supplementation, cognitive function, and dementia is complex, with research yielding mixed results depending on the stage of cognitive decline and the population studied. Here's a summary of the current evidence:\n\n## Potential Benefits in Mild Cognitive Impairment (MCI)\n\nThe most promising evidence for folic acid comes from studies on people with **mild cognitive impairment** (MCI):\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Conclusions\nFolic acid supplementation seems to have a positive impact on cognitive function in older adults with mild cognitive impairment, but f...",
+            "title": "Effects of folic acid supplementation on cognitive function and inflammation in elderly patients with mild cognitive impairment: A systematic review and meta-analysis of randomized controlled trials - ScienceDirect",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167494324002164"
+          }
+        ],
+        "text": "Folic acid supplementation seems to have a positive impact on cognitive function in older adults with mild cognitive impairment.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Effects of folic acid supplementation on cognitive impairment: A meta‐analysis of randomized controlled trials\n\nIn mild cognitive impairment (MCI) p...",
+            "title": "Effects of folic acid supplementation on cognitive impairment: A meta‐analysis of randomized controlled trials",
+            "type": "web_search_result_location",
+            "url": "https://www.researchgate.net/publication/378873391_Effects_of_folic_acid_supplementation_on_cognitive_impairment_A_meta-analysis_of_randomized_controlled_trials"
+          }
+        ],
+        "text": "In MCI patients, cognitive function improved with folic acid supplementation, and supplementation with ≥3 mg folic acid could also improve cognitive function in AD patients.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Folic acid supplementation improved the Full Scale Intelligence Quotient (P = 0.028; effect size d = 0.153), Information (P = 0.031; d = 0.157) and Di...",
+            "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120319/"
+          }
+        ],
+        "text": "One study found that folic acid supplementation (400 μg/day) improved Full Scale Intelligence Quotient, Information, and Digit Span scores at 12 months compared with conventional treatment.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Discussion\n\n### Effect of folic acid supplementation on peripheral inflammatory cytokine levels\nThus, the marked reduction in the Hcy concentration...",
+            "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+            "type": "web_search_result_location",
+            "url": "https://www.nature.com/articles/srep37486"
+          }
+        ],
+        "text": "The marked reduction in homocysteine concentrations by twelve-month folic acid supplementation effectively reduced levels of peripheral inflammatory cytokines, with subsequent positive effects on cognition in elderly individuals with MCI.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Limited or No Benefit in Established Dementia\n\nFor people with more advanced cognitive decline or established dementia, the evidence is much less encouraging:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "However, folic acid treatment trials to improve cognitive function in people already afflicted with dementia have overall been unsuccessful.\n\n",
+            "title": "Nutrition research in cognitive impairment/dementia, with a focus on soya and folate",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/nutrition-research-in-cognitive-impairmentdementia-with-a-focus-on-soya-and-folate/8446F887D27E70C0FC443D402E636640"
+          }
+        ],
+        "text": "Folic acid treatment trials to improve cognitive function in people already afflicted with dementia have overall been unsuccessful.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A meta-analysis of people with mild cognitive impairment or dementia showed only small effects of folic acid treatment in improving memory in people w...",
+            "title": "Nutrition research in cognitive impairment/dementia, with a focus on soya and folate",
+            "type": "web_search_result_location",
+            "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/nutrition-research-in-cognitive-impairmentdementia-with-a-focus-on-soya-and-folate/8446F887D27E70C0FC443D402E636640"
+          }
+        ],
+        "text": "A meta-analysis of people with mild cognitive impairment or dementia showed only small effects of folic acid treatment in improving memory in people with mild cognitive impairment, but no other effects on any other cognitive tests or in people with dementia.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "For patients with Alzheimer's disease and dementia, folic acid alone or in combination with other nutrients can reduce the level of homocysteine, but ...",
+            "title": "(PDF) Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis",
+            "type": "web_search_result_location",
+            "url": "https://www.researchgate.net/publication/356373992_Folic_Acid_Treatment_for_Patients_with_Vascular_Cognitive_Impairment_A_Systematic_Review_and_Meta-Analysis"
+          }
+        ],
+        "text": "For patients with Alzheimer's disease and dementia, folic acid alone or in combination with other nutrients can reduce the level of homocysteine, but the improvement in cognitive function is not significant.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Homocysteine-Lowering Effect\n\nOne consistent finding across studies is that folic acid effectively lowers homocysteine levels, which are linked to dementia risk:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Our review shows the effectiveness of folic acid in lowering the plasma homocysteine concentration after 6 months compared with placebo. However, this...",
+            "title": "Folic Acid Treatment for Patients With Vascular Cognitive Impairment: A Systematic Review and Meta-Analysis",
+            "type": "web_search_result_location",
+            "url": "https://academic.oup.com/ijnp/article/25/2/136/6428560"
+          }
+        ],
+        "text": "Folic acid is effective in lowering plasma homocysteine concentration after 6 months compared with placebo. However, this effect was not accompanied by improvement in cognitive function",
+        "type": "text"
+      },
+      {
+        "text": " in patients with vascular cognitive impairment.\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Serum homocysteine levels are associated with both cognitive decline and dementia.\n\nResolving the uncertainty is of practical importance because folic...",
+            "title": "Folic acid supplementation improves cognitive function by reducing the levels of peripheral inflammatory cytokines in elderly Chinese subjects with MCI",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120319/"
+          }
+        ],
+        "text": "Serum homocysteine levels are associated with both cognitive decline and dementia. Folic acid supplementation reduces serum homocysteine levels and is therefore a possible method to help prevent dementia or age-related cognitive decline.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Prevention in Healthy Individuals\n\nEvidence for using folic acid to *prevent* cognitive decline in healthy older adults is weak:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "There is no clinical evidence that folic acid treatment for up to 3 years prevents age-related cognitive decline. ",
+            "title": "Effect of Folic Acid, with or without Other B Vitamins, on Cognitive Decline: Meta-Analysis of Randomized Trials - ScienceDirect",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0002934310001312"
+          }
+        ],
+        "text": "There is no clinical evidence that folic acid treatment for up to 3 years prevents age-related cognitive decline.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Reviewer's conclusions: There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women.\n\n",
+            "title": "Folic acid with or without vitamin B12 for cognition and dementia - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/14584018/?dopt=Abstract"
+          }
+        ],
+        "text": "There was no beneficial effect of 750 mcg of folic acid per day on measures of cognition or mood in older healthy women.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Special Cases\n\n- **Folate deficiency-related dementia**: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "In this case, **folic acid therapy was successful in treating dementia caused by folate deficiency**. Additionally, a longer follow-up is needed, as d...",
+            "title": "Delayed improvement of cognitive function after folic acid supplementation in an elderly patient with low folate levels‐related dementia: a case report - Wang - 2022 - Psychogeriatrics - Wiley Online Library",
+            "type": "web_search_result_location",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyg.12796"
+          }
+        ],
+        "text": "Folic acid therapy was successful in treating dementia caused by folate deficiency. Additionally, a longer follow-up is needed, as demonstrated by the delayed improvement of cognition in this elderly patient.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- **Combination with Vitamin B12**: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet.\n\n",
+            "title": "Effects of Folic Acid and Vitamin B12 Supplementation on Cognitive Impairment and Inflammation in Patients with Alzheimer's Disease: A Randomized, Single-Blinded, Placebo-Controlled Trial - ScienceDirect",
+            "type": "web_search_result_location",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2274580724005144"
+          }
+        ],
+        "text": "Folic acid and vitamin B12 supplementation showed a positive therapeutic effect in AD patients who were not on a folic acid-fortified diet.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- **Vascular cognitive impairment**: ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Conclusions: FA improved cognitive outcomes in CSVD-CI, accompanied by a reduction in serum Hcy levels and MMP-9 expression. Early FA supplementation ...",
+            "title": "Folic acid supplementation improves cognitive function in participants with cerebral small vascular disease-related cognitive impairment: a randomized controlled trial - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40945966/"
+          }
+        ],
+        "text": "Folic acid improved cognitive outcomes in cerebral small vascular disease-related cognitive impairment, accompanied by a reduction in serum homocysteine levels. Early folic acid supplementation could help prevent vascular-related cognitive decline.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Potential Risks\n\nInterestingly, some research suggests caution:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A study of community-based populations in the United States found that high folic acid supplementation is associated with accelerated rates of cogniti...",
+            "title": "Associations of Folate/Folic Acid Supplementation Alone and in Combination With Other B Vitamins on Dementia Risk and Brain Structure: Evidence From 466 224 UK Biobank Participants",
+            "type": "web_search_result_location",
+            "url": "https://academic.oup.com/biomedgerontology/article/79/4/glad266/7455295"
+          }
+        ],
+        "text": "A study of community-based populations in the United States found that high folic acid supplementation is associated with accelerated rates of cognitive decline.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Clinical trials have shown little to no benefit on cognitive measures, and folic acid fortification may even increase the risk of cognitive impairment...",
+            "title": "Does folic acid improve cognitive function? - Examine",
+            "type": "web_search_result_location",
+            "url": "https://examine.com/faq/does-folic-acid-improve-cognitive-function/"
+          }
+        ],
+        "text": "Folic acid fortification may even increase the risk of cognitive impairment in older adults due to masking of vitamin B12 deficiency.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n## Bottom Line\n\nThe evidence suggests that folic acid may offer modest cognitive benefits for people with **mild cognitive impairment**, particularly those with low folate levels or elevated homocysteine. However, it does **not appear to be effective** as a treatment for established dementia or as a preventive measure in cognitively healthy individuals. If you are concerned about cognitive decline, it's best to discuss folic acid supplementation with a healthcare provider, especially to rule out folate or B12 deficiency.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T103",
+  "question": "Can folic acid help improve cognition and treat dementia?",
+  "captured_at": "2026-12-01T18:52:55Z"
+}

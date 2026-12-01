@@ -1,0 +1,465 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "Yes, there is solid evidence that magnesium can help prevent migraines. Here's a summary of what the research shows:\n\n## Evidence for Migraine Prevention\n\nThe current evidence supports a role for magnesium in both the prevention and treatment of headache disorders, particularly migraines. [1] Multiple clinical trials and meta-analyses demonstrate that magnesium supplementation can reduce the frequency and intensity of migraine attacks. [1]\n\n### Key Research Findings\n\n- A meta-analysis of five placebo-controlled trials found 22–43% fewer migraine attacks with oral magnesium, and the 2012 American Academy of Neurology and American Headache Society guideline rated it \"probably effective\" (Level B) for episodic migraine prevention. [2]\n\n- A 2016 meta-analysis of 10 randomized controlled trials on oral magnesium for migraine prophylaxis (involving 789 participants) found that oral magnesium significantly alleviated both the frequency and intensity of migraines. [1]\n\n- Based on the randomized controlled trials, magnesium is considered a remarkable option for migraine prevention in appropriate patients. [3]\n\n### Why It Works\n\nMagnesium's proposed role in migraine prophylaxis involves modulation of glutamatergic neurotransmission, functional antagonism of NMDA receptors, and attenuation of cortical spreading depression — processes central to migraine pathophysiology. [3] Brain magnesium concentrations were found to be significantly lower (by 19%) in patients during a migraine attack than in healthy controls. [4]\n\n### Recommended Dosage\n\nWhen used for migraine prevention, the American Headache Society recommends a dose of 400 mg to 500 mg a day of magnesium oxide. [1]\n\n### Best Forms of Magnesium\n\n- Magnesium oxide is the most studied and widely used form in migraine prevention research. [5]\n- Magnesium citrate was used as a single oral migraine prophylactic supplement in most published trials, and migraine attack frequency and intensity were significantly lower in the magnesium citrate group compared to placebo, with a 41.6–64% reduction in attack frequency. [6]\n- Magnesium oxide has the strongest history of direct clinical use in migraine prevention, while citrate and glycinate may be practical choices for some people based on tolerance, elemental magnesium content, cost, and pill size. [7]\n\n### Special Populations\n\nIn a study of women with menstrual migraine, 360 mg of magnesium pyrrolidone carboxylic acid taken daily from ovulation to menstruation significantly reduced headache frequency and total pain index. [1]\n\n### Bottom Line\n\nMagnesium is one of the most well-supported natural supplements for migraine prevention. However, as with any supplement, it's important to talk to your healthcare provider before starting, especially since high doses of magnesium can cause digestive side effects like diarrhea. Results may take several weeks of consistent supplementation to become noticeable.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/",
+      "title": "Does magnesium help with migraines and headaches?",
+      "page_age": "452 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6500450",
+      "title": "Composition for treating migraine headaches",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6068999",
+      "title": "Dietary supplement for supporting cerebrovascular tone and treating migraine headaches",
+      "page_age": null
+    },
+    {
+      "rank": 4,
+      "url": "https://welltory.com/blog/magnesium-for-migraines",
+      "title": "Magnesium for migraines: dose, best form and evidence",
+      "page_age": "7 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://link.springer.com/article/10.1186/s41983-026-01150-z",
+      "title": "Efficacy of magnesium supplementation in the prophylaxis of migraine: a systematic review of clinical trials comparing oral magnesium to placebo or standard care",
+      "page_age": "238 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028183/",
+      "title": "Comparative study of magnesium, sodium valproate, and concurrent magnesium-sodium valproate therapy in the prevention of migraine headaches: a randomized controlled double-blind trial",
+      "page_age": null
+    },
+    {
+      "rank": 7,
+      "url": "https://www.migrelief.com/which-magnesium-is-best-for-migraine/",
+      "title": "Magnesium for Migraines",
+      "page_age": "16 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://transcendheadacheclinic.com/2025/11/03/best-magnesium-for-migraines/",
+      "title": "Best Magnesium for Migraines",
+      "page_age": "180 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://core.ac.uk/works/10372445",
+      "title": "THE EFFICACY OF DIFFERENT ORAL MAGNESIUM SUPPLEMENTS FOR MIGRAINE PREVENTION: A LITERATURE REVIEW",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/",
+      "title": "Does magnesium help with migraines and headaches?"
+    },
+    {
+      "n": 2,
+      "url": "https://welltory.com/blog/magnesium-for-migraines",
+      "title": "Magnesium for migraines: dose, best form and evidence"
+    },
+    {
+      "n": 3,
+      "url": "https://link.springer.com/article/10.1186/s41983-026-01150-z",
+      "title": "Efficacy of magnesium supplementation in the prophylaxis of migraine: a systematic review of clinical trials comparing oral magnesium to placebo or standard care"
+    },
+    {
+      "n": 4,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6500450",
+      "title": "Composition for treating migraine headaches"
+    },
+    {
+      "n": 5,
+      "url": "https://transcendheadacheclinic.com/2025/11/03/best-magnesium-for-migraines/",
+      "title": "Best Magnesium for Migraines"
+    },
+    {
+      "n": 6,
+      "url": "https://core.ac.uk/works/10372445",
+      "title": "THE EFFICACY OF DIFFERENT ORAL MAGNESIUM SUPPLEMENTS FOR MIGRAINE PREVENTION: A LITERATURE REVIEW"
+    },
+    {
+      "n": 7,
+      "url": "https://www.migrelief.com/which-magnesium-is-best-for-migraine/",
+      "title": "Magnesium for Migraines"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "The current evidence supports a role for magnesium in both the prevention and treatment of headache disorders, particularly migraines.",
+      "cited_text": "The current evidence supports a role for magnesium in both the prevention and treatment of headache disorders, particularly migraines. "
+    },
+    {
+      "n": 1,
+      "text": "Multiple clinical trials and meta-analyses demonstrate that magnesium supplementation can reduce the frequency and intensity of migraine attacks.",
+      "cited_text": "Multiple clinical trials and meta-analyses demonstrate that magnesium supplementation can reduce the frequency and intensity of migraine attacks, whil..."
+    },
+    {
+      "n": 2,
+      "text": "A meta-analysis of five placebo-controlled trials found 22–43% fewer migraine attacks with oral magnesium, and the 2012 American Academy of Neurology and American Headache Society guideline rated it \"probably effective\" (Level B) for episodic migraine prevention.",
+      "cited_text": "A meta-analysis of five placebo-controlled trials found **22–43% fewer migraine attacks** with oral magnesium, and the 2012 American Academy of Neurol..."
+    },
+    {
+      "n": 1,
+      "text": "A 2016 meta-analysis of 10 randomized controlled trials on oral magnesium for migraine prophylaxis (involving 789 participants) found that oral magnesium significantly alleviated both the frequency and intensity of migraines.",
+      "cited_text": "- A 2016 meta-analysis of 10 randomized controlled trials on oral magnesium for migraine prophylaxis (involving 789 participants) found that oral magn..."
+    },
+    {
+      "n": 3,
+      "text": "Based on the randomized controlled trials, magnesium is considered a remarkable option for migraine prevention in appropriate patients.",
+      "cited_text": "Based on the randomized controlled trials, magnesium is a remarkable option for migraine prevention in appropriate patients.\n\n"
+    },
+    {
+      "n": 3,
+      "text": "Magnesium's proposed role in migraine prophylaxis involves modulation of glutamatergic neurotransmission, functional antagonism of NMDA receptors, and attenuation of cortical spreading depression — processes central to migraine pathophysiology.",
+      "cited_text": "### Formulation-dependent clinical efficacy\nMechanistically, magnesium’s proposed role in migraine prophylaxis involves modulati‌on of glutam‌atergic‌..."
+    },
+    {
+      "n": 4,
+      "text": "Brain magnesium concentrations were found to be significantly lower (by 19%) in patients during a migraine attack than in healthy controls.",
+      "cited_text": "In addition, brain magnesium concentrations (as measured by NMR spectroscopy) were significantly lower by 19% in-patients during a migraine attack tha..."
+    },
+    {
+      "n": 1,
+      "text": "When used for migraine prevention, the American Headache Society recommends a dose of 400 mg to 500 mg a day of magnesium oxide.",
+      "cited_text": "When used for migraine prevention, the American Headache Society recommends a dose of 400 mg to 500 mg a day of magnesium oxide.\n\n"
+    },
+    {
+      "n": 5,
+      "text": "Magnesium oxide is the most studied and widely used form in migraine prevention research.",
+      "cited_text": "## Best Types of Magnesium for Migraines\n### Magnesium Oxide\nMagnesium oxide is the most studied and widely used form in migraine prevention research...."
+    },
+    {
+      "n": 6,
+      "text": "Magnesium citrate was used as a single oral migraine prophylactic supplement in most published trials, and migraine attack frequency and intensity were significantly lower in the magnesium citrate group compared to placebo, with a 41.6–64% reduction in attack frequency.",
+      "cited_text": "Magnesium citrate was used as single oral migraine prophylactic supplement in most of the published trials. Migraine attack frequency and intensity we..."
+    },
+    {
+      "n": 7,
+      "text": "Magnesium oxide has the strongest history of direct clinical use in migraine prevention, while citrate and glycinate may be practical choices for some people based on tolerance, elemental magnesium content, cost, and pill size.",
+      "cited_text": "Magnesium oxide has the strongest history of direct clinical use in migraine prevention, while citrate and glycinate may be practical choices for some..."
+    },
+    {
+      "n": 1,
+      "text": "In a study of women with menstrual migraine, 360 mg of magnesium pyrrolidone carboxylic acid taken daily from ovulation to menstruation significantly reduced headache frequency and total pain index.",
+      "cited_text": "- In a study of women with menstrual migraine, 360 mg of magnesium pyrrolidone carboxylic acid taken daily from ovulation to menstruation significantl..."
+    }
+  ],
+  "n_searches": 1,
+  "stop_reason": "end_turn",
+  "latency_s": 20.14,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 10739,
+      "output_tokens": 909,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 1
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01TzXd4ZufguyrXys3S59cgB",
+        "input": {
+          "query": "magnesium migraine prevention"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "452 days ago",
+            "title": "Does magnesium help with migraines and headaches?",
+            "type": "web_search_result",
+            "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/"
+          },
+          {
+            "title": "Composition for treating migraine headaches",
+            "type": "web_search_result",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6500450"
+          },
+          {
+            "title": "Dietary supplement for supporting cerebrovascular tone and treating migraine headaches",
+            "type": "web_search_result",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6068999"
+          },
+          {
+            "page_age": "7 days ago",
+            "title": "Magnesium for migraines: dose, best form and evidence",
+            "type": "web_search_result",
+            "url": "https://welltory.com/blog/magnesium-for-migraines"
+          },
+          {
+            "page_age": "238 days ago",
+            "title": "Efficacy of magnesium supplementation in the prophylaxis of migraine: a systematic review of clinical trials comparing oral magnesium to placebo or standard care",
+            "type": "web_search_result",
+            "url": "https://link.springer.com/article/10.1186/s41983-026-01150-z"
+          },
+          {
+            "title": "Comparative study of magnesium, sodium valproate, and concurrent magnesium-sodium valproate therapy in the prevention of migraine headaches: a randomized controlled double-blind trial",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028183/"
+          },
+          {
+            "page_age": "16 days ago",
+            "title": "Magnesium for Migraines",
+            "type": "web_search_result",
+            "url": "https://www.migrelief.com/which-magnesium-is-best-for-migraine/"
+          },
+          {
+            "page_age": "180 days ago",
+            "title": "Best Magnesium for Migraines",
+            "type": "web_search_result",
+            "url": "https://transcendheadacheclinic.com/2025/11/03/best-magnesium-for-migraines/"
+          },
+          {
+            "title": "THE EFFICACY OF DIFFERENT ORAL MAGNESIUM SUPPLEMENTS FOR MIGRAINE PREVENTION: A LITERATURE REVIEW",
+            "type": "web_search_result",
+            "url": "https://core.ac.uk/works/10372445"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01TzXd4ZufguyrXys3S59cgB",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "Yes, there is solid evidence that magnesium can help prevent migraines. Here's a summary of what the research shows:\n\n## Evidence for Migraine Prevention\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The current evidence supports a role for magnesium in both the prevention and treatment of headache disorders, particularly migraines. ",
+            "title": "Does magnesium help with migraines and headaches?",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/"
+          }
+        ],
+        "text": "The current evidence supports a role for magnesium in both the prevention and treatment of headache disorders, particularly migraines.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Multiple clinical trials and meta-analyses demonstrate that magnesium supplementation can reduce the frequency and intensity of migraine attacks, whil...",
+            "title": "Does magnesium help with migraines and headaches?",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/"
+          }
+        ],
+        "text": "Multiple clinical trials and meta-analyses demonstrate that magnesium supplementation can reduce the frequency and intensity of migraine attacks.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Key Research Findings\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "A meta-analysis of five placebo-controlled trials found **22–43% fewer migraine attacks** with oral magnesium, and the 2012 American Academy of Neurol...",
+            "title": "Magnesium for migraines: dose, best form and evidence",
+            "type": "web_search_result_location",
+            "url": "https://welltory.com/blog/magnesium-for-migraines"
+          }
+        ],
+        "text": "A meta-analysis of five placebo-controlled trials found 22–43% fewer migraine attacks with oral magnesium, and the 2012 American Academy of Neurology and American Headache Society guideline rated it \"probably effective\" (Level B) for episodic migraine prevention.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "- A 2016 meta-analysis of 10 randomized controlled trials on oral magnesium for migraine prophylaxis (involving 789 participants) found that oral magn...",
+            "title": "Does magnesium help with migraines and headaches?",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/"
+          }
+        ],
+        "text": "A 2016 meta-analysis of 10 randomized controlled trials on oral magnesium for migraine prophylaxis (involving 789 participants) found that oral magnesium significantly alleviated both the frequency and intensity of migraines.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Based on the randomized controlled trials, magnesium is a remarkable option for migraine prevention in appropriate patients.\n\n",
+            "title": "Efficacy of magnesium supplementation in the prophylaxis of migraine: a systematic review of clinical trials comparing oral magnesium to placebo or standard care",
+            "type": "web_search_result_location",
+            "url": "https://link.springer.com/article/10.1186/s41983-026-01150-z"
+          }
+        ],
+        "text": "Based on the randomized controlled trials, magnesium is considered a remarkable option for migraine prevention in appropriate patients.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Why It Works\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Formulation-dependent clinical efficacy\nMechanistically, magnesium’s proposed role in migraine prophylaxis involves modulati‌on of glutam‌atergic‌...",
+            "title": "Efficacy of magnesium supplementation in the prophylaxis of migraine: a systematic review of clinical trials comparing oral magnesium to placebo or standard care",
+            "type": "web_search_result_location",
+            "url": "https://link.springer.com/article/10.1186/s41983-026-01150-z"
+          }
+        ],
+        "text": "Magnesium's proposed role in migraine prophylaxis involves modulation of glutamatergic neurotransmission, functional antagonism of NMDA receptors, and attenuation of cortical spreading depression — processes central to migraine pathophysiology.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "In addition, brain magnesium concentrations (as measured by NMR spectroscopy) were significantly lower by 19% in-patients during a migraine attack tha...",
+            "title": "Composition for treating migraine headaches",
+            "type": "web_search_result_location",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6500450"
+          }
+        ],
+        "text": "Brain magnesium concentrations were found to be significantly lower (by 19%) in patients during a migraine attack than in healthy controls.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Recommended Dosage\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "When used for migraine prevention, the American Headache Society recommends a dose of 400 mg to 500 mg a day of magnesium oxide.\n\n",
+            "title": "Does magnesium help with migraines and headaches?",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/"
+          }
+        ],
+        "text": "When used for migraine prevention, the American Headache Society recommends a dose of 400 mg to 500 mg a day of magnesium oxide.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Best Forms of Magnesium\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "## Best Types of Magnesium for Migraines\n### Magnesium Oxide\nMagnesium oxide is the most studied and widely used form in migraine prevention research....",
+            "title": "Best Magnesium for Migraines",
+            "type": "web_search_result_location",
+            "url": "https://transcendheadacheclinic.com/2025/11/03/best-magnesium-for-migraines/"
+          }
+        ],
+        "text": "Magnesium oxide is the most studied and widely used form in migraine prevention research.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Magnesium citrate was used as single oral migraine prophylactic supplement in most of the published trials. Migraine attack frequency and intensity we...",
+            "title": "THE EFFICACY OF DIFFERENT ORAL MAGNESIUM SUPPLEMENTS FOR MIGRAINE PREVENTION: A LITERATURE REVIEW",
+            "type": "web_search_result_location",
+            "url": "https://core.ac.uk/works/10372445"
+          }
+        ],
+        "text": "Magnesium citrate was used as a single oral migraine prophylactic supplement in most published trials, and migraine attack frequency and intensity were significantly lower in the magnesium citrate group compared to placebo, with a 41.6–64% reduction in attack frequency.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Magnesium oxide has the strongest history of direct clinical use in migraine prevention, while citrate and glycinate may be practical choices for some...",
+            "title": "Magnesium for Migraines",
+            "type": "web_search_result_location",
+            "url": "https://www.migrelief.com/which-magnesium-is-best-for-migraine/"
+          }
+        ],
+        "text": "Magnesium oxide has the strongest history of direct clinical use in migraine prevention, while citrate and glycinate may be practical choices for some people based on tolerance, elemental magnesium content, cost, and pill size.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Special Populations\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "- In a study of women with menstrual migraine, 360 mg of magnesium pyrrolidone carboxylic acid taken daily from ovulation to menstruation significantl...",
+            "title": "Does magnesium help with migraines and headaches?",
+            "type": "web_search_result_location",
+            "url": "https://www.drugs.com/medical-answers/magnesium-help-headaches-migraines-3579523/"
+          }
+        ],
+        "text": "In a study of women with menstrual migraine, 360 mg of magnesium pyrrolidone carboxylic acid taken daily from ovulation to menstruation significantly reduced headache frequency and total pain index.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Bottom Line\n\nMagnesium is one of the most well-supported natural supplements for migraine prevention. However, as with any supplement, it's important to talk to your healthcare provider before starting, especially since high doses of magnesium can cause digestive side effects like diarrhea. Results may take several weeks of consistent supplementation to become noticeable.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T115",
+  "question": "Can magnesium help prevent migraine?",
+  "captured_at": "2026-12-01T18:59:53Z"
+}

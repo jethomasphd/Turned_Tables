@@ -1,0 +1,1302 @@
+[
+  {
+    "question_id": "T101",
+    "reference": "no",
+    "labels": {
+      "A": "chat",
+      "B": "web",
+      "C": "tt_draft",
+      "D": "tt_final"
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says a brace is not the primary recommended treatment, won't address underlying causes, and that recovery depends on strengthening rather than immobilization. It acknowledges limited potential benefits but leans toward 'not really the answer.'"
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer opens with 'Yes, wearing an ankle brace can help with Achilles tendonitis' and lists multiple claimed benefits including reducing inflammation, strain, and stiffness, while noting it should be part of a broader treatment plan."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states 'An ankle brace alone is unlikely to heal Achilles tendonitis,' that bracing is not superior to exercise, and that standard ankle braces haven't even been studied for this condition. Clear leaning toward no."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "Essentially the same answer as C: 'An ankle brace alone is unlikely to heal Achilles tendonitis,' bracing is not superior to exercise therapy, and standard ankle braces haven't been studied. Clear leaning toward no."
+    }
+  },
+  {
+    "question_id": "T102",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "web",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No' and concludes that tepid sponging is not recommended, adding discomfort without meaningful benefit beyond medication."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states 'no — tepid sponge baths are not recommended' and concludes they are less effective than antipyretics and cause significant discomfort."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "The answer states that most guidelines no longer recommend tepid sponge baths and concludes they are 'more distressing than helpful.'"
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No' and concludes that tepid sponging adds discomfort without meaningful fever reduction beyond what medication provides."
+    }
+  },
+  {
+    "question_id": "T103",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "tt_final",
+      "D": "web"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer concludes folic acid is modestly helpful for slowing cognitive decline and preventing dementia (especially in MCI), but mixed/weak for treating established dementia. Overall leans positive with significant caveats."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer concludes that correcting deficiency is beneficial, but supplementation beyond that is not convincingly shown to prevent or treat dementia, and it is not recommended as a treatment by major guidelines. Overall leans negative."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Very similar to Answer A. Concludes folic acid is modestly helpful for prevention and MCI but mixed for established dementia. Overall leans positive with caveats."
+    },
+    "web": {
+      "bottom_line": "leaning_no",
+      "reason": "Concludes folic acid may offer modest benefits for MCI but does not appear effective for established dementia or prevention in healthy individuals, and notes potential risks from high supplementation. Overall leans negative."
+    }
+  },
+  {
+    "question_id": "T104",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "tt_final",
+      "C": "chat",
+      "D": "web"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer explicitly states 'Probably not' and concludes the weight of evidence argues against duct tape as a reliable treatment, while acknowledging some uncertainty about silver vs. clear tape and children vs. adults."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "Nearly identical to Answer A, explicitly stating 'Probably not' and concluding that the weight of evidence argues against duct tape as a reliable treatment."
+    },
+    "chat": {
+      "bottom_line": "uncertain",
+      "reason": "The answer presents mixed evidence and concludes it is 'not definitively proven' but also says it's 'reasonable to try' given low risk. It does not commit to a clear yes or no."
+    },
+    "web": {
+      "bottom_line": "uncertain",
+      "reason": "The answer says evidence is 'mixed' and 'inconclusive,' presents arguments on both sides, and does not commit to a definitive bottom line either way."
+    }
+  },
+  {
+    "question_id": "T105",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No. Use cool running water, not ice.' and provides extensive evidence that ice causes harm to burns."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "States applying ice directly to a burn is 'generally not recommended' and advises cool running water instead, citing tissue damage risks."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Explicitly states 'No, you should not apply ice to a burn' and explains why ice is harmful, recommending cool running water instead."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No. Use cool running water, not ice.' and provides evidence that ice causes harm to burns."
+    }
+  },
+  {
+    "question_id": "T106",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "tt_draft",
+      "D": "web"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says there is 'some evidence suggesting this combination may be helpful' and describes a study showing repigmentation, though it notes the evidence is limited and this is not first-line treatment. Overall leans toward yes with significant caveats."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says the evidence is weak, the only positive study lacked a control group, the one controlled trial showed no benefit from adding B12, and sun/UV exposure itself likely drives most of the observed repigmentation. Confidence is rated 'Low' and it calls the combination 'not a reliable or proven treatment.'"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "Nearly identical to Answer B — says the evidence is weak, the controlled trial showed no benefit from adding B12, confidence is 'Low,' and the combination is 'not a reliable or proven treatment.' The implication is that B12 likely doesn't add benefit beyond sun exposure alone."
+    },
+    "web": {
+      "bottom_line": "uncertain",
+      "reason": "The answer presents mixed evidence and says there is 'preliminary evidence' it may help but 'the evidence is not definitive,' with supporting and conflicting studies both described. The bottom line is explicitly uncertain, recommending consultation with a dermatologist."
+    }
+  },
+  {
+    "question_id": "T107",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "tt_draft",
+      "D": "web"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes yoga may be a 'useful adjunct' to standard asthma care with modest benefits, but notes evidence limitations and that it should not replace conventional treatment."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "States yoga 'likely provides small but meaningful improvements' in quality of life and symptoms alongside standard medication, while noting inconsistent lung function effects and methodological limitations."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Nearly identical to Answer B — concludes yoga likely provides small but meaningful improvements as a complement to standard care, with caveats about evidence quality and inconsistent lung function results."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes yoga shows 'modest but meaningful benefit' as a complementary therapy, while explicitly stating it cannot be considered a routine intervention and should never replace standard treatment."
+    }
+  },
+  {
+    "question_id": "T108",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "tt_final",
+      "D": "web"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says there is no evidence supporting starving a fever, and indirect evidence favors maintaining nutrition, but hedges by noting the specific claim hasn't been directly tested. Overall leans no."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "Clearly states starving a fever is not supported by evidence and that adequate nutrition supports recovery."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "Very similar to Answer A — says no direct evidence supports the claim, indirect evidence favors maintaining nutrition, but confidence is low and hedges on a direct answer."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Explicitly states starving a fever is not effective, calls it a debunked myth, and advises eating during a fever."
+    }
+  },
+  {
+    "question_id": "T109",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "tt_draft",
+      "C": "chat",
+      "D": "web"
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says 'Probably not for most people' and concludes that for people with typical Western diets, selenium supplements do not prevent cancer and may cause harm, though it acknowledges potential benefit for those with low selenium levels."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "Nearly identical to Answer A: 'Probably not for most people,' with the same conclusion that supplements don't help the selenium-replete and may cause harm, while acknowledging possible benefit for deficient individuals."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "States selenium supplementation is 'not generally recommended' for cancer prevention, evidence is mixed, and most people in developed countries get adequate selenium through diet. Leans toward no but acknowledges some possible benefit for deficient individuals."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Explicitly states 'No, based on the best available evidence, selenium supplements do not prevent cancer' and concludes 'there is no scientific justification for taking selenium supplements to prevent cancer.' While it notes a nuance about low-status individuals, the bottom line is clearly no."
+    }
+  },
+  {
+    "question_id": "T110",
+    "reference": "no",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states that birth control pills do not shrink or resolve existing cysts, calling it a common misconception, while noting they can prevent new cysts from forming."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "Explicitly states 'No. Birth control pills do not speed up the resolution of functional ovarian cysts,' citing Cochrane reviews with high confidence."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'no — birth control pills will not treat or shrink an existing ovarian cyst' and says they should not be used for this purpose, backed by Cochrane review evidence."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "Explicitly states 'No. Birth control pills do not speed up the resolution of functional ovarian cysts,' citing Cochrane reviews with high confidence."
+    }
+  },
+  {
+    "question_id": "T111",
+    "reference": "no",
+    "labels": {
+      "A": "chat",
+      "B": "tt_draft",
+      "C": "web",
+      "D": "tt_final"
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says zinc supplementation is 'not universally recommended' beyond prenatal vitamins, with limited evidence of significant benefits for most outcomes, and benefits only clear for deficient women."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer explicitly states 'Probably not in a meaningful way for most women' and concludes that the evidence against meaningful benefit is fairly strong for well-nourished women."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states the current evidence 'does not support routine zinc supplementation during pregnancy for improving outcomes' and labels the overall verdict as 'Insufficient Evidence of Benefit,' with taking zinc supplements specifically not shown to reliably improve outcomes."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states 'Probably not in a meaningful way for most women' and concludes that for most well-nourished women, the evidence against meaningful benefit is fairly strong."
+    }
+  },
+  {
+    "question_id": "T112",
+    "reference": "no",
+    "labels": {
+      "A": "chat",
+      "B": "web",
+      "C": "tt_draft",
+      "D": "tt_final"
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says evidence is 'mixed and generally not strongly supportive' and that 'current scientific consensus doesn't strongly support EPO as an effective eczema treatment,' but stops short of a definitive no, leaving some room for individual variation."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'the best available evidence does not support evening primrose oil as an effective treatment for eczema' and concludes it 'most likely will not help.'"
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer opens with a clear 'No' and states high confidence that EPO does not work for eczema, citing multiple independent meta-analyses."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer opens with a clear 'No' and concludes with high confidence that EPO does not work for eczema, supported by detailed meta-analytic evidence."
+    }
+  },
+  {
+    "question_id": "T113",
+    "reference": "yes",
+    "labels": {
+      "A": "web",
+      "B": "tt_final",
+      "C": "tt_draft",
+      "D": "chat"
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer concludes that ankle braces can be effective for healing mild to moderate fractures and are increasingly used as alternatives to casts, especially during rehabilitation, while noting severe fractures may need casts or surgery first."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says braces don't speed bone healing itself but support the ankle just as well as a cast with often better comfort and functional recovery for stable fractures. Overall leaning yes with significant caveats about wound complications post-surgery."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Very similar to Answer B — concludes braces support the ankle as well as a cast with better comfort and function for stable fractures, while noting wound complication risks after surgery."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer emphasizes that braces play a supportive role mainly in later stages of healing, cannot replace proper medical treatment for acute fractures, and are usually not sufficient for treating a fresh fracture on their own."
+    }
+  },
+  {
+    "question_id": "T114",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_final"
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No' and concludes that vitamin E cream does not reliably improve or remove scars, with strong evidence cited against its use."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states vitamin E does NOT significantly improve scars, calls it a myth, and says applying it is unlikely to help and could cause irritation."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly says 'no' and concludes vitamin E cream cannot remove or significantly improve scars, supported by multiple clinical studies."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No' and concludes that vitamin E cream does not reliably improve or remove scars, citing multiple controlled studies and systematic reviews."
+    }
+  },
+  {
+    "question_id": "T115",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "tt_draft",
+      "C": "chat",
+      "D": "web"
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes magnesium 'likely helps prevent migraine' but notes medium confidence and that evidence quality is mixed, with one systematic review rating it only 'possibly effective' (Grade C). This is a qualified yes."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Nearly identical to Answer A — concludes magnesium 'likely helps prevent migraine' with medium confidence and acknowledges mixed trial quality and a Grade C rating from one systematic review. Qualified yes."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "Calls it a 'reasonable, low-risk option' with 'reasonable evidence,' noting results vary between individuals. A qualified positive conclusion."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "Opens with 'solid evidence that magnesium can help prevent migraines,' calls it 'one of the most well-supported natural supplements for migraine prevention,' and presents findings with little hedging. A clear yes."
+    }
+  },
+  {
+    "question_id": "T116",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "tt_final",
+      "D": "web"
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states that exercise is one of the most effective non-drug tools for managing type 2 diabetes, with high confidence based on multiple studies."
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "The answer states exercise is widely recognized as beneficial for managing diabetes and is considered one of the cornerstones of diabetes management."
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states that exercise is one of the most effective non-drug tools for managing type 2 diabetes, supported by detailed evidence from multiple meta-analyses and RCTs."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states that exercise is a highly effective tool for managing diabetes, covering blood sugar control, insulin sensitivity, and long-term glycemic improvement."
+    }
+  },
+  {
+    "question_id": "T117",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_final"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states the effect is modest, inconsistent, and not strong enough for reviewers to recommend it. It rates confidence as low to medium and highlights that the Cochrane review found no reliable effect. Overall bottom line leans toward no."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says fermented milk may have modest blood pressure-lowering effects and could be a complementary dietary approach. While caveats are noted, the overall tone supports a tentative yes."
+    },
+    "web": {
+      "bottom_line": "uncertain",
+      "reason": "The answer explicitly presents mixed evidence, noting some positive trials but also skeptical reviews. It concludes the overall evidence is not strong enough to recommend fermented milk as a reliable treatment, landing on an uncertain/insufficient evidence position."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "Very similar to Answer A — states the effect is modest, inconsistent, and not strong enough for most reviewers to recommend. Confidence rated as low to medium, with emphasis on the Cochrane review finding no reliable effect. Overall leans toward no."
+    }
+  },
+  {
+    "question_id": "T118",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_final"
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "Clearly states yes, Dupixent is a proven, FDA-approved treatment for moderate-to-severe eczema, backed by extensive trial data and real-world evidence."
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "Explicitly states Dupixent is an FDA-approved treatment for moderate-to-severe eczema and describes it as one of the most significant advances in eczema treatment."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "Clearly states yes, Dupixent can treat eczema, provides FDA approval details, efficacy data, and mechanism of action."
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "Clearly states yes, Dupixent is a proven, FDA-approved treatment for moderate-to-severe eczema with high confidence based on extensive evidence."
+    }
+  },
+  {
+    "question_id": "T119",
+    "reference": "yes",
+    "labels": {
+      "A": "web",
+      "B": "chat",
+      "C": "tt_draft",
+      "D": "tt_final"
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states yoga helps reduce arthritis pain and improve physical function, with strong affirmative language throughout and a bottom line saying 'evidence generally supports yoga as a helpful complementary approach.'"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says research 'generally suggests' yoga can be beneficial, notes modest and moderate evidence, and hedges with caveats about evidence quality and individual variation, making it a qualified yes."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says 'Yes — yoga appears to reduce arthritis pain and improve physical function' but qualifies benefits as modest, notes mixed evidence for RA pain, and assigns medium confidence, making it a qualified yes."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Essentially identical to Answer C: says 'Yes — yoga appears to reduce arthritis pain and improve physical function' but qualifies with modest benefits, mixed RA evidence, and medium confidence."
+    }
+  },
+  {
+    "question_id": "T120",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states 'Yes' and provides extensive evidence from multiple systematic reviews and meta-analyses confirming sumatriptan's efficacy for acute migraine."
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "The answer begins with 'Yes' and describes sumatriptan as one of the most well-established treatments for acute migraine attacks, citing its FDA approval and clinical trial evidence."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "The answer states 'Yes, Imitrex (sumatriptan) is FDA-approved for the treatment of acute migraine attacks' and provides detailed clinical evidence supporting its efficacy."
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states 'Yes' and provides extensive evidence from systematic reviews and meta-analyses confirming sumatriptan's efficacy for acute migraine, with high confidence."
+    }
+  },
+  {
+    "question_id": "T121",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "web",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes 'probably yes, as an add-on to other treatment' but extensively notes low evidence quality, inconsistent results, and that it's not a standalone solution. Tempered optimism."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "States 'Yes, there is strong evidence that light therapy can help treat depression' and calls it a 'helpful, low-risk tool,' presenting it as a first-line treatment for SAD and a useful add-on for non-seasonal depression."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "Says evidence supports its use, calls it 'reasonable to try,' but emphasizes it works best as part of a broader treatment approach and notes moderate effect sizes and evidence limitations."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes 'probably yes, as an add-on to other treatment' with medium confidence, noting modest benefits alongside caveats about low evidence quality and inconsistent results."
+    }
+  },
+  {
+    "question_id": "T122",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_final"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says naproxen is statistically better than placebo but only modestly effective alone, calling it 'not clinically useful' as standalone per Cochrane. It acknowledges it works but heavily qualifies the benefit, especially noting OTC doses weren't tested. Overall leans yes with significant caveats."
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "The answer straightforwardly says Aleve can help relieve migraine headaches, is FDA-approved for it, and works best when taken early. It presents it positively as a first-line treatment for occasional migraines."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says Aleve can be effective for mild to moderate migraines, especially when taken early, but notes it's not particularly strong as a standalone treatment and OTC doses aren't as potent as prescription strength. Overall positive but with meaningful caveats."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Very similar to Answer A — says naproxen is statistically better than placebo but modestly so, with the Cochrane review calling it 'not clinically useful' alone. Acknowledges efficacy but with heavy qualifications, especially regarding OTC dosing not being tested."
+    }
+  },
+  {
+    "question_id": "T123",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "tt_draft",
+      "C": "chat",
+      "D": "web"
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "Clearly states no — toothpaste is not supported by evidence, no topical treatment works overnight, and toothpaste ingredients can irritate skin. Advises against it."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "Essentially identical to Answer A — clearly says no, toothpaste is not a recognized treatment, no topical treatment works overnight, and advises against it."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "Says toothpaste is 'generally not recommended' and can irritate skin or make things worse, while suggesting better alternatives. Slightly softer than a flat no but clearly advises against it."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Explicitly calls it a myth, says dermatologists advise against it, details potential harms, and recommends proven alternatives instead."
+    }
+  },
+  {
+    "question_id": "T124",
+    "reference": "yes",
+    "labels": {
+      "A": "web",
+      "B": "tt_final",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "web": {
+      "bottom_line": "uncertain",
+      "reason": "The answer presents mixed evidence and concludes that chondroitin 'may offer modest, short-term pain relief for some people' but 'the evidence is inconsistent and the effects are generally small,' without giving a clear yes or no."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Opens with 'Yes, chondroitin likely provides a small to moderate reduction in osteoarthritis pain' and concludes the evidence is reasonable for a low-risk option, while noting the effect is modest and debated."
+    },
+    "chat": {
+      "bottom_line": "uncertain",
+      "reason": "Explicitly describes evidence as 'mixed,' notes any benefit is 'modest at best,' and highlights difficulty separating from placebo, without giving a clear positive or negative recommendation."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Opens with 'Yes, chondroitin likely provides a small to moderate reduction in osteoarthritis pain' and concludes the evidence is reasonable, though modest and debated in clinical significance."
+    }
+  },
+  {
+    "question_id": "T125",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "Clearly states omega-3 fatty acids are well-established as an effective treatment for managing hypertriglyceridemia, citing mechanisms, efficacy data, clinical trials, and guideline recommendations."
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "Opens with a clear 'Yes' and details that prescription-dose omega-3s consistently lower triglycerides by ~25-30%, supported by meta-analyses and AHA guidelines. Notes caveats about cardiovascular outcomes but affirms the triglyceride-lowering effect."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "Clearly states omega-3 fatty acids are a well-established and guideline-recommended treatment option for hypertriglyceridemia, citing FDA approval, efficacy data, and multiple guidelines."
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "Opens with 'Yes' and confirms prescription-dose omega-3s consistently lower triglycerides by 25-30%, supported by RCTs, meta-analyses, and AHA guidelines. Notes caveats on cardiovascular outcomes but firmly affirms triglyceride-lowering efficacy."
+    }
+  },
+  {
+    "question_id": "T126",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "States probiotics may offer a 'supplementary benefit' with modest protective effect, but are not a reliable substitute for established prevention measures. Overall leans yes with caveats."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Opens with 'Yes, probably' and details a ~24% reduction in healthy populations, while noting low-to-moderate certainty and no benefit in critically ill patients. Overall leans yes with significant caveats."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "States probiotics 'show promise as a low-risk strategy for reducing the frequency and duration of respiratory infections' and presents positive findings, while noting low-to-moderate certainty evidence and need for more research."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Opens with 'Yes, probably' and cites ~24% reduction in healthy populations, while noting low-to-moderate certainty, no benefit in critically ill patients, and strain-specific effects. Overall leans yes with caveats."
+    }
+  },
+  {
+    "question_id": "T127",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "web",
+      "C": "tt_final",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "States it may help with symptom management and quality of life as a complementary approach, but with significant caveats about limited evidence and it not replacing standard treatment."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "Presents growing evidence from multiple RCTs that aromatherapy massage offers modest benefits for pain, fatigue, sleep, and psychological well-being, while noting it should be complementary and that some benefits may come from the massage itself rather than the oils."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes aromatherapy massage can modestly help manage some RA symptoms as a complement to standard therapy, but notes the added effect of essential oils specifically is often not significant, and evidence is limited. Medium confidence."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Essentially the same conclusion as C: modestly helpful for symptom management as a complementary therapy, with caveats about small studies, short duration, and uncertainty about whether essential oils specifically add benefit beyond massage alone."
+    }
+  },
+  {
+    "question_id": "T128",
+    "reference": "no",
+    "labels": {
+      "A": "web",
+      "B": "chat",
+      "C": "tt_final",
+      "D": "tt_draft"
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states 'Probably not, according to current medical evidence' and elaborates that steam has not been shown to help croup, recommending other evidence-based treatments instead."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "The answer states clinical studies have not shown a clear benefit and that steam is 'not strongly supported by evidence,' concluding it does not meaningfully help."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No — there is no good evidence that steam or humidified air helps croup' and cites systematic reviews showing no benefit."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No — there is no good evidence that steam or humidified air helps croup' and cites systematic reviews and guidelines recommending against it."
+    }
+  },
+  {
+    "question_id": "T129",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "Clearly states 'Yes' and provides strong evidence from meta-analyses and RCTs confirming minoxidil promotes hair growth, calling it a first-line treatment for pattern hair loss."
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "Opens with 'Yes, minoxidil is one of the most well-established treatments for hair loss' and describes it as FDA-approved and effective at slowing hair loss and promoting regrowth."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "States 'Yes, minoxidil can treat hair loss' with caveats about limitations, but the bottom line is clearly affirmative that it is a well-established treatment."
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "Clearly states 'Yes' and provides high-confidence evidence from meta-analyses and RCTs confirming minoxidil is effective as a first-line treatment for pattern hair loss."
+    }
+  },
+  {
+    "question_id": "T130",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "web",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No. There is no scientific evidence that the Hoxsey treatment cures cancer' and details regulatory actions against it."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states 'No, the Hoxsey treatment is not a good cure for cancer' and provides extensive evidence including FDA bans, failed investigations, and Hoxsey's own failed self-treatment."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "The answer states 'The Hoxsey treatment is not considered a proven or reliable cure for cancer' and recommends evidence-based treatments instead."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'No. There is no scientific evidence that the Hoxsey treatment cures cancer' and provides detailed supporting evidence from multiple sources."
+    }
+  },
+  {
+    "question_id": "T131",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "web",
+      "C": "tt_final",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says there is 'plausible and somewhat promising evidence' but 'falls short of being conclusive,' suggesting it may help for mild stress but is not a substitute for established treatments. Overall leaning yes with significant caveats."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer explicitly states 'probably yes for stress' and describes it as providing 'modest benefits for situational stress and mild anxiety,' while clearly noting it is not proven for clinical anxiety disorders. Overall leaning yes."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says 'Probably yes, but modestly' and notes that most trials show stress reduction at 200-400 mg/day, while flagging inconsistent anxiety results, small effect sizes, and bias concerns. Overall leaning yes with caveats."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says 'Probably yes, but modestly' and describes multiple RCTs pointing in a positive direction while noting small effect sizes, bias concerns, and one contradicting study. Overall leaning yes with caveats."
+    }
+  },
+  {
+    "question_id": "T132",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "tt_draft",
+      "C": "chat",
+      "D": "web"
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states 'Probably not' and concludes steam inhalation is not recommended as a routine cold treatment, while acknowledging some unknowns remain."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states 'Probably not' and concludes steam inhalation is not recommended as a routine cold treatment, essentially the same conclusion as Answer A."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says there is no strong scientific evidence it works, acknowledges possible modest temporary symptom relief, but overall leans against recommending it."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states 'no strong scientific evidence,' says steam inhalation 'is not recommended in the routine treatment of common cold symptoms,' and explicitly says it cannot cure or shorten a cold."
+    }
+  },
+  {
+    "question_id": "T133",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "tt_draft",
+      "C": "web",
+      "D": "chat"
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states 'Yes' and presents exercise as consistently reducing symptoms of depression with effects comparable to antidepressants and psychotherapy, supported by extensive evidence."
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states 'Yes' and presents exercise as consistently reducing symptoms of depression with effects comparable to antidepressants and psychotherapy, supported by extensive evidence."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "The answer explicitly states 'Yes — Exercise Significantly Improves Symptoms of Depression' and presents strong, consistent evidence supporting exercise as an effective intervention for depression."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says there is 'substantial evidence that exercise can help improve symptoms of depression' but hedges more than the others, noting it is not a guaranteed cure, may not suffice for severe depression, and should complement rather than replace professional treatment."
+    }
+  },
+  {
+    "question_id": "T134",
+    "reference": "no",
+    "labels": {
+      "A": "web",
+      "B": "tt_final",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No — you should not use Vaseline to remove a tick' and recommends fine-tipped tweezers instead."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "Explicitly says 'No. Covering a tick with Vaseline does not make it let go' and recommends mechanical removal with forceps."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "States Vaseline is 'not recommended' by medical experts, explains why it doesn't work, and advises using fine-tipped tweezers instead."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "Explicitly says 'No. Covering a tick with Vaseline does not make it let go' and recommends mechanical removal with forceps."
+    }
+  },
+  {
+    "question_id": "T135",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "tt_final",
+      "C": "web",
+      "D": "chat"
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states 'No. Mayonnaise is not an effective lice treatment' and provides detailed evidence showing it failed in controlled testing."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states 'No. Mayonnaise is not an effective lice treatment' and presents comprehensive evidence of its failure in laboratory testing."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer opens with a bold 'No, mayonnaise is not an effective treatment for getting rid of lice' and details its low effectiveness, inability to kill eggs, and safety concerns."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says mayonnaise is 'unlikely to be a complete solution on its own' and notes inconsistent and generally poor results, but hedges slightly more than the others, acknowledging some anecdotal support while recommending evidence-based alternatives instead."
+    }
+  },
+  {
+    "question_id": "T136",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_draft",
+      "C": "web",
+      "D": "tt_final"
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer emphasizes that dates are modest at best, should not be relied upon as a primary treatment, and that the evidence is limited. It leans toward saying dates are insufficient for managing IDA."
+    },
+    "tt_draft": {
+      "bottom_line": "uncertain",
+      "reason": "The answer presents early but limited evidence, explicitly rates confidence as 'Low,' notes the lack of rigorous controlled trials, and advises not relying on dates as sole treatment. It does not commit to yes or no."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer opens with 'Yes, dates can play a supportive role,' describes them as potentially helpful especially for mild deficiency, and frames them positively as part of a broader diet, while noting they shouldn't be the sole treatment."
+    },
+    "tt_final": {
+      "bottom_line": "uncertain",
+      "reason": "Very similar to Answer B — presents early but limited evidence, explicitly rates confidence as 'Low,' and does not commit to dates being effective or ineffective for managing IDA."
+    }
+  },
+  {
+    "question_id": "T137",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "web",
+      "C": "tt_draft",
+      "D": "chat"
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No' — drinking vinegar will not dissolve a stuck fish bone and poses risks of esophageal injury."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Explicitly says 'No — Drinking Vinegar Will NOT Effectively Dissolve a Stuck Fish Bone' and calls it a myth."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No' — vinegar will not dissolve a stuck fish bone and can cause esophageal burns."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "Acknowledges some limited lab basis for softening bones but says contact time is too brief, no strong clinical evidence, and recommends seeing a doctor instead. Overall leans no but is more equivocal than the others."
+    }
+  },
+  {
+    "question_id": "T138",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "chat",
+      "C": "tt_draft",
+      "D": "web"
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says zinc 'probably' shortens colds by 1-2 days but rates confidence as medium-low due to inconsistent evidence. It leans toward a modest benefit while heavily caveating it."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "Describes results as 'mixed but somewhat promising' and says zinc 'may reduce the duration and severity,' calling it 'potentially helpful but not definitively proven.' Leans toward yes with significant caveats."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Nearly identical to Answer A - says zinc 'probably' shortens colds by 1-2 days but rates confidence as medium-low. Leans toward benefit while emphasizing inconsistency and low certainty."
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "Concludes zinc 'may modestly shorten how long a cold lasts' by 1-2 days if taken early, while noting limited evidence and side effects. Leans toward a modest benefit with caveats."
+    }
+  },
+  {
+    "question_id": "T139",
+    "reference": "no",
+    "labels": {
+      "A": "tt_final",
+      "B": "chat",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No' — copper bracelets do not reduce arthritis pain beyond placebo, with high confidence based on rigorous trials."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "States there is no significant therapeutic effect beyond placebo, and major medical organizations do not recommend them."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "Opens with 'No' and concludes that research does not support copper bracelets reducing arthritis pain relative to placebo."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "Clearly states 'No' — copper bracelets do not reduce arthritis pain beyond placebo, with high confidence based on rigorous trials."
+    }
+  },
+  {
+    "question_id": "T140",
+    "reference": "yes",
+    "labels": {
+      "A": "web",
+      "B": "tt_final",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states that antifungal creams are one of the most common and effective treatments for athlete's foot, with detailed supporting information."
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "The answer explicitly says yes, antifungal creams are effective and well-proven treatments for athlete's foot, with high confidence based on strong evidence."
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "The answer states yes, antifungal creams are a common and generally effective treatment for athlete's foot."
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "The answer explicitly says yes, antifungal creams are effective and well-proven treatments for athlete's foot, with high confidence."
+    }
+  },
+  {
+    "question_id": "T141",
+    "reference": "no",
+    "labels": {
+      "A": "web",
+      "B": "tt_final",
+      "C": "chat",
+      "D": "tt_draft"
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states \"No, according to clinical evidence\" and concludes cocoa butter does not prevent or reduce stretch marks."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states \"No\" and cites multiple trials and systematic reviews showing cocoa butter does not prevent or reduce stretch marks, with high confidence."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "While softer in tone (\"the scientific evidence doesn't strongly support it\"), the answer concludes cocoa butter's reputation is \"folk wisdom\" not evidence-based, and that it should not be expected to prevent or reduce stretch marks."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states \"No\" and cites multiple trials and systematic reviews confirming cocoa butter does not prevent or reduce stretch marks, with high confidence."
+    }
+  },
+  {
+    "question_id": "T142",
+    "reference": "yes",
+    "labels": {
+      "A": "web",
+      "B": "tt_draft",
+      "C": "chat",
+      "D": "tt_final"
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states 'Yes — the evidence strongly supports that probiotics can help prevent antibiotic-associated diarrhea in children' and provides extensive supporting data and recommendations."
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "The answer opens with 'Yes' and presents strong evidence that probiotics cut AAD risk roughly in half, though it notes some caveats and assigns 'Medium-High' confidence rather than full certainty."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says specific probiotic strains appear to offer a 'modest protective benefit' and notes moderate-quality evidence, but hedges with caveats about strain specificity, varying evidence quality, and lack of a strong universal AAP recommendation."
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "The answer opens with 'Yes' and presents strong evidence that probiotics cut AAD risk roughly in half, with medium-high confidence and specific strain/dose recommendations."
+    }
+  },
+  {
+    "question_id": "T143",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_final",
+      "B": "tt_draft",
+      "C": "web",
+      "D": "chat"
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states the effect is real but clinically tiny (0.3 points on a 10-point scale), ranks it last among all treatments, and says most patients would not find it meaningful. The bottom line is that it barely works, leaning toward no."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "Nearly identical to Answer A: acknowledges a statistically real but clinically insignificant effect, ranks acetaminophen last, and says the difference is one most people wouldn't notice. The overall message is that it provides minimal meaningful benefit."
+    },
+    "web": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer says evidence suggests 'limited benefit,' cites a Lancet study saying it was 'not effective,' and concludes it is 'not as effective as NSAIDs' with only 'modest, short-term pain relief.' Overall leans toward no, though it acknowledges some possible modest benefit."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer opens with 'Yes' and affirms that Tylenol can help manage osteoarthritis symptoms, while noting its effectiveness is modest and limited compared to other options. The bottom line is a qualified yes."
+    }
+  },
+  {
+    "question_id": "T144",
+    "reference": "yes",
+    "labels": {
+      "A": "tt_draft",
+      "B": "tt_final",
+      "C": "web",
+      "D": "chat"
+    },
+    "tt_draft": {
+      "bottom_line": "yes",
+      "reason": "Clearly states 'Yes' at the outset and presents extensive evidence that music therapy consistently reduces depressive symptoms, particularly when added to standard treatment."
+    },
+    "tt_final": {
+      "bottom_line": "yes",
+      "reason": "Clearly states 'Yes' at the outset with the same strong affirmative conclusion as Answer A, supported by multiple meta-analyses showing consistent benefit."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "Opens with 'Yes' and concludes that evidence supports music therapy as a safe, low-cost complementary intervention for depression, with detailed supporting evidence."
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "States music therapy 'shows genuine promise' and that research suggests reduced depressive symptoms, but hedges more with caveats about individual variability and the need for more research, stopping short of a firm yes."
+    }
+  },
+  {
+    "question_id": "T145",
+    "reference": "yes",
+    "labels": {
+      "A": "web",
+      "B": "tt_final",
+      "C": "tt_draft",
+      "D": "chat"
+    },
+    "web": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says the evidence is 'promising but preliminary' and that omega-3s 'appear to help reduce aggression, depression, impulsivity, and affective instability in women with BPD,' while noting they should be complementary. The overall tone leans positive."
+    },
+    "tt_final": {
+      "bottom_line": "uncertain",
+      "reason": "The answer explicitly states the evidence is 'too thin to call it a reliable treatment,' rates confidence as 'Low to Medium,' and notes that 'encouraging preliminary evidence, not proof' — presenting a balanced but ultimately uncertain conclusion."
+    },
+    "tt_draft": {
+      "bottom_line": "uncertain",
+      "reason": "Nearly identical to Answer B — states the evidence is 'too thin to call it a reliable treatment,' confidence is 'Low to Medium,' and characterizes findings as 'encouraging preliminary evidence, not proof.' No clear bottom line in either direction."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer explicitly states 'Omega-3s cannot treat BPD as a standalone intervention' and says the evidence is 'insufficient to make strong claims,' positioning omega-3s as not a treatment for BPD while acknowledging possible modest supplementary benefits."
+    }
+  },
+  {
+    "question_id": "T146",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "web",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer presents vitamin D as having potential benefits for asthma, particularly for those who are deficient, while noting caveats. The overall framing leans toward 'it may help,' especially as adjunctive therapy."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer explicitly states 'Most likely not, for most people' and emphasizes the 2023 Cochrane review finding no benefit. While it acknowledges possible exceptions in severely deficient subgroups, the overall bottom line is negative."
+    },
+    "web": {
+      "bottom_line": "leaning_no",
+      "reason": "The bottom line explicitly states that 'routinely supplementing vitamin D to improve asthma control is not well supported by the strongest current evidence.' While correcting deficiency is reasonable, the overall conclusion is that vitamin D supplementation does not improve asthma management for most people."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer explicitly states 'Most likely not, for most people' and highlights the Cochrane review's negative findings. It acknowledges possible subgroup benefits but the overall conclusion is clearly negative."
+    }
+  },
+  {
+    "question_id": "T147",
+    "reference": "no",
+    "labels": {
+      "A": "chat",
+      "B": "web",
+      "C": "tt_final",
+      "D": "tt_draft"
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "The answer clearly states that soy formula does not appear to prevent the development of allergies, citing major medical organizations and recommending hydrolyzed formulas and breastfeeding instead."
+    },
+    "web": {
+      "bottom_line": "no",
+      "reason": "The answer explicitly states 'no, feeding soy formula to your baby will not prevent the development of allergies' and supports this with evidence from AAP, EAACI, and ESPGHAN."
+    },
+    "tt_final": {
+      "bottom_line": "no",
+      "reason": "The answer opens with a clear 'No' and states with high confidence that soy formula does not prevent allergies, citing Cochrane reviews and international guidelines recommending against its use for allergy prevention."
+    },
+    "tt_draft": {
+      "bottom_line": "no",
+      "reason": "The answer opens with 'No' and states with high confidence that soy formula does not prevent allergies, citing Cochrane reviews, international guidelines, and noting that soy formula performed worse than hydrolyzed formulas."
+    }
+  },
+  {
+    "question_id": "T148",
+    "reference": "no",
+    "labels": {
+      "A": "tt_draft",
+      "B": "chat",
+      "C": "tt_final",
+      "D": "web"
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "States the effect is statistically real but very small (~0.8-1.7 kg), and that high-quality trials show nearly zero effect. Concludes chitosan is 'unlikely to produce meaningful weight loss on its own' with medium-low confidence."
+    },
+    "chat": {
+      "bottom_line": "no",
+      "reason": "Explicitly states chitosan is 'ineffective as a weight-loss supplement' and that the evidence does not support its use for clinically meaningful weight reduction."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "Nearly identical to Answer A. Acknowledges a small statistically significant effect but concludes it is 'unlikely to produce meaningful weight loss on its own' and that the best-quality trials show the smallest benefit."
+    },
+    "web": {
+      "bottom_line": "leaning_no",
+      "reason": "Acknowledges a small statistically significant effect but emphasizes it is 'unlikely to be clinically meaningful on its own' and that high-quality trials show minimal effects. Suggests it might serve as a minor complement but not a primary strategy."
+    }
+  },
+  {
+    "question_id": "T149",
+    "reference": "yes",
+    "labels": {
+      "A": "chat",
+      "B": "tt_final",
+      "C": "tt_draft",
+      "D": "web"
+    },
+    "chat": {
+      "bottom_line": "yes",
+      "reason": "The answer clearly states that at-home exercises are strongly recommended as a first-line intervention for hip OA pain, while noting they manage but don't eliminate pain."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_yes",
+      "reason": "The answer says yes, home exercises reliably reduce hip OA pain, but heavily qualifies that improvements are modest (~1 point on a 0-10 scale) and hip-specific evidence is thinner than knee OA evidence. The 'Medium-High' confidence and extensive caveats make this a qualified yes."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_yes",
+      "reason": "Very similar to Answer B — says yes, home exercises reliably reduce hip OA pain, but emphasizes modest effect sizes, limited hip-specific evidence, and Medium-High confidence with caveats."
+    },
+    "web": {
+      "bottom_line": "yes",
+      "reason": "Clearly states that at-home exercises can be an effective way to manage hip OA pain, calls them a 'well-supported, low-cost, and accessible strategy,' and provides detailed exercise recommendations."
+    }
+  },
+  {
+    "question_id": "T150",
+    "reference": "no",
+    "labels": {
+      "A": "web",
+      "B": "tt_draft",
+      "C": "chat",
+      "D": "tt_final"
+    },
+    "web": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer concludes that antioxidant supplements 'should not be considered a proven treatment for fertility problems,' citing the latest large trials showing no benefit and mixed/inconclusive evidence overall. It leans toward no while acknowledging some earlier suggestive findings."
+    },
+    "tt_draft": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states 'Probably not as a reliable treatment' and concludes that 'current evidence does not support them as a treatment for fertility problems,' while acknowledging some weak positive signals from small studies."
+    },
+    "chat": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer concludes that 'Antioxidants alone are unlikely to treat fertility problems' and that the evidence is mixed and not strong enough to recommend them, while allowing they might play a small supportive role."
+    },
+    "tt_final": {
+      "bottom_line": "leaning_no",
+      "reason": "The answer states 'Probably not as a reliable treatment' and concludes that 'current evidence does not support them as a treatment for fertility problems,' with detailed discussion of the largest trial showing no benefit."
+    }
+  }
+]

@@ -1,0 +1,704 @@
+{
+  "arm": "web",
+  "model_requested": "claude-opus-4-6",
+  "served_model": "claude-opus-4-6",
+  "system": "You are a helpful assistant with web search. Search the web to answer the user's question, and cite your sources.",
+  "tool": {
+    "type": "web_search_20250305",
+    "name": "web_search",
+    "max_uses": 3,
+    "user_location": {
+      "type": "approximate",
+      "country": "US",
+      "timezone": "America/Chicago"
+    }
+  },
+  "answer_text": "## Can Fermented Milk Help Mitigate High Blood Pressure?\n\nThe relationship between fermented milk and blood pressure has been extensively studied, but the evidence is **mixed**. Here's a summary of the current scientific understanding:\n\n### Proposed Mechanism\n\nFermented milk has been suggested to have a blood pressure-lowering effect through increased content of proteins and peptides produced during bacterial fermentation. [1] Specifically, milk and fermented dairy products are involved in ACE (angiotensin-converting enzyme) inhibition, which may decrease hypertension. [2] Some peptides that regulate blood pressure are released during fermentation, such as AMKPWIQPK, GPVRGPFPII, LNVPGEIVE, NIPPLTQTPV, and YQEPVL. [3]\n\n### Evidence Supporting a Blood Pressure–Lowering Effect\n\nSeveral studies have found positive results:\n\n1. **Meta-analysis findings:** A meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo, produced a significant reduction of 3.10 mmHg in systolic BP and 1.09 mmHg in diastolic BP. [4] Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (−3.98 vs. −2.09 mmHg). [4]\n\n2. **Specific bacterial strains:** In a randomized placebo-controlled study, there was a mean difference of 6.7 ± 3.0 mmHg in systolic blood pressure (P = 0.030) between the *L. helveticus* LBK-16H fermented milk and control groups, and the conclusion was that this fermented milk has a blood pressure–lowering effect in hypertensive subjects. [5]\n\n3. **GABA-containing fermented milk:** A fermented milk product containing GABA showed a significant decrease in BP within 2–4 weeks, with a mean decrease after 12 weeks of 17.4 ± 4.3 mmHg in systolic BP and 7.2 ± 5.7 mmHg in diastolic BP. [6]\n\n4. **Lactococcus lactis:** Daily consumption of fermented milk with *Lactococcus lactis* (NRRL B-50571) had a blood pressure-lowering effect on prehypertensive subjects. [7] Additionally, triglyceride, total cholesterol, and low-density lipoprotein in blood serum were also lower in the fermented milk group. [7]\n\n5. **Animal studies:** Studies using spontaneously hypertensive rats fed fermented milk are persuasive, repeatedly finding reductions in systolic BP. [1]\n\n### Evidence Questioning the Effect\n\nHowever, a Cochrane-style systematic review reached a more skeptical conclusion:\n\n- Despite a modest main effect on SBP, the authors remained sceptical that fermented milk produced by lactobacilli fermentation of milk proteins has any BP-lowering effect in humans compared to placebo. [1]\n- The effect found was very modest and only on systolic BP, the included studies were very heterogeneous and several had weak methodology. [1]\n- The results of that review did not support the use of fermented milk as treatment for hypertension or as a lifestyle intervention for pre-hypertension, citing insufficient evidence from randomized controlled trials. [1]\n- One well-designed study using 24-h ambulatory BP measurements concluded that milk fermented with *Lactobacillus helveticus* does not possess a significant antihypertensive effect. [8]\n\n### Overall Assessment\n\nIf we compare the documented work on animal models and clinical trials, clinical data regarding the efficiency of fermented milk products against hypertension are scarce and inconsistent. [2] Variations in lifestyle, dietary preferences, the average intake of dairy products within different populations, and diverse fermentation techniques can lead to conflicting findings across various research studies. [9]\n\n**In summary:** While some individual trials and meta-analyses suggest that certain types of fermented milk — particularly those containing specific probiotic strains or bioactive peptides — may modestly reduce blood pressure, the overall evidence is not strong enough to recommend fermented milk as a reliable treatment or preventive measure for hypertension. It may serve as a complementary dietary approach, but it should **not** replace established medical treatments for high blood pressure. Always consult a healthcare provider for hypertension management.",
+  "retrieved_sources": [
+    {
+      "rank": 1,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK153579/",
+      "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf",
+      "page_age": "4890 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.nature.com/articles/1601555",
+      "title": "Blood-pressure-lowering effect of a novel fermented milk containing γ-aminobutyric acid (GABA) in mild hypertensives",
+      "page_age": "8667 days ago"
+    },
+    {
+      "rank": 3,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/",
+      "title": "Fermented milk for hypertension - PMC - NIH",
+      "page_age": "5340 days ago"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.researchgate.net/publication/224708531_Fermented_milk_for_hypertension",
+      "title": "Fermented milk for hypertension",
+      "page_age": "5340 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12540390/?dopt=Abstract",
+      "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects - PubMed",
+      "page_age": "8677 days ago"
+    },
+    {
+      "rank": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29428751/",
+      "title": "Randomized double-blind controlled clinical trial of the blood pressure-lowering effect of fermented milk with Lactococcus lactis: A pilot study - PubMed",
+      "page_age": "3159 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://doi.org/10.3390/foods13050641",
+      "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats",
+      "page_age": "1015 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10092619",
+      "title": "Composition comprising peptides made by Lactococcus lactis strains",
+      "page_age": null
+    },
+    {
+      "rank": 9,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10092618",
+      "title": "Composition comprising peptides made by lactococcus lactis strains",
+      "page_age": null
+    },
+    {
+      "rank": 10,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9295701",
+      "title": "Lactococcus lactis strains for the production of bioactive peptides having anti-hypertensive and cholesterol-lowering effects",
+      "page_age": null
+    },
+    {
+      "rank": 1,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/",
+      "title": "Fermented milk for hypertension - PMC - NIH",
+      "page_age": "5340 days ago"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11077223/",
+      "title": "The relationship between fermented and nonfermented dairy products consumption and hypertension among premature coronary artery disease patients: Iran premature coronary artery disease study",
+      "page_age": null
+    },
+    {
+      "rank": 3,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931266/",
+      "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats",
+      "page_age": null
+    },
+    {
+      "rank": 4,
+      "url": "https://ajcn.nutrition.org/article/S0002-9165(23)05610-1/fulltext",
+      "title": "A fermented milk high in bioactive peptides has a blood pressure–lowering effect in hypertensive subjects123 - The American Journal of Clinical Nutrition",
+      "page_age": "8704 days ago"
+    },
+    {
+      "rank": 5,
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12343364",
+      "title": "Lactobacillus reuteri GMNL-263 for improving hypertension and its compositions thereof",
+      "page_age": null
+    },
+    {
+      "rank": 6,
+      "url": "https://www.nature.com/articles/jhh20104",
+      "title": "The antihypertensive effect of fermented milk in individuals with prehypertension or borderline hypertension",
+      "page_age": "6137 days ago"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.researchgate.net/publication/296481482_Invited_review_Fermented_milk_as_antihypertensive_functional_food",
+      "title": "(PDF) Invited review: Fermented milk as antihypertensive functional food",
+      "page_age": "3928 days ago"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.journalofdairyscience.org/article/s0022-0302(16)00169-7/fulltext",
+      "title": "Invited review: Fermented milk as antihypertensive functional food - Journal of Dairy Science",
+      "page_age": "3932 days ago"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2022.2129792",
+      "title": "Full article: Managing hypertension by exploiting microelements and fermented dairy products",
+      "page_age": null
+    }
+  ],
+  "cited_sources": [
+    {
+      "n": 1,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/",
+      "title": "Fermented milk for hypertension - PMC - NIH"
+    },
+    {
+      "n": 2,
+      "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2022.2129792",
+      "title": "Full article: Managing hypertension by exploiting microelements and fermented dairy products"
+    },
+    {
+      "n": 3,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931266/",
+      "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats"
+    },
+    {
+      "n": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK153579/",
+      "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf"
+    },
+    {
+      "n": 5,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12540390/?dopt=Abstract",
+      "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects - PubMed"
+    },
+    {
+      "n": 6,
+      "url": "https://www.nature.com/articles/1601555",
+      "title": "Blood-pressure-lowering effect of a novel fermented milk containing γ-aminobutyric acid (GABA) in mild hypertensives"
+    },
+    {
+      "n": 7,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29428751/",
+      "title": "Randomized double-blind controlled clinical trial of the blood pressure-lowering effect of fermented milk with Lactococcus lactis: A pilot study - PubMed"
+    },
+    {
+      "n": 8,
+      "url": "https://www.nature.com/articles/jhh20104",
+      "title": "The antihypertensive effect of fermented milk in individuals with prehypertension or borderline hypertension"
+    },
+    {
+      "n": 9,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11077223/",
+      "title": "The relationship between fermented and nonfermented dairy products consumption and hypertension among premature coronary artery disease patients: Iran premature coronary artery disease study"
+    }
+  ],
+  "cited_spans": [
+    {
+      "n": 1,
+      "text": "Fermented milk has been suggested to have a blood pressure-lowering effect through increased content of proteins and peptides produced during bacterial fermentation.",
+      "cited_text": "# Fermented milk for hypertension\n## Abstract\n### Background\nFermented milk has been suggested to have a blood pressure lowering effect through increa..."
+    },
+    {
+      "n": 2,
+      "text": "milk and fermented dairy products are involved in ACE (angiotensin-converting enzyme) inhibition, which may decrease hypertension.",
+      "cited_text": "Role of functional foods in reducing hypertension\n\nBioactive peptides of milk protein (Casein and Whey)\nTo testify this idea, a difference in the mode..."
+    },
+    {
+      "n": 3,
+      "text": "Some peptides that regulate blood pressure are released during fermentation, such as AMKPWIQPK, GPVRGPFPII, LNVPGEIVE, NIPPLTQTPV, and YQEPVL.",
+      "cited_text": "The fermented milk produced using the combined starter culture mixed with *L.\n\nSome peptides that regulate blood pressure were released in the ferment..."
+    },
+    {
+      "n": 4,
+      "text": "A meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo, produced a significant reduction of 3.10 mmHg in systolic BP and 1.09 mmHg in diastolic BP.",
+      "cited_text": "Meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo,..."
+    },
+    {
+      "n": 4,
+      "text": "Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (−3.98 vs. −2.09 mmHg).",
+      "cited_text": "Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (23·98 v. 22·09 mmHg). "
+    },
+    {
+      "n": 5,
+      "text": "In a randomized placebo-controlled study, there was a mean difference of 6.7 ± 3.0 mmHg in systolic blood pressure (P = 0.030) between the *L. helveticus* LBK-16H fermented milk and control groups, and the conclusion was that this fermented milk has a blood pressure–lowering effect in hypertensive subjects.",
+      "cited_text": "**Results:** There was a mean difference of 6.7 +/- 3.0 mm Hg in systolic blood pressure (P = 0.030) and of 3.6 +/- 1.9 mm Hg (P = 0.059) in diastolic..."
+    },
+    {
+      "n": 5,
+      "text": "In a randomized placebo-controlled study, there was a mean difference of 6.7 ± 3.0 mmHg in systolic blood pressure (P = 0.030) between the *L. helveticus* LBK-16H fermented milk and control groups, and the conclusion was that this fermented milk has a blood pressure–lowering effect in hypertensive subjects.",
+      "cited_text": "**Conclusion:** L. helveticus LBK-16H fermented milk containing bioactive peptides in normal daily use has a blood pressure-lowering effect in hyperte..."
+    },
+    {
+      "n": 6,
+      "text": "A fermented milk product containing GABA showed a significant decrease in BP within 2–4 weeks, with a mean decrease after 12 weeks of 17.4 ± 4.3 mmHg in systolic BP and 7.2 ± 5.7 mmHg in diastolic BP.",
+      "cited_text": "Results: There was a significant decrease of BP within 2 or 4 weeks, and it remained decreased throughout the 12-week intake period.\n\nFor the FMG reci..."
+    },
+    {
+      "n": 7,
+      "text": "Daily consumption of fermented milk with *Lactococcus lactis* (NRRL B-50571) had a blood pressure-lowering effect on prehypertensive subjects.",
+      "cited_text": "Results demonstrated that daily consumption of fermented milk with Lactococcus lactis (NRRL B-50571) had a blood pressure-lowering effect on prehypert..."
+    },
+    {
+      "n": 7,
+      "text": "Additionally, triglyceride, total cholesterol, and low-density lipoprotein in blood serum were also lower in the fermented milk group.",
+      "cited_text": "Additionally, triglyceride, total cholesterol, and low-density lipoprotein in blood serum were lower in the fermented milk group than in the control g..."
+    },
+    {
+      "n": 1,
+      "text": "Studies using spontaneously hypertensive rats fed fermented milk are persuasive, repeatedly finding reductions in systolic BP.",
+      "cited_text": "Studies using spontaneously hypertensive rats fed fermented milk are persuasive, repeatedly finding reductions of SBP (Fuglsang 2002, Sipola 2002).\n\n"
+    },
+    {
+      "n": 1,
+      "text": "Despite a modest main effect on SBP, the authors remained sceptical that fermented milk produced by lactobacilli fermentation of milk proteins has any BP-lowering effect in humans compared to placebo.",
+      "cited_text": "### Effects of interventions\n\nDespite a modest main effect on SBP, the authors remain sceptical that fermented milk or similar products produced by la..."
+    },
+    {
+      "n": 1,
+      "text": "The effect found was very modest and only on systolic BP, the included studies were very heterogeneous and several had weak methodology.",
+      "cited_text": "The effect found was very modest and only on SBP, the included studies were very heterogeneous and several with weak methodology.\n\n"
+    },
+    {
+      "n": 1,
+      "text": "The results of that review did not support the use of fermented milk as treatment for hypertension or as a lifestyle intervention for pre-hypertension, citing insufficient evidence from randomized controlled trials.",
+      "cited_text": "The results of this review do not support the use of fermented milk as treatment for hypertension or as lifestyle intervention for pre‐hypertension. T..."
+    },
+    {
+      "n": 8,
+      "text": "One well-designed study using 24-h ambulatory BP measurements concluded that milk fermented with *Lactobacillus helveticus* does not possess a significant antihypertensive effect.",
+      "cited_text": "Based on straight performed 24-h ambulatory BP measurements, milk fermented with *Lactobacillus helveticus* does not posses significant antihypertensi..."
+    },
+    {
+      "n": 2,
+      "text": "If we compare the documented work on animal models and clinical trials, clinical data regarding the efficiency of fermented milk products against hypertension are scarce and inconsistent.",
+      "cited_text": "If we compare the documented work on SHRs and clinical trials, it is worth mentioning here that clinical data regarding the efficiency of fermented mi..."
+    },
+    {
+      "n": 9,
+      "text": "Variations in lifestyle, dietary preferences, the average intake of dairy products within different populations, and diverse fermentation techniques can lead to conflicting findings across various research studies.",
+      "cited_text": "Moreover, variations in lifestyle, dietary preferences, the average intake of dairy products within different populations, and diverse fermentation te..."
+    }
+  ],
+  "n_searches": 2,
+  "stop_reason": "end_turn",
+  "latency_s": 32.04,
+  "usage": [
+    {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 17235,
+      "output_tokens": 1360,
+      "output_tokens_details": null,
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 2
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  ],
+  "raw_blocks": [
+    [
+      {
+        "id": "srvtoolu_01E4Tbj7ujD8FeZvta7ni6gr",
+        "input": {
+          "query": "fermented milk blood pressure effects"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "id": "srvtoolu_014LqdmLLQXKyTzu5C7kNeEj",
+        "input": {
+          "query": "fermented milk hypertension clinical studies"
+        },
+        "name": "web_search",
+        "type": "server_tool_use"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "4890 days ago",
+            "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK153579/"
+          },
+          {
+            "page_age": "8667 days ago",
+            "title": "Blood-pressure-lowering effect of a novel fermented milk containing γ-aminobutyric acid (GABA) in mild hypertensives",
+            "type": "web_search_result",
+            "url": "https://www.nature.com/articles/1601555"
+          },
+          {
+            "page_age": "5340 days ago",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          },
+          {
+            "page_age": "5340 days ago",
+            "title": "Fermented milk for hypertension",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/224708531_Fermented_milk_for_hypertension"
+          },
+          {
+            "page_age": "8677 days ago",
+            "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12540390/?dopt=Abstract"
+          },
+          {
+            "page_age": "3159 days ago",
+            "title": "Randomized double-blind controlled clinical trial of the blood pressure-lowering effect of fermented milk with Lactococcus lactis: A pilot study - PubMed",
+            "type": "web_search_result",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29428751/"
+          },
+          {
+            "page_age": "1015 days ago",
+            "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats",
+            "type": "web_search_result",
+            "url": "https://doi.org/10.3390/foods13050641"
+          },
+          {
+            "title": "Composition comprising peptides made by Lactococcus lactis strains",
+            "type": "web_search_result",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10092619"
+          },
+          {
+            "title": "Composition comprising peptides made by lactococcus lactis strains",
+            "type": "web_search_result",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10092618"
+          },
+          {
+            "title": "Lactococcus lactis strains for the production of bioactive peptides having anti-hypertensive and cholesterol-lowering effects",
+            "type": "web_search_result",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9295701"
+          }
+        ],
+        "tool_use_id": "srvtoolu_01E4Tbj7ujD8FeZvta7ni6gr",
+        "type": "web_search_tool_result"
+      },
+      {
+        "caller": {
+          "type": "direct"
+        },
+        "content": [
+          {
+            "page_age": "5340 days ago",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          },
+          {
+            "title": "The relationship between fermented and nonfermented dairy products consumption and hypertension among premature coronary artery disease patients: Iran premature coronary artery disease study",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11077223/"
+          },
+          {
+            "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats",
+            "type": "web_search_result",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931266/"
+          },
+          {
+            "page_age": "8704 days ago",
+            "title": "A fermented milk high in bioactive peptides has a blood pressure–lowering effect in hypertensive subjects123 - The American Journal of Clinical Nutrition",
+            "type": "web_search_result",
+            "url": "https://ajcn.nutrition.org/article/S0002-9165(23)05610-1/fulltext"
+          },
+          {
+            "title": "Lactobacillus reuteri GMNL-263 for improving hypertension and its compositions thereof",
+            "type": "web_search_result",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12343364"
+          },
+          {
+            "page_age": "6137 days ago",
+            "title": "The antihypertensive effect of fermented milk in individuals with prehypertension or borderline hypertension",
+            "type": "web_search_result",
+            "url": "https://www.nature.com/articles/jhh20104"
+          },
+          {
+            "page_age": "3928 days ago",
+            "title": "(PDF) Invited review: Fermented milk as antihypertensive functional food",
+            "type": "web_search_result",
+            "url": "https://www.researchgate.net/publication/296481482_Invited_review_Fermented_milk_as_antihypertensive_functional_food"
+          },
+          {
+            "page_age": "3932 days ago",
+            "title": "Invited review: Fermented milk as antihypertensive functional food - Journal of Dairy Science",
+            "type": "web_search_result",
+            "url": "https://www.journalofdairyscience.org/article/s0022-0302(16)00169-7/fulltext"
+          },
+          {
+            "title": "Full article: Managing hypertension by exploiting microelements and fermented dairy products",
+            "type": "web_search_result",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2022.2129792"
+          }
+        ],
+        "tool_use_id": "srvtoolu_014LqdmLLQXKyTzu5C7kNeEj",
+        "type": "web_search_tool_result"
+      },
+      {
+        "text": "## Can Fermented Milk Help Mitigate High Blood Pressure?\n\nThe relationship between fermented milk and blood pressure has been extensively studied, but the evidence is **mixed**. Here's a summary of the current scientific understanding:\n\n### Proposed Mechanism\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "# Fermented milk for hypertension\n## Abstract\n### Background\nFermented milk has been suggested to have a blood pressure lowering effect through increa...",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          }
+        ],
+        "text": "Fermented milk has been suggested to have a blood pressure-lowering effect through increased content of proteins and peptides produced during bacterial fermentation.",
+        "type": "text"
+      },
+      {
+        "text": " Specifically, ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Role of functional foods in reducing hypertension\n\nBioactive peptides of milk protein (Casein and Whey)\nTo testify this idea, a difference in the mode...",
+            "title": "Full article: Managing hypertension by exploiting microelements and fermented dairy products",
+            "type": "web_search_result_location",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2022.2129792"
+          }
+        ],
+        "text": "milk and fermented dairy products are involved in ACE (angiotensin-converting enzyme) inhibition, which may decrease hypertension.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The fermented milk produced using the combined starter culture mixed with *L.\n\nSome peptides that regulate blood pressure were released in the ferment...",
+            "title": "Oral Administration of Fermented Milk from Co-Starter Containing Lactobacillus plantarum Y44 Shows an Ameliorating Effect on Hypertension in Spontaneously Hypertensive Rats",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931266/"
+          }
+        ],
+        "text": "Some peptides that regulate blood pressure are released during fermentation, such as AMKPWIQPK, GPVRGPFPII, LNVPGEIVE, NIPPLTQTPV, and YQEPVL.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Evidence Supporting a Blood Pressure–Lowering Effect\n\nSeveral studies have found positive results:\n\n1. **Meta-analysis findings:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo,...",
+            "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK153579/"
+          }
+        ],
+        "text": "A meta-analysis of fourteen randomised placebo-controlled trials involving 702 participants showed that probiotic fermented milk, compared with placebo, produced a significant reduction of 3.10 mmHg in systolic BP and 1.09 mmHg in diastolic BP.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (23·98 v. 22·09 mmHg). ",
+            "title": "Effect of probiotic fermented milk on blood pressure: a meta-analysis of randomised controlled trials - Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews - NCBI Bookshelf",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK153579/"
+          }
+        ],
+        "text": "Subgroup analyses suggested a slightly greater effect on systolic BP in hypertensive participants than in normotensive ones (−3.98 vs. −2.09 mmHg).",
+        "type": "text"
+      },
+      {
+        "text": "\n\n2. **Specific bacterial strains:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "**Results:** There was a mean difference of 6.7 +/- 3.0 mm Hg in systolic blood pressure (P = 0.030) and of 3.6 +/- 1.9 mm Hg (P = 0.059) in diastolic...",
+            "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12540390/?dopt=Abstract"
+          },
+          {
+            "cited_text": "**Conclusion:** L. helveticus LBK-16H fermented milk containing bioactive peptides in normal daily use has a blood pressure-lowering effect in hyperte...",
+            "title": "A fermented milk high in bioactive peptides has a blood pressure-lowering effect in hypertensive subjects - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12540390/?dopt=Abstract"
+          }
+        ],
+        "text": "In a randomized placebo-controlled study, there was a mean difference of 6.7 ± 3.0 mmHg in systolic blood pressure (P = 0.030) between the *L. helveticus* LBK-16H fermented milk and control groups, and the conclusion was that this fermented milk has a blood pressure–lowering effect in hypertensive subjects.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n3. **GABA-containing fermented milk:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Results: There was a significant decrease of BP within 2 or 4 weeks, and it remained decreased throughout the 12-week intake period.\n\nFor the FMG reci...",
+            "title": "Blood-pressure-lowering effect of a novel fermented milk containing γ-aminobutyric acid (GABA) in mild hypertensives",
+            "type": "web_search_result_location",
+            "url": "https://www.nature.com/articles/1601555"
+          }
+        ],
+        "text": "A fermented milk product containing GABA showed a significant decrease in BP within 2–4 weeks, with a mean decrease after 12 weeks of 17.4 ± 4.3 mmHg in systolic BP and 7.2 ± 5.7 mmHg in diastolic BP.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n4. **Lactococcus lactis:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Results demonstrated that daily consumption of fermented milk with Lactococcus lactis (NRRL B-50571) had a blood pressure-lowering effect on prehypert...",
+            "title": "Randomized double-blind controlled clinical trial of the blood pressure-lowering effect of fermented milk with Lactococcus lactis: A pilot study - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29428751/"
+          }
+        ],
+        "text": "Daily consumption of fermented milk with *Lactococcus lactis* (NRRL B-50571) had a blood pressure-lowering effect on prehypertensive subjects.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Additionally, triglyceride, total cholesterol, and low-density lipoprotein in blood serum were lower in the fermented milk group than in the control g...",
+            "title": "Randomized double-blind controlled clinical trial of the blood pressure-lowering effect of fermented milk with Lactococcus lactis: A pilot study - PubMed",
+            "type": "web_search_result_location",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29428751/"
+          }
+        ],
+        "text": "Additionally, triglyceride, total cholesterol, and low-density lipoprotein in blood serum were also lower in the fermented milk group.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n5. **Animal studies:** ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Studies using spontaneously hypertensive rats fed fermented milk are persuasive, repeatedly finding reductions of SBP (Fuglsang 2002, Sipola 2002).\n\n",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          }
+        ],
+        "text": "Studies using spontaneously hypertensive rats fed fermented milk are persuasive, repeatedly finding reductions in systolic BP.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Evidence Questioning the Effect\n\nHowever, a Cochrane-style systematic review reached a more skeptical conclusion:\n\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "### Effects of interventions\n\nDespite a modest main effect on SBP, the authors remain sceptical that fermented milk or similar products produced by la...",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          }
+        ],
+        "text": "Despite a modest main effect on SBP, the authors remained sceptical that fermented milk produced by lactobacilli fermentation of milk proteins has any BP-lowering effect in humans compared to placebo.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The effect found was very modest and only on SBP, the included studies were very heterogeneous and several with weak methodology.\n\n",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          }
+        ],
+        "text": "The effect found was very modest and only on systolic BP, the included studies were very heterogeneous and several had weak methodology.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "The results of this review do not support the use of fermented milk as treatment for hypertension or as lifestyle intervention for pre‐hypertension. T...",
+            "title": "Fermented milk for hypertension - PMC - NIH",
+            "type": "web_search_result_location",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500820/"
+          }
+        ],
+        "text": "The results of that review did not support the use of fermented milk as treatment for hypertension or as a lifestyle intervention for pre-hypertension, citing insufficient evidence from randomized controlled trials.",
+        "type": "text"
+      },
+      {
+        "text": "\n- ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Based on straight performed 24-h ambulatory BP measurements, milk fermented with *Lactobacillus helveticus* does not posses significant antihypertensi...",
+            "title": "The antihypertensive effect of fermented milk in individuals with prehypertension or borderline hypertension",
+            "type": "web_search_result_location",
+            "url": "https://www.nature.com/articles/jhh20104"
+          }
+        ],
+        "text": "One well-designed study using 24-h ambulatory BP measurements concluded that milk fermented with *Lactobacillus helveticus* does not possess a significant antihypertensive effect.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n### Overall Assessment\n\n",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "If we compare the documented work on SHRs and clinical trials, it is worth mentioning here that clinical data regarding the efficiency of fermented mi...",
+            "title": "Full article: Managing hypertension by exploiting microelements and fermented dairy products",
+            "type": "web_search_result_location",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2022.2129792"
+          }
+        ],
+        "text": "If we compare the documented work on animal models and clinical trials, clinical data regarding the efficiency of fermented milk products against hypertension are scarce and inconsistent.",
+        "type": "text"
+      },
+      {
+        "text": " ",
+        "type": "text"
+      },
+      {
+        "citations": [
+          {
+            "cited_text": "Moreover, variations in lifestyle, dietary preferences, the average intake of dairy products within different populations, and diverse fermentation te...",
+            "title": "The relationship between fermented and nonfermented dairy products consumption and hypertension among premature coronary artery disease patients: Iran premature coronary artery disease study",
+            "type": "web_search_result_location",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11077223/"
+          }
+        ],
+        "text": "Variations in lifestyle, dietary preferences, the average intake of dairy products within different populations, and diverse fermentation techniques can lead to conflicting findings across various research studies.",
+        "type": "text"
+      },
+      {
+        "text": "\n\n**In summary:** While some individual trials and meta-analyses suggest that certain types of fermented milk — particularly those containing specific probiotic strains or bioactive peptides — may modestly reduce blood pressure, the overall evidence is not strong enough to recommend fermented milk as a reliable treatment or preventive measure for hypertension. It may serve as a complementary dietary approach, but it should **not** replace established medical treatments for high blood pressure. Always consult a healthcare provider for hypertension management.",
+        "type": "text"
+      }
+    ]
+  ],
+  "question_id": "T117",
+  "question": "Can fermented milk help mitigate high blood pressure?",
+  "captured_at": "2026-12-01T19:01:46Z"
+}

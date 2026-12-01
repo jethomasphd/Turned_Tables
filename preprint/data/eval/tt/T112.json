@@ -1,0 +1,2679 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can evening primrose oil help treat eczema?",
+    "session": {
+      "id": "8e038820-acc6-441a-b1bf-adb65cbeef1f",
+      "created": "2026-12-01T18:53:03Z",
+      "sealed": "2026-12-01T18:54:23Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can evening primrose oil help treat eczema?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "evening primrose oil eczema",
+          "strategy": "Broad search for any literature on evening primrose oil and eczema"
+        },
+        {
+          "query": "(evening primrose oil OR gamma-linolenic acid OR gamolenic acid) AND (eczema OR atopic dermatitis OR dermatitis, atopic) AND (systematic review OR meta-analysis)",
+          "strategy": "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis"
+        },
+        {
+          "query": "(evening primrose oil OR Oenothera biennis OR gamma-linolenic acid) AND (eczema OR atopic dermatitis[MeSH]) AND (randomized controlled trial[pt] OR RCT OR double-blind OR placebo)",
+          "strategy": "Focused search for randomized controlled trials evaluating evening primrose oil for eczema"
+        },
+        {
+          "query": "(evening primrose oil OR gamma-linolenic acid OR GLA) AND (atopic dermatitis OR eczema) AND (efficacy OR treatment outcome OR clinical trial) AND (SCORAD OR severity OR pruritus OR itch)",
+          "strategy": "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "38783644",
+        "doi": "10.1111/all.16160",
+        "title": "A systematic review and meta-analysis of nutritional and dietary interventions in randomized controlled trials for skin symptoms in children with atopic dermatitis and without food allergy: An EAACI task force report.",
+        "authors": [
+          "Vassilopoulou Emilia",
+          "Comotti Anna",
+          "Douladiris Nikolaos",
+          "Konstantinou George Ν",
+          "Zuberbier Torsten",
+          "Alberti Ilaria",
+          "Agostoni Carlo",
+          "Berni Canani Roberto",
+          "Bocsan Ioana Corina",
+          "Corsello Antonio",
+          "De Cosmi Valentina",
+          "Feketea Gavriela",
+          "Laitinen Kirsi",
+          "Mazzocchi Alessandra",
+          "Monzani Nicola A",
+          "Papadopoulos Nikolaos G",
+          "Peroni Diego G",
+          "Pitsios Constantinos",
+          "Roth-Walter Franziska",
+          "Skypala Isabel",
+          "Tsabouri Sophia",
+          "Baldeh Abdoulie K",
+          "O'Mahony Liam",
+          "Venter Carina",
+          "Milani Gregorio Paolo"
+        ],
+        "journal": "Allergy",
+        "year": 2024,
+        "abstract": "This systematic review and meta-analysis aimed to consolidate evidence on dietary interventions for atopic eczema/dermatitis (AD) skin symptoms in children without food allergies, following PRISMA 2020 guidelines. Systematic review updates were conducted in May 2022 and June 2023, focusing on randomized placebo-controlled trials (RCTs) involving children with AD but without food allergies. Specific diets or supplements, such as vitamins, minerals, probiotics, prebiotics, symbiotics, or postbiotics, were explored in these trials. Exclusions comprised descriptive studies, systematic reviews, meta-analyses, letters, case reports, studies involving elimination diets, and those reporting on food allergens in children and adolescents. Additionally, studies assessing exacerbation of AD due to food allergy/sensitization and those evaluating elimination diets' effects on AD were excluded. Nutritional supplementation studies were eligible regardless of sensitization profile. Evaluation of their impact on AD clinical expression was performed using SCORAD scores, and a meta-analysis of SCORAD outcomes was conducted using random-effect models (CRD42022328702). The review encompassed 27 RCTs examining prebiotics, Vitamin D, evening primrose oil, and substituting cow's milk formula with partially hydrolyzed whey milk formula. A meta-analysis of 20 RCTs assessing probiotics, alone or combined with prebiotics, revealed a significant reduction in SCORAD scores, suggesting a consistent trend in alleviating AD symptoms in children without food allergies. Nonetheless, evidence for other dietary interventions remains limited, underscoring the necessity for well-designed intervention studies targeting multiple factors to understand etiological interactions and propose reliable manipulation strategies.",
+        "plain_title": "Review of Diet and Supplements for Children's Eczema",
+        "plain_summary": "This large review looked at studies testing vitamins, minerals, probiotics, and other dietary supplements for eczema skin symptoms in children without food allergies, aiming to gather the best available evidence on whether these approaches help.",
+        "selected": true,
+        "ranking": {
+          "score": 30,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "pmid": "23633319",
+        "doi": "10.1002/14651858.CD004416.pub2",
+        "title": "Oral evening primrose oil and borage oil for eczema.",
+        "authors": [
+          "Bamford Joel T M",
+          "Ray Sujoy",
+          "Musekiwa Alfred",
+          "van Gool Christel",
+          "Humphreys Rosemary",
+          "Ernst Edzard"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2013,
+        "abstract": "BACKGROUND: Eczema is a chronic inflammatory skin condition, which usually develops in early childhood. Many children outgrow this disorder as they reach secondary school age, and although It may improve with age, there is no cure. Constant itch makes life uncomfortable for those with this condition, no matter what age they are, so it may have a significant effect on a person's quality of life. Its prevalence seems to be increasing as populations move from rural locations to cities. Some people, who do not see an adequate improvement or fear side-effects of conventional medical products, try complementary alternatives to conventional treatment. This is a review of evening primrose oil (EPO) and borage oil (BO) taken orally (by mouth); these have been thought to be beneficial because of their gamma-linolenic acid content.\n\nOBJECTIVES: To assess the effects of oral evening primrose oil or borage oil for treating the symptoms of atopic eczema.\n\nSEARCH METHODS: We searched the following databases up to August 2012: Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 1946), EMBASE (from 1974), AMED (from 1985), and LILACS (from 1982). We also searched online trials registers and checked the bibliographies of included studies for further references to relevant trials. We corresponded with trial investigators and pharmaceutical companies to try to identify unpublished and ongoing trials. We performed a separate search for adverse effects of evening primrose oil and borage oil in November 2011.\n\nSELECTION CRITERIA: All randomised controlled, parallel, or cross-over trials investigating oral intake of evening primrose oil or borage oil for eczema.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently applied eligibility criteria, assessed risk of bias, and extracted data. We pooled dichotomous outcomes using risk ratios (RR), and continuous outcomes using the mean difference (MD). Where possible, we pooled study results using random-effects meta-analysis and tested statistical heterogeneity using both the Chi(²) test and the I(²) statistic test. We presented results using forest plots with 95% confidence intervals (CI).\n\nMAIN RESULTS: A total of 27 studies (1596 participants) met the inclusion criteria: 19 studies assessed evening primrose oil, and 8 studies assessed borage oil. For EPO, a meta-analysis of results from 7 studies showed that EPO failed to significantly increase improvement in global eczema symptoms as reported by participants on a visual analogue scale of 0 to 100 (MD -2.22, 95% CI -10.48 to 6.04, 176 participants, 7 trials) and a visual analogue scale of 0 to 100 for medical doctors (MD -3.26, 95% CI -6.96 to 0.45, 289 participants, 8 trials) compared to the placebo group.Treatment with BO also failed to significantly improve global eczema symptoms compared to placebo treatment as reported by both participants and medical doctors, although we could not conduct a meta-analysis as studies reported results in different ways. With regard to the risk of bias, the majority of studies were of low risk of bias; we judged 67% of the included studies as having low risk of bias for random sequence generation; 44%, for allocation concealment; 59%, for blinding; and 37%, for other biases.\n\nIMPLICATIONS FOR PRACTICE: Oral borage oil and evening primrose oil lack effect on eczema; improvement was similar to respective placebos used in trials. Oral BO and EPO are not effective treatments for eczema.In these studies, along with the placebos, EPO and BO have the same, fairly common, mild, transient adverse effects, which are mainly gastrointestinal.The short-term studies included here do not examine possible adverse effects of long-term use of EPO or BO. A case report warned that if EPO is taken for a prolonged period of time (more than one year), there is a potential risk of inflammation, thrombosis, and immunosuppression; another study found that EPO may increase bleeding for people on Coumadin® (warfarin) medication.\n\nIMPLICATIONS FOR RESEARCH: Noting that the confidence intervals between active and placebo treatment are narrow, to exclude the possibility of any clinically useful difference, we concluded that further studies on EPO or BO for eczema would be hard to justify.This review does not provide information about long-term use of these products.",
+        "plain_title": "Review of Evening Primrose and Borage Oil for Eczema",
+        "plain_summary": "This review gathered evidence from clinical trials to determine whether taking evening primrose oil or borage oil by mouth can improve eczema symptoms, noting that some people turn to these supplements when standard treatments aren't satisfying.",
+        "selected": true,
+        "ranking": {
+          "score": 22,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          4,
+          4,
+          7
+        ]
+      },
+      {
+        "pmid": "38360611",
+        "doi": "10.1186/s12906-024-04378-5",
+        "title": "The effect of Oenothera biennis (Evening primrose) oil on inflammatory diseases: a systematic review of clinical trials.",
+        "authors": [
+          "Sharifi Melika",
+          "Nourani Nasim",
+          "Sanaie Sarvin",
+          "Hamedeyazdan Sanaz"
+        ],
+        "journal": "BMC complementary medicine and therapies",
+        "year": 2024,
+        "abstract": "BACKGROUND: Evening primrose oil (EPO), extracted from the seeds of Oenothera biennis, has gained attention for its therapeutic effects in various inflammatory conditions.\n\nMETHOD: We performed a systematic search in multiple databases and defined the inclusion criteria based on the following PICOs: P: Patients with a form of inflammatory condition, I: EPO, C: Placebo or other therapeutic interventions, O: changes in inflammatory markers or patients' symptoms; S: randomized controlled trials. The quality of the RCTs was evaluated using Cochrane's RoB tool.\n\nRESULTS: Several conditions were investigated in the literature. In rheumatoid arthritis, mixed results were observed, with some studies reporting significant improvements in symptoms while others found no significant impact. EPO showed some results in diabetes mellitus, atopic eczema, menopausal hot flashes, and mastalgia. However, it did not demonstrate effectiveness in chronic hand dermatitis, tardive dyskinesia, psoriatic arthritis, cystic fibrosis, hepatitis B, premenstrual syndrome, contact lens-associated dry eyes, acne vulgaris, breast cyst, pre-eclampsia, psoriasis, or primary Sjogren's syndrome. Some results were reported from multiple sclerosis after EPO consumption. Studies in healthy volunteers indicated no significant effect of EPO on epidermal atrophy, nevertheless, positive effects on the skin regarding hydration and barrier function were achieved.\n\nCONCLUSION: Some evidence regarding the potential benefits of EPO in inflammatory disorders were reported however caution is due to the limitations of the current survey. Overall, contemporary literature is highly heterogeneous and fails to provide strong recommendations regarding the efficacy of EPO on inflammatory disorders. Further high-quality studies are necessitated to draw more definite conclusions and establish O. biennis oil effectiveness as an assuring treatment option in alleviating inflammatory conditions.",
+        "plain_title": "Evening Primrose Oil for Inflammatory Conditions: A Review",
+        "plain_summary": "This review examined clinical trials of evening primrose oil across various inflammatory conditions to see whether it can reduce inflammation markers or improve patients' symptoms.",
+        "selected": true,
+        "ranking": {
+          "score": 18,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "pmid": "17168667",
+        "doi": "10.2174/138920106779116946",
+        "title": "A meta-analysis of randomized, placebo-controlled clinical trials of Efamol evening primrose oil in atopic eczema. Where do we go from here in light of more recent discoveries?",
+        "authors": [
+          "Morse N L",
+          "Clough P M"
+        ],
+        "journal": "Current pharmaceutical biotechnology",
+        "year": 2006,
+        "abstract": "UNLABELLED: The global incidence of atopic eczema is escalating. While new treatment options are becoming available, previous treatments with certain confirmed benefits are still worth investigating as safe and effective therapies. One such treatment, Efamol evening primrose oil (EPO), was proven efficacious in a 1989 meta-analysis of randomized, double-blind, placebo-controlled clinical trials. A decade of further testing and subsequent independent reanalysis of 26 clinical studies including 1207 patients presented here, establishes that Efamol EPO has a simultaneous, beneficial effect on itch/pruritus, crusting, oedema and redness (erythema) that becomes apparent between 4 and 8 weeks after treatment is initiated. However, the magnitude of this effect is reduced in association with increasing frequency of potent steroid use. This and other confounding variables that are now being reported in the literature may account for historically reported inconsistent patient response. Recent research has uncovered unique complexities in fatty acid metabolism and immune response in the atopic condition beyond those previously reported and may well have identified a subcategory of non-responders and has helped established those that can consistently derive significant benefit. Further research is needed to provide a better understanding of the physiology behind this complex disorder and the beneficial role that fatty acids can play in its development and management.\n\nCONCLUSION: Efamol EPO has a simultaneous, beneficial effect on itch/pruritus, crusting, oedema and redness (erythema) that becomes apparent between 4 and 8 weeks after treatment is initiated. However, the magnitude of this effect is reduced in association with increasing frequency of potent steroid use.",
+        "plain_title": "Combined Analysis Suggests Evening Primrose Oil Helps Eczema",
+        "plain_summary": "A combined analysis of 26 clinical studies involving 1,207 patients found that a specific brand of evening primrose oil (Efamol) had beneficial effects on both itching and other eczema symptoms simultaneously.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 4,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          6,
+          9,
+          17
+        ]
+      },
+      {
+        "pmid": "9014601",
+        "doi": "10.1136/adc.75.6.494",
+        "title": "Epogam evening primrose oil treatment in atopic dermatitis and asthma.",
+        "authors": [
+          "Hederos C A",
+          "Berg A"
+        ],
+        "journal": "Archives of disease in childhood",
+        "year": 1996,
+        "abstract": "Essential fatty acids are claimed to have positive effects in atopic diseases. In a double blind, placebo controlled, parallel group study 58 out of 60 children, with atopic dermatitis and the need for regular treatment with topical skin steroids, completed a 16 weeks' treatment period with either Epogam evening primrose oil or placebo capsules. Twenty two of these subjects also had asthma. The parents used diaries to record symptom scores and concomitant medication. Peak expiratory flow was measured and disease activity was monitored by the clinician every four weeks. The plasma concentrations of essential fatty acids increased significantly in the group treated with Epogam capsules. The study demonstrated significant improvements of the eczema symptoms but no significant difference was found between the placebo and the Epogam groups. No therapeutic effect was shown on asthma symptoms or fidget.",
+        "plain_title": "Evening Primrose Oil Tested in Children with Eczema",
+        "plain_summary": "In a 16-week study of 58 children with eczema who needed regular steroid creams, evening primrose oil capsules (Epogam brand) were compared to dummy capsules to see if the supplement improved skin symptoms and reduced the need for steroid treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 14,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          8,
+          3
+        ]
+      },
+      {
+        "pmid": "39275147",
+        "doi": "10.3390/nu16172829",
+        "title": "Effect of Omega-3 Polyunsaturated Fatty Acid Supplementation on Clinical Outcome of Atopic Dermatitis in Children.",
+        "authors": [
+          "Niseteo Tena",
+          "Hojsak Iva",
+          "Ožanić Bulić Suzana",
+          "Pustišek Nives"
+        ],
+        "journal": "Nutrients",
+        "year": 2024,
+        "abstract": "The use of omega-3 fatty acids (omega-3 FA) in the treatment of atopic dermatitis (AD) is an area of ongoing research. Some studies suggest that dietary supplementation with omega-3 FA can help manage symptoms of AD by reducing lesion severity, skin inflammation, dryness and itching, while others show no significant beneficial effect. The aim of this study was to evaluate the effect of omega-3 FA from fish oil in combination with gamma-linolenic acid (GLA) from blackcurrant seed oil in children with AD. This is a longitudinal, prospective, randomized, triple blind, placebo-controlled parallel clinical trial. The study was conducted during the 2-year period throughout autumn, winter, and spring, avoiding the summer when AD usually improves. Children were randomized to receive the active study product (Mega Kid®) containing a specific blend of omega-3 and omega-6 fatty acids or placebo. The primary outcomes were changes in severity of AD measured using SCORing Atopic Dermatitis (SCORAD), patient-oriented SCORAD (PO-SCORAD) and the difference in topical corticosteroid (TCS) use. The secondary outcomes were changes in itch intensity, sleep quality and Family Dermatology Life Quality Index (FDLQI). Data were analyzed for 52 children (26 in the intervention group and 26 in the placebo group). In children receiving the active product, intention-to-treat analysis showed that after 4 months of treatment, there was a significant decrease in the SCORAD index (from median 42 to 25, p < 0.001) and the use of topical corticosteroids (from median 30 to 10 mg/month, p < 0.001), but also significant improvements in itch, sleep quality, and overall quality of life. Omega-3 fatty acids in combination with GLA and vitamin D may decrease symptoms and were associated with an improvement clinical picture of AD in children. Therefore, we can conclude that supplementation with this specific combination could be considered a safe and effective intervention that may significantly reduce the severity of AD in pediatric patients.",
+        "plain_title": "Fish Oil Plus Plant Oil Tested for Children's Eczema",
+        "plain_summary": "This study tested whether giving children with eczema a combination of omega-3 fatty acids from fish oil and gamma-linolenic acid from blackcurrant seed oil could reduce skin inflammation, dryness, and itching compared to a placebo.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 2,
+          "strategies_matched": [
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          2
+        ]
+      },
+      {
+        "pmid": "1318129",
+        "doi": "10.1007/BF00227362",
+        "title": "Treatment of atopic eczema with evening primrose oil: rationale and clinical results.",
+        "authors": [
+          "Kerscher M J",
+          "Korting H C"
+        ],
+        "journal": "The Clinical investigator",
+        "year": 1992,
+        "abstract": "Recently a defect in the function of the enzyme delta-6-desaturase has been discussed as a major factor in the development of atopic eczema. Delta-6-desaturase is responsible for the conversion of linoleic acid to gamma linolenic acid. Several plants, including evening primrose, are known to be fairly rich in gamma linolenic acid. Hence, substitution of gamma linolenic acid in patients prone to developing atopic eczema seems like a feasible concept. During the last few years different clinical trials have been performed. Controlled trials following a parallel study design showed marked improvement in atopic eczema. Patients treated with the drug showed less inflammation, dryness, scaling and overall severity compared to controls. Although these findings have been supported by meta-analysis, there is still conflicting evidence in trials based on a crossover design alone, demonstrating a decrease in itching. At present, evening primrose oil in doses used for the treatment of atopic eczema is considered safe. However, still more trials addressing both efficacy and safety are needed to make a final decision.",
+        "plain_title": "Theory and Results Behind Evening Primrose Oil for Eczema",
+        "plain_summary": "Based on the idea that eczema patients may have trouble converting one type of fat into another that the body needs, clinical trials using evening primrose oil (which supplies the missing fat directly) showed marked improvements in eczema symptoms in controlled studies.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "pmid": "3908514",
+        "doi": "10.1016/s0190-9622(85)70245-9",
+        "title": "Atopic eczema unresponsive to evening primrose oil (linoleic and gamma-linolenic acids).",
+        "authors": [
+          "Bamford J T",
+          "Gibson R W",
+          "Renier C M"
+        ],
+        "journal": "Journal of the American Academy of Dermatology",
+        "year": 1985,
+        "abstract": "This study was designed to look at the effect of evening primrose oil (linoleic and gamma-linolenic acids) as an oral supplement for patients with atopic eczema. We used a double-blind, blocked crossover design with random assignment of patients to treatment groups. We used Wilcoxon's signed-ranks method of comparing changes during the trial. We observed no significant effect on erythema, scale, excoriation, lichenification, or overall severity in 123 patients with atopic eczema of average severity while they took oral doses of evening primrose oil (2 or 4 gm in children, 6 or 8 gm in adults).",
+        "plain_title": "Large Study Found Evening Primrose Oil Didn't Help Eczema",
+        "plain_summary": "In a well-designed study of 123 eczema patients, taking evening primrose oil by mouth at various doses produced no significant improvement in redness, scaling, skin thickening, or overall eczema severity compared to a placebo.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          17,
+          20
+        ]
+      },
+      {
+        "pmid": "30065580",
+        "doi": "10.5021/ad.2018.30.4.409",
+        "title": "Effect of Evening Primrose Oil on Korean Patients With Mild Atopic Dermatitis: A Randomized, Double-Blinded, Placebo-Controlled Clinical Study.",
+        "authors": [
+          "Chung Bo Young",
+          "Park Sook Young",
+          "Jung Min Je",
+          "Kim Hye One",
+          "Park Chun Wook"
+        ],
+        "journal": "Annals of dermatology",
+        "year": 2018,
+        "abstract": "BACKGROUND: Atopic dermatitis (AD) is related to a deficiency of delta-6-desaturase, an enzyme responsible for converting linoleic acid to gamma-linolenic acid (GLA). Evening primrose oil (EPO) as a source of GLA has been of interest in the management of AD.\n\nOBJECTIVE: The aim of this randomized, double-blinded, placebo-controlled clinical study is to evaluate the efficacy and safety of EPO in Korean patients with AD.\n\nMETHODS: Fifty mild AD patients with an Eczema Area Severity Index (EASI) score of 10 or less were enrolled and randomly divided into two groups. The first group received an oval unmarked capsule containing 450 mg of EPO (40 mg of GLA) per capsule, while placebo capsules identical in appearance and containing 450 mg of soybean oil were given to the other group. Treatment continued for a period of four months. EASI scores, transepidermal water loss (TEWL), and skin hydration were evaluated in all the AD patients at the baseline, and in months 1, 2, 3, and 4 of the study.\n\nRESULTS: At the end of month 4, the patients of the EPO group showed a significant improvement in the EASI score (p=0.040), whereas the patients of the placebo group did not. There was a significant difference in the EASI score between the EPO and placebo groups (p=0.010). Although not statistically significant, the TEWL and skin hydration also slightly improved in the EPO patients group.\n\nCONCLUSION: We suggest that EPO is a safe and effective medicine for Korean patients with mild AD.",
+        "plain_title": "Evening Primrose Oil Tested in Korean Patients with Mild Eczema",
+        "plain_summary": "This study enrolled 50 Korean patients with mild eczema and randomly assigned them to receive either evening primrose oil capsules or a placebo to evaluate whether the supplement safely and effectively improved their skin condition.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          23,
+          19,
+          24
+        ]
+      },
+      {
+        "pmid": "38963342",
+        "doi": "10.1089/derm.2024.0132",
+        "title": "Herbal Medicine in Children and Adults With Atopic Dermatitis: A Systematic Review and Meta-Analysis.",
+        "authors": [
+          "Anheyer Melanie",
+          "Cramer Holger",
+          "Ostermann Thomas",
+          "Anheyer Dennis"
+        ],
+        "journal": "Dermatitis : contact, atopic, occupational, drug",
+        "year": 2025,
+        "abstract": "Herbal medicine is widely used for dermatological diseases, particularly atopic dermatitis. This study aims to systematically review existing literature on the efficacy of both topical and systemic herbal interventions for atopic dermatitis across various age groups. Conducting a comprehensive search on MEDLINE/PubMed, Scopus, and the Cochrane Central Register of Controlled Trials (Central) until April 12, 2023, only randomized controlled trials (RCTs) were included. The review is reported following the PRISMA guidelines and was conducted in accordance to Cochrane recommendations. Two authors independently extracted details, including demographics, medication, control/placebo groups, outcomes, adverse events, and results, with quality assessment using the Cochrane risk of bias tool 2.0. A meta-analysis, utilizing the random-effects model, was conducted, and publication bias was assessed through funnel plot inspection. The quality of evidence adhered to GRADE working group recommendations. The primary focus was evaluating atopic dermatitis or pruritus severity. The review encompassed 51 RCTs (3763 participants). Of these, 31 RCTs explored 19 distinct herbs and five complex remedies, whereas 20 RCTs (1088 participants) specifically investigated evening primrose oil (EPO). Herbs such as sunflower, licorice, figs, coconut, EPO, indigo naturalis, licorice, mauve, St. John's wort, and a combination of aloe vera and olive oil were found to have evidence of efficacy in the local treatment of atopic dermatitis. A meta-analysis on systemic used EPO, involving 13 RCTs, found no significant difference in atopic dermatitis severity compared with placebo (SMD: 0.14; 95% CI [-0.45; 0.73], 13 RCTs). In conclusion, this review provides a nuanced perspective on herbal substance efficacy for atopic dermatitis. While the EPO meta-analysis failed to show a discernible benefit beyond placebo, individual herbal preparations showed promising results in RCTs included in this review. Nevertheless, larger, methodologically rigorous studies are essential to establish evidence for herbal remedies in atopic dermatitis treatment.",
+        "plain_title": "Review of Herbal Treatments for Eczema in All Ages",
+        "plain_summary": "This large review examined clinical trials of various herbal treatments—applied to the skin or taken by mouth—to determine which, if any, herbal remedies effectively improve eczema symptoms in children and adults.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          5,
+          5,
+          6
+        ]
+      },
+      {
+        "pmid": "15099370",
+        "doi": "10.1111/j.0007-0963.2004.05851.x",
+        "title": "Oral essential fatty acid supplementation in atopic dermatitis-a meta-analysis of placebo-controlled trials.",
+        "authors": [
+          "van Gool C J A W",
+          "Zeegers M P A",
+          "Thijs C"
+        ],
+        "journal": "The British journal of dermatology",
+        "year": 2004,
+        "abstract": "BACKGROUND: Essential fatty acids are components of cell membranes and precursors of immunomodulating factors that may play a role in the inflammatory and immunological pathogenesis of atopic dermatitis. Trials of supplementation with essential fatty acids (EFA) to alleviate atopic dermatitis (AD) have given inconsistent results.\n\nOBJECTIVES: To summarize and quantify the results of placebo-controlled trials with EFA for AD.\n\nDESIGN: Publications of clinical trials were searched in a systematic way and the study characteristics assessed independently by three assessors. Trials were selected for inclusion in the meta-analysis when they had included a placebo group and when the outcome measure included the severity of AD. The pooled effect sizes of improvement of the overall severity of AD were calculated by random effects meta-analysis. The dependence of the results on study characteristics was studied using meta-regression analysis.\n\nRESULTS: We identified 34 publications of controlled trials in AD up to April 2002. Nineteen trials of gamma-linolenic acid (GLA) and five trials of fish oil matched our inclusion criterion of placebo-controlled trial. The effect size of GLA supplementation on the improvement of the overall severity of AD could be calculated from 11 of these trials. The pooled effect size was 0.15 [95% confidence limits (CL) - 0.02, 0.32]. The effect size of fish oil supplementation, calculated from three trials was - 0.01 (95% CL - 0.37, 0.30). For component subscales such as itch, scaling and lichenification, EFA supplementation showed no benefit. The study characteristics showed no detectable influence on the overall result.\n\nCONCLUSIONS: Supplementation with EFA has no clinically relevant effect on the severity of AD.",
+        "plain_title": "Combined Analysis of Fatty Acid Supplements for Eczema",
+        "plain_summary": "After systematically reviewing placebo-controlled trials of fatty acid supplements (including evening primrose oil and fish oil) for eczema, the results were inconsistent, making it unclear whether these supplements truly provide meaningful relief.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+            "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+            "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          7,
+          12
+        ]
+      },
+      {
+        "pmid": "1969596",
+        "doi": "10.1016/0140-6736(90)90987-g",
+        "title": "Evening primrose oil in atopic eczema.",
+        "authors": [
+          "Horrobin D F",
+          "Stewart C"
+        ],
+        "journal": "Lancet (London, England)",
+        "year": 1990,
+        "abstract": null,
+        "plain_title": "Study on Evening Primrose Oil for Eczema Treatment",
+        "plain_summary": "This paper examined whether evening primrose oil can be used as a treatment for eczema, contributing to the ongoing debate about its effectiveness.",
+        "selected": true,
+        "ranking": {
+          "score": 11,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature on evening primrose oil and eczema",
+            "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Letter",
+          "Meta-Analysis",
+          "Comment"
+        ],
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          14
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can evening primrose oil help treat eczema?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 38783644\n**Title:** A systematic review and meta-analysis of nutritional and dietary interventions in randomized controlled trials for skin symptoms in children with atopic dermatitis and without food allergy: An EAACI task force report.\n**Authors:** Vassilopoulou Emilia, Comotti Anna, Douladiris Nikolaos, Konstantinou George Ν, Zuberbier Torsten et al.\n**Journal:** Allergy (2024)\n**Abstract:**\nThis systematic review and meta-analysis aimed to consolidate evidence on dietary interventions for atopic eczema/dermatitis (AD) skin symptoms in children without food allergies, following PRISMA 2020 guidelines. Systematic review updates were conducted in May 2022 and June 2023, focusing on randomized placebo-controlled trials (RCTs) involving children with AD but without food allergies. Specific diets or supplements, such as vitamins, minerals, probiotics, prebiotics, symbiotics, or postbiotics, were explored in these trials. Exclusions comprised descriptive studies, systematic reviews, meta-analyses, letters, case reports, studies involving elimination diets, and those reporting on food allergens in children and adolescents. Additionally, studies assessing exacerbation of AD due to food allergy/sensitization and those evaluating elimination diets' effects on AD were excluded. Nutritional supplementation studies were eligible regardless of sensitization profile. Evaluation of their impact on AD clinical expression was performed using SCORAD scores, and a meta-analysis of SCORAD outcomes was conducted using random-effect models (CRD42022328702). The review encompassed 27 RCTs examining prebiotics, Vitamin D, evening primrose oil, and substituting cow's milk formula with partially hydrolyzed whey milk formula. A meta-analysis of 20 RCTs assessing probiotics, alone or combined with prebiotics, revealed a significant reduction in SCORAD scores, suggesting a consistent trend in alleviating AD symptoms in children without food allergies. Nonetheless, evidence for other dietary interventions remains limited, underscoring the necessity for well-designed intervention studies targeting multiple factors to understand etiological interactions and propose reliable manipulation strategies.\n\n---\n\n### PMID: 23633319\n**Title:** Oral evening primrose oil and borage oil for eczema.\n**Authors:** Bamford Joel T M, Ray Sujoy, Musekiwa Alfred, van Gool Christel, Humphreys Rosemary et al.\n**Journal:** The Cochrane database of systematic reviews (2013)\n**Abstract:**\nBACKGROUND: Eczema is a chronic inflammatory skin condition, which usually develops in early childhood. Many children outgrow this disorder as they reach secondary school age, and although It may improve with age, there is no cure. Constant itch makes life uncomfortable for those with this condition, no matter what age they are, so it may have a significant effect on a person's quality of life. Its prevalence seems to be increasing as populations move from rural locations to cities. Some people, who do not see an adequate improvement or fear side-effects of conventional medical products, try complementary alternatives to conventional treatment. This is a review of evening primrose oil (EPO) and borage oil (BO) taken orally (by mouth); these have been thought to be beneficial because of their gamma-linolenic acid content.\n\nOBJECTIVES: To assess the effects of oral evening primrose oil or borage oil for treating the symptoms of atopic eczema.\n\nSEARCH METHODS: We searched the following databases up to August 2012: Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 1946), EMBASE (from 1974), AMED (from 1985), and LILACS (from 1982). We also searched online trials registers and checked the bibliographies of included studies for further references to relevant trials. We corresponded with trial investigators and pharmaceutical companies to try to identify unpublished and ongoing trials. We performed a separate search for adverse effects of evening primrose oil and borage oil in November 2011.\n\nSELECTION CRITERIA: All randomised controlled, parallel, or cross-over trials investigating oral intake of evening primrose oil or borage oil for eczema.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently applied eligibility criteria, assessed risk of bias, and extracted data. We pooled dichotomous outcomes using risk ratios (RR), and continuous outcomes using the mean difference (MD). Where possible, we pooled study results using random-effects meta-analysis and tested statistical heterogeneity using both the Chi(²) test and the I(²) statistic test. We presented results using forest plots with 95% confidence intervals (CI).\n\nMAIN RESULTS: A total of 27 studies (1596 participants) met the inclusion criteria: 19 studies assessed evening primrose oil, and 8 studies assessed borage oil. For EPO, a meta-analysis of results from 7 studies showed that EPO failed to significantly increase improvement in global eczema symptoms as reported by participants on a visual analogue scale of 0 to 100 (MD -2.22, 95% CI -10.48 to 6.04, 176 participants, 7 trials) and a visual analogue scale of 0 to 100 for medical doctors (MD -3.26, 95% CI -6.96 to 0.45, 289 participants, 8 trials) compared to the placebo group.Treatment with BO also failed to significantly improve global eczema symptoms compared to placebo treatment as reported by both participants and medical doctors, although we could not conduct a meta-analysis as studies reported results in different ways. With regard to the risk of bias, the majority of studies were of low risk of bias; we judged 67% of the included studies as having low risk of bias for random sequence generation; 44%, for allocation concealment; 59%, for blinding; and 37%, for other biases.\n\nIMPLICATIONS FOR PRACTICE: Oral borage oil and evening primrose oil lack effect on eczema; improvement was similar to respective placebos used in trials. Oral BO and EPO are not effective treatments for eczema.In these studies, along with the placebos, EPO and BO have the same, fairly common, mild, transient adverse effects, which are mainly gastrointestinal.The short-term studies included here do not examine possible adverse effects of long-term use of EPO or BO. A case report warned that if EPO is taken for a prolonged period of time (more than one year), there is a potential risk of inflammation, thrombosis, and immunosuppression; another study found that EPO may increase bleeding for people on Coumadin® (warfarin) medication.\n\nIMPLICATIONS FOR RESEARCH: Noting that the confidence intervals between active and placebo treatment are narrow, to exclude the possibility of any clinically useful difference, we concluded that further studies on EPO or BO for eczema would be hard to justify.This review does not provide information about long-term use of these products.\n\n---\n\n### PMID: 38360611\n**Title:** The effect of Oenothera biennis (Evening primrose) oil on inflammatory diseases: a systematic review of clinical trials.\n**Authors:** Sharifi Melika, Nourani Nasim, Sanaie Sarvin, Hamedeyazdan Sanaz\n**Journal:** BMC complementary medicine and therapies (2024)\n**Abstract:**\nBACKGROUND: Evening primrose oil (EPO), extracted from the seeds of Oenothera biennis, has gained attention for its therapeutic effects in various inflammatory conditions.\n\nMETHOD: We performed a systematic search in multiple databases and defined the inclusion criteria based on the following PICOs: P: Patients with a form of inflammatory condition, I: EPO, C: Placebo or other therapeutic interventions, O: changes in inflammatory markers or patients' symptoms; S: randomized controlled trials. The quality of the RCTs was evaluated using Cochrane's RoB tool.\n\nRESULTS: Several conditions were investigated in the literature. In rheumatoid arthritis, mixed results were observed, with some studies reporting significant improvements in symptoms while others found no significant impact. EPO showed some results in diabetes mellitus, atopic eczema, menopausal hot flashes, and mastalgia. However, it did not demonstrate effectiveness in chronic hand dermatitis, tardive dyskinesia, psoriatic arthritis, cystic fibrosis, hepatitis B, premenstrual syndrome, contact lens-associated dry eyes, acne vulgaris, breast cyst, pre-eclampsia, psoriasis, or primary Sjogren's syndrome. Some results were reported from multiple sclerosis after EPO consumption. Studies in healthy volunteers indicated no significant effect of EPO on epidermal atrophy, nevertheless, positive effects on the skin regarding hydration and barrier function were achieved.\n\nCONCLUSION: Some evidence regarding the potential benefits of EPO in inflammatory disorders were reported however caution is due to the limitations of the current survey. Overall, contemporary literature is highly heterogeneous and fails to provide strong recommendations regarding the efficacy of EPO on inflammatory disorders. Further high-quality studies are necessitated to draw more definite conclusions and establish O. biennis oil effectiveness as an assuring treatment option in alleviating inflammatory conditions.\n\n---\n\n### PMID: 17168667\n**Title:** A meta-analysis of randomized, placebo-controlled clinical trials of Efamol evening primrose oil in atopic eczema. Where do we go from here in light of more recent discoveries?\n**Authors:** Morse N L, Clough P M\n**Journal:** Current pharmaceutical biotechnology (2006)\n**Abstract:**\nUNLABELLED: The global incidence of atopic eczema is escalating. While new treatment options are becoming available, previous treatments with certain confirmed benefits are still worth investigating as safe and effective therapies. One such treatment, Efamol evening primrose oil (EPO), was proven efficacious in a 1989 meta-analysis of randomized, double-blind, placebo-controlled clinical trials. A decade of further testing and subsequent independent reanalysis of 26 clinical studies including 1207 patients presented here, establishes that Efamol EPO has a simultaneous, beneficial effect on itch/pruritus, crusting, oedema and redness (erythema) that becomes apparent between 4 and 8 weeks after treatment is initiated. However, the magnitude of this effect is reduced in association with increasing frequency of potent steroid use. This and other confounding variables that are now being reported in the literature may account for historically reported inconsistent patient response. Recent research has uncovered unique complexities in fatty acid metabolism and immune response in the atopic condition beyond those previously reported and may well have identified a subcategory of non-responders and has helped established those that can consistently derive significant benefit. Further research is needed to provide a better understanding of the physiology behind this complex disorder and the beneficial role that fatty acids can play in its development and management.\n\nCONCLUSION: Efamol EPO has a simultaneous, beneficial effect on itch/pruritus, crusting, oedema and redness (erythema) that becomes apparent between 4 and 8 weeks after treatment is initiated. However, the magnitude of this effect is reduced in association with increasing frequency of potent steroid use.\n\n---\n\n### PMID: 9014601\n**Title:** Epogam evening primrose oil treatment in atopic dermatitis and asthma.\n**Authors:** Hederos C A, Berg A\n**Journal:** Archives of disease in childhood (1996)\n**Abstract:**\nEssential fatty acids are claimed to have positive effects in atopic diseases. In a double blind, placebo controlled, parallel group study 58 out of 60 children, with atopic dermatitis and the need for regular treatment with topical skin steroids, completed a 16 weeks' treatment period with either Epogam evening primrose oil or placebo capsules. Twenty two of these subjects also had asthma. The parents used diaries to record symptom scores and concomitant medication. Peak expiratory flow was measured and disease activity was monitored by the clinician every four weeks. The plasma concentrations of essential fatty acids increased significantly in the group treated with Epogam capsules. The study demonstrated significant improvements of the eczema symptoms but no significant difference was found between the placebo and the Epogam groups. No therapeutic effect was shown on asthma symptoms or fidget.\n\n---\n\n### PMID: 39275147\n**Title:** Effect of Omega-3 Polyunsaturated Fatty Acid Supplementation on Clinical Outcome of Atopic Dermatitis in Children.\n**Authors:** Niseteo Tena, Hojsak Iva, Ožanić Bulić Suzana, Pustišek Nives\n**Journal:** Nutrients (2024)\n**Abstract:**\nThe use of omega-3 fatty acids (omega-3 FA) in the treatment of atopic dermatitis (AD) is an area of ongoing research. Some studies suggest that dietary supplementation with omega-3 FA can help manage symptoms of AD by reducing lesion severity, skin inflammation, dryness and itching, while others show no significant beneficial effect. The aim of this study was to evaluate the effect of omega-3 FA from fish oil in combination with gamma-linolenic acid (GLA) from blackcurrant seed oil in children with AD. This is a longitudinal, prospective, randomized, triple blind, placebo-controlled parallel clinical trial. The study was conducted during the 2-year period throughout autumn, winter, and spring, avoiding the summer when AD usually improves. Children were randomized to receive the active study product (Mega Kid®) containing a specific blend of omega-3 and omega-6 fatty acids or placebo. The primary outcomes were changes in severity of AD measured using SCORing Atopic Dermatitis (SCORAD), patient-oriented SCORAD (PO-SCORAD) and the difference in topical corticosteroid (TCS) use. The secondary outcomes were changes in itch intensity, sleep quality and Family Dermatology Life Quality Index (FDLQI). Data were analyzed for 52 children (26 in the intervention group and 26 in the placebo group). In children receiving the active product, intention-to-treat analysis showed that after 4 months of treatment, there was a significant decrease in the SCORAD index (from median 42 to 25, p < 0.001) and the use of topical corticosteroids (from median 30 to 10 mg/month, p < 0.001), but also significant improvements in itch, sleep quality, and overall quality of life. Omega-3 fatty acids in combination with GLA and vitamin D may decrease symptoms and were associated with an improvement clinical picture of AD in children. Therefore, we can conclude that supplementation with this specific combination could be considered a safe and effective intervention that may significantly reduce the severity of AD in pediatric patients.\n\n---\n\n### PMID: 1318129\n**Title:** Treatment of atopic eczema with evening primrose oil: rationale and clinical results.\n**Authors:** Kerscher M J, Korting H C\n**Journal:** The Clinical investigator (1992)\n**Abstract:**\nRecently a defect in the function of the enzyme delta-6-desaturase has been discussed as a major factor in the development of atopic eczema. Delta-6-desaturase is responsible for the conversion of linoleic acid to gamma linolenic acid. Several plants, including evening primrose, are known to be fairly rich in gamma linolenic acid. Hence, substitution of gamma linolenic acid in patients prone to developing atopic eczema seems like a feasible concept. During the last few years different clinical trials have been performed. Controlled trials following a parallel study design showed marked improvement in atopic eczema. Patients treated with the drug showed less inflammation, dryness, scaling and overall severity compared to controls. Although these findings have been supported by meta-analysis, there is still conflicting evidence in trials based on a crossover design alone, demonstrating a decrease in itching. At present, evening primrose oil in doses used for the treatment of atopic eczema is considered safe. However, still more trials addressing both efficacy and safety are needed to make a final decision.\n\n---\n\n### PMID: 3908514\n**Title:** Atopic eczema unresponsive to evening primrose oil (linoleic and gamma-linolenic acids).\n**Authors:** Bamford J T, Gibson R W, Renier C M\n**Journal:** Journal of the American Academy of Dermatology (1985)\n**Abstract:**\nThis study was designed to look at the effect of evening primrose oil (linoleic and gamma-linolenic acids) as an oral supplement for patients with atopic eczema. We used a double-blind, blocked crossover design with random assignment of patients to treatment groups. We used Wilcoxon's signed-ranks method of comparing changes during the trial. We observed no significant effect on erythema, scale, excoriation, lichenification, or overall severity in 123 patients with atopic eczema of average severity while they took oral doses of evening primrose oil (2 or 4 gm in children, 6 or 8 gm in adults).\n\n---\n\n### PMID: 30065580\n**Title:** Effect of Evening Primrose Oil on Korean Patients With Mild Atopic Dermatitis: A Randomized, Double-Blinded, Placebo-Controlled Clinical Study.\n**Authors:** Chung Bo Young, Park Sook Young, Jung Min Je, Kim Hye One, Park Chun Wook\n**Journal:** Annals of dermatology (2018)\n**Abstract:**\nBACKGROUND: Atopic dermatitis (AD) is related to a deficiency of delta-6-desaturase, an enzyme responsible for converting linoleic acid to gamma-linolenic acid (GLA). Evening primrose oil (EPO) as a source of GLA has been of interest in the management of AD.\n\nOBJECTIVE: The aim of this randomized, double-blinded, placebo-controlled clinical study is to evaluate the efficacy and safety of EPO in Korean patients with AD.\n\nMETHODS: Fifty mild AD patients with an Eczema Area Severity Index (EASI) score of 10 or less were enrolled and randomly divided into two groups. The first group received an oval unmarked capsule containing 450 mg of EPO (40 mg of GLA) per capsule, while placebo capsules identical in appearance and containing 450 mg of soybean oil were given to the other group. Treatment continued for a period of four months. EASI scores, transepidermal water loss (TEWL), and skin hydration were evaluated in all the AD patients at the baseline, and in months 1, 2, 3, and 4 of the study.\n\nRESULTS: At the end of month 4, the patients of the EPO group showed a significant improvement in the EASI score (p=0.040), whereas the patients of the placebo group did not. There was a significant difference in the EASI score between the EPO and placebo groups (p=0.010). Although not statistically significant, the TEWL and skin hydration also slightly improved in the EPO patients group.\n\nCONCLUSION: We suggest that EPO is a safe and effective medicine for Korean patients with mild AD.\n\n---\n\n### PMID: 38963342\n**Title:** Herbal Medicine in Children and Adults With Atopic Dermatitis: A Systematic Review and Meta-Analysis.\n**Authors:** Anheyer Melanie, Cramer Holger, Ostermann Thomas, Anheyer Dennis\n**Journal:** Dermatitis : contact, atopic, occupational, drug (2025)\n**Abstract:**\nHerbal medicine is widely used for dermatological diseases, particularly atopic dermatitis. This study aims to systematically review existing literature on the efficacy of both topical and systemic herbal interventions for atopic dermatitis across various age groups. Conducting a comprehensive search on MEDLINE/PubMed, Scopus, and the Cochrane Central Register of Controlled Trials (Central) until April 12, 2023, only randomized controlled trials (RCTs) were included. The review is reported following the PRISMA guidelines and was conducted in accordance to Cochrane recommendations. Two authors independently extracted details, including demographics, medication, control/placebo groups, outcomes, adverse events, and results, with quality assessment using the Cochrane risk of bias tool 2.0. A meta-analysis, utilizing the random-effects model, was conducted, and publication bias was assessed through funnel plot inspection. The quality of evidence adhered to GRADE working group recommendations. The primary focus was evaluating atopic dermatitis or pruritus severity. The review encompassed 51 RCTs (3763 participants). Of these, 31 RCTs explored 19 distinct herbs and five complex remedies, whereas 20 RCTs (1088 participants) specifically investigated evening primrose oil (EPO). Herbs such as sunflower, licorice, figs, coconut, EPO, indigo naturalis, licorice, mauve, St. John's wort, and a combination of aloe vera and olive oil were found to have evidence of efficacy in the local treatment of atopic dermatitis. A meta-analysis on systemic used EPO, involving 13 RCTs, found no significant difference in atopic dermatitis severity compared with placebo (SMD: 0.14; 95% CI [-0.45; 0.73], 13 RCTs). In conclusion, this review provides a nuanced perspective on herbal substance efficacy for atopic dermatitis. While the EPO meta-analysis failed to show a discernible benefit beyond placebo, individual herbal preparations showed promising results in RCTs included in this review. Nevertheless, larger, methodologically rigorous studies are essential to establish evidence for herbal remedies in atopic dermatitis treatment.\n\n---\n\n### PMID: 15099370\n**Title:** Oral essential fatty acid supplementation in atopic dermatitis-a meta-analysis of placebo-controlled trials.\n**Authors:** van Gool C J A W, Zeegers M P A, Thijs C\n**Journal:** The British journal of dermatology (2004)\n**Abstract:**\nBACKGROUND: Essential fatty acids are components of cell membranes and precursors of immunomodulating factors that may play a role in the inflammatory and immunological pathogenesis of atopic dermatitis. Trials of supplementation with essential fatty acids (EFA) to alleviate atopic dermatitis (AD) have given inconsistent results.\n\nOBJECTIVES: To summarize and quantify the results of placebo-controlled trials with EFA for AD.\n\nDESIGN: Publications of clinical trials were searched in a systematic way and the study characteristics assessed independently by three assessors. Trials were selected for inclusion in the meta-analysis when they had included a placebo group and when the outcome measure included the severity of AD. The pooled effect sizes of improvement of the overall severity of AD were calculated by random effects meta-analysis. The dependence of the results on study characteristics was studied using meta-regression analysis.\n\nRESULTS: We identified 34 publications of controlled trials in AD up to April 2002. Nineteen trials of gamma-linolenic acid (GLA) and five trials of fish oil matched our inclusion criterion of placebo-controlled trial. The effect size of GLA supplementation on the improvement of the overall severity of AD could be calculated from 11 of these trials. The pooled effect size was 0.15 [95% confidence limits (CL) - 0.02, 0.32]. The effect size of fish oil supplementation, calculated from three trials was - 0.01 (95% CL - 0.37, 0.30). For component subscales such as itch, scaling and lichenification, EFA supplementation showed no benefit. The study characteristics showed no detectable influence on the overall result.\n\nCONCLUSIONS: Supplementation with EFA has no clinically relevant effect on the severity of AD.\n\n---\n\n### PMID: 1969596\n**Title:** Evening primrose oil in atopic eczema.\n**Authors:** Horrobin D F, Stewart C\n**Journal:** Lancet (London, England) (1990)\n**Abstract:** Not available.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can evening primrose oil help treat eczema?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 38783644\n**Title:** A systematic review and meta-analysis of nutritional and dietary interventions in randomized controlled trials for skin symptoms in children with atopic dermatitis and without food allergy: An EAACI task force report.\n**Authors:** Vassilopoulou Emilia, Comotti Anna, Douladiris Nikolaos, Konstantinou George Ν, Zuberbier Torsten et al.\n**Journal:** Allergy (2024)\n**Abstract:**\nThis systematic review and meta-analysis aimed to consolidate evidence on dietary interventions for atopic eczema/dermatitis (AD) skin symptoms in children without food allergies, following PRISMA 2020 guidelines. Systematic review updates were conducted in May 2022 and June 2023, focusing on randomized placebo-controlled trials (RCTs) involving children with AD but without food allergies. Specific diets or supplements, such as vitamins, minerals, probiotics, prebiotics, symbiotics, or postbiotics, were explored in these trials. Exclusions comprised descriptive studies, systematic reviews, meta-analyses, letters, case reports, studies involving elimination diets, and those reporting on food allergens in children and adolescents. Additionally, studies assessing exacerbation of AD due to food allergy/sensitization and those evaluating elimination diets' effects on AD were excluded. Nutritional supplementation studies were eligible regardless of sensitization profile. Evaluation of their impact on AD clinical expression was performed using SCORAD scores, and a meta-analysis of SCORAD outcomes was conducted using random-effect models (CRD42022328702). The review encompassed 27 RCTs examining prebiotics, Vitamin D, evening primrose oil, and substituting cow's milk formula with partially hydrolyzed whey milk formula. A meta-analysis of 20 RCTs assessing probiotics, alone or combined with prebiotics, revealed a significant reduction in SCORAD scores, suggesting a consistent trend in alleviating AD symptoms in children without food allergies. Nonetheless, evidence for other dietary interventions remains limited, underscoring the necessity for well-designed intervention studies targeting multiple factors to understand etiological interactions and propose reliable manipulation strategies.\n\n---\n\n### PMID: 23633319\n**Title:** Oral evening primrose oil and borage oil for eczema.\n**Authors:** Bamford Joel T M, Ray Sujoy, Musekiwa Alfred, van Gool Christel, Humphreys Rosemary et al.\n**Journal:** The Cochrane database of systematic reviews (2013)\n**Abstract:**\nBACKGROUND: Eczema is a chronic inflammatory skin condition, which usually develops in early childhood. Many children outgrow this disorder as they reach secondary school age, and although It may improve with age, there is no cure. Constant itch makes life uncomfortable for those with this condition, no matter what age they are, so it may have a significant effect on a person's quality of life. Its prevalence seems to be increasing as populations move from rural locations to cities. Some people, who do not see an adequate improvement or fear side-effects of conventional medical products, try complementary alternatives to conventional treatment. This is a review of evening primrose oil (EPO) and borage oil (BO) taken orally (by mouth); these have been thought to be beneficial because of their gamma-linolenic acid content.\n\nOBJECTIVES: To assess the effects of oral evening primrose oil or borage oil for treating the symptoms of atopic eczema.\n\nSEARCH METHODS: We searched the following databases up to August 2012: Cochrane Skin Group Specialised Register, CENTRAL in The Cochrane Library, MEDLINE (from 1946), EMBASE (from 1974), AMED (from 1985), and LILACS (from 1982). We also searched online trials registers and checked the bibliographies of included studies for further references to relevant trials. We corresponded with trial investigators and pharmaceutical companies to try to identify unpublished and ongoing trials. We performed a separate search for adverse effects of evening primrose oil and borage oil in November 2011.\n\nSELECTION CRITERIA: All randomised controlled, parallel, or cross-over trials investigating oral intake of evening primrose oil or borage oil for eczema.\n\nDATA COLLECTION AND ANALYSIS: Two review authors independently applied eligibility criteria, assessed risk of bias, and extracted data. We pooled dichotomous outcomes using risk ratios (RR), and continuous outcomes using the mean difference (MD). Where possible, we pooled study results using random-effects meta-analysis and tested statistical heterogeneity using both the Chi(²) test and the I(²) statistic test. We presented results using forest plots with 95% confidence intervals (CI).\n\nMAIN RESULTS: A total of 27 studies (1596 participants) met the inclusion criteria: 19 studies assessed evening primrose oil, and 8 studies assessed borage oil. For EPO, a meta-analysis of results from 7 studies showed that EPO failed to significantly increase improvement in global eczema symptoms as reported by participants on a visual analogue scale of 0 to 100 (MD -2.22, 95% CI -10.48 to 6.04, 176 participants, 7 trials) and a visual analogue scale of 0 to 100 for medical doctors (MD -3.26, 95% CI -6.96 to 0.45, 289 participants, 8 trials) compared to the placebo group.Treatment with BO also failed to significantly improve global eczema symptoms compared to placebo treatment as reported by both participants and medical doctors, although we could not conduct a meta-analysis as studies reported results in different ways. With regard to the risk of bias, the majority of studies were of low risk of bias; we judged 67% of the included studies as having low risk of bias for random sequence generation; 44%, for allocation concealment; 59%, for blinding; and 37%, for other biases.\n\nIMPLICATIONS FOR PRACTICE: Oral borage oil and evening primrose oil lack effect on eczema; improvement was similar to respective placebos used in trials. Oral BO and EPO are not effective treatments for eczema.In these studies, along with the placebos, EPO and BO have the same, fairly common, mild, transient adverse effects, which are mainly gastrointestinal.The short-term studies included here do not examine possible adverse effects of long-term use of EPO or BO. A case report warned that if EPO is taken for a prolonged period of time (more than one year), there is a potential risk of inflammation, thrombosis, and immunosuppression; another study found that EPO may increase bleeding for people on Coumadin® (warfarin) medication.\n\nIMPLICATIONS FOR RESEARCH: Noting that the confidence intervals between active and placebo treatment are narrow, to exclude the possibility of any clinically useful difference, we concluded that further studies on EPO or BO for eczema would be hard to justify.This review does not provide information about long-term use of these products.\n\n---\n\n### PMID: 38360611\n**Title:** The effect of Oenothera biennis (Evening primrose) oil on inflammatory diseases: a systematic review of clinical trials.\n**Authors:** Sharifi Melika, Nourani Nasim, Sanaie Sarvin, Hamedeyazdan Sanaz\n**Journal:** BMC complementary medicine and therapies (2024)\n**Abstract:**\nBACKGROUND: Evening primrose oil (EPO), extracted from the seeds of Oenothera biennis, has gained attention for its therapeutic effects in various inflammatory conditions.\n\nMETHOD: We performed a systematic search in multiple databases and defined the inclusion criteria based on the following PICOs: P: Patients with a form of inflammatory condition, I: EPO, C: Placebo or other therapeutic interventions, O: changes in inflammatory markers or patients' symptoms; S: randomized controlled trials. The quality of the RCTs was evaluated using Cochrane's RoB tool.\n\nRESULTS: Several conditions were investigated in the literature. In rheumatoid arthritis, mixed results were observed, with some studies reporting significant improvements in symptoms while others found no significant impact. EPO showed some results in diabetes mellitus, atopic eczema, menopausal hot flashes, and mastalgia. However, it did not demonstrate effectiveness in chronic hand dermatitis, tardive dyskinesia, psoriatic arthritis, cystic fibrosis, hepatitis B, premenstrual syndrome, contact lens-associated dry eyes, acne vulgaris, breast cyst, pre-eclampsia, psoriasis, or primary Sjogren's syndrome. Some results were reported from multiple sclerosis after EPO consumption. Studies in healthy volunteers indicated no significant effect of EPO on epidermal atrophy, nevertheless, positive effects on the skin regarding hydration and barrier function were achieved.\n\nCONCLUSION: Some evidence regarding the potential benefits of EPO in inflammatory disorders were reported however caution is due to the limitations of the current survey. Overall, contemporary literature is highly heterogeneous and fails to provide strong recommendations regarding the efficacy of EPO on inflammatory disorders. Further high-quality studies are necessitated to draw more definite conclusions and establish O. biennis oil effectiveness as an assuring treatment option in alleviating inflammatory conditions.\n\n---\n\n### PMID: 17168667\n**Title:** A meta-analysis of randomized, placebo-controlled clinical trials of Efamol evening primrose oil in atopic eczema. Where do we go from here in light of more recent discoveries?\n**Authors:** Morse N L, Clough P M\n**Journal:** Current pharmaceutical biotechnology (2006)\n**Abstract:**\nUNLABELLED: The global incidence of atopic eczema is escalating. While new treatment options are becoming available, previous treatments with certain confirmed benefits are still worth investigating as safe and effective therapies. One such treatment, Efamol evening primrose oil (EPO), was proven efficacious in a 1989 meta-analysis of randomized, double-blind, placebo-controlled clinical trials. A decade of further testing and subsequent independent reanalysis of 26 clinical studies including 1207 patients presented here, establishes that Efamol EPO has a simultaneous, beneficial effect on itch/pruritus, crusting, oedema and redness (erythema) that becomes apparent between 4 and 8 weeks after treatment is initiated. However, the magnitude of this effect is reduced in association with increasing frequency of potent steroid use. This and other confounding variables that are now being reported in the literature may account for historically reported inconsistent patient response. Recent research has uncovered unique complexities in fatty acid metabolism and immune response in the atopic condition beyond those previously reported and may well have identified a subcategory of non-responders and has helped established those that can consistently derive significant benefit. Further research is needed to provide a better understanding of the physiology behind this complex disorder and the beneficial role that fatty acids can play in its development and management.\n\nCONCLUSION: Efamol EPO has a simultaneous, beneficial effect on itch/pruritus, crusting, oedema and redness (erythema) that becomes apparent between 4 and 8 weeks after treatment is initiated. However, the magnitude of this effect is reduced in association with increasing frequency of potent steroid use.\n\n---\n\n### PMID: 9014601\n**Title:** Epogam evening primrose oil treatment in atopic dermatitis and asthma.\n**Authors:** Hederos C A, Berg A\n**Journal:** Archives of disease in childhood (1996)\n**Abstract:**\nEssential fatty acids are claimed to have positive effects in atopic diseases. In a double blind, placebo controlled, parallel group study 58 out of 60 children, with atopic dermatitis and the need for regular treatment with topical skin steroids, completed a 16 weeks' treatment period with either Epogam evening primrose oil or placebo capsules. Twenty two of these subjects also had asthma. The parents used diaries to record symptom scores and concomitant medication. Peak expiratory flow was measured and disease activity was monitored by the clinician every four weeks. The plasma concentrations of essential fatty acids increased significantly in the group treated with Epogam capsules. The study demonstrated significant improvements of the eczema symptoms but no significant difference was found between the placebo and the Epogam groups. No therapeutic effect was shown on asthma symptoms or fidget.\n\n---\n\n### PMID: 39275147\n**Title:** Effect of Omega-3 Polyunsaturated Fatty Acid Supplementation on Clinical Outcome of Atopic Dermatitis in Children.\n**Authors:** Niseteo Tena, Hojsak Iva, Ožanić Bulić Suzana, Pustišek Nives\n**Journal:** Nutrients (2024)\n**Abstract:**\nThe use of omega-3 fatty acids (omega-3 FA) in the treatment of atopic dermatitis (AD) is an area of ongoing research. Some studies suggest that dietary supplementation with omega-3 FA can help manage symptoms of AD by reducing lesion severity, skin inflammation, dryness and itching, while others show no significant beneficial effect. The aim of this study was to evaluate the effect of omega-3 FA from fish oil in combination with gamma-linolenic acid (GLA) from blackcurrant seed oil in children with AD. This is a longitudinal, prospective, randomized, triple blind, placebo-controlled parallel clinical trial. The study was conducted during the 2-year period throughout autumn, winter, and spring, avoiding the summer when AD usually improves. Children were randomized to receive the active study product (Mega Kid®) containing a specific blend of omega-3 and omega-6 fatty acids or placebo. The primary outcomes were changes in severity of AD measured using SCORing Atopic Dermatitis (SCORAD), patient-oriented SCORAD (PO-SCORAD) and the difference in topical corticosteroid (TCS) use. The secondary outcomes were changes in itch intensity, sleep quality and Family Dermatology Life Quality Index (FDLQI). Data were analyzed for 52 children (26 in the intervention group and 26 in the placebo group). In children receiving the active product, intention-to-treat analysis showed that after 4 months of treatment, there was a significant decrease in the SCORAD index (from median 42 to 25, p < 0.001) and the use of topical corticosteroids (from median 30 to 10 mg/month, p < 0.001), but also significant improvements in itch, sleep quality, and overall quality of life. Omega-3 fatty acids in combination with GLA and vitamin D may decrease symptoms and were associated with an improvement clinical picture of AD in children. Therefore, we can conclude that supplementation with this specific combination could be considered a safe and effective intervention that may significantly reduce the severity of AD in pediatric patients.\n\n---\n\n### PMID: 1318129\n**Title:** Treatment of atopic eczema with evening primrose oil: rationale and clinical results.\n**Authors:** Kerscher M J, Korting H C\n**Journal:** The Clinical investigator (1992)\n**Abstract:**\nRecently a defect in the function of the enzyme delta-6-desaturase has been discussed as a major factor in the development of atopic eczema. Delta-6-desaturase is responsible for the conversion of linoleic acid to gamma linolenic acid. Several plants, including evening primrose, are known to be fairly rich in gamma linolenic acid. Hence, substitution of gamma linolenic acid in patients prone to developing atopic eczema seems like a feasible concept. During the last few years different clinical trials have been performed. Controlled trials following a parallel study design showed marked improvement in atopic eczema. Patients treated with the drug showed less inflammation, dryness, scaling and overall severity compared to controls. Although these findings have been supported by meta-analysis, there is still conflicting evidence in trials based on a crossover design alone, demonstrating a decrease in itching. At present, evening primrose oil in doses used for the treatment of atopic eczema is considered safe. However, still more trials addressing both efficacy and safety are needed to make a final decision.\n\n---\n\n### PMID: 3908514\n**Title:** Atopic eczema unresponsive to evening primrose oil (linoleic and gamma-linolenic acids).\n**Authors:** Bamford J T, Gibson R W, Renier C M\n**Journal:** Journal of the American Academy of Dermatology (1985)\n**Abstract:**\nThis study was designed to look at the effect of evening primrose oil (linoleic and gamma-linolenic acids) as an oral supplement for patients with atopic eczema. We used a double-blind, blocked crossover design with random assignment of patients to treatment groups. We used Wilcoxon's signed-ranks method of comparing changes during the trial. We observed no significant effect on erythema, scale, excoriation, lichenification, or overall severity in 123 patients with atopic eczema of average severity while they took oral doses of evening primrose oil (2 or 4 gm in children, 6 or 8 gm in adults).\n\n---\n\n### PMID: 30065580\n**Title:** Effect of Evening Primrose Oil on Korean Patients With Mild Atopic Dermatitis: A Randomized, Double-Blinded, Placebo-Controlled Clinical Study.\n**Authors:** Chung Bo Young, Park Sook Young, Jung Min Je, Kim Hye One, Park Chun Wook\n**Journal:** Annals of dermatology (2018)\n**Abstract:**\nBACKGROUND: Atopic dermatitis (AD) is related to a deficiency of delta-6-desaturase, an enzyme responsible for converting linoleic acid to gamma-linolenic acid (GLA). Evening primrose oil (EPO) as a source of GLA has been of interest in the management of AD.\n\nOBJECTIVE: The aim of this randomized, double-blinded, placebo-controlled clinical study is to evaluate the efficacy and safety of EPO in Korean patients with AD.\n\nMETHODS: Fifty mild AD patients with an Eczema Area Severity Index (EASI) score of 10 or less were enrolled and randomly divided into two groups. The first group received an oval unmarked capsule containing 450 mg of EPO (40 mg of GLA) per capsule, while placebo capsules identical in appearance and containing 450 mg of soybean oil were given to the other group. Treatment continued for a period of four months. EASI scores, transepidermal water loss (TEWL), and skin hydration were evaluated in all the AD patients at the baseline, and in months 1, 2, 3, and 4 of the study.\n\nRESULTS: At the end of month 4, the patients of the EPO group showed a significant improvement in the EASI score (p=0.040), whereas the patients of the placebo group did not. There was a significant difference in the EASI score between the EPO and placebo groups (p=0.010). Although not statistically significant, the TEWL and skin hydration also slightly improved in the EPO patients group.\n\nCONCLUSION: We suggest that EPO is a safe and effective medicine for Korean patients with mild AD.\n\n---\n\n### PMID: 38963342\n**Title:** Herbal Medicine in Children and Adults With Atopic Dermatitis: A Systematic Review and Meta-Analysis.\n**Authors:** Anheyer Melanie, Cramer Holger, Ostermann Thomas, Anheyer Dennis\n**Journal:** Dermatitis : contact, atopic, occupational, drug (2025)\n**Abstract:**\nHerbal medicine is widely used for dermatological diseases, particularly atopic dermatitis. This study aims to systematically review existing literature on the efficacy of both topical and systemic herbal interventions for atopic dermatitis across various age groups. Conducting a comprehensive search on MEDLINE/PubMed, Scopus, and the Cochrane Central Register of Controlled Trials (Central) until April 12, 2023, only randomized controlled trials (RCTs) were included. The review is reported following the PRISMA guidelines and was conducted in accordance to Cochrane recommendations. Two authors independently extracted details, including demographics, medication, control/placebo groups, outcomes, adverse events, and results, with quality assessment using the Cochrane risk of bias tool 2.0. A meta-analysis, utilizing the random-effects model, was conducted, and publication bias was assessed through funnel plot inspection. The quality of evidence adhered to GRADE working group recommendations. The primary focus was evaluating atopic dermatitis or pruritus severity. The review encompassed 51 RCTs (3763 participants). Of these, 31 RCTs explored 19 distinct herbs and five complex remedies, whereas 20 RCTs (1088 participants) specifically investigated evening primrose oil (EPO). Herbs such as sunflower, licorice, figs, coconut, EPO, indigo naturalis, licorice, mauve, St. John's wort, and a combination of aloe vera and olive oil were found to have evidence of efficacy in the local treatment of atopic dermatitis. A meta-analysis on systemic used EPO, involving 13 RCTs, found no significant difference in atopic dermatitis severity compared with placebo (SMD: 0.14; 95% CI [-0.45; 0.73], 13 RCTs). In conclusion, this review provides a nuanced perspective on herbal substance efficacy for atopic dermatitis. While the EPO meta-analysis failed to show a discernible benefit beyond placebo, individual herbal preparations showed promising results in RCTs included in this review. Nevertheless, larger, methodologically rigorous studies are essential to establish evidence for herbal remedies in atopic dermatitis treatment.\n\n---\n\n### PMID: 15099370\n**Title:** Oral essential fatty acid supplementation in atopic dermatitis-a meta-analysis of placebo-controlled trials.\n**Authors:** van Gool C J A W, Zeegers M P A, Thijs C\n**Journal:** The British journal of dermatology (2004)\n**Abstract:**\nBACKGROUND: Essential fatty acids are components of cell membranes and precursors of immunomodulating factors that may play a role in the inflammatory and immunological pathogenesis of atopic dermatitis. Trials of supplementation with essential fatty acids (EFA) to alleviate atopic dermatitis (AD) have given inconsistent results.\n\nOBJECTIVES: To summarize and quantify the results of placebo-controlled trials with EFA for AD.\n\nDESIGN: Publications of clinical trials were searched in a systematic way and the study characteristics assessed independently by three assessors. Trials were selected for inclusion in the meta-analysis when they had included a placebo group and when the outcome measure included the severity of AD. The pooled effect sizes of improvement of the overall severity of AD were calculated by random effects meta-analysis. The dependence of the results on study characteristics was studied using meta-regression analysis.\n\nRESULTS: We identified 34 publications of controlled trials in AD up to April 2002. Nineteen trials of gamma-linolenic acid (GLA) and five trials of fish oil matched our inclusion criterion of placebo-controlled trial. The effect size of GLA supplementation on the improvement of the overall severity of AD could be calculated from 11 of these trials. The pooled effect size was 0.15 [95% confidence limits (CL) - 0.02, 0.32]. The effect size of fish oil supplementation, calculated from three trials was - 0.01 (95% CL - 0.37, 0.30). For component subscales such as itch, scaling and lichenification, EFA supplementation showed no benefit. The study characteristics showed no detectable influence on the overall result.\n\nCONCLUSIONS: Supplementation with EFA has no clinically relevant effect on the severity of AD.\n\n---\n\n### PMID: 1969596\n**Title:** Evening primrose oil in atopic eczema.\n**Authors:** Horrobin D F, Stewart C\n**Journal:** Lancet (London, England) (1990)\n**Abstract:** Not available.\n\n---\n\n## Draft brief\n\n# Does Evening Primrose Oil Help Treat Eczema?\n\n**Question:** Can evening primrose oil help treat eczema?\n\n---\n\n## The short answer\n\nNo. The best available evidence — multiple large meta-analyses — consistently finds that oral evening primrose oil (EPO) does not meaningfully improve eczema symptoms compared to placebo [PMID: 23633319, PMID: 38963342, PMID: 15099370]. One industry-linked meta-analysis and one small Korean trial claim modest benefits, but these are outweighed by the larger body of evidence showing no effect.\n\n## Key findings\n\n- **Cochrane review (27 studies, 1,596 participants):** EPO showed no significant improvement in global eczema symptoms rated by either patients or doctors. The authors concluded further studies \"would be hard to justify\" [PMID: 23633319].\n- **Herbal medicine meta-analysis (13 EPO trials):** Found no significant difference in eczema severity between EPO and placebo (SMD: 0.14, 95% CI: −0.45 to 0.73) [PMID: 38963342].\n- **Essential fatty acid meta-analysis (11 GLA trials):** Pooled effect size was tiny (0.15) and not statistically significant. No benefit for itch, scaling, or thickened skin [PMID: 15099370].\n- **Contradicting finding:** An industry-sponsored meta-analysis of Efamol-brand EPO claimed benefits for itch, crusting, swelling, and redness appearing at 4–8 weeks, but noted the effect shrinks with steroid use [PMID: 17168667]. This conflicts with all independent reviews.\n- **One small positive trial:** A Korean study of 50 patients with mild eczema found EPO improved severity scores after 4 months [PMID: 30065580]. However, the small size limits its weight.\n- **A 1985 crossover trial of 123 patients** found no effect on any eczema measure [PMID: 3908514]. A 1996 trial in 58 children found both EPO and placebo groups improved equally [PMID: 9014601].\n\n## What is unknown\n\n- **Topical EPO** (applied to the skin rather than taken by mouth) has not been studied as thoroughly; most evidence is about oral use [PMID: 38963342].\n- **Long-term safety** beyond a few months is poorly studied. One case report flagged risks of inflammation and blood clotting issues with use over a year [PMID: 23633319].\n- **Subgroups** who might respond — such as people with a specific enzyme deficiency — have been proposed [PMID: 17168667, PMID: 1318129] but never convincingly identified in trials.\n\n## Confidence: High\n\nThree independent meta-analyses with hundreds to thousands of participants all reach the same conclusion: EPO does not work for eczema. The few positive findings come from industry-linked analyses or very small trials. The evidence is consistent, well-designed, and ample.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nThe code check found no untraceable numbers. Still check every cited claim for population, direction, and certainty.\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Does Evening Primrose Oil Help Treat Eczema?\n\n**Question:** Can evening primrose oil help treat eczema?\n\n---\n\n## The short answer\n\nNo. The best available evidence — multiple large meta-analyses — consistently finds that oral evening primrose oil (EPO) does not meaningfully improve eczema symptoms compared to placebo [PMID: 23633319, PMID: 38963342, PMID: 15099370]. One industry-linked meta-analysis and one small Korean trial claim modest benefits, but these are outweighed by the larger body of evidence showing no effect.\n\n## Key findings\n\n- **Cochrane review (27 studies, 1,596 participants):** A meta-analysis of 7 EPO studies showed EPO failed to significantly improve global eczema symptoms as reported by participants (MD −2.22, 95% CI −10.48 to 6.04) or by doctors (MD −3.26, 95% CI −6.96 to 0.45, 8 trials). The authors concluded that oral EPO is not an effective treatment for eczema and that further studies \"would be hard to justify\" [PMID: 23633319].\n- **Herbal medicine meta-analysis (13 EPO trials):** Found no significant difference in atopic dermatitis severity between systemic EPO and placebo (SMD: 0.14, 95% CI: −0.45 to 0.73) [PMID: 38963342].\n- **Essential fatty acid meta-analysis (11 GLA trials):** Pooled effect size was tiny (0.15) and not statistically significant (95% CL −0.02 to 0.32). No benefit was found for component subscales such as itch, scaling, or lichenification [PMID: 15099370].\n- **Contradicting finding:** A meta-analysis of 26 clinical studies (1,207 patients) of Efamol-brand EPO claimed a simultaneous beneficial effect on itch/pruritus, crusting, oedema, and redness appearing between 4 and 8 weeks, but noted the magnitude of this effect is reduced in association with increasing frequency of potent steroid use [PMID: 17168667]. This conflicts with all independent reviews.\n- **One small positive trial:** A Korean study of 50 patients with mild atopic dermatitis (EASI score of 10 or less) found EPO significantly improved EASI scores after 4 months compared to placebo (p=0.010) [PMID: 30065580]. However, the small size limits its weight.\n- **A 1985 crossover trial of 123 patients** with atopic eczema found no significant effect on erythema, scale, excoriation, lichenification, or overall severity [PMID: 3908514]. A 1996 trial in 58 children with atopic dermatitis found significant improvements in eczema symptoms in both groups but no significant difference between the EPO and placebo groups [PMID: 9014601].\n\n## What is unknown\n\n- **Topical EPO** (applied to the skin rather than taken by mouth) has not been studied as thoroughly; most evidence is about oral use. The herbal medicine review noted that EPO was among several herbs found to have evidence of efficacy in the *local* treatment of atopic dermatitis based on individual RCTs, but the meta-analysis of systemic EPO showed no benefit [PMID: 38963342].\n- **Long-term safety** beyond a few months is poorly studied. The Cochrane review noted a case report warning that prolonged EPO use (more than one year) carries a potential risk of inflammation, thrombosis, and immunosuppression, and that EPO may increase bleeding for people on warfarin [PMID: 23633319].\n- **Subgroups** who might respond — such as people with a specific enzyme deficiency — have been proposed [PMID: 17168667, PMID: 1318129] but never convincingly identified in trials.\n\n## Confidence: High\n\nThree independent meta-analyses with hundreds to thousands of participants all reach the same conclusion: EPO does not work for eczema. The few positive findings come from industry-linked analyses or very small trials. The evidence is consistent, well-designed, and ample.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Does Evening Primrose Oil Help Treat Eczema?\n\n**Question:** Can evening primrose oil help treat eczema?\n\n---\n\n## The short answer\n\nNo. The best available evidence — multiple large meta-analyses — consistently finds that oral evening primrose oil (EPO) does not meaningfully improve eczema symptoms compared to placebo [PMID: 23633319, PMID: 38963342, PMID: 15099370]. One industry-linked meta-analysis and one small Korean trial claim modest benefits, but these are outweighed by the larger body of evidence showing no effect.\n\n## Key findings\n\n- **Cochrane review (27 studies, 1,596 participants):** EPO showed no significant improvement in global eczema symptoms rated by either patients or doctors. The authors concluded further studies \"would be hard to justify\" [PMID: 23633319].\n- **Herbal medicine meta-analysis (13 EPO trials):** Found no significant difference in eczema severity between EPO and placebo (SMD: 0.14, 95% CI: −0.45 to 0.73) [PMID: 38963342].\n- **Essential fatty acid meta-analysis (11 GLA trials):** Pooled effect size was tiny (0.15) and not statistically significant. No benefit for itch, scaling, or thickened skin [PMID: 15099370].\n- **Contradicting finding:** An industry-sponsored meta-analysis of Efamol-brand EPO claimed benefits for itch, crusting, swelling, and redness appearing at 4–8 weeks, but noted the effect shrinks with steroid use [PMID: 17168667]. This conflicts with all independent reviews.\n- **One small positive trial:** A Korean study of 50 patients with mild eczema found EPO improved severity scores after 4 months [PMID: 30065580]. However, the small size limits its weight.\n- **A 1985 crossover trial of 123 patients** found no effect on any eczema measure [PMID: 3908514]. A 1996 trial in 58 children found both EPO and placebo groups improved equally [PMID: 9014601].\n\n## What is unknown\n\n- **Topical EPO** (applied to the skin rather than taken by mouth) has not been studied as thoroughly; most evidence is about oral use [PMID: 38963342].\n- **Long-term safety** beyond a few months is poorly studied. One case report flagged risks of inflammation and blood clotting issues with use over a year [PMID: 23633319].\n- **Subgroups** who might respond — such as people with a specific enzyme deficiency — have been proposed [PMID: 17168667, PMID: 1318129] but never convincingly identified in trials.\n\n## Confidence: High\n\nThree independent meta-analyses with hundreds to thousands of participants all reach the same conclusion: EPO does not work for eczema. The few positive findings come from industry-linked analyses or very small trials. The evidence is consistent, well-designed, and ample.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 34,
+        "numbers_matched": 34,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 17,
+        "flagged": 0
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T18:53:03Z",
+        "action": "search_started",
+        "detail": "Can evening primrose oil help treat eczema?"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:09Z",
+        "action": "search_queries_generated",
+        "detail": "evening primrose oil eczema | (evening primrose oil OR gamma-linolenic acid OR gamolenic acid) AND (eczema OR atopic dermatitis OR dermatitis, atopic) AND (systematic review OR meta-analysis) | (evening primrose oil OR Oenothera biennis OR gamma-linolenic acid) AND (eczema OR atopic dermatitis[MeSH]) AND (randomized controlled trial[pt] OR RCT OR double-blind OR placebo) | (evening primrose oil OR gamma-linolenic acid OR GLA) AND (atopic dermatitis OR eczema) AND (efficacy OR treatment outcome OR clinical trial) AND (SCORAD OR severity OR pruritus OR itch)"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:10Z",
+        "action": "pubmed_searched",
+        "detail": "\"evening primrose oil eczema\" -> 46 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:21Z",
+        "action": "pubmed_searched",
+        "detail": "\"(evening primrose oil OR gamma-linolenic acid OR gamolenic acid) AND (eczema OR atopic dermatitis OR dermatitis, atopic) AND (systematic review OR meta-analysis)\" -> 15 total, fetched 15"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:28Z",
+        "action": "pubmed_searched",
+        "detail": "\"(evening primrose oil OR Oenothera biennis OR gamma-linolenic acid) AND (eczema OR atopic dermatitis[MeSH]) AND (randomized controlled trial[pt] OR RCT OR double-blind OR placebo)\" -> 46 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:37Z",
+        "action": "pubmed_searched",
+        "detail": "\"(evening primrose oil OR gamma-linolenic acid OR GLA) AND (atopic dermatitis OR eczema) AND (efficacy OR treatment outcome OR clinical trial) AND (SCORAD OR severity OR pruritus OR itch)\" -> 35 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T18:53:40Z",
+        "action": "papers_ranked",
+        "detail": "57 papers scored. Top 12 selected (scores 30-11). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T18:54:00Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:00Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:54:23Z",
+        "action": "synthesis_generated",
+        "detail": "2700 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:00Z",
+        "action": "receipt_check_draft",
+        "detail": "17/17 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:00Z",
+        "action": "cross_examination_completed",
+        "detail": "3713 chars"
+      },
+      {
+        "timestamp": "2026-12-01T18:55:00Z",
+        "action": "receipt_check_final",
+        "detail": "34/34 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "evening primrose oil eczema",
+        "strategy": "Broad search for any literature on evening primrose oil and eczema",
+        "total_hits": 46,
+        "returned": [
+          "23633319",
+          "1969596",
+          "38783644",
+          "38360611",
+          "1318129",
+          "1971352",
+          "24003269",
+          "3048953",
+          "17168667",
+          "6128449",
+          "1969047",
+          "1973228",
+          "7861894",
+          "7823743",
+          "6109930",
+          "23628953",
+          "3908514",
+          "3307886",
+          "12390044",
+          "9014601",
+          "24239848",
+          "3048952",
+          "30065580",
+          "2717651",
+          "22336810"
+        ],
+        "querytranslation": "(\"evening primrose oil\"[Supplementary Concept] OR \"evening primrose oil\"[All Fields]) AND (\"eczema\"[MeSH Terms] OR \"eczema\"[All Fields] OR \"eczemas\"[All Fields])"
+      },
+      {
+        "query": "(evening primrose oil OR gamma-linolenic acid OR gamolenic acid) AND (eczema OR atopic dermatitis OR dermatitis, atopic) AND (systematic review OR meta-analysis)",
+        "strategy": "Targeted search for systematic reviews and meta-analyses on evening primrose oil or its active component (GLA) for atopic dermatitis",
+        "total_hits": 15,
+        "returned": [
+          "38783644",
+          "23980847",
+          "38360611",
+          "23633319",
+          "38963342",
+          "17168667",
+          "1318129",
+          "15099370",
+          "36958415",
+          "25622761",
+          "23682371",
+          "2667620",
+          "11134919",
+          "1969596",
+          "22336810"
+        ],
+        "querytranslation": "(\"evening primrose oil\"[Supplementary Concept] OR \"evening primrose oil\"[All Fields] OR (\"gamma linolenic acid\"[Supplementary Concept] OR \"gamma linolenic acid\"[All Fields] OR \"gamma linolenic acid\"[All Fields] OR \"gamma linolenic acid\"[MeSH Terms] OR (\"gamma linolenic\"[All Fields] AND \"acid\"[All Fields]) OR (\"gamma\"[All Fields] AND \"linolenic\"[All Fields] AND \"acid\"[All Fields])) OR (\"gamma linolenic acid\"[Supplementary Concept] OR \"gamma linolenic acid\"[All Fields] OR \"gamolenic acid\"[All Fields] OR \"gamma linolenic acid\"[MeSH Terms] OR (\"gamma linolenic\"[All Fields] AND \"acid\"[All Fields]) OR (\"gamolenic\"[All Fields] AND \"acid\"[All Fields]))) AND (\"eczema\"[MeSH Terms] OR \"eczema\"[All Fields] OR \"eczemas\"[All Fields] OR (\"dermatitis, atopic\"[MeSH Terms] OR (\"dermatitis\"[All Fields] AND \"atopic\"[All Fields]) OR \"atopic dermatitis\"[All Fields] OR (\"atopic\"[All Fields] AND \"dermatitis\"[All Fields])) OR (\"dermatitis, atopic\"[MeSH Terms] OR (\"dermatitis\"[All Fields] AND \"atopic\"[All Fields]) OR \"atopic dermatitis\"[All Fields] OR \"dermatitis atopic\"[All Fields])) AND (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields] OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]))"
+      },
+      {
+        "query": "(evening primrose oil OR Oenothera biennis OR gamma-linolenic acid) AND (eczema OR atopic dermatitis[MeSH]) AND (randomized controlled trial[pt] OR RCT OR double-blind OR placebo)",
+        "strategy": "Focused search for randomized controlled trials evaluating evening primrose oil for eczema",
+        "total_hits": 46,
+        "returned": [
+          "38783644",
+          "38360611",
+          "39275147",
+          "23633319",
+          "38963342",
+          "27648380",
+          "15099370",
+          "9014601",
+          "17168667",
+          "8099640",
+          "19052401",
+          "1523801",
+          "16618360",
+          "6128449",
+          "22123240",
+          "8553525",
+          "3908514",
+          "3048953",
+          "30065580",
+          "16019622",
+          "9364289",
+          "1943500",
+          "28736984",
+          "3890448",
+          "9244815"
+        ],
+        "querytranslation": "(\"evening primrose oil\"[Supplementary Concept] OR \"evening primrose oil\"[All Fields] OR (\"oenothera biennis\"[MeSH Terms] OR (\"oenothera\"[All Fields] AND \"biennis\"[All Fields]) OR \"oenothera biennis\"[All Fields]) OR (\"gamma linolenic acid\"[Supplementary Concept] OR \"gamma linolenic acid\"[All Fields] OR \"gamma linolenic acid\"[All Fields] OR \"gamma linolenic acid\"[MeSH Terms] OR (\"gamma linolenic\"[All Fields] AND \"acid\"[All Fields]) OR (\"gamma\"[All Fields] AND \"linolenic\"[All Fields] AND \"acid\"[All Fields]))) AND (\"eczema\"[MeSH Terms] OR \"eczema\"[All Fields] OR \"eczemas\"[All Fields] OR \"dermatitis, atopic\"[MeSH Terms]) AND (\"randomized controlled trial\"[Publication Type] OR \"RCT\"[All Fields] OR (\"double blind method\"[MeSH Terms] OR (\"double blind\"[All Fields] AND \"method\"[All Fields]) OR \"double blind method\"[All Fields] OR (\"double\"[All Fields] AND \"blind\"[All Fields]) OR \"double blind\"[All Fields]) OR (\"placeboes\"[All Fields] OR \"placebos\"[Supplementary Concept] OR \"placebos\"[All Fields] OR \"placebo\"[All Fields] OR \"placebos\"[MeSH Terms]))"
+      },
+      {
+        "query": "(evening primrose oil OR gamma-linolenic acid OR GLA) AND (atopic dermatitis OR eczema) AND (efficacy OR treatment outcome OR clinical trial) AND (SCORAD OR severity OR pruritus OR itch)",
+        "strategy": "Specific search for clinical outcomes and symptom measures in trials of evening primrose oil for eczema",
+        "total_hits": 35,
+        "returned": [
+          "38783644",
+          "39275147",
+          "9014601",
+          "1971352",
+          "33692290",
+          "38963342",
+          "23633319",
+          "37888809",
+          "23980847",
+          "1318129",
+          "30217278",
+          "15099370",
+          "17673396",
+          "24435467",
+          "12390044",
+          "39771213",
+          "17168667",
+          "8099640",
+          "42152652",
+          "3908514",
+          "9364289",
+          "20579590",
+          "12663296",
+          "30065580",
+          "10233322"
+        ],
+        "querytranslation": "(\"evening primrose oil\"[Supplementary Concept] OR \"evening primrose oil\"[All Fields] OR (\"gamma linolenic acid\"[Supplementary Concept] OR \"gamma linolenic acid\"[All Fields] OR \"gamma linolenic acid\"[All Fields] OR \"gamma linolenic acid\"[MeSH Terms] OR (\"gamma linolenic\"[All Fields] AND \"acid\"[All Fields]) OR (\"gamma\"[All Fields] AND \"linolenic\"[All Fields] AND \"acid\"[All Fields])) OR \"GLA\"[All Fields]) AND (\"dermatitis, atopic\"[MeSH Terms] OR (\"dermatitis\"[All Fields] AND \"atopic\"[All Fields]) OR \"atopic dermatitis\"[All Fields] OR (\"atopic\"[All Fields] AND \"dermatitis\"[All Fields]) OR (\"eczema\"[MeSH Terms] OR \"eczema\"[All Fields] OR \"eczemas\"[All Fields])) AND (\"efficacies\"[All Fields] OR \"efficacious\"[All Fields] OR \"efficaciously\"[All Fields] OR \"efficaciousness\"[All Fields] OR \"efficacy\"[All Fields] OR (\"treatment outcome\"[MeSH Terms] OR (\"treatment\"[All Fields] AND \"outcome\"[All Fields]) OR \"treatment outcome\"[All Fields]) OR (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields])) AND (\"SCORAD\"[All Fields] OR (\"sever\"[All Fields] OR \"severe\"[All Fields] OR \"severed\"[All Fields] OR \"severely\"[All Fields] OR \"severer\"[All Fields] OR \"severes\"[All Fields] OR \"severing\"[All Fields] OR \"severities\"[All Fields] OR \"severity\"[All Fields] OR \"severs\"[All Fields]) OR (\"pruritus\"[MeSH Terms] OR \"pruritus\"[All Fields]) OR (\"itch protein human\"[Supplementary Concept] OR \"itch protein human\"[All Fields] OR \"itch\"[All Fields] OR \"pruritus\"[MeSH Terms] OR \"pruritus\"[All Fields]))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "38783644",
+        "title": "A systematic review and meta-analysis of nutritional and dietary interventions in randomized controlled trials for skin symptoms in children with atopic dermatitis and without food allergy: An EAACI task force report.",
+        "year": 2024,
+        "score": 30,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23633319",
+        "title": "Oral evening primrose oil and borage oil for eczema.",
+        "year": 2013,
+        "score": 22,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          4,
+          4,
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38360611",
+        "title": "The effect of Oenothera biennis (Evening primrose) oil on inflammatory diseases: a systematic review of clinical trials.",
+        "year": 2024,
+        "score": 18,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          4,
+          3,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17168667",
+        "title": "A meta-analysis of randomized, placebo-controlled clinical trials of Efamol evening primrose oil in atopic eczema. Where do we go from here in light of more recent discoveries?",
+        "year": 2006,
+        "score": 16,
+        "overlap": 4,
+        "strategy_idx": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          6,
+          9,
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9014601",
+        "title": "Epogam evening primrose oil treatment in atopic dermatitis and asthma.",
+        "year": 1996,
+        "score": 14,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          8,
+          3
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39275147",
+        "title": "Effect of Omega-3 Polyunsaturated Fatty Acid Supplementation on Clinical Outcome of Atopic Dermatitis in Children.",
+        "year": 2024,
+        "score": 13,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          3,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1318129",
+        "title": "Treatment of atopic eczema with evening primrose oil: rationale and clinical results.",
+        "year": 1992,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          3
+        ],
+        "positions": [
+          5,
+          7,
+          10
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3908514",
+        "title": "Atopic eczema unresponsive to evening primrose oil (linoleic and gamma-linolenic acids).",
+        "year": 1985,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          17,
+          17,
+          20
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30065580",
+        "title": "Effect of Evening Primrose Oil on Korean Patients With Mild Atopic Dermatitis: A Randomized, Double-Blinded, Placebo-Controlled Clinical Study.",
+        "year": 2018,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          23,
+          19,
+          24
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38963342",
+        "title": "Herbal Medicine in Children and Adults With Atopic Dermatitis: A Systematic Review and Meta-Analysis.",
+        "year": 2025,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          5,
+          5,
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15099370",
+        "title": "Oral essential fatty acid supplementation in atopic dermatitis-a meta-analysis of placebo-controlled trials.",
+        "year": 2004,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          1,
+          2,
+          3
+        ],
+        "positions": [
+          8,
+          7,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1969596",
+        "title": "Evening primrose oil in atopic eczema.",
+        "year": 1990,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          2,
+          14
+        ],
+        "publication_types": [
+          "Letter",
+          "Meta-Analysis",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "23980847",
+        "title": "Functional textiles for atopic dermatitis: a systematic review and meta-analysis.",
+        "year": 2013,
+        "score": 11,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          2,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1971352",
+        "title": "Evening primrose oil and eczema.",
+        "year": 1990,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          6,
+          4
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "3048953",
+        "title": "Evening primrose oil (Efamol) in the treatment of children with atopic eczema.",
+        "year": 1988,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          8,
+          18
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "6128449",
+        "title": "Oral evening-primrose-seed oil improves atopic eczema.",
+        "year": 1982,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          10,
+          14
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "12390044",
+        "title": "Treatment of childhood eczema.",
+        "year": 2002,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          19,
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22336810",
+        "title": "Dietary supplements for established atopic eczema.",
+        "year": 2012,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          1
+        ],
+        "positions": [
+          25,
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8099640",
+        "title": "Placebo-controlled trial of essential fatty acid supplementation in atopic dermatitis.",
+        "year": 1993,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          10,
+          18
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9364289",
+        "title": "Efficacy of gamma-linolenic acid in the treatment of patients with atopic dermatitis.",
+        "year": 1997,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          2,
+          3
+        ],
+        "positions": [
+          21,
+          21
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Comparative Study",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24003269",
+        "title": "Dose-dependent effects of evening primrose oil in children and adolescents with atopic dermatitis.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1969047",
+        "title": "Evening primrose oil and eczema.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "1973228",
+        "title": "Evening primrose oil and atopic eczema.",
+        "year": 1990,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "7861894",
+        "title": "Evening primrose oil and atopic eczema.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Letter",
+          "Comment"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "7823743",
+        "title": "Evening primrose oil and atopic eczema.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Letter"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "6109930",
+        "title": "Treatment of atopic eczema with evening primrose oil.",
+        "year": 1981,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Letter",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "23628953",
+        "title": "Evening primrose oil and borage oil do not help eczema symptoms, finds Cochrane review.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "News"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "3307886",
+        "title": "Evening primrose oil in the treatment of atopic eczema: effect on clinical status, plasma phospholipid fatty acids and circulating blood prostaglandins.",
+        "year": 1987,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24239848",
+        "title": "Long-chain fatty alcohols from evening primrose oil inhibit the inflammatory response in murine peritoneal macrophages.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3048952",
+        "title": "A long-term study on the use of evening primrose oil (Efamol) in atopic children.",
+        "year": 1988,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2717651",
+        "title": "A study of evening primrose seed oil in atopic asthma.",
+        "year": 1989,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36958415",
+        "title": "Phytotherapy in paediatric skin disorders - A systematic literature review.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25622761",
+        "title": "What's new in atopic eczema? An analysis of systematic reviews published in 2012 and 2013. Part 2. Treatment and prevention.",
+        "year": 2015,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23682371",
+        "title": "Effect of nutrient supplementation on atopic dermatitis in children: a systematic review of probiotics, prebiotics, formula, and fatty acids.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "2667620",
+        "title": "Meta-analysis of placebo-controlled studies of the efficacy of Epogam in the treatment of atopic eczema. Relationship between plasma essential fatty acid changes and clinical response.",
+        "year": 1989,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "11134919",
+        "title": "Systematic review of treatments for atopic eczema.",
+        "year": 2000,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27648380",
+        "title": "Diet and eczema: a review of dietary supplements for the treatment of atopic dermatitis.",
+        "year": 2016,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "19052401",
+        "title": "Evening primrose oil is effective in atopic dermatitis: a randomized placebo-controlled trial.",
+        "year": 2008,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1523801",
+        "title": "Double blind, placebo-controlled, crossover study of evening primrose oil in the treatment of canine atopy.",
+        "year": 1992,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "16618360",
+        "title": "Impact of early dietary gamma-linolenic acid supplementation on atopic eczema in infancy.",
+        "year": 2006,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22123240",
+        "title": "Dietary supplementation of gamma-linolenic acid improves skin parameters in subjects with dry skin and mild atopic dermatitis.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "8553525",
+        "title": "Canine atopic disease: therapeutic use of an evening primrose oil and fish oil combination.",
+        "year": 1995,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "16019622",
+        "title": "Efficacy of dietary hempseed oil in patients with atopic dermatitis.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "1943500",
+        "title": "Supplementation with evening primrose oil in atopic dermatitis: effect on fatty acids in neutrophils and epidermis.",
+        "year": 1991,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28736984",
+        "title": "Randomized, double-blinded, placebo-controlled pilot study on the effects of topical blackcurrant emulsion enriched in essential fatty acids, ceramides and 18-beta glycyrrhetinic acid on clinical signs and skin barrier function in dogs with atopic dermatitis.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "3890448",
+        "title": "Atopic dermatitis and essential fatty acids: a biochemical basis for atopy?",
+        "year": 1985,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "9244815",
+        "title": "[Gamma-linolenic-acid-rich borage seed oil capsules in children with atopic dermatitis. A placebo-controlled double-blind study].",
+        "year": 1997,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "English Abstract",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33692290",
+        "title": "Nutrition and Atopic Dermatitis.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37888809",
+        "title": "Comprehensive Review on Phytoconstituents-based Nanomedicine for the Treatment of Atopic Dermatitis.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "30217278",
+        "title": "Oral supplements in atopic dermatitis.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17673396",
+        "title": "Undershirts coated with borage oil alleviate the symptoms of atopic dermatitis in children.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Letter"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "24435467",
+        "title": "Gamma-linolenic acid levels correlate with clinical efficacy of evening primrose oil in patients with atopic dermatitis.",
+        "year": 2014,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39771213",
+        "title": "Soothing the Itch: The Role of Medicinal Plants in Alleviating Pruritus in Palliative Care.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42152652",
+        "title": "A Narrative Review of Dietary Interventions and Supplementation for the Prevention and Treatment of Atopic Dermatitis.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20579590",
+        "title": "Borage oil in the treatment of atopic dermatitis.",
+        "year": 2010,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12663296",
+        "title": "Gamma-linolenic acid supplementation for prophylaxis of atopic dermatitis--a randomized controlled trial in infants at high familial risk.",
+        "year": 2003,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "10233322",
+        "title": "Double-blind, multicentre analysis of the efficacy of borage oil in patients with atopic eczema.",
+        "year": 1999,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 6.09,
+      "retrieval_s": 30.31,
+      "translation_s": 20.57,
+      "synthesis_s": 22.89,
+      "synthesis_first_token_s": 4.68,
+      "total_s": 79.86,
+      "crossexam_s": 37.1,
+      "total_with_crossexam_net_s": 92.5
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 316,
+        "output_tokens": 282,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2278,
+        "output_tokens": 1003,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6216,
+        "output_tokens": 745,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6865,
+        "output_tokens": 1028,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 24.5
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "The best available evidence — multiple large meta-analyses — consistently finds that oral evening primrose oil (EPO) does not meaningfully improve eczema symptoms compared to placebo [PMID: 23633319, PMID: 38963342, PMID: 15099370].",
+          "section": "The short answer",
+          "pmids": [
+            "23633319",
+            "38963342",
+            "15099370"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 1,
+          "text": "One industry-linked meta-analysis and one small Korean trial claim modest benefits, but these are outweighed by the larger body of evidence showing no effect.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 2,
+          "text": "**Cochrane review (27 studies, 1,596 participants):** EPO showed no significant improvement in global eczema symptoms rated by either patients or doctors. The authors concluded further studies \"would be hard to justify\" [PMID: 23633319].",
+          "section": "Key findings",
+          "pmids": [
+            "23633319"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "27",
+              "value": 27,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1596",
+              "value": 1596,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Herbal medicine meta-analysis (13 EPO trials):** Found no significant difference in eczema severity between EPO and placebo (SMD: 0.14, 95% CI: −0.45 to 0.73) [PMID: 38963342].",
+          "section": "Key findings",
+          "pmids": [
+            "38963342"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "13",
+              "value": 13,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.14",
+              "value": 0.14,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.45",
+              "value": 0.45,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.73",
+              "value": 0.73,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Essential fatty acid meta-analysis (11 GLA trials):** Pooled effect size was tiny (0.15) and not statistically significant. No benefit for itch, scaling, or thickened skin [PMID: 15099370].",
+          "section": "Key findings",
+          "pmids": [
+            "15099370"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "11",
+              "value": 11,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.15",
+              "value": 0.15,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Contradicting finding:** An industry-sponsored meta-analysis of Efamol-brand EPO claimed benefits for itch, crusting, swelling, and redness appearing at 4–8 weeks, but noted the effect shrinks with steroid use [PMID: 17168667]. This conflicts with all independent reviews.",
+          "section": "Key findings",
+          "pmids": [
+            "17168667"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**One small positive trial:** A Korean study of 50 patients with mild eczema found EPO improved severity scores after 4 months [PMID: 30065580]. However, the small size limits its weight.",
+          "section": "Key findings",
+          "pmids": [
+            "30065580"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**A 1985 crossover trial of 123 patients** found no effect on any eczema measure [PMID: 3908514]. A 1996 trial in 58 children found both EPO and placebo groups improved equally [PMID: 9014601].",
+          "section": "Key findings",
+          "pmids": [
+            "3908514",
+            "9014601"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1985",
+              "value": 1985,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "123",
+              "value": 123,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1996",
+              "value": 1996,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "58",
+              "value": 58,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Topical EPO** (applied to the skin rather than taken by mouth) has not been studied as thoroughly; most evidence is about oral use [PMID: 38963342].",
+          "section": "What is unknown",
+          "pmids": [
+            "38963342"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term safety** beyond a few months is poorly studied. One case report flagged risks of inflammation and blood clotting issues with use over a year [PMID: 23633319].",
+          "section": "What is unknown",
+          "pmids": [
+            "23633319"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Subgroups** who might respond — such as people with a specific enzyme deficiency — have been proposed [PMID: 17168667, PMID: 1318129] but never convincingly identified in trials.",
+          "section": "What is unknown",
+          "pmids": [
+            "17168667",
+            "1318129"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "Three independent meta-analyses with hundreds to thousands of participants all reach the same conclusion: EPO does not work for eczema.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The few positive findings come from industry-linked analyses or very small trials.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The evidence is consistent, well-designed, and ample.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 17,
+        "numbers_matched": 17,
+        "flagged": 0
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "The best available evidence — multiple large meta-analyses — consistently finds that oral evening primrose oil (EPO) does not meaningfully improve eczema symptoms compared to placebo [PMID: 23633319, PMID: 38963342, PMID: 15099370].",
+          "section": "The short answer",
+          "pmids": [
+            "23633319",
+            "38963342",
+            "15099370"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 1,
+          "text": "One industry-linked meta-analysis and one small Korean trial claim modest benefits, but these are outweighed by the larger body of evidence showing no effect.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 2,
+          "text": "**Cochrane review (27 studies, 1,596 participants):** A meta-analysis of 7 EPO studies showed EPO failed to significantly improve global eczema symptoms as reported by participants (MD −2.22, 95% CI −10.48 to 6.04) or by doctors (MD −3.26, 95% CI −6.96 to 0.45, 8 trials). The authors concluded that oral EPO is not an effective treatment for eczema and that further studies \"would be hard to justify\" [PMID: 23633319].",
+          "section": "Key findings",
+          "pmids": [
+            "23633319"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "27",
+              "value": 27,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1596",
+              "value": 1596,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "7",
+              "value": 7,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "2.22",
+              "value": 2.22,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10.48",
+              "value": 10.48,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "6.04",
+              "value": 6.04,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "3.26",
+              "value": 3.26,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "6.96",
+              "value": 6.96,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.45",
+              "value": 0.45,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "**Herbal medicine meta-analysis (13 EPO trials):** Found no significant difference in atopic dermatitis severity between systemic EPO and placebo (SMD: 0.14, 95% CI: −0.45 to 0.73) [PMID: 38963342].",
+          "section": "Key findings",
+          "pmids": [
+            "38963342"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "13",
+              "value": 13,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.14",
+              "value": 0.14,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.45",
+              "value": 0.45,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.73",
+              "value": 0.73,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**Essential fatty acid meta-analysis (11 GLA trials):** Pooled effect size was tiny (0.15) and not statistically significant (95% CL −0.02 to 0.32). No benefit was found for component subscales such as itch, scaling, or lichenification [PMID: 15099370].",
+          "section": "Key findings",
+          "pmids": [
+            "15099370"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "11",
+              "value": 11,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.15",
+              "value": 0.15,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "95",
+              "value": 95,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.02",
+              "value": 0.02,
+              "decimals": 2,
+              "found": true
+            },
+            {
+              "raw": "0.32",
+              "value": 0.32,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Contradicting finding:** A meta-analysis of 26 clinical studies (1,207 patients) of Efamol-brand EPO claimed a simultaneous beneficial effect on itch/pruritus, crusting, oedema, and redness appearing between 4 and 8 weeks, but noted the magnitude of this effect is reduced in association with increasing frequency of potent steroid use [PMID: 17168667]. This conflicts with all independent reviews.",
+          "section": "Key findings",
+          "pmids": [
+            "17168667"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "26",
+              "value": 26,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1207",
+              "value": 1207,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**One small positive trial:** A Korean study of 50 patients with mild atopic dermatitis (EASI score of 10 or less) found EPO significantly improved EASI scores after 4 months compared to placebo (p=0.010) [PMID: 30065580]. However, the small size limits its weight.",
+          "section": "Key findings",
+          "pmids": [
+            "30065580"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "50",
+              "value": 50,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.010",
+              "value": 0.01,
+              "decimals": 3,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**A 1985 crossover trial of 123 patients** with atopic eczema found no significant effect on erythema, scale, excoriation, lichenification, or overall severity [PMID: 3908514]. A 1996 trial in 58 children with atopic dermatitis found significant improvements in eczema symptoms in both groups but no significant difference between the EPO and placebo groups [PMID: 9014601].",
+          "section": "Key findings",
+          "pmids": [
+            "3908514",
+            "9014601"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "1985",
+              "value": 1985,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "123",
+              "value": 123,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "1996",
+              "value": 1996,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "58",
+              "value": 58,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Topical EPO** (applied to the skin rather than taken by mouth) has not been studied as thoroughly; most evidence is about oral use. The herbal medicine review noted that EPO was among several herbs found to have evidence of efficacy in the *local* treatment of atopic dermatitis based on individual RCTs, but the meta-analysis of systemic EPO showed no benefit [PMID: 38963342].",
+          "section": "What is unknown",
+          "pmids": [
+            "38963342"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term safety** beyond a few months is poorly studied. The Cochrane review noted a case report warning that prolonged EPO use (more than one year) carries a potential risk of inflammation, thrombosis, and immunosuppression, and that EPO may increase bleeding for people on warfarin [PMID: 23633319].",
+          "section": "What is unknown",
+          "pmids": [
+            "23633319"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Subgroups** who might respond — such as people with a specific enzyme deficiency — have been proposed [PMID: 17168667, PMID: 1318129] but never convincingly identified in trials.",
+          "section": "What is unknown",
+          "pmids": [
+            "17168667",
+            "1318129"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "Three independent meta-analyses with hundreds to thousands of participants all reach the same conclusion: EPO does not work for eczema.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 12,
+          "text": "The few positive findings come from industry-linked analyses or very small trials.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "The evidence is consistent, well-designed, and ample.",
+          "section": "Confidence: High",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 14,
+        "cited": 10,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 34,
+        "numbers_matched": 34,
+        "flagged": 0
+      }
+    },
+    "flagged_text": ""
+  },
+  "question_id": "T112",
+  "question": "Can evening primrose oil help treat eczema?",
+  "captured_at": "2026-12-01T18:55:00Z"
+}

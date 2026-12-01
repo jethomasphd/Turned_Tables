@@ -1,55 +1,43 @@
 #!/usr/bin/env bash
 # ─────────────────────────────────────────────────────────────────────────────
-#  Reproduce the Tables Turned preprint.
+#  Rebuild the Tables Turned preprint.
 #
-#    ./run_all.sh            ANALYSIS mode (default, free, offline except npm/pip):
-#                            recompute every number, figure and the .docx from the
-#                            frozen data in data/. Output is identical to the paper.
+#    ./run_all.sh            ANALYSIS (default; free; no model calls)
+#                            Recompute every number and figure from the frozen data in
+#                            data/, then typeset Tables_Turned_preprint.pdf. Output matches
+#                            the published paper.
 #
-#    ./run_all.sh full       FULL mode: re-run all three arms and the audits against
-#                            live services (PubMed, Anthropic, web search), then rebuild.
-#                            Needs TT_WORKER_URL (a Tables Turned Worker) or ANTHROPIC_API_KEY.
-#                            Costs about USD 2.60 at list prices. Live systems change, so
-#                            the numbers will differ from the paper; the manuscript text
-#                            quotes the frozen values in data/metrics/summary.json and must
-#                            be updated by hand if you want it to describe a new run.
+#    ./run_all.sh full       FULL: re-run the evaluation study and its audit against live
+#                            services (PubMed, the model, web search), then rebuild.
+#                            Routes model calls through a Tables Turned Worker
+#                            (TT_WORKER_URL; defaults to the production Worker) or, if set,
+#                            ANTHROPIC_API_KEY. About 2,000 calls; throttled to the Worker's
+#                            15 per minute (≈2.5 h). Live systems change, so new numbers will
+#                            differ from the paper; the text updates itself from metrics.
 # ─────────────────────────────────────────────────────────────────────────────
 set -euo pipefail
 cd "$(dirname "$0")"
 MODE="${1:-analysis}"
 
-echo "▸ installing dependencies"
+echo "▸ dependencies"
 python3 -m pip install -q -r requirements.txt
-npm install --silent
 
 if [[ "$MODE" == "full" ]]; then
-  if [[ -z "${TT_WORKER_URL:-}" && -z "${ANTHROPIC_API_KEY:-}" ]]; then
-    echo "Set TT_WORKER_URL or ANTHROPIC_API_KEY for full mode." >&2; exit 1
-  fi
-  echo "▸ arm 1: Tables Turned (6 questions + 2 extra flagship replicates)"
-  python3 scripts/01_run_tables_turned.py
-  python3 scripts/01_run_tables_turned.py --only Q1 --replicates 2 --start-rep 2
-  echo "▸ arms 2-3: Claude free + modeled AI Overview"
-  python3 scripts/02_run_comparators.py
-  python3 scripts/02_run_comparators.py --only Q1 --replicates 2 --start-rep 2
-  echo "▸ audits (fresh reference extraction)"
-  rm -f data/comparators/*/claude_free_run_*_references.json
-  python3 scripts/03_audit_citations.py
-  echo "▸ references + live PubMed count"
-  python3 scripts/refs.py
-  echo "▸ interface screenshots (replayed session)"
-  python3 scripts/06_screenshots.py
+  echo "▸ evaluation: 50 TREC 2021 questions × 3 architectures"
+  rm -rf data/eval/tt data/eval/chat data/eval/web data/eval/audit
+  python3 scripts/eval_run.py --workers 9
+  echo "▸ audit (blinded judge + deterministic checks)"
+  python3 scripts/eval_audit.py --workers 6
+  echo "▸ interface replay for Figure 2"
+  python3 scripts/fig2_interface.py
 fi
 
-echo "▸ figures + metrics"
-python3 scripts/fig_architecture.py
-python3 scripts/04_analyze_and_plot.py
-echo "▸ building the .docx"
-node scripts/05_build_preprint.js
-
-if command -v soffice >/dev/null 2>&1; then
-  echo "▸ rendering PDF (LibreOffice Writer)"
-  soffice --headless --convert-to pdf --outdir . Tables_Turned_preprint.docx >/dev/null 2>&1 \
-    && echo "  wrote Tables_Turned_preprint.pdf" || echo "  PDF rendering skipped (LibreOffice Writer not available)"
-fi
+echo "▸ pilot metrics (frozen September 2026 data)"
+python3 scripts/pilot_analyze.py >/dev/null
+echo "▸ evaluation metrics + Figures 3–4"
+python3 scripts/eval_analyze.py
+echo "▸ Figure 1"
+python3 scripts/fig1_architecture.py
+echo "▸ typesetting (pandoc + headless Chromium)"
+python3 paper/build.py
 echo "✓ done"

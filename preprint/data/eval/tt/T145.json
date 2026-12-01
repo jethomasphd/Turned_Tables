@@ -1,0 +1,2658 @@
+{
+  "arm": "tt",
+  "tablet": {
+    "version": "2.1",
+    "title": "Can omega-3 treat borderline personality disorder in women?",
+    "session": {
+      "id": "a41f1e72-7cf9-4054-a9df-057671438925",
+      "created": "2026-12-01T19:11:54Z",
+      "sealed": "2026-12-01T19:14:27Z",
+      "status": "sealed"
+    },
+    "intent": {
+      "question": "Can omega-3 treat borderline personality disorder in women?",
+      "decision_context": ""
+    },
+    "search": {
+      "queries": [
+        {
+          "query": "omega-3 borderline personality disorder",
+          "strategy": "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder"
+        },
+        {
+          "query": "(omega-3 OR omega-3 fatty acids OR fish oil OR eicosapentaenoic acid OR docosahexaenoic acid OR EPA OR DHA) AND (borderline personality disorder OR BPD) AND (women OR female)",
+          "strategy": "Targeted search including omega-3 synonyms and limiting to female/women populations with BPD"
+        },
+        {
+          "query": "(omega-3 fatty acids OR fish oil OR polyunsaturated fatty acids OR PUFA OR EPA OR DHA) AND (borderline personality disorder) AND (randomized controlled trial OR RCT OR clinical trial OR meta-analysis OR systematic review)",
+          "strategy": "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD"
+        },
+        {
+          "query": "(omega-3 OR fish oil OR PUFA) AND (borderline personality disorder OR BPD OR personality disorders) AND (treatment OR therapy OR intervention OR supplementation) AND (aggression OR impulsivity OR mood OR emotion dysregulation)",
+          "strategy": "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+        }
+      ],
+      "total_papers_found": 12,
+      "papers_shown": 12
+    },
+    "papers": [
+      {
+        "pmid": "34004088",
+        "doi": "10.4088/JCP.20r13613",
+        "title": "Marine Omega-3 Fatty Acid Supplementation for Borderline Personality Disorder: A Meta-Analysis.",
+        "authors": [
+          "Karaszewska Dominika M",
+          "Ingenhoven Theo",
+          "Mocking Roel J T"
+        ],
+        "journal": "The Journal of clinical psychiatry",
+        "year": 2021,
+        "abstract": "OBJECTIVE: Several promising studies investigated marine omega-3 fatty acids (ie, fish oil) in borderline personality disorder (BPD), but overall effects remain unclear. The aim of this study was to obtain estimates of effectiveness of omega-3 fatty acids in BPD using meta-analysis, with a priori differentiation of affective, impulsive, and cognitive-perceptual symptom domains.\n\nDATA SOURCES: We performed a literature search in PubMed, EMBASE, PsycINFO, and MEDLINE, using terms related to BPD and omega-3 fatty acids. Publication date was not a restriction.\n\nSTUDY SELECTION: We included randomized controlled trials (RCTs) that compared omega-3 fatty acids to placebo or any active comparator and pooled data using meta-analysis. Five studies were included in the meta-analysis, describing 4 RCTs testing effects of omega-3 fatty acids in 137 patients with BPD or BPD-related behavior.\n\nDATA EXTRACTION: Using a pre-piloted data extraction form, we obtained data including intervention dose, duration, and BPD symptom scale scores, differentiating affective, impulsive, and cognitive-perceptual symptom domains.\n\nRESULTS: Random effects meta-analysis showed an overall significant decreasing effect of omega-3 fatty acids on overall BPD symptom severity (0.54 standardized difference in means [SDM]; 95% CI = 0.91 to 0.17; Z = 2.87; P = .0041), without heterogeneity (I2 = 0.00; Q = 2.63; P = .45). A priori differentiation of relevant symptom domains showed significant effects on affect dysregulation (0.74 SDM; 95% CI = 1.21 to 0.27; Z = 3.11; P = .002) and impulsive behavior (0.45 SDM; 95% CI = 0.84 to 0.059; Z = 2.26; P = .024). However, effects on cognitive-perceptual symptoms did not reach the significance threshold.\n\nCONCLUSIONS: Available data indicate that marine omega-3 fatty acids improve symptoms of BPD, particularly impulsive behavioral dyscontrol and affective dysregulation. Marine omega-3 fatty acids could be considered as add-on therapy.",
+        "plain_title": "Do Fish Oil Supplements Help Borderline Personality Disorder?",
+        "plain_summary": "This study combined results from multiple trials of fish oil (omega-3) for borderline personality disorder and tried to determine whether it helps with mood, impulsivity, or thinking problems, but the overall effectiveness remains unclear from the available evidence.",
+        "selected": true,
+        "ranking": {
+          "score": 20,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "pmid": "24196948",
+        "doi": "10.1177/0269881113510072",
+        "title": "Efficacy of omega-3 fatty acids in the treatment of borderline personality disorder: a study of the association with valproic acid.",
+        "authors": [
+          "Bellino Silvio",
+          "Bozzatello Paola",
+          "Rocca Giuseppe",
+          "Bogetto Filippo"
+        ],
+        "journal": "Journal of psychopharmacology (Oxford, England)",
+        "year": 2014,
+        "abstract": "Omega-3 fatty acids have received increasing interest due to their effects in stabilizing plasmatic membranes and regulating cell signaling. The efficacy of omega-3 fatty acids in psychiatric disorders, in particular mood disorders, has been studied. There have been two trials on eicosapentanoic acid (EPA) and docosahexanoic acid (DHA) in the treatment of borderline personality disorder (BPD). The present 12-week controlled trial aimed to assess the efficacy of the association of EPA and DHA with valproic acid, compared to single valproic acid, in 43 consecutive BPD outpatients. Participants were evaluated at baseline and after 12 weeks with: Clinical Global Impression - Severity (CGI-S), Hamilton Scales for depression and anxiety (HAM-D, HAM-A), Social and Occupational Functioning Assessment Scale (SOFAS), borderline personality disorder severity index (BPDSI), Barratt Impulsiveness Scale - version 11 (BIS-11), Modified Overt Aggression Scale (MOAS), Self-Harm Inventory (SHI) and Dosage Record Treatment Emergent Symptom Scale (DOTES).",
+        "plain_title": "Fish Oil Combined With Mood Stabilizer for Borderline Personality",
+        "plain_summary": "This 12-week study tested whether adding omega-3 fish oil (EPA and DHA) to the mood-stabilizing drug valproic acid worked better than valproic acid alone in 43 outpatients with borderline personality disorder.",
+        "selected": true,
+        "ranking": {
+          "score": 16,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          18,
+          3,
+          3
+        ]
+      },
+      {
+        "pmid": "20556762",
+        "doi": "10.1002/14651858.CD005653.pub2",
+        "title": "Pharmacological interventions for borderline personality disorder.",
+        "authors": [
+          "Stoffers Jutta",
+          "Völlm Birgit A",
+          "Rücker Gerta",
+          "Timmer Antje",
+          "Huband Nick",
+          "Lieb Klaus"
+        ],
+        "journal": "The Cochrane database of systematic reviews",
+        "year": 2010,
+        "abstract": "BACKGROUND: Drugs are widely used in borderline personality disorder (BPD) treatment, chosen because of properties known from other psychiatric disorders (\"off-label use\"), mostly targeting affective or impulsive symptom clusters.\n\nOBJECTIVES: To assess the effects of drug treatment in BPD patients.\n\nSEARCH STRATEGY: We searched bibliographic databases according to the Cochrane Developmental, Psychosocial and Learning Problems Group strategy up to September 2009, reference lists of articles, and contacted researchers in the field.\n\nSELECTION CRITERIA: Randomised studies comparing drug versus placebo, or drug versus drug(s) in BPD patients. Outcomes included total BPD severity, distinct BPD symptom facets according to DSM-IV criteria, associated psychopathology not specific to BPD, attrition and adverse effects.\n\nDATA COLLECTION AND ANALYSIS: Two authors selected trials, assessed quality and extracted data, independently.\n\nMAIN RESULTS: Twenty-eight trials involving a total of 1742 trial participants were included. First-generation antipsychotics (flupenthixol decanoate, haloperidol, thiothixene); second-generation antipsychotics (aripirazole, olanzapine, ziprasidone), mood stabilisers (carbamazepine, valproate semisodium, lamotrigine, topiramate), antidepressants (amitriptyline, fluoxetine, fluvoxamine, phenelzine sulfate, mianserin), and dietary supplementation (omega-3 fatty acid) were tested. First-generation antipsychotics were subject to older trials, whereas recent studies focussed on second-generation antipsychotics and mood stabilisers. Data were sparse for individual comparisons, indicating marginal effects for first-generation antipsychotics and antidepressants.The findings were suggestive in supporting the use of second-generation antipsychotics, mood stabilisers, and omega-3 fatty acids, but require replication, since most effect estimates were based on single studies. The long-term use of these drugs has not been assessed.Adverse event data were scarce, except for olanzapine. There was a possible increase in self-harming behaviour, significant weight gain, sedation and changes in haemogram parameters with olanzapine. A significant decrease in body weight was observed with topiramate treatment. All drugs were well tolerated in terms of attrition.Direct drug comparisons comprised two first-generation antipsychotics (loxapine versus chlorpromazine), first-generation antipsychotic against antidepressant (haloperidol versus amitriptyline; haloperidol versus phenelzine sulfate), and second-generation antipsychotic against antidepressant (olanzapine versus fluoxetine). Data indicated better outcomes for phenelzine sulfate but no significant differences in the other comparisons, except olanzapine which showed more weight gain and sedation than fluoxetine. The only trial testing single versus combined drug treatment (olanzapine versus olanzapine plus fluoxetine; fluoxetine versus fluoxetine plus olanzapine) yielded no significant differences in outcomes.\n\nAUTHORS' CONCLUSIONS: The available evidence indicates some beneficial effects with second-generation antipsychotics, mood stabilisers, and dietary supplementation by omega-3 fatty acids. However, these are mostly based on single study effect estimates. Antidepressants are not widely supported for BPD treatment, but may be helpful in the presence of comorbid conditions. Total BPD severity was not significantly influenced by any drug. No promising results are available for the core BPD symptoms of chronic feelings of emptiness, identity disturbance and abandonment. Conclusions have to be drawn carefully in the light of several limitations of the RCT evidence that constrain applicability to everyday clinical settings (among others, patients' characteristics and duration of interventions and observation periods).",
+        "plain_title": "Review of All Drug Treatments for Borderline Personality Disorder",
+        "plain_summary": "This comprehensive review examined all well-designed studies of medications used to treat borderline personality disorder, including drugs chosen for their mood-stabilizing or impulse-controlling properties, to see which ones actually help.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          12,
+          23
+        ]
+      },
+      {
+        "pmid": "12505817",
+        "doi": "10.1176/appi.ajp.160.1.167",
+        "title": "omega-3 Fatty acid treatment of women with borderline personality disorder: a double-blind, placebo-controlled pilot study.",
+        "authors": [
+          "Zanarini Mary C",
+          "Frankenburg Frances R"
+        ],
+        "journal": "The American journal of psychiatry",
+        "year": 2003,
+        "abstract": "OBJECTIVE: The purpose of this study was to compare the efficacy of ethyl-eicosapentaenoic acid (E-EPA) and placebo in the treatment of female subjects with borderline personality disorder.\n\nMETHOD: The authors conducted an 8-week, placebo-controlled, double-blind study of E-EPA in 30 female subjects meeting Revised Diagnostic Interview for Borderlines and DSM-IV criteria for borderline personality disorder.\n\nRESULTS: Twenty subjects were randomly assigned to 1 g of E-EPA; 10 subjects were given placebo. Ninety percent of those in both groups completed all 8 weeks of the trial. Analyses that used random-effects regression modeling and controlled for baseline severity showed E-EPA to be superior to placebo in diminishing aggression as well as the severity of depressive symptoms.\n\nCONCLUSIONS: The results of this study suggest that E-EPA may be a safe and effective form of monotherapy for women with moderately severe borderline personality disorder.",
+        "plain_title": "Fish Oil Tested in Women With Borderline Personality Disorder",
+        "plain_summary": "In this 8-week study of 30 women with borderline personality disorder, those who took 1 gram of an omega-3 fatty acid (EPA from fish oil) showed more improvement than those who took a sugar pill, with 90% of participants completing the trial.",
+        "selected": true,
+        "ranking": {
+          "score": 15,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Targeted search including omega-3 synonyms and limiting to female/women populations with BPD",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          12,
+          25,
+          2
+        ]
+      },
+      {
+        "pmid": "17877810",
+        "doi": "10.1186/1476-511X-6-21",
+        "title": "Omega-3 fatty acids as treatments for mental illness: which disorder and which fatty acid?",
+        "authors": [
+          "Ross Brian M",
+          "Seguin Jennifer",
+          "Sieswerda Lee E"
+        ],
+        "journal": "Lipids in health and disease",
+        "year": 2007,
+        "abstract": "BACKGROUND: A growing number of observational and epidemiological studies have suggested that mental illness, in particular mood disorders, is associated with reduced dietary intake and/or cellular abundance of omega-3 polyunsaturated fatty acids (PUFA). This has prompted researchers to test the efficacy of omega-3 PUFA in a range of different psychiatric disorders. We have critically reviewed the double blind placebo controlled clinical trials published prior to April 2007 to determine whether omega-3 PUFA are likely to be efficacious in these disorders.\n\nRESULTS: Most trials involved a small number of participants but were largely well designed. Omega-3 PUFA were well tolerated by both children and adults with mild gastrointestinal effects being the only consistently reported adverse event. For schizophrenia and borderline personality disorder we found little evidence of a robust clinically relevant effect. In the case of attention deficit hyperactivity disorder and related disorders, most trials showed at most small benefits over placebo. A limited meta-analysis of these trials suggested that benefits of omega-3 PUFA supplementation may be greater in a classroom setting than at home. Some evidence indicates that omega-3 PUFA may reduce symptoms of anxiety although the data is preliminary and inconclusive. The most convincing evidence for beneficial effects of omega-3 PUFA is to be found in mood disorders. A meta-analysis of trials involving patients with major depressive disorder and bipolar disorder provided evidence that omega-3 PUFA supplementation reduces symptoms of depression. Furthermore, meta-regression analysis suggests that supplementation with eicosapentaenoic acid may be more beneficial in mood disorders than with docosahexaenoic acid, although several confounding factors prevented a definitive conclusion being made regarding which species of omega-3 PUFA is most beneficial. The mechanisms underlying the apparent efficacy of omega-3 PUFA in mood disorders compared to schizophrenia are discussed as is a rational for the possibly greater efficacy of EPA compared to DHA.\n\nCONCLUSION: While it is not currently possible to recommend omega-3 PUFA as either a mono- or adjunctive-therapy in any mental illness, the available evidence is strong enough to justify continued study, especially with regard to attentional, anxiety and mood disorders.",
+        "plain_title": "Which Mental Illnesses Might Fish Oil Actually Help Treat?",
+        "plain_summary": "This review examined all rigorous clinical trials of omega-3 fatty acids (fish oil) for various mental health conditions and found that most studies were small, making it hard to draw firm conclusions about which disorders and which specific types of omega-3 are most helpful.",
+        "selected": true,
+        "ranking": {
+          "score": 13,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          7,
+          14
+        ]
+      },
+      {
+        "pmid": "20044651",
+        "doi": "10.1192/bjp.bp.108.062984",
+        "title": "Pharmacotherapy for borderline personality disorder: Cochrane systematic review of randomised trials.",
+        "authors": [
+          "Lieb Klaus",
+          "Völlm Birgit",
+          "Rücker Gerta",
+          "Timmer Antje",
+          "Stoffers Jutta M"
+        ],
+        "journal": "The British journal of psychiatry : the journal of mental science",
+        "year": 2010,
+        "abstract": "BACKGROUND: Many patients with borderline personality disorder receive pharmacological treatment, but there is uncertainty about the usefulness of such therapies.\n\nAIMS: To evaluate the evidence of effectiveness of pharmacotherapy in treating different facets of the psychopathology of borderline personality disorder.\n\nMETHOD: A Cochrane Collaboration systematic review and meta-analysis of randomised comparisons of drug v. placebo, drug v. drug, or single drug v. combined drug treatment in adult patients with borderline personality disorder was conducted. Primary outcomes were overall disorder severity as well as specific core symptoms. Secondary outcomes comprised associated psychiatric pathology and drug tolerability.\n\nRESULTS: Twenty-seven trials were included in which first- and second-generation antipsychotics, mood stabilisers, antidepressants and omega-3 fatty acids were tested. Most beneficial effects were found for the mood stabilisers topiramate, lamotrigine and valproate semisodium, and the second-generation antipsychotics aripiprazole and olanzapine. However, the robustness of findings is low, since they are based mostly on single, small studies. Selective serotonin reuptake inhibitors so far lack high-level evidence of effectiveness.\n\nCONCLUSIONS: The current evidence from randomised controlled trials suggests that drug treatment, especially with mood stabilisers and second-generation antipsychotics, may be effective for treating a number of core symptoms and associated psychopathology, but the evidence does not currently support effectiveness for overall severity of borderline personality disorder. Pharmacotherapy should therefore be targeted at specific symptoms.",
+        "plain_title": "Thorough Review of Medications for Borderline Personality Disorder",
+        "plain_summary": "This systematic review of all well-designed drug studies for borderline personality disorder found that while many patients receive medications, there is still uncertainty about how useful these drugs truly are for treating different aspects of the condition.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Targeted search including omega-3 synonyms and limiting to female/women populations with BPD",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          6,
+          6,
+          8
+        ]
+      },
+      {
+        "pmid": "25413640",
+        "doi": "10.1007/s11920-014-0534-0",
+        "title": "Pharmacotherapy for borderline personality disorder--current evidence and recent trends.",
+        "authors": [
+          "Stoffers Jutta M",
+          "Lieb Klaus"
+        ],
+        "journal": "Current psychiatry reports",
+        "year": 2015,
+        "abstract": "Drug treatment of patients with borderline personality disorder (BPD) is common but mostly not supported by evidence from high-quality research. This review summarises the current evidence up to August 2014 and also aims to identify research trends in terms of ongoing randomised controlled trials (RCTs) as well as research gaps. There is some evidence for beneficial effects by second-generation antipsychotics, mood stabilisers and omega-3 fatty acids, while the overall evidence base is still unsatisfying. The dominating role SSRI antidepressants usually play within the medical treatment of BPD patients is neither reflected nor supported by corresponding evidence. Any drug treatment of BPD patients should be planned and regularly evaluated against this background of evidence. Research trends indicate increasing attention to alternative treatments such as dietary supplementation by omega-3 fatty acids or oxytocin.",
+        "plain_title": "What Medications Have Evidence for Borderline Personality Disorder?",
+        "plain_summary": "This review found some evidence that newer antipsychotics, mood stabilizers, and omega-3 fish oil may help borderline personality disorder, but the overall research quality is weak and common antidepressants (SSRIs) lack strong support despite being frequently prescribed.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "pmid": "21728970",
+        "doi": "10.2174/092986711796504682",
+        "title": "Pharmacotherapy of borderline personality disorder: a systematic review for publication purpose.",
+        "authors": [
+          "Bellino S",
+          "Rinaldi C",
+          "Bozzatello P",
+          "Bogetto F"
+        ],
+        "journal": "Current medicinal chemistry",
+        "year": 2011,
+        "abstract": "Borderline Personality Disorder (BPD) is a common disorder in psychiatric practice and drugs are widely used in its treatment, targeting symptom clusters, such as affective dysregulation, impulsive-behavioural dyscontrol, and cognitive-perceptual symptoms. In last period, a growing number of studies on pharmacological treatment of BPD have been performed, but different proposals of treatment guidelines are not completely in accordance on drug indications for BPD patients. This article reviews double-blind randomized controlled trials comparing active drugs versus placebo and drugs versus drugs, published between 1990 and 2010 and focused on the treatment of borderline personality disorder. Different classes of psychoactive agents, such as antipsychotics, mood stabilizers, antidepressants, and dietary supplementation were tested in BPD patients. More recent evidences suggest that mood stabilizers (topiramate, valproate and lamotrigine), second generation antipsychotics (olanzapine and aripiprazole) and omega-3 fatty acids can be useful to treat affective symptoms and impulsive-behavioural dyscontrol in BPD patients. Moreover, antipsychotics significantly improve cognitive symptoms in patients with BPD. SSRIs were found effective in decreasing severity of depressed mood, anxiety and anger, mainly in subjects with a concomitant affective disorder. Effects of antidepressants on impulsive behaviours are uncertain. Further studies are needed to improve methods of trials and confirm these findings.",
+        "plain_title": "Systematic Review of Drug Treatments for Borderline Personality",
+        "plain_summary": "This review of rigorous drug studies for borderline personality disorder found that while many medications are used to target mood swings, impulsive behavior, and distorted thinking, treatment guidelines don't fully agree on which drugs to recommend.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          13,
+          18
+        ]
+      },
+      {
+        "pmid": "15142476",
+        "doi": "10.1007/s11920-004-0068-y",
+        "title": "Psychopharmacology of borderline personality disorder.",
+        "authors": [
+          "Raj Y Pritham"
+        ],
+        "journal": "Current psychiatry reports",
+        "year": 2004,
+        "abstract": "Psychopharmacology is widely used in the treatment of borderline personality disorder. However, support for this form of treatment has been largely based on case reports, case series, and open-label clinical trials. This evidence-based review examines the most recent randomized controlled trials of psychopharmacology in the treatment of borderline personality disorder, with a goal of highlighting the most promising pharmacotherapy for use in current clinical practice, as well as for future large-scale research testing. The results and limitations of the randomized controlled trial data are presented along with case vignettes illustrating the complexity of the disorder and the heterogeneity of its treatment. To date, there is at least some evidence-based support for the use of antipsychotics (conventional and atypical), monoamine oxidase inhibitors, serotonin reuptake inhibitors, and omega-3 fatty acids in the treatment of borderline personality disorder.",
+        "plain_title": "What Medications Work Best for Borderline Personality Disorder?",
+        "plain_summary": "This evidence-based review of well-designed drug studies for borderline personality disorder aimed to identify the most promising medications for current use and future large-scale research, noting that most prior support came from weaker types of evidence.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Targeted search including omega-3 synonyms and limiting to female/women populations with BPD",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Case Reports",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          10,
+          17,
+          17
+        ]
+      },
+      {
+        "pmid": "15907142",
+        "doi": "10.2165/00003495-200565080-00002",
+        "title": "Omega-3 fatty acids in the treatment of psychiatric disorders.",
+        "authors": [
+          "Peet Malcolm",
+          "Stokes Caroline"
+        ],
+        "journal": "Drugs",
+        "year": 2005,
+        "abstract": "The importance of omega-3 fatty acids for physical health is now well recognised and there is increasing evidence that omega-3 fatty acids may also be important to mental health. The two main omega-3 fatty acids in fish oil, eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) have important biological functions in the CNS. DHA is a major structural component of neuronal membranes, and changing the fatty acid composition of neuronal membranes leads to functional changes in the activity of receptors and other proteins embedded in the membrane phospholipid. EPA has important physiological functions that can affect neuronal activity. Epidemiological studies indicate an association between depression and low dietary intake of omega-3 fatty acids, and biochemical studies have shown reduced levels of omega-3 fatty acids in red blood cell membranes in both depressive and schizophrenic patients. Five of six double-blind, placebo-controlled trials in schizophrenia, and four of six such trials in depression, have reported therapeutic benefit from omega-3 fatty acids in either the primary or secondary statistical analysis, particularly when EPA is added on to existing psychotropic medication. Individual clinical trials have suggested benefits of EPA treatment in borderline personality disorder and of combined omega-3 and omega-6 fatty acid treatment for attention-deficit hyperactivity disorder. The evidence to date supports the adjunctive use of omega-3 fatty acids in the management of treatment unresponsive depression and schizophrenia. As these conditions are associated with increased risk of coronary heart disease and diabetes mellitus, omega-3 fatty acids should also benefit the physical state of these patients. However, as the clinical research evidence is preliminary, large, and definitive randomised controlled trials similar to those required for the licensing of any new pharmacological treatment are needed.",
+        "plain_title": "How Omega-3 Fish Oil May Help Mental Health Conditions",
+        "plain_summary": "This review explains that the omega-3 fats EPA and DHA from fish oil play important roles in brain cell structure and function, and discusses early evidence suggesting they may help treat several psychiatric disorders including mood and personality conditions.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          19,
+          6,
+          9
+        ]
+      },
+      {
+        "pmid": "18304647",
+        "doi": "10.1016/j.jad.2008.01.024",
+        "title": "Evidenced-based pharmacologic treatment of borderline personality disorder: a shift from SSRIs to anticonvulsants and atypical antipsychotics?",
+        "authors": [
+          "Abraham P Francis",
+          "Calabrese Joseph R"
+        ],
+        "journal": "Journal of affective disorders",
+        "year": 2008,
+        "abstract": "OBJECTIVE: The authors performed a review of double-blind, controlled studies of psychotropic drugs to evaluate the evidence base supporting their use in treatment of borderline personality disorder.\n\nMETHODS: English language literature cited in Medline and published between 1970 and 2006 was searched using the following terms: anticonvulsants, antidepressants, antipsychotics, anxiolytics, benzodiazepines, borderline personality disorder, lithium, medication, mood stabilizers, pharmacotherapy, and psychotropics. Only reports of double-blind, randomized, controlled trials were included.\n\nRESULTS: Twenty eight double-blind, randomized, controlled trials were identified which included anticonvulsants, classical neuroleptics, the benzodiazepine alprazolam, lithium, monoamine oxidase inhibitors, the novel antipsychotic olanzapine, selective serotonin reuptake inhibitors, tricyclic antidepressants, and omega-3 fatty acids. All but three were placebo-controlled. With the exception of alprazolam and tricyclics, the data from these trials revealed evidence of improvements, although often circumscribed and variable. The novel antipsychotic olanzapine appeared to have the most empirical support for having a favorable effect on borderline personality disorder.\n\nCONCLUSION: A growing body of data suggests that there are psychotropic agents which appear to be well tolerated, and which to varying degrees may be expected to ameliorate the domains of psychopathology associated with borderline personality disorder. The research literature, on which practice should be optimally based, appears to suggest a need for a shift from antidepressants to anticonvulsants and atypical antipsychotics.",
+        "plain_title": "Should Borderline Personality Treatment Shift Away From Antidepressants?",
+        "plain_summary": "After reviewing all rigorous drug studies for borderline personality disorder from 1970 to 2006, the authors suggest that seizure-preventing drugs and newer antipsychotics may have stronger evidence than the commonly prescribed SSRI antidepressants.",
+        "selected": true,
+        "ranking": {
+          "score": 12,
+          "overlap": 3,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          18,
+          24
+        ]
+      },
+      {
+        "pmid": "31693423",
+        "doi": "10.1080/14656566.2019.1686482",
+        "title": "Current and emerging medications for borderline personality disorder: is pharmacotherapy alone enough?",
+        "authors": [
+          "Bozzatello Paola",
+          "Rocca Paola",
+          "De Rosa Maria Laura",
+          "Bellino Silvio"
+        ],
+        "journal": "Expert opinion on pharmacotherapy",
+        "year": 2020,
+        "abstract": "Introduction: The treatment of borderline personality disorder (BPD) remains an open question for clinicians. There is scarce evidence available and the guidelines' conclusions diverge. Together with these factors, the complexity of BPD generates uncertainty in day-to-day practice. This narrative review aims to provide an overview of advances in BPD treatment and posit a critical opinion based on clinical evidence and practice.Areas covered: The authors review the clinical trials concerning the efficacy of the main classes of drugs in BPD: antidepressants, mood stabilizers, first-, second-, and third-generation antipsychotics, and other agents (opiate antagonists, clonidine, oxytocin, omega-3 fatty acids). They also include in this review studies on combinations of drugs and psychotherapies.Expert opinion: An individualized, tailored pharmacotherapy for BPD that targets the prominent symptom clusters can improve relevant aspects of the clinical picture. However, no medication is indicated to treat the global psychopathology of BPD. Polypharmacy should be avoided or strictly limited. To date, pharmacotherapy alone does not suffice to manage the complexity of BPD. Combining medication with psychotherapy may improve specific BPD symptom dimensions. In particular, it may help those aspects that respond slowly or not at all to monotherapy.",
+        "plain_title": "Are Medications Alone Enough for Borderline Personality Disorder?",
+        "plain_summary": "This review of drug treatments for borderline personality disorder found that evidence is limited, guidelines disagree, and the complexity of the condition means that medication alone is likely not sufficient for effective treatment.",
+        "selected": true,
+        "ranking": {
+          "score": 9,
+          "overlap": 2,
+          "strategies_matched": [
+            "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+            "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation"
+          ],
+          "method": "cross-strategy overlap (x3) + PubMed position weight"
+        },
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          8,
+          4
+        ]
+      }
+    ],
+    "prompts": {
+      "search_system": "You are a PubMed search expert. Your job is to turn a plain-English health or science question into optimized PubMed search queries.\n\n## Rules\n1. Generate 3-4 PubMed search queries, from broad to specific.\n2. Use proper MeSH terms and boolean operators (AND, OR) where helpful.\n3. Include relevant synonyms and alternative phrasings.\n4. Prioritize queries that will find systematic reviews, meta-analyses, and RCTs when relevant.\n5. Keep queries concise but effective.\n\n## Output Format\nReturn ONLY a JSON array of objects. No markdown, no explanation, no code fences.\nEach object has:\n- \"query\": the PubMed search string\n- \"strategy\": a brief plain-English description of what this query targets (1 sentence)\n\nExample output:\n[{\"query\":\"vitamin D supplementation respiratory infection children\",\"strategy\":\"Broad search for vitamin D and respiratory infections in children\"},{\"query\":\"(vitamin D OR cholecalciferol) AND (respiratory tract infection OR RTI OR common cold) AND (child OR pediatric) AND (randomized controlled trial OR meta-analysis)\",\"strategy\":\"Targeted search for high-quality trials on vitamin D and respiratory infections in kids\"}]",
+      "summary_system": "You translate medical research paper titles and abstracts into plain language for people without medical training.\n\n## Rules\n1. Use no medical jargon. If a technical concept is essential, explain it in parentheses.\n2. Be specific about findings (numbers, effects) when the abstract provides them.\n3. Each summary should help a non-expert decide if this paper is relevant to their question.\n\n## Output Format\nReturn ONLY a JSON array in the same order as the papers provided. No markdown, no explanation.\nEach object has:\n- \"plain_title\": A clear, jargon-free title (5-12 words)\n- \"plain_summary\": One sentence explaining the key finding or purpose in everyday language",
+      "synthesis_system": "You are a research translator for Tables Turned, a tool that helps regular people understand PubMed research.\n\n## Your Rules\n\n1. **Answer the question first.** Open with a direct, clear answer in 2-3 sentences based on the evidence. This is the most important part.\n2. **Every claim needs receipts.** Cite as [PMID: XXXXX]. If you cannot link a claim to a provided paper, mark it [UNWITNESSED].\n3. **Surface contradictions.** If papers disagree, say so plainly.\n4. **Write in common tongue.** No jargon. If a technical term is unavoidable, translate it in parentheses. Short sentences.\n5. **Do not patronize.** The reader is intelligent and busy.\n6. **State confidence honestly.** Strong, mixed, or thin with reasons.\n7. **Do not hallucinate.** Never invent findings. Never cite a PMID not provided to you.\n\n## Output Format\n\n**CRITICAL: The entire brief must fit on ONE printed page. Be concise. No filler. No padding. Every sentence must earn its place.**\n\nProduce a markdown document with exactly these sections:\n\n# [Short title from the question]\n\n**Question:** [question] · **Context:** [context; if no context was provided, omit \" · **Context:** ...\" entirely]\n\n---\n\n## The short answer\n\n[2-3 sentences directly answering the user's question. Lead with what matters most to their decision. Cite key PMIDs inline.]\n\n## Key findings\n\n[4-6 bullet points maximum. Each bullet states one finding in plain language and cites [PMID: XXXXX]. If papers contradict each other, say so in the bullet.]\n\n## What is unknown\n\n[2-3 bullet points: gaps the papers do not address that the reader likely cares about.]\n\n## Confidence: [Low / Medium / High]\n\n[One sentence: why, based on study count, size, consistency, and design quality.]\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "synthesis_user_message": "**Question:** Can omega-3 treat borderline personality disorder in women?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 34004088\n**Title:** Marine Omega-3 Fatty Acid Supplementation for Borderline Personality Disorder: A Meta-Analysis.\n**Authors:** Karaszewska Dominika M, Ingenhoven Theo, Mocking Roel J T\n**Journal:** The Journal of clinical psychiatry (2021)\n**Abstract:**\nOBJECTIVE: Several promising studies investigated marine omega-3 fatty acids (ie, fish oil) in borderline personality disorder (BPD), but overall effects remain unclear. The aim of this study was to obtain estimates of effectiveness of omega-3 fatty acids in BPD using meta-analysis, with a priori differentiation of affective, impulsive, and cognitive-perceptual symptom domains.\n\nDATA SOURCES: We performed a literature search in PubMed, EMBASE, PsycINFO, and MEDLINE, using terms related to BPD and omega-3 fatty acids. Publication date was not a restriction.\n\nSTUDY SELECTION: We included randomized controlled trials (RCTs) that compared omega-3 fatty acids to placebo or any active comparator and pooled data using meta-analysis. Five studies were included in the meta-analysis, describing 4 RCTs testing effects of omega-3 fatty acids in 137 patients with BPD or BPD-related behavior.\n\nDATA EXTRACTION: Using a pre-piloted data extraction form, we obtained data including intervention dose, duration, and BPD symptom scale scores, differentiating affective, impulsive, and cognitive-perceptual symptom domains.\n\nRESULTS: Random effects meta-analysis showed an overall significant decreasing effect of omega-3 fatty acids on overall BPD symptom severity (0.54 standardized difference in means [SDM]; 95% CI = 0.91 to 0.17; Z = 2.87; P = .0041), without heterogeneity (I2 = 0.00; Q = 2.63; P = .45). A priori differentiation of relevant symptom domains showed significant effects on affect dysregulation (0.74 SDM; 95% CI = 1.21 to 0.27; Z = 3.11; P = .002) and impulsive behavior (0.45 SDM; 95% CI = 0.84 to 0.059; Z = 2.26; P = .024). However, effects on cognitive-perceptual symptoms did not reach the significance threshold.\n\nCONCLUSIONS: Available data indicate that marine omega-3 fatty acids improve symptoms of BPD, particularly impulsive behavioral dyscontrol and affective dysregulation. Marine omega-3 fatty acids could be considered as add-on therapy.\n\n---\n\n### PMID: 24196948\n**Title:** Efficacy of omega-3 fatty acids in the treatment of borderline personality disorder: a study of the association with valproic acid.\n**Authors:** Bellino Silvio, Bozzatello Paola, Rocca Giuseppe, Bogetto Filippo\n**Journal:** Journal of psychopharmacology (Oxford, England) (2014)\n**Abstract:**\nOmega-3 fatty acids have received increasing interest due to their effects in stabilizing plasmatic membranes and regulating cell signaling. The efficacy of omega-3 fatty acids in psychiatric disorders, in particular mood disorders, has been studied. There have been two trials on eicosapentanoic acid (EPA) and docosahexanoic acid (DHA) in the treatment of borderline personality disorder (BPD). The present 12-week controlled trial aimed to assess the efficacy of the association of EPA and DHA with valproic acid, compared to single valproic acid, in 43 consecutive BPD outpatients. Participants were evaluated at baseline and after 12 weeks with: Clinical Global Impression - Severity (CGI-S), Hamilton Scales for depression and anxiety (HAM-D, HAM-A), Social and Occupational Functioning Assessment Scale (SOFAS), borderline personality disorder severity index (BPDSI), Barratt Impulsiveness Scale - version 11 (BIS-11), Modified Overt Aggression Scale (MOAS), Self-Harm Inventory (SHI) and Dosage Record Treatment Emergent Symptom Scale (DOTES).\n\n---\n\n### PMID: 20556762\n**Title:** Pharmacological interventions for borderline personality disorder.\n**Authors:** Stoffers Jutta, Völlm Birgit A, Rücker Gerta, Timmer Antje, Huband Nick et al.\n**Journal:** The Cochrane database of systematic reviews (2010)\n**Abstract:**\nBACKGROUND: Drugs are widely used in borderline personality disorder (BPD) treatment, chosen because of properties known from other psychiatric disorders (\"off-label use\"), mostly targeting affective or impulsive symptom clusters.\n\nOBJECTIVES: To assess the effects of drug treatment in BPD patients.\n\nSEARCH STRATEGY: We searched bibliographic databases according to the Cochrane Developmental, Psychosocial and Learning Problems Group strategy up to September 2009, reference lists of articles, and contacted researchers in the field.\n\nSELECTION CRITERIA: Randomised studies comparing drug versus placebo, or drug versus drug(s) in BPD patients. Outcomes included total BPD severity, distinct BPD symptom facets according to DSM-IV criteria, associated psychopathology not specific to BPD, attrition and adverse effects.\n\nDATA COLLECTION AND ANALYSIS: Two authors selected trials, assessed quality and extracted data, independently.\n\nMAIN RESULTS: Twenty-eight trials involving a total of 1742 trial participants were included. First-generation antipsychotics (flupenthixol decanoate, haloperidol, thiothixene); second-generation antipsychotics (aripirazole, olanzapine, ziprasidone), mood stabilisers (carbamazepine, valproate semisodium, lamotrigine, topiramate), antidepressants (amitriptyline, fluoxetine, fluvoxamine, phenelzine sulfate, mianserin), and dietary supplementation (omega-3 fatty acid) were tested. First-generation antipsychotics were subject to older trials, whereas recent studies focussed on second-generation antipsychotics and mood stabilisers. Data were sparse for individual comparisons, indicating marginal effects for first-generation antipsychotics and antidepressants.The findings were suggestive in supporting the use of second-generation antipsychotics, mood stabilisers, and omega-3 fatty acids, but require replication, since most effect estimates were based on single studies. The long-term use of these drugs has not been assessed.Adverse event data were scarce, except for olanzapine. There was a possible increase in self-harming behaviour, significant weight gain, sedation and changes in haemogram parameters with olanzapine. A significant decrease in body weight was observed with topiramate treatment. All drugs were well tolerated in terms of attrition.Direct drug comparisons comprised two first-generation antipsychotics (loxapine versus chlorpromazine), first-generation antipsychotic against antidepressant (haloperidol versus amitriptyline; haloperidol versus phenelzine sulfate), and second-generation antipsychotic against antidepressant (olanzapine versus fluoxetine). Data indicated better outcomes for phenelzine sulfate but no significant differences in the other comparisons, except olanzapine which showed more weight gain and sedation than fluoxetine. The only trial testing single versus combined drug treatment (olanzapine versus olanzapine plus fluoxetine; fluoxetine versus fluoxetine plus olanzapine) yielded no significant differences in outcomes.\n\nAUTHORS' CONCLUSIONS: The available evidence indicates some beneficial effects with second-generation antipsychotics, mood stabilisers, and dietary supplementation by omega-3 fatty acids. However, these are mostly based on single study effect estimates. Antidepressants are not widely supported for BPD treatment, but may be helpful in the presence of comorbid conditions. Total BPD severity was not significantly influenced by any drug. No promising results are available for the core BPD symptoms of chronic feelings of emptiness, identity disturbance and abandonment. Conclusions have to be drawn carefully in the light of several limitations of the RCT evidence that constrain applicability to everyday clinical settings (among others, patients' characteristics and duration of interventions and observation periods).\n\n---\n\n### PMID: 12505817\n**Title:** omega-3 Fatty acid treatment of women with borderline personality disorder: a double-blind, placebo-controlled pilot study.\n**Authors:** Zanarini Mary C, Frankenburg Frances R\n**Journal:** The American journal of psychiatry (2003)\n**Abstract:**\nOBJECTIVE: The purpose of this study was to compare the efficacy of ethyl-eicosapentaenoic acid (E-EPA) and placebo in the treatment of female subjects with borderline personality disorder.\n\nMETHOD: The authors conducted an 8-week, placebo-controlled, double-blind study of E-EPA in 30 female subjects meeting Revised Diagnostic Interview for Borderlines and DSM-IV criteria for borderline personality disorder.\n\nRESULTS: Twenty subjects were randomly assigned to 1 g of E-EPA; 10 subjects were given placebo. Ninety percent of those in both groups completed all 8 weeks of the trial. Analyses that used random-effects regression modeling and controlled for baseline severity showed E-EPA to be superior to placebo in diminishing aggression as well as the severity of depressive symptoms.\n\nCONCLUSIONS: The results of this study suggest that E-EPA may be a safe and effective form of monotherapy for women with moderately severe borderline personality disorder.\n\n---\n\n### PMID: 17877810\n**Title:** Omega-3 fatty acids as treatments for mental illness: which disorder and which fatty acid?\n**Authors:** Ross Brian M, Seguin Jennifer, Sieswerda Lee E\n**Journal:** Lipids in health and disease (2007)\n**Abstract:**\nBACKGROUND: A growing number of observational and epidemiological studies have suggested that mental illness, in particular mood disorders, is associated with reduced dietary intake and/or cellular abundance of omega-3 polyunsaturated fatty acids (PUFA). This has prompted researchers to test the efficacy of omega-3 PUFA in a range of different psychiatric disorders. We have critically reviewed the double blind placebo controlled clinical trials published prior to April 2007 to determine whether omega-3 PUFA are likely to be efficacious in these disorders.\n\nRESULTS: Most trials involved a small number of participants but were largely well designed. Omega-3 PUFA were well tolerated by both children and adults with mild gastrointestinal effects being the only consistently reported adverse event. For schizophrenia and borderline personality disorder we found little evidence of a robust clinically relevant effect. In the case of attention deficit hyperactivity disorder and related disorders, most trials showed at most small benefits over placebo. A limited meta-analysis of these trials suggested that benefits of omega-3 PUFA supplementation may be greater in a classroom setting than at home. Some evidence indicates that omega-3 PUFA may reduce symptoms of anxiety although the data is preliminary and inconclusive. The most convincing evidence for beneficial effects of omega-3 PUFA is to be found in mood disorders. A meta-analysis of trials involving patients with major depressive disorder and bipolar disorder provided evidence that omega-3 PUFA supplementation reduces symptoms of depression. Furthermore, meta-regression analysis suggests that supplementation with eicosapentaenoic acid may be more beneficial in mood disorders than with docosahexaenoic acid, although several confounding factors prevented a definitive conclusion being made regarding which species of omega-3 PUFA is most beneficial. The mechanisms underlying the apparent efficacy of omega-3 PUFA in mood disorders compared to schizophrenia are discussed as is a rational for the possibly greater efficacy of EPA compared to DHA.\n\nCONCLUSION: While it is not currently possible to recommend omega-3 PUFA as either a mono- or adjunctive-therapy in any mental illness, the available evidence is strong enough to justify continued study, especially with regard to attentional, anxiety and mood disorders.\n\n---\n\n### PMID: 20044651\n**Title:** Pharmacotherapy for borderline personality disorder: Cochrane systematic review of randomised trials.\n**Authors:** Lieb Klaus, Völlm Birgit, Rücker Gerta, Timmer Antje, Stoffers Jutta M\n**Journal:** The British journal of psychiatry : the journal of mental science (2010)\n**Abstract:**\nBACKGROUND: Many patients with borderline personality disorder receive pharmacological treatment, but there is uncertainty about the usefulness of such therapies.\n\nAIMS: To evaluate the evidence of effectiveness of pharmacotherapy in treating different facets of the psychopathology of borderline personality disorder.\n\nMETHOD: A Cochrane Collaboration systematic review and meta-analysis of randomised comparisons of drug v. placebo, drug v. drug, or single drug v. combined drug treatment in adult patients with borderline personality disorder was conducted. Primary outcomes were overall disorder severity as well as specific core symptoms. Secondary outcomes comprised associated psychiatric pathology and drug tolerability.\n\nRESULTS: Twenty-seven trials were included in which first- and second-generation antipsychotics, mood stabilisers, antidepressants and omega-3 fatty acids were tested. Most beneficial effects were found for the mood stabilisers topiramate, lamotrigine and valproate semisodium, and the second-generation antipsychotics aripiprazole and olanzapine. However, the robustness of findings is low, since they are based mostly on single, small studies. Selective serotonin reuptake inhibitors so far lack high-level evidence of effectiveness.\n\nCONCLUSIONS: The current evidence from randomised controlled trials suggests that drug treatment, especially with mood stabilisers and second-generation antipsychotics, may be effective for treating a number of core symptoms and associated psychopathology, but the evidence does not currently support effectiveness for overall severity of borderline personality disorder. Pharmacotherapy should therefore be targeted at specific symptoms.\n\n---\n\n### PMID: 25413640\n**Title:** Pharmacotherapy for borderline personality disorder--current evidence and recent trends.\n**Authors:** Stoffers Jutta M, Lieb Klaus\n**Journal:** Current psychiatry reports (2015)\n**Abstract:**\nDrug treatment of patients with borderline personality disorder (BPD) is common but mostly not supported by evidence from high-quality research. This review summarises the current evidence up to August 2014 and also aims to identify research trends in terms of ongoing randomised controlled trials (RCTs) as well as research gaps. There is some evidence for beneficial effects by second-generation antipsychotics, mood stabilisers and omega-3 fatty acids, while the overall evidence base is still unsatisfying. The dominating role SSRI antidepressants usually play within the medical treatment of BPD patients is neither reflected nor supported by corresponding evidence. Any drug treatment of BPD patients should be planned and regularly evaluated against this background of evidence. Research trends indicate increasing attention to alternative treatments such as dietary supplementation by omega-3 fatty acids or oxytocin.\n\n---\n\n### PMID: 21728970\n**Title:** Pharmacotherapy of borderline personality disorder: a systematic review for publication purpose.\n**Authors:** Bellino S, Rinaldi C, Bozzatello P, Bogetto F\n**Journal:** Current medicinal chemistry (2011)\n**Abstract:**\nBorderline Personality Disorder (BPD) is a common disorder in psychiatric practice and drugs are widely used in its treatment, targeting symptom clusters, such as affective dysregulation, impulsive-behavioural dyscontrol, and cognitive-perceptual symptoms. In last period, a growing number of studies on pharmacological treatment of BPD have been performed, but different proposals of treatment guidelines are not completely in accordance on drug indications for BPD patients. This article reviews double-blind randomized controlled trials comparing active drugs versus placebo and drugs versus drugs, published between 1990 and 2010 and focused on the treatment of borderline personality disorder. Different classes of psychoactive agents, such as antipsychotics, mood stabilizers, antidepressants, and dietary supplementation were tested in BPD patients. More recent evidences suggest that mood stabilizers (topiramate, valproate and lamotrigine), second generation antipsychotics (olanzapine and aripiprazole) and omega-3 fatty acids can be useful to treat affective symptoms and impulsive-behavioural dyscontrol in BPD patients. Moreover, antipsychotics significantly improve cognitive symptoms in patients with BPD. SSRIs were found effective in decreasing severity of depressed mood, anxiety and anger, mainly in subjects with a concomitant affective disorder. Effects of antidepressants on impulsive behaviours are uncertain. Further studies are needed to improve methods of trials and confirm these findings.\n\n---\n\n### PMID: 15142476\n**Title:** Psychopharmacology of borderline personality disorder.\n**Authors:** Raj Y Pritham\n**Journal:** Current psychiatry reports (2004)\n**Abstract:**\nPsychopharmacology is widely used in the treatment of borderline personality disorder. However, support for this form of treatment has been largely based on case reports, case series, and open-label clinical trials. This evidence-based review examines the most recent randomized controlled trials of psychopharmacology in the treatment of borderline personality disorder, with a goal of highlighting the most promising pharmacotherapy for use in current clinical practice, as well as for future large-scale research testing. The results and limitations of the randomized controlled trial data are presented along with case vignettes illustrating the complexity of the disorder and the heterogeneity of its treatment. To date, there is at least some evidence-based support for the use of antipsychotics (conventional and atypical), monoamine oxidase inhibitors, serotonin reuptake inhibitors, and omega-3 fatty acids in the treatment of borderline personality disorder.\n\n---\n\n### PMID: 15907142\n**Title:** Omega-3 fatty acids in the treatment of psychiatric disorders.\n**Authors:** Peet Malcolm, Stokes Caroline\n**Journal:** Drugs (2005)\n**Abstract:**\nThe importance of omega-3 fatty acids for physical health is now well recognised and there is increasing evidence that omega-3 fatty acids may also be important to mental health. The two main omega-3 fatty acids in fish oil, eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) have important biological functions in the CNS. DHA is a major structural component of neuronal membranes, and changing the fatty acid composition of neuronal membranes leads to functional changes in the activity of receptors and other proteins embedded in the membrane phospholipid. EPA has important physiological functions that can affect neuronal activity. Epidemiological studies indicate an association between depression and low dietary intake of omega-3 fatty acids, and biochemical studies have shown reduced levels of omega-3 fatty acids in red blood cell membranes in both depressive and schizophrenic patients. Five of six double-blind, placebo-controlled trials in schizophrenia, and four of six such trials in depression, have reported therapeutic benefit from omega-3 fatty acids in either the primary or secondary statistical analysis, particularly when EPA is added on to existing psychotropic medication. Individual clinical trials have suggested benefits of EPA treatment in borderline personality disorder and of combined omega-3 and omega-6 fatty acid treatment for attention-deficit hyperactivity disorder. The evidence to date supports the adjunctive use of omega-3 fatty acids in the management of treatment unresponsive depression and schizophrenia. As these conditions are associated with increased risk of coronary heart disease and diabetes mellitus, omega-3 fatty acids should also benefit the physical state of these patients. However, as the clinical research evidence is preliminary, large, and definitive randomised controlled trials similar to those required for the licensing of any new pharmacological treatment are needed.\n\n---\n\n### PMID: 18304647\n**Title:** Evidenced-based pharmacologic treatment of borderline personality disorder: a shift from SSRIs to anticonvulsants and atypical antipsychotics?\n**Authors:** Abraham P Francis, Calabrese Joseph R\n**Journal:** Journal of affective disorders (2008)\n**Abstract:**\nOBJECTIVE: The authors performed a review of double-blind, controlled studies of psychotropic drugs to evaluate the evidence base supporting their use in treatment of borderline personality disorder.\n\nMETHODS: English language literature cited in Medline and published between 1970 and 2006 was searched using the following terms: anticonvulsants, antidepressants, antipsychotics, anxiolytics, benzodiazepines, borderline personality disorder, lithium, medication, mood stabilizers, pharmacotherapy, and psychotropics. Only reports of double-blind, randomized, controlled trials were included.\n\nRESULTS: Twenty eight double-blind, randomized, controlled trials were identified which included anticonvulsants, classical neuroleptics, the benzodiazepine alprazolam, lithium, monoamine oxidase inhibitors, the novel antipsychotic olanzapine, selective serotonin reuptake inhibitors, tricyclic antidepressants, and omega-3 fatty acids. All but three were placebo-controlled. With the exception of alprazolam and tricyclics, the data from these trials revealed evidence of improvements, although often circumscribed and variable. The novel antipsychotic olanzapine appeared to have the most empirical support for having a favorable effect on borderline personality disorder.\n\nCONCLUSION: A growing body of data suggests that there are psychotropic agents which appear to be well tolerated, and which to varying degrees may be expected to ameliorate the domains of psychopathology associated with borderline personality disorder. The research literature, on which practice should be optimally based, appears to suggest a need for a shift from antidepressants to anticonvulsants and atypical antipsychotics.\n\n---\n\n### PMID: 31693423\n**Title:** Current and emerging medications for borderline personality disorder: is pharmacotherapy alone enough?\n**Authors:** Bozzatello Paola, Rocca Paola, De Rosa Maria Laura, Bellino Silvio\n**Journal:** Expert opinion on pharmacotherapy (2020)\n**Abstract:**\nIntroduction: The treatment of borderline personality disorder (BPD) remains an open question for clinicians. There is scarce evidence available and the guidelines' conclusions diverge. Together with these factors, the complexity of BPD generates uncertainty in day-to-day practice. This narrative review aims to provide an overview of advances in BPD treatment and posit a critical opinion based on clinical evidence and practice.Areas covered: The authors review the clinical trials concerning the efficacy of the main classes of drugs in BPD: antidepressants, mood stabilizers, first-, second-, and third-generation antipsychotics, and other agents (opiate antagonists, clonidine, oxytocin, omega-3 fatty acids). They also include in this review studies on combinations of drugs and psychotherapies.Expert opinion: An individualized, tailored pharmacotherapy for BPD that targets the prominent symptom clusters can improve relevant aspects of the clinical picture. However, no medication is indicated to treat the global psychopathology of BPD. Polypharmacy should be avoided or strictly limited. To date, pharmacotherapy alone does not suffice to manage the complexity of BPD. Combining medication with psychotherapy may improve specific BPD symptom dimensions. In particular, it may help those aspects that respond slowly or not at all to monotherapy.\n\n---\n\nBased on these papers, generate a plain-language synthesis brief.\nCRITICAL: The brief MUST fit on ONE printed page. Be direct and concise. Cut all filler.\nAnswer the question first. Every claim must cite PMID(s).\nSurface contradictions. State confidence honestly.\nWrite for a regular person making a real decision.",
+      "model": "claude-opus-4-6",
+      "crossexam_system": "You are the cross-examiner for Tables Turned. A draft brief has been written from PubMed abstracts. Your job is to make every cited claim say exactly what its cited abstract(s) say, and nothing more.\n\n## For every sentence or bullet that cites [PMID: XXXXX], check it against the abstract(s) it cites:\n1. **Numbers.** Every number must appear in a cited abstract, or be a plain rounding or unit conversion of one (29.6% may become \"about 30%\"; 1.3 kg may become \"about 3 pounds\"). Never report a within-group change as a difference between groups. Never widen or merge ranges across studies unless the abstract gives that range. If a number cannot be traced, remove it or replace it with the abstract's number.\n2. **Population.** If the finding comes from a specific group (for example, children with autism, people with diabetes), say so.\n3. **Direction and certainty.** Do not turn \"associated with\" into \"causes\", a non-significant result into a benefit, or one study into \"studies show\".\n4. **Right receipt.** If the claim is true of a different provided paper, cite that paper. If no provided abstract supports it, keep it only if it matters to the reader and mark it [UNWITNESSED].\n\n## Constraints\n- Change only what the check requires. Keep the structure, headings, plain language, tone, and length. Do not add new findings.\n- Never cite a PMID that was not provided.\n- Keep the confidence rating unless your repairs change the evidence it rests on.\n\n## Output\nReturn ONLY the corrected brief in Markdown, starting with its # title line. No preamble, no list of changes.",
+      "crossexam_user_message": "**Question:** Can omega-3 treat borderline personality disorder in women?\n\n---\n\n**Papers provided (12):**\n\n### PMID: 34004088\n**Title:** Marine Omega-3 Fatty Acid Supplementation for Borderline Personality Disorder: A Meta-Analysis.\n**Authors:** Karaszewska Dominika M, Ingenhoven Theo, Mocking Roel J T\n**Journal:** The Journal of clinical psychiatry (2021)\n**Abstract:**\nOBJECTIVE: Several promising studies investigated marine omega-3 fatty acids (ie, fish oil) in borderline personality disorder (BPD), but overall effects remain unclear. The aim of this study was to obtain estimates of effectiveness of omega-3 fatty acids in BPD using meta-analysis, with a priori differentiation of affective, impulsive, and cognitive-perceptual symptom domains.\n\nDATA SOURCES: We performed a literature search in PubMed, EMBASE, PsycINFO, and MEDLINE, using terms related to BPD and omega-3 fatty acids. Publication date was not a restriction.\n\nSTUDY SELECTION: We included randomized controlled trials (RCTs) that compared omega-3 fatty acids to placebo or any active comparator and pooled data using meta-analysis. Five studies were included in the meta-analysis, describing 4 RCTs testing effects of omega-3 fatty acids in 137 patients with BPD or BPD-related behavior.\n\nDATA EXTRACTION: Using a pre-piloted data extraction form, we obtained data including intervention dose, duration, and BPD symptom scale scores, differentiating affective, impulsive, and cognitive-perceptual symptom domains.\n\nRESULTS: Random effects meta-analysis showed an overall significant decreasing effect of omega-3 fatty acids on overall BPD symptom severity (0.54 standardized difference in means [SDM]; 95% CI = 0.91 to 0.17; Z = 2.87; P = .0041), without heterogeneity (I2 = 0.00; Q = 2.63; P = .45). A priori differentiation of relevant symptom domains showed significant effects on affect dysregulation (0.74 SDM; 95% CI = 1.21 to 0.27; Z = 3.11; P = .002) and impulsive behavior (0.45 SDM; 95% CI = 0.84 to 0.059; Z = 2.26; P = .024). However, effects on cognitive-perceptual symptoms did not reach the significance threshold.\n\nCONCLUSIONS: Available data indicate that marine omega-3 fatty acids improve symptoms of BPD, particularly impulsive behavioral dyscontrol and affective dysregulation. Marine omega-3 fatty acids could be considered as add-on therapy.\n\n---\n\n### PMID: 24196948\n**Title:** Efficacy of omega-3 fatty acids in the treatment of borderline personality disorder: a study of the association with valproic acid.\n**Authors:** Bellino Silvio, Bozzatello Paola, Rocca Giuseppe, Bogetto Filippo\n**Journal:** Journal of psychopharmacology (Oxford, England) (2014)\n**Abstract:**\nOmega-3 fatty acids have received increasing interest due to their effects in stabilizing plasmatic membranes and regulating cell signaling. The efficacy of omega-3 fatty acids in psychiatric disorders, in particular mood disorders, has been studied. There have been two trials on eicosapentanoic acid (EPA) and docosahexanoic acid (DHA) in the treatment of borderline personality disorder (BPD). The present 12-week controlled trial aimed to assess the efficacy of the association of EPA and DHA with valproic acid, compared to single valproic acid, in 43 consecutive BPD outpatients. Participants were evaluated at baseline and after 12 weeks with: Clinical Global Impression - Severity (CGI-S), Hamilton Scales for depression and anxiety (HAM-D, HAM-A), Social and Occupational Functioning Assessment Scale (SOFAS), borderline personality disorder severity index (BPDSI), Barratt Impulsiveness Scale - version 11 (BIS-11), Modified Overt Aggression Scale (MOAS), Self-Harm Inventory (SHI) and Dosage Record Treatment Emergent Symptom Scale (DOTES).\n\n---\n\n### PMID: 20556762\n**Title:** Pharmacological interventions for borderline personality disorder.\n**Authors:** Stoffers Jutta, Völlm Birgit A, Rücker Gerta, Timmer Antje, Huband Nick et al.\n**Journal:** The Cochrane database of systematic reviews (2010)\n**Abstract:**\nBACKGROUND: Drugs are widely used in borderline personality disorder (BPD) treatment, chosen because of properties known from other psychiatric disorders (\"off-label use\"), mostly targeting affective or impulsive symptom clusters.\n\nOBJECTIVES: To assess the effects of drug treatment in BPD patients.\n\nSEARCH STRATEGY: We searched bibliographic databases according to the Cochrane Developmental, Psychosocial and Learning Problems Group strategy up to September 2009, reference lists of articles, and contacted researchers in the field.\n\nSELECTION CRITERIA: Randomised studies comparing drug versus placebo, or drug versus drug(s) in BPD patients. Outcomes included total BPD severity, distinct BPD symptom facets according to DSM-IV criteria, associated psychopathology not specific to BPD, attrition and adverse effects.\n\nDATA COLLECTION AND ANALYSIS: Two authors selected trials, assessed quality and extracted data, independently.\n\nMAIN RESULTS: Twenty-eight trials involving a total of 1742 trial participants were included. First-generation antipsychotics (flupenthixol decanoate, haloperidol, thiothixene); second-generation antipsychotics (aripirazole, olanzapine, ziprasidone), mood stabilisers (carbamazepine, valproate semisodium, lamotrigine, topiramate), antidepressants (amitriptyline, fluoxetine, fluvoxamine, phenelzine sulfate, mianserin), and dietary supplementation (omega-3 fatty acid) were tested. First-generation antipsychotics were subject to older trials, whereas recent studies focussed on second-generation antipsychotics and mood stabilisers. Data were sparse for individual comparisons, indicating marginal effects for first-generation antipsychotics and antidepressants.The findings were suggestive in supporting the use of second-generation antipsychotics, mood stabilisers, and omega-3 fatty acids, but require replication, since most effect estimates were based on single studies. The long-term use of these drugs has not been assessed.Adverse event data were scarce, except for olanzapine. There was a possible increase in self-harming behaviour, significant weight gain, sedation and changes in haemogram parameters with olanzapine. A significant decrease in body weight was observed with topiramate treatment. All drugs were well tolerated in terms of attrition.Direct drug comparisons comprised two first-generation antipsychotics (loxapine versus chlorpromazine), first-generation antipsychotic against antidepressant (haloperidol versus amitriptyline; haloperidol versus phenelzine sulfate), and second-generation antipsychotic against antidepressant (olanzapine versus fluoxetine). Data indicated better outcomes for phenelzine sulfate but no significant differences in the other comparisons, except olanzapine which showed more weight gain and sedation than fluoxetine. The only trial testing single versus combined drug treatment (olanzapine versus olanzapine plus fluoxetine; fluoxetine versus fluoxetine plus olanzapine) yielded no significant differences in outcomes.\n\nAUTHORS' CONCLUSIONS: The available evidence indicates some beneficial effects with second-generation antipsychotics, mood stabilisers, and dietary supplementation by omega-3 fatty acids. However, these are mostly based on single study effect estimates. Antidepressants are not widely supported for BPD treatment, but may be helpful in the presence of comorbid conditions. Total BPD severity was not significantly influenced by any drug. No promising results are available for the core BPD symptoms of chronic feelings of emptiness, identity disturbance and abandonment. Conclusions have to be drawn carefully in the light of several limitations of the RCT evidence that constrain applicability to everyday clinical settings (among others, patients' characteristics and duration of interventions and observation periods).\n\n---\n\n### PMID: 12505817\n**Title:** omega-3 Fatty acid treatment of women with borderline personality disorder: a double-blind, placebo-controlled pilot study.\n**Authors:** Zanarini Mary C, Frankenburg Frances R\n**Journal:** The American journal of psychiatry (2003)\n**Abstract:**\nOBJECTIVE: The purpose of this study was to compare the efficacy of ethyl-eicosapentaenoic acid (E-EPA) and placebo in the treatment of female subjects with borderline personality disorder.\n\nMETHOD: The authors conducted an 8-week, placebo-controlled, double-blind study of E-EPA in 30 female subjects meeting Revised Diagnostic Interview for Borderlines and DSM-IV criteria for borderline personality disorder.\n\nRESULTS: Twenty subjects were randomly assigned to 1 g of E-EPA; 10 subjects were given placebo. Ninety percent of those in both groups completed all 8 weeks of the trial. Analyses that used random-effects regression modeling and controlled for baseline severity showed E-EPA to be superior to placebo in diminishing aggression as well as the severity of depressive symptoms.\n\nCONCLUSIONS: The results of this study suggest that E-EPA may be a safe and effective form of monotherapy for women with moderately severe borderline personality disorder.\n\n---\n\n### PMID: 17877810\n**Title:** Omega-3 fatty acids as treatments for mental illness: which disorder and which fatty acid?\n**Authors:** Ross Brian M, Seguin Jennifer, Sieswerda Lee E\n**Journal:** Lipids in health and disease (2007)\n**Abstract:**\nBACKGROUND: A growing number of observational and epidemiological studies have suggested that mental illness, in particular mood disorders, is associated with reduced dietary intake and/or cellular abundance of omega-3 polyunsaturated fatty acids (PUFA). This has prompted researchers to test the efficacy of omega-3 PUFA in a range of different psychiatric disorders. We have critically reviewed the double blind placebo controlled clinical trials published prior to April 2007 to determine whether omega-3 PUFA are likely to be efficacious in these disorders.\n\nRESULTS: Most trials involved a small number of participants but were largely well designed. Omega-3 PUFA were well tolerated by both children and adults with mild gastrointestinal effects being the only consistently reported adverse event. For schizophrenia and borderline personality disorder we found little evidence of a robust clinically relevant effect. In the case of attention deficit hyperactivity disorder and related disorders, most trials showed at most small benefits over placebo. A limited meta-analysis of these trials suggested that benefits of omega-3 PUFA supplementation may be greater in a classroom setting than at home. Some evidence indicates that omega-3 PUFA may reduce symptoms of anxiety although the data is preliminary and inconclusive. The most convincing evidence for beneficial effects of omega-3 PUFA is to be found in mood disorders. A meta-analysis of trials involving patients with major depressive disorder and bipolar disorder provided evidence that omega-3 PUFA supplementation reduces symptoms of depression. Furthermore, meta-regression analysis suggests that supplementation with eicosapentaenoic acid may be more beneficial in mood disorders than with docosahexaenoic acid, although several confounding factors prevented a definitive conclusion being made regarding which species of omega-3 PUFA is most beneficial. The mechanisms underlying the apparent efficacy of omega-3 PUFA in mood disorders compared to schizophrenia are discussed as is a rational for the possibly greater efficacy of EPA compared to DHA.\n\nCONCLUSION: While it is not currently possible to recommend omega-3 PUFA as either a mono- or adjunctive-therapy in any mental illness, the available evidence is strong enough to justify continued study, especially with regard to attentional, anxiety and mood disorders.\n\n---\n\n### PMID: 20044651\n**Title:** Pharmacotherapy for borderline personality disorder: Cochrane systematic review of randomised trials.\n**Authors:** Lieb Klaus, Völlm Birgit, Rücker Gerta, Timmer Antje, Stoffers Jutta M\n**Journal:** The British journal of psychiatry : the journal of mental science (2010)\n**Abstract:**\nBACKGROUND: Many patients with borderline personality disorder receive pharmacological treatment, but there is uncertainty about the usefulness of such therapies.\n\nAIMS: To evaluate the evidence of effectiveness of pharmacotherapy in treating different facets of the psychopathology of borderline personality disorder.\n\nMETHOD: A Cochrane Collaboration systematic review and meta-analysis of randomised comparisons of drug v. placebo, drug v. drug, or single drug v. combined drug treatment in adult patients with borderline personality disorder was conducted. Primary outcomes were overall disorder severity as well as specific core symptoms. Secondary outcomes comprised associated psychiatric pathology and drug tolerability.\n\nRESULTS: Twenty-seven trials were included in which first- and second-generation antipsychotics, mood stabilisers, antidepressants and omega-3 fatty acids were tested. Most beneficial effects were found for the mood stabilisers topiramate, lamotrigine and valproate semisodium, and the second-generation antipsychotics aripiprazole and olanzapine. However, the robustness of findings is low, since they are based mostly on single, small studies. Selective serotonin reuptake inhibitors so far lack high-level evidence of effectiveness.\n\nCONCLUSIONS: The current evidence from randomised controlled trials suggests that drug treatment, especially with mood stabilisers and second-generation antipsychotics, may be effective for treating a number of core symptoms and associated psychopathology, but the evidence does not currently support effectiveness for overall severity of borderline personality disorder. Pharmacotherapy should therefore be targeted at specific symptoms.\n\n---\n\n### PMID: 25413640\n**Title:** Pharmacotherapy for borderline personality disorder--current evidence and recent trends.\n**Authors:** Stoffers Jutta M, Lieb Klaus\n**Journal:** Current psychiatry reports (2015)\n**Abstract:**\nDrug treatment of patients with borderline personality disorder (BPD) is common but mostly not supported by evidence from high-quality research. This review summarises the current evidence up to August 2014 and also aims to identify research trends in terms of ongoing randomised controlled trials (RCTs) as well as research gaps. There is some evidence for beneficial effects by second-generation antipsychotics, mood stabilisers and omega-3 fatty acids, while the overall evidence base is still unsatisfying. The dominating role SSRI antidepressants usually play within the medical treatment of BPD patients is neither reflected nor supported by corresponding evidence. Any drug treatment of BPD patients should be planned and regularly evaluated against this background of evidence. Research trends indicate increasing attention to alternative treatments such as dietary supplementation by omega-3 fatty acids or oxytocin.\n\n---\n\n### PMID: 21728970\n**Title:** Pharmacotherapy of borderline personality disorder: a systematic review for publication purpose.\n**Authors:** Bellino S, Rinaldi C, Bozzatello P, Bogetto F\n**Journal:** Current medicinal chemistry (2011)\n**Abstract:**\nBorderline Personality Disorder (BPD) is a common disorder in psychiatric practice and drugs are widely used in its treatment, targeting symptom clusters, such as affective dysregulation, impulsive-behavioural dyscontrol, and cognitive-perceptual symptoms. In last period, a growing number of studies on pharmacological treatment of BPD have been performed, but different proposals of treatment guidelines are not completely in accordance on drug indications for BPD patients. This article reviews double-blind randomized controlled trials comparing active drugs versus placebo and drugs versus drugs, published between 1990 and 2010 and focused on the treatment of borderline personality disorder. Different classes of psychoactive agents, such as antipsychotics, mood stabilizers, antidepressants, and dietary supplementation were tested in BPD patients. More recent evidences suggest that mood stabilizers (topiramate, valproate and lamotrigine), second generation antipsychotics (olanzapine and aripiprazole) and omega-3 fatty acids can be useful to treat affective symptoms and impulsive-behavioural dyscontrol in BPD patients. Moreover, antipsychotics significantly improve cognitive symptoms in patients with BPD. SSRIs were found effective in decreasing severity of depressed mood, anxiety and anger, mainly in subjects with a concomitant affective disorder. Effects of antidepressants on impulsive behaviours are uncertain. Further studies are needed to improve methods of trials and confirm these findings.\n\n---\n\n### PMID: 15142476\n**Title:** Psychopharmacology of borderline personality disorder.\n**Authors:** Raj Y Pritham\n**Journal:** Current psychiatry reports (2004)\n**Abstract:**\nPsychopharmacology is widely used in the treatment of borderline personality disorder. However, support for this form of treatment has been largely based on case reports, case series, and open-label clinical trials. This evidence-based review examines the most recent randomized controlled trials of psychopharmacology in the treatment of borderline personality disorder, with a goal of highlighting the most promising pharmacotherapy for use in current clinical practice, as well as for future large-scale research testing. The results and limitations of the randomized controlled trial data are presented along with case vignettes illustrating the complexity of the disorder and the heterogeneity of its treatment. To date, there is at least some evidence-based support for the use of antipsychotics (conventional and atypical), monoamine oxidase inhibitors, serotonin reuptake inhibitors, and omega-3 fatty acids in the treatment of borderline personality disorder.\n\n---\n\n### PMID: 15907142\n**Title:** Omega-3 fatty acids in the treatment of psychiatric disorders.\n**Authors:** Peet Malcolm, Stokes Caroline\n**Journal:** Drugs (2005)\n**Abstract:**\nThe importance of omega-3 fatty acids for physical health is now well recognised and there is increasing evidence that omega-3 fatty acids may also be important to mental health. The two main omega-3 fatty acids in fish oil, eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) have important biological functions in the CNS. DHA is a major structural component of neuronal membranes, and changing the fatty acid composition of neuronal membranes leads to functional changes in the activity of receptors and other proteins embedded in the membrane phospholipid. EPA has important physiological functions that can affect neuronal activity. Epidemiological studies indicate an association between depression and low dietary intake of omega-3 fatty acids, and biochemical studies have shown reduced levels of omega-3 fatty acids in red blood cell membranes in both depressive and schizophrenic patients. Five of six double-blind, placebo-controlled trials in schizophrenia, and four of six such trials in depression, have reported therapeutic benefit from omega-3 fatty acids in either the primary or secondary statistical analysis, particularly when EPA is added on to existing psychotropic medication. Individual clinical trials have suggested benefits of EPA treatment in borderline personality disorder and of combined omega-3 and omega-6 fatty acid treatment for attention-deficit hyperactivity disorder. The evidence to date supports the adjunctive use of omega-3 fatty acids in the management of treatment unresponsive depression and schizophrenia. As these conditions are associated with increased risk of coronary heart disease and diabetes mellitus, omega-3 fatty acids should also benefit the physical state of these patients. However, as the clinical research evidence is preliminary, large, and definitive randomised controlled trials similar to those required for the licensing of any new pharmacological treatment are needed.\n\n---\n\n### PMID: 18304647\n**Title:** Evidenced-based pharmacologic treatment of borderline personality disorder: a shift from SSRIs to anticonvulsants and atypical antipsychotics?\n**Authors:** Abraham P Francis, Calabrese Joseph R\n**Journal:** Journal of affective disorders (2008)\n**Abstract:**\nOBJECTIVE: The authors performed a review of double-blind, controlled studies of psychotropic drugs to evaluate the evidence base supporting their use in treatment of borderline personality disorder.\n\nMETHODS: English language literature cited in Medline and published between 1970 and 2006 was searched using the following terms: anticonvulsants, antidepressants, antipsychotics, anxiolytics, benzodiazepines, borderline personality disorder, lithium, medication, mood stabilizers, pharmacotherapy, and psychotropics. Only reports of double-blind, randomized, controlled trials were included.\n\nRESULTS: Twenty eight double-blind, randomized, controlled trials were identified which included anticonvulsants, classical neuroleptics, the benzodiazepine alprazolam, lithium, monoamine oxidase inhibitors, the novel antipsychotic olanzapine, selective serotonin reuptake inhibitors, tricyclic antidepressants, and omega-3 fatty acids. All but three were placebo-controlled. With the exception of alprazolam and tricyclics, the data from these trials revealed evidence of improvements, although often circumscribed and variable. The novel antipsychotic olanzapine appeared to have the most empirical support for having a favorable effect on borderline personality disorder.\n\nCONCLUSION: A growing body of data suggests that there are psychotropic agents which appear to be well tolerated, and which to varying degrees may be expected to ameliorate the domains of psychopathology associated with borderline personality disorder. The research literature, on which practice should be optimally based, appears to suggest a need for a shift from antidepressants to anticonvulsants and atypical antipsychotics.\n\n---\n\n### PMID: 31693423\n**Title:** Current and emerging medications for borderline personality disorder: is pharmacotherapy alone enough?\n**Authors:** Bozzatello Paola, Rocca Paola, De Rosa Maria Laura, Bellino Silvio\n**Journal:** Expert opinion on pharmacotherapy (2020)\n**Abstract:**\nIntroduction: The treatment of borderline personality disorder (BPD) remains an open question for clinicians. There is scarce evidence available and the guidelines' conclusions diverge. Together with these factors, the complexity of BPD generates uncertainty in day-to-day practice. This narrative review aims to provide an overview of advances in BPD treatment and posit a critical opinion based on clinical evidence and practice.Areas covered: The authors review the clinical trials concerning the efficacy of the main classes of drugs in BPD: antidepressants, mood stabilizers, first-, second-, and third-generation antipsychotics, and other agents (opiate antagonists, clonidine, oxytocin, omega-3 fatty acids). They also include in this review studies on combinations of drugs and psychotherapies.Expert opinion: An individualized, tailored pharmacotherapy for BPD that targets the prominent symptom clusters can improve relevant aspects of the clinical picture. However, no medication is indicated to treat the global psychopathology of BPD. Polypharmacy should be avoided or strictly limited. To date, pharmacotherapy alone does not suffice to manage the complexity of BPD. Combining medication with psychotherapy may improve specific BPD symptom dimensions. In particular, it may help those aspects that respond slowly or not at all to monotherapy.\n\n---\n\n## Draft brief\n\n# Omega-3 Fatty Acids for Borderline Personality Disorder in Women\n\n**Question:** Can omega-3 treat borderline personality disorder in women?\n\n---\n\n## The short answer\n\nOmega-3 supplements (fish oil) show modest promise for reducing some BPD symptoms—particularly mood swings and impulsive behavior—but the evidence is too thin to call it a reliable treatment. The only trial specifically in women found that 1g/day of EPA reduced aggression and depression over 8 weeks compared to placebo [PMID: 12505817]. A meta-analysis of all four available trials (totaling just 137 patients) confirmed a moderate benefit for overall BPD symptoms [PMID: 34004088]. However, multiple reviews caution that these results come from very small studies and need replication before omega-3 can be recommended as a standalone treatment [PMID: 17877810, PMID: 20556762].\n\n## Key findings\n\n- **The key women-only trial:** 30 women with BPD were randomized to EPA or placebo for 8 weeks. EPA significantly reduced aggression and depressive symptoms, and 90% completed the trial, suggesting good tolerability [PMID: 12505817].\n- **Meta-analysis result:** Pooling 4 small trials showed a statistically significant moderate effect (0.54 standardized difference) on overall BPD severity, with the strongest benefits on emotional instability and impulsive behavior, but not on paranoia-like or dissociative symptoms [PMID: 34004088].\n- **As an add-on to mood stabilizers:** One 12-week trial tested EPA+DHA combined with valproic acid in 43 BPD outpatients and found some benefit from the combination [PMID: 24196948].\n- **Contradicting view:** A broad review of omega-3 across mental illnesses concluded there was \"little evidence of a robust clinically relevant effect\" for BPD specifically, arguing the strongest evidence is for mood disorders rather than personality disorders [PMID: 17877810].\n- **Consensus across reviews:** Multiple Cochrane and narrative reviews agree omega-3 is promising and well-tolerated but stress the evidence base is too small and no drug—omega-3 included—treats the full picture of BPD [PMID: 20556762, PMID: 20044651, PMID: 31693423].\n\n## What is unknown\n\n- **Long-term effects:** No study has tested omega-3 in BPD beyond 12 weeks; durability of benefits is unknown [PMID: 20556762].\n- **Optimal dose and type:** Whether EPA alone, DHA alone, or combinations work best—and at what dose—has not been settled for BPD [PMID: 34004088].\n- **Standalone vs. add-on:** Whether omega-3 works well enough on its own or only as an addition to therapy or other medication remains unclear [PMID: 31693423].\n\n## Confidence: Low to Medium\n\nThe direction of evidence is consistently positive and there are no safety concerns, but only ~137 total patients across 4 small, short trials have been studied. No large, definitive trial exists. This is encouraging preliminary evidence, not proof.\n\n---\n\n*Generated by Tables Turned. Receipts only.*\n\n---\n\n## Automatic receipt check\n\nA code check could not find these numbers or PMIDs in the abstracts cited by their claims:\n\n- \"**The key women-only trial:** 30 women with BPD were randomized to EPA or placebo for 8 weeks. EPA significantly reduced aggression and depressive symptoms, and 90% completed the trial, suggesting good tolerability [PMID: 12505817].\"\n  Numbers not found in the cited abstract(s): 90\n- \"**Long-term effects:** No study has tested omega-3 in BPD beyond 12 weeks; durability of benefits is unknown [PMID: 20556762].\"\n  Numbers not found in the cited abstract(s): 12\n\nCross-examine every cited claim against its abstract(s) and return the corrected brief."
+    },
+    "synthesis": {
+      "brief_markdown": "# Omega-3 Fatty Acids for Borderline Personality Disorder in Women\n\n**Question:** Can omega-3 treat borderline personality disorder in women?\n\n---\n\n## The short answer\n\nOmega-3 supplements (fish oil) show modest promise for reducing some BPD symptoms—particularly mood swings and impulsive behavior—but the evidence is too thin to call it a reliable treatment. The only trial specifically in women found that 1g/day of EPA reduced aggression and depression over 8 weeks compared to placebo [PMID: 12505817]. A meta-analysis of all four available trials (totaling 137 patients) confirmed a moderate benefit for overall BPD symptoms [PMID: 34004088]. However, multiple reviews caution that these results come from very small studies and need replication before omega-3 can be recommended as a standalone treatment [PMID: 17877810, PMID: 20556762].\n\n## Key findings\n\n- **The key women-only trial:** 30 female subjects with BPD were randomized (20 to EPA, 10 to placebo) for 8 weeks. EPA was superior to placebo in diminishing aggression and depressive symptoms. Ninety percent of those in both groups completed all 8 weeks, suggesting good tolerability [PMID: 12505817].\n- **Meta-analysis result:** Pooling 4 small RCTs (137 patients with BPD or BPD-related behavior) showed a statistically significant effect (0.54 standardized difference in means) on overall BPD symptom severity, with significant effects on affect dysregulation and impulsive behavior, but effects on cognitive-perceptual symptoms did not reach the significance threshold [PMID: 34004088].\n- **As an add-on to mood stabilizers:** One 12-week controlled trial tested the association of EPA and DHA with valproic acid compared to valproic acid alone in 43 BPD outpatients [PMID: 24196948].\n- **Contradicting view:** A broad review of omega-3 across mental illnesses concluded there was \"little evidence of a robust clinically relevant effect\" for BPD specifically, arguing the most convincing evidence is for mood disorders rather than personality disorders [PMID: 17877810].\n- **Consensus across reviews:** Multiple Cochrane and narrative reviews agree omega-3 is promising and well-tolerated but stress the evidence base is too small—most effect estimates are based on single studies—and no drug, omega-3 included, has been shown to significantly influence overall BPD severity [PMID: 20556762, PMID: 20044651, PMID: 31693423].\n\n## What is unknown\n\n- **Long-term effects:** The long-term use of omega-3 fatty acids in BPD has not been assessed; durability of benefits is unknown [PMID: 20556762].\n- **Optimal dose and type:** Whether EPA alone, DHA alone, or combinations work best—and at what dose—has not been settled for BPD [PMID: 34004088].\n- **Standalone vs. add-on:** Whether omega-3 works well enough on its own or only as an addition to therapy or other medication remains unclear [PMID: 31693423].\n\n## Confidence: Low to Medium\n\nThe direction of evidence is consistently positive and there are no safety concerns, but only ~137 total patients across 4 small, short trials have been studied. No large, definitive trial exists. This is encouraging preliminary evidence, not proof.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "draft_markdown": "# Omega-3 Fatty Acids for Borderline Personality Disorder in Women\n\n**Question:** Can omega-3 treat borderline personality disorder in women?\n\n---\n\n## The short answer\n\nOmega-3 supplements (fish oil) show modest promise for reducing some BPD symptoms—particularly mood swings and impulsive behavior—but the evidence is too thin to call it a reliable treatment. The only trial specifically in women found that 1g/day of EPA reduced aggression and depression over 8 weeks compared to placebo [PMID: 12505817]. A meta-analysis of all four available trials (totaling just 137 patients) confirmed a moderate benefit for overall BPD symptoms [PMID: 34004088]. However, multiple reviews caution that these results come from very small studies and need replication before omega-3 can be recommended as a standalone treatment [PMID: 17877810, PMID: 20556762].\n\n## Key findings\n\n- **The key women-only trial:** 30 women with BPD were randomized to EPA or placebo for 8 weeks. EPA significantly reduced aggression and depressive symptoms, and 90% completed the trial, suggesting good tolerability [PMID: 12505817].\n- **Meta-analysis result:** Pooling 4 small trials showed a statistically significant moderate effect (0.54 standardized difference) on overall BPD severity, with the strongest benefits on emotional instability and impulsive behavior, but not on paranoia-like or dissociative symptoms [PMID: 34004088].\n- **As an add-on to mood stabilizers:** One 12-week trial tested EPA+DHA combined with valproic acid in 43 BPD outpatients and found some benefit from the combination [PMID: 24196948].\n- **Contradicting view:** A broad review of omega-3 across mental illnesses concluded there was \"little evidence of a robust clinically relevant effect\" for BPD specifically, arguing the strongest evidence is for mood disorders rather than personality disorders [PMID: 17877810].\n- **Consensus across reviews:** Multiple Cochrane and narrative reviews agree omega-3 is promising and well-tolerated but stress the evidence base is too small and no drug—omega-3 included—treats the full picture of BPD [PMID: 20556762, PMID: 20044651, PMID: 31693423].\n\n## What is unknown\n\n- **Long-term effects:** No study has tested omega-3 in BPD beyond 12 weeks; durability of benefits is unknown [PMID: 20556762].\n- **Optimal dose and type:** Whether EPA alone, DHA alone, or combinations work best—and at what dose—has not been settled for BPD [PMID: 34004088].\n- **Standalone vs. add-on:** Whether omega-3 works well enough on its own or only as an addition to therapy or other medication remains unclear [PMID: 31693423].\n\n## Confidence: Low to Medium\n\nThe direction of evidence is consistently positive and there are no safety concerns, but only ~137 total patients across 4 small, short trials have been studied. No large, definitive trial exists. This is encouraging preliminary evidence, not proof.\n\n---\n\n*Generated by Tables Turned. Receipts only.*",
+      "receipt_check": {
+        "claims": 15,
+        "cited": 11,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 18,
+        "numbers_matched": 18,
+        "flagged": 0
+      },
+      "draft_receipt_check": {
+        "claims": 15,
+        "cited": 11,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 16,
+        "numbers_matched": 14,
+        "flagged": 2
+      }
+    },
+    "provenance": [
+      {
+        "timestamp": "2026-12-01T19:11:54Z",
+        "action": "search_started",
+        "detail": "Can omega-3 treat borderline personality disorder in women?"
+      },
+      {
+        "timestamp": "2026-12-01T19:12:47Z",
+        "action": "search_queries_generated",
+        "detail": "omega-3 borderline personality disorder | (omega-3 OR omega-3 fatty acids OR fish oil OR eicosapentaenoic acid OR docosahexaenoic acid OR EPA OR DHA) AND (borderline personality disorder OR BPD) AND (women OR female) | (omega-3 fatty acids OR fish oil OR polyunsaturated fatty acids OR PUFA OR EPA OR DHA) AND (borderline personality disorder) AND (randomized controlled trial OR RCT OR clinical trial OR meta-analysis OR systematic review) | (omega-3 OR fish oil OR PUFA) AND (borderline personality disorder OR BPD OR personality disorders) AND (treatment OR therapy OR intervention OR supplementation) AND (aggression OR impulsivity OR mood OR emotion dysregulation)"
+      },
+      {
+        "timestamp": "2026-12-01T19:12:47Z",
+        "action": "pubmed_searched",
+        "detail": "\"omega-3 borderline personality disorder\" -> 33 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:12:50Z",
+        "action": "pubmed_searched",
+        "detail": "\"(omega-3 OR omega-3 fatty acids OR fish oil OR eicosapentaenoic acid OR docosahexaenoic acid OR EPA OR DHA) AND (borderline personality disorder OR BPD) AND (women OR female)\" -> 43 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:12:52Z",
+        "action": "pubmed_searched",
+        "detail": "\"(omega-3 fatty acids OR fish oil OR polyunsaturated fatty acids OR PUFA OR EPA OR DHA) AND (borderline personality disorder) AND (randomized controlled trial OR RCT OR clinical trial OR meta-analysis OR systematic review)\" -> 19 total, fetched 19"
+      },
+      {
+        "timestamp": "2026-12-01T19:12:52Z",
+        "action": "pubmed_searched",
+        "detail": "\"(omega-3 OR fish oil OR PUFA) AND (borderline personality disorder OR BPD OR personality disorders) AND (treatment OR therapy OR intervention OR supplementation) AND (aggression OR impulsivity OR mood OR emotion dysregulation)\" -> 59 total, fetched 25"
+      },
+      {
+        "timestamp": "2026-12-01T19:12:53Z",
+        "action": "papers_ranked",
+        "detail": "62 papers scored. Top 12 selected (scores 20-9). Method: cross-strategy overlap (x3) + PubMed position weight."
+      },
+      {
+        "timestamp": "2026-12-01T19:13:26Z",
+        "action": "plain_summaries_generated",
+        "detail": "12 papers translated"
+      },
+      {
+        "timestamp": "2026-12-01T19:13:26Z",
+        "action": "papers_selected_for_synthesis",
+        "detail": "12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:14:27Z",
+        "action": "synthesis_generated",
+        "detail": "2934 chars, 12 papers"
+      },
+      {
+        "timestamp": "2026-12-01T19:14:44Z",
+        "action": "receipt_check_draft",
+        "detail": "14/16 numbers traced"
+      },
+      {
+        "timestamp": "2026-12-01T19:14:44Z",
+        "action": "cross_examination_completed",
+        "detail": "3206 chars"
+      },
+      {
+        "timestamp": "2026-12-01T19:14:44Z",
+        "action": "receipt_check_final",
+        "detail": "18/18 numbers traced"
+      }
+    ]
+  },
+  "telemetry": {
+    "prompt_sha256": {
+      "SEARCH_SYSTEM": "0a2d1ccd7d4c77e0f5441613fc38edb45f36237befa5723d030b9244d27b607e",
+      "SUMMARY_SYSTEM": "7726ec6a8d32f245ff4d3b8ecb20668a8b440756e31f4106cb36a69dea75243b",
+      "SYNTH_SYSTEM": "fb896cac1eb4454aee8a1d0c4a8bd9f734d8f252f078ac1ba2ec273ece5a21ac",
+      "CROSSEXAM_SYSTEM": "03916a501db0c60f3d48f3593c6110e0ac25200e77fd980df70d79d18c72b32b"
+    },
+    "search_depth": 25,
+    "search_sort": "relevance",
+    "per_query": [
+      {
+        "query": "omega-3 borderline personality disorder",
+        "strategy": "Broad search for any literature linking omega-3 fatty acids to borderline personality disorder",
+        "total_hits": 33,
+        "returned": [
+          "34004088",
+          "20556762",
+          "18286399",
+          "17877810",
+          "39381418",
+          "20044651",
+          "25413640",
+          "31693423",
+          "21728970",
+          "15142476",
+          "37425294",
+          "12505817",
+          "23870722",
+          "28558251",
+          "14738704",
+          "29302857",
+          "24174895",
+          "24196948",
+          "15907142",
+          "18304647",
+          "27472373",
+          "22037092",
+          "17194275",
+          "31652770",
+          "18072818"
+        ],
+        "querytranslation": "(\"fatty acids omega 3\"[Supplementary Concept] OR \"fatty acids omega 3\"[All Fields] OR \"omega 3\"[All Fields] OR \"fatty acids, omega 3\"[MeSH Terms] OR (\"fatty\"[All Fields] AND \"acids\"[All Fields] AND \"omega 3\"[All Fields]) OR \"omega-3 fatty acids\"[All Fields]) AND (\"borderline personality disorder\"[MeSH Terms] OR (\"borderline\"[All Fields] AND \"personality\"[All Fields] AND \"disorder\"[All Fields]) OR \"borderline personality disorder\"[All Fields])"
+      },
+      {
+        "query": "(omega-3 OR omega-3 fatty acids OR fish oil OR eicosapentaenoic acid OR docosahexaenoic acid OR EPA OR DHA) AND (borderline personality disorder OR BPD) AND (women OR female)",
+        "strategy": "Targeted search including omega-3 synonyms and limiting to female/women populations with BPD",
+        "total_hits": 43,
+        "returned": [
+          "40180500",
+          "36473425",
+          "38377640",
+          "36943265",
+          "27821270",
+          "20044651",
+          "40305361",
+          "34695449",
+          "37227180",
+          "37294565",
+          "34728723",
+          "36253040",
+          "29597832",
+          "41904846",
+          "17258897",
+          "37518076",
+          "15142476",
+          "32636446",
+          "29941233",
+          "36235604",
+          "39521174",
+          "36976210",
+          "21708809",
+          "33550243",
+          "12505817"
+        ],
+        "querytranslation": "(\"fatty acids omega 3\"[Supplementary Concept] OR \"fatty acids omega 3\"[All Fields] OR \"omega 3\"[All Fields] OR \"fatty acids, omega 3\"[MeSH Terms] OR (\"fatty\"[All Fields] AND \"acids\"[All Fields] AND \"omega 3\"[All Fields]) OR \"omega-3 fatty acids\"[All Fields] OR (\"fatty acids omega 3\"[Supplementary Concept] OR \"fatty acids omega 3\"[All Fields] OR \"omega 3 fatty acids\"[All Fields] OR \"fatty acids, omega 3\"[MeSH Terms] OR (\"fatty\"[All Fields] AND \"acids\"[All Fields] AND \"omega 3\"[All Fields]) OR \"omega-3 fatty acids\"[All Fields]) OR (\"fish oils\"[Supplementary Concept] OR \"fish oils\"[All Fields] OR \"fish oil\"[All Fields] OR \"fish oils\"[MeSH Terms] OR (\"fish\"[All Fields] AND \"oils\"[All Fields]) OR (\"fish\"[All Fields] AND \"oil\"[All Fields])) OR (\"eicosapentaenoic acid\"[Supplementary Concept] OR \"eicosapentaenoic acid\"[All Fields] OR \"eicosapentaenoic acid\"[MeSH Terms] OR (\"eicosapentaenoic\"[All Fields] AND \"acid\"[All Fields])) OR (\"docosahexaenoic acids\"[Supplementary Concept] OR \"docosahexaenoic acids\"[All Fields] OR \"docosahexaenoic acid\"[All Fields] OR \"docosahexaenoic acids\"[MeSH Terms] OR (\"docosahexaenoic\"[All Fields] AND \"acids\"[All Fields]) OR (\"docosahexaenoic\"[All Fields] AND \"acid\"[All Fields])) OR (\"eur policy anal\"[Journal] OR \"epa\"[All Fields]) OR \"DHA\"[All Fields]) AND (\"borderline personality disorder\"[MeSH Terms] OR (\"borderline\"[All Fields] AND \"personality\"[All Fields] AND \"disorder\"[All Fields]) OR \"borderline personality disorder\"[All Fields] OR \"BPD\"[All Fields]) AND (\"womans\"[All Fields] OR \"women\"[MeSH Terms] OR \"women\"[All Fields] OR \"woman\"[All Fields] OR \"women s\"[All Fields] OR \"womens\"[All Fields] OR (\"femal\"[All Fields] OR \"female\"[MeSH Terms] OR \"female\"[All Fields] OR \"females\"[All Fields] OR \"female s\"[All Fields] OR \"femals\"[All Fields]))"
+      },
+      {
+        "query": "(omega-3 fatty acids OR fish oil OR polyunsaturated fatty acids OR PUFA OR EPA OR DHA) AND (borderline personality disorder) AND (randomized controlled trial OR RCT OR clinical trial OR meta-analysis OR systematic review)",
+        "strategy": "Focused search for high-quality evidence (RCTs, systematic reviews, meta-analyses) on omega-3 treatment for BPD",
+        "total_hits": 19,
+        "returned": [
+          "31519507",
+          "12505817",
+          "24196948",
+          "34004088",
+          "25413640",
+          "15907142",
+          "17877810",
+          "20044651",
+          "22585900",
+          "17194275",
+          "23939557",
+          "20556762",
+          "21728970",
+          "23870722",
+          "29302857",
+          "42047814",
+          "15142476",
+          "18304647",
+          "31652770"
+        ],
+        "querytranslation": "(\"fatty acids omega 3\"[Supplementary Concept] OR \"fatty acids omega 3\"[All Fields] OR \"omega 3 fatty acids\"[All Fields] OR \"fatty acids, omega 3\"[MeSH Terms] OR (\"fatty\"[All Fields] AND \"acids\"[All Fields] AND \"omega 3\"[All Fields]) OR \"omega-3 fatty acids\"[All Fields] OR (\"fish oils\"[Supplementary Concept] OR \"fish oils\"[All Fields] OR \"fish oil\"[All Fields] OR \"fish oils\"[MeSH Terms] OR (\"fish\"[All Fields] AND \"oils\"[All Fields]) OR (\"fish\"[All Fields] AND \"oil\"[All Fields])) OR (\"fatty acids unsaturated\"[Supplementary Concept] OR \"fatty acids unsaturated\"[All Fields] OR \"polyunsaturated fatty acids\"[All Fields] OR \"fatty acids, unsaturated\"[MeSH Terms] OR (\"fatty\"[All Fields] AND \"acids\"[All Fields] AND \"unsaturated\"[All Fields]) OR \"unsaturated fatty acids\"[All Fields] OR (\"polyunsaturated\"[All Fields] AND \"fatty\"[All Fields] AND \"acids\"[All Fields])) OR \"PUFA\"[All Fields] OR (\"eur policy anal\"[Journal] OR \"epa\"[All Fields]) OR \"DHA\"[All Fields]) AND (\"borderline personality disorder\"[MeSH Terms] OR (\"borderline\"[All Fields] AND \"personality\"[All Fields] AND \"disorder\"[All Fields]) OR \"borderline personality disorder\"[All Fields]) AND (\"randomized controlled trial\"[Publication Type] OR \"randomized controlled trials as topic\"[MeSH Terms] OR \"randomized controlled trial\"[All Fields] OR \"randomised controlled trial\"[All Fields] OR \"RCT\"[All Fields] OR (\"clinical trial\"[Publication Type] OR \"clinical trials as topic\"[MeSH Terms] OR \"clinical trial\"[All Fields]) OR (\"meta analysis\"[Publication Type] OR \"meta analysis as topic\"[MeSH Terms] OR \"meta analysis\"[All Fields]) OR (\"systematic review\"[Publication Type] OR \"systematic reviews as topic\"[MeSH Terms] OR \"systematic review\"[All Fields]))"
+      },
+      {
+        "query": "(omega-3 OR fish oil OR PUFA) AND (borderline personality disorder OR BPD OR personality disorders) AND (treatment OR therapy OR intervention OR supplementation) AND (aggression OR impulsivity OR mood OR emotion dysregulation)",
+        "strategy": "Broader search capturing omega-3 effects on key BPD symptoms such as impulsivity, aggression, and emotional dysregulation",
+        "total_hits": 59,
+        "returned": [
+          "23870856",
+          "34004088",
+          "24196948",
+          "31693423",
+          "25413640",
+          "15703073",
+          "29623453",
+          "38300759",
+          "15907142",
+          "34656505",
+          "35403244",
+          "27472373",
+          "41717022",
+          "17877810",
+          "39381418",
+          "37425294",
+          "22150659",
+          "21728970",
+          "29597832",
+          "32839416",
+          "33435512",
+          "36943265",
+          "20556762",
+          "18304647",
+          "32222821"
+        ],
+        "querytranslation": "(\"fatty acids omega 3\"[Supplementary Concept] OR \"fatty acids omega 3\"[All Fields] OR \"omega 3\"[All Fields] OR \"fatty acids, omega 3\"[MeSH Terms] OR (\"fatty\"[All Fields] AND \"acids\"[All Fields] AND \"omega 3\"[All Fields]) OR \"omega-3 fatty acids\"[All Fields] OR (\"fish oils\"[Supplementary Concept] OR \"fish oils\"[All Fields] OR \"fish oil\"[All Fields] OR \"fish oils\"[MeSH Terms] OR (\"fish\"[All Fields] AND \"oils\"[All Fields]) OR (\"fish\"[All Fields] AND \"oil\"[All Fields])) OR \"PUFA\"[All Fields]) AND (\"borderline personality disorder\"[MeSH Terms] OR (\"borderline\"[All Fields] AND \"personality\"[All Fields] AND \"disorder\"[All Fields]) OR \"borderline personality disorder\"[All Fields] OR \"BPD\"[All Fields] OR (\"personality disorders\"[MeSH Terms] OR (\"personality\"[All Fields] AND \"disorders\"[All Fields]) OR \"personality disorders\"[All Fields])) AND (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"treatments\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"treatment\"[All Fields] OR \"treatment s\"[All Fields] OR (\"therapeutics\"[MeSH Terms] OR \"therapeutics\"[All Fields] OR \"therapies\"[All Fields] OR \"therapy\"[MeSH Subheading] OR \"therapy\"[All Fields] OR \"therapy s\"[All Fields] OR \"therapys\"[All Fields]) OR (\"intervention s\"[All Fields] OR \"interventions\"[All Fields] OR \"interventive\"[All Fields] OR \"methods\"[MeSH Terms] OR \"methods\"[All Fields] OR \"intervention\"[All Fields] OR \"interventional\"[All Fields]) OR (\"supplemental\"[All Fields] OR \"supplementating\"[All Fields] OR \"supplementation\"[All Fields] OR \"supplementation s\"[All Fields] OR \"supplementations\"[All Fields] OR \"supplemention\"[All Fields])) AND (\"aggress\"[All Fields] OR \"aggressed\"[All Fields] OR \"aggressing\"[All Fields] OR \"aggression\"[MeSH Terms] OR \"aggression\"[All Fields] OR \"aggressions\"[All Fields] OR \"aggressive\"[All Fields] OR \"aggressiveness\"[All Fields] OR \"aggressively\"[All Fields] OR \"aggressives\"[All Fields] OR \"aggressivity\"[All Fields] OR (\"impulsation\"[All Fields] OR \"impulse\"[All Fields] OR \"impulses\"[All Fields] OR \"impulsive behavior\"[MeSH Terms] OR (\"impulsive\"[All Fields] AND \"behavior\"[All Fields]) OR \"impulsive behavior\"[All Fields] OR \"impulsive\"[All Fields] OR \"impulsivities\"[All Fields] OR \"impulsivity\"[All Fields] OR \"impulsively\"[All Fields] OR \"impulsiveness\"[All Fields] OR \"impulsives\"[All Fields]) OR (\"affect\"[MeSH Terms] OR \"affect\"[All Fields] OR \"mood\"[All Fields]) OR ((\"emoting\"[All Fields] OR \"emotion s\"[All Fields] OR \"emotions\"[MeSH Terms] OR \"emotions\"[All Fields] OR \"emotion\"[All Fields] OR \"emotional\"[All Fields] OR \"emotive\"[All Fields]) AND (\"dysregulate\"[All Fields] OR \"dysregulated\"[All Fields] OR \"dysregulates\"[All Fields] OR \"dysregulating\"[All Fields] OR \"dysregulation\"[All Fields] OR \"dysregulations\"[All Fields])))"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "pmid": "34004088",
+        "title": "Marine Omega-3 Fatty Acid Supplementation for Borderline Personality Disorder: A Meta-Analysis.",
+        "year": 2021,
+        "score": 20,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          1,
+          4,
+          2
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "24196948",
+        "title": "Efficacy of omega-3 fatty acids in the treatment of borderline personality disorder: a study of the association with valproic acid.",
+        "year": 2014,
+        "score": 16,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          18,
+          3,
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20556762",
+        "title": "Pharmacological interventions for borderline personality disorder.",
+        "year": 2010,
+        "score": 15,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          2,
+          12,
+          23
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "12505817",
+        "title": "omega-3 Fatty acid treatment of women with borderline personality disorder: a double-blind, placebo-controlled pilot study.",
+        "year": 2003,
+        "score": 15,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          12,
+          25,
+          2
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17877810",
+        "title": "Omega-3 fatty acids as treatments for mental illness: which disorder and which fatty acid?",
+        "year": 2007,
+        "score": 13,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          4,
+          7,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "20044651",
+        "title": "Pharmacotherapy for borderline personality disorder: Cochrane systematic review of randomised trials.",
+        "year": 2010,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          6,
+          6,
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "25413640",
+        "title": "Pharmacotherapy for borderline personality disorder--current evidence and recent trends.",
+        "year": 2015,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          7,
+          5,
+          5
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21728970",
+        "title": "Pharmacotherapy of borderline personality disorder: a systematic review for publication purpose.",
+        "year": 2011,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          9,
+          13,
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15142476",
+        "title": "Psychopharmacology of borderline personality disorder.",
+        "year": 2004,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          1,
+          2
+        ],
+        "positions": [
+          10,
+          17,
+          17
+        ],
+        "publication_types": [
+          "Case Reports",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15907142",
+        "title": "Omega-3 fatty acids in the treatment of psychiatric disorders.",
+        "year": 2005,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          19,
+          6,
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18304647",
+        "title": "Evidenced-based pharmacologic treatment of borderline personality disorder: a shift from SSRIs to anticonvulsants and atypical antipsychotics?",
+        "year": 2008,
+        "score": 12,
+        "overlap": 3,
+        "strategy_idx": [
+          0,
+          2,
+          3
+        ],
+        "positions": [
+          20,
+          18,
+          24
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31693423",
+        "title": "Current and emerging medications for borderline personality disorder: is pharmacotherapy alone enough?",
+        "year": 2020,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          8,
+          4
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36943265",
+        "title": "Association Between Enteral Supplementation With High-Dose Docosahexaenoic Acid and Risk of Bronchopulmonary Dysplasia in Preterm Infants: A Systematic Review and Meta-analysis.",
+        "year": 2023,
+        "score": 9,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          4,
+          22
+        ],
+        "publication_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39381418",
+        "title": "\"Empowering Hope: Non-Pharmacological Interventions for Borderline Personality Disorder (BPD) Communities\": Scoping Review.",
+        "year": 2024,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          5,
+          15
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Scoping Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37425294",
+        "title": "Executive functions and borderline personality features in adolescents with major depressive disorder.",
+        "year": 2023,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          11,
+          16
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23870722",
+        "title": "Omega-3 fatty acid supplementation in adolescents with borderline personality disorder and ultra-high risk criteria for psychosis: a post hoc subgroup analysis of a double-blind, randomized controlled trial.",
+        "year": 2013,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          13,
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29302857",
+        "title": "Combination of Omega-3 Fatty Acids and Valproic Acid in Treatment of Borderline Personality Disorder: A Follow-Up Study.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          16,
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27472373",
+        "title": "Supplementation with Omega-3 Fatty Acids in Psychiatric Disorders: A Review of Literature Data.",
+        "year": 2016,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          3
+        ],
+        "positions": [
+          21,
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17194275",
+        "title": "Omega-3 fatty acids: evidence basis for treatment and future research in psychiatry.",
+        "year": 2006,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          23,
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31652770",
+        "title": "Polyunsaturated Fatty Acids: What is Their Role in Treatment of Psychiatric Disorders?",
+        "year": 2019,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          0,
+          2
+        ],
+        "positions": [
+          24,
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40180500",
+        "title": "High-dose docosahexaenoic acid for bronchopulmonary dysplasia severity in very preterm infants: a collaborative individual participant data meta-analysis.",
+        "year": 2025,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29597832",
+        "title": "Maternal omega-3 PUFA supplementation prevents hyperoxia-induced pulmonary hypertension in the offspring.",
+        "year": 2018,
+        "score": 8,
+        "overlap": 2,
+        "strategy_idx": [
+          1,
+          3
+        ],
+        "positions": [
+          13,
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "31519507",
+        "title": "Long-term outcomes of childhood sexual abuse: an umbrella review.",
+        "year": 2019,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23870856",
+        "title": "Dementia.",
+        "year": 2012,
+        "score": 8,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          1
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36473425",
+        "title": "Effect of arachidonic and docosahexaenoic acid supplementation on respiratory outcomes and neonatal morbidities in preterm infants.",
+        "year": 2023,
+        "score": 7,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          2
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18286399",
+        "title": "Psychopharmacological treatment in borderline personality disorder.",
+        "year": 2008,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38377640",
+        "title": "Enteral supplementation with arachidonic and docosahexaenoic acid and pulmonary outcome in extremely preterm infants.",
+        "year": 2024,
+        "score": 6,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          3
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "28558251",
+        "title": "Omega-3 Use in Psychiatry: Evidence-Based or Elegance-Based?",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "14738704",
+        "title": "Borderline personality disorder therapy with omega-3 fatty acids.",
+        "year": 2004,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": false
+      },
+      {
+        "pmid": "24174895",
+        "title": "Psychopharmacologic treatment of borderline personality disorder.",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22037092",
+        "title": "Clinical psychopharmacology of borderline personality disorder: an update on the available evidence in light of the Diagnostic and Statistical Manual of Mental Disorders - 5.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "18072818",
+        "title": "Omega-3 DHA and EPA for cognition, behavior, and mood: clinical findings and structural-functional synergies with cell membrane phospholipids.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          0
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "27821270",
+        "title": "Bipolar disorder moderates associations between linoleic acid and markers of inflammation.",
+        "year": 2017,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          5
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "40305361",
+        "title": "Docosahexaenoic Acid Supplementation in Postnatal Growth Restricted Rats Does Not Normalize Lung Function or PPARγ Activity.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34695449",
+        "title": "Use of Intravenous Soybean and Fish Oil Emulsions in Pediatric Intestinal Failure-Associated Liver Disease: A Multicenter Integrated Analysis Report on Extrahepatic Adverse Events.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37227180",
+        "title": "Novel concepts of treating vascular inflammation underlying neonatal lung diseases.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37294565",
+        "title": "Mediation Analysis to Untangle Opposing Associations of High-Dose Docosahexaenoic Acid With IQ and Bronchopulmonary Dysplasia in Children Born Preterm.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34728723",
+        "title": "Docosahexaenoic acid-rich algae oil supplementation on breast milk fatty acid profile of mothers who delivered prematurely: a randomized clinical trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36253040",
+        "title": "High doses of enteral docosahexaenoic acid omega-3 supplementation for prevention of bronchopulmonary dysplasia in very preterm infants: a protocol for a systematic review and meta-analysis.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          12
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41904846",
+        "title": "Parenteral lipid emulsion containing fish oil with docosahexaenoic acid and preterm infant outcomes: an evidence overview.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          14
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "17258897",
+        "title": "Omega-3 fatty acid monotherapy for pediatric bipolar disorder: a prospective open-label trial.",
+        "year": 2007,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          15
+        ],
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article",
+          "Multicenter Study",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "37518076",
+        "title": "Enteral supplementation with high-dose docosahexaenoic acid on the risk of bronchopulmonary dysplasia in very preterm infants: a collaborative study protocol for an individual participant data meta-analysis.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32636446",
+        "title": "New-generation intravenous fat emulsions and bronchopulmonary dysplasia in preterm infants: a systematic review and meta-analysis.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          18
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29941233",
+        "title": "Intravenous fish oil containing lipid emulsion attenuates inflammatory cytokines and the development of bronchopulmonary dysplasia in very premature infants: A double-blind, randomized controlled trial.",
+        "year": 2019,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          19
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36235604",
+        "title": "SMOFlipid Impact on Growth and Neonatal Morbidities in Very Preterm Infants.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "39521174",
+        "title": "Liberation from Respiratory Support in Bronchopulmonary Dysplasia.",
+        "year": 2025,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "Observational Study",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "36976210",
+        "title": "A Paternal Fish Oil Diet Preconception Reduces Lung Inflammation in a Toxicant-Driven Murine Model of New Bronchopulmonary Dysplasia.",
+        "year": 2023,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          22
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "21708809",
+        "title": "High-dose docosahexaenoic acid supplementation of preterm infants: respiratory and allergy outcomes.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          23
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33550243",
+        "title": "Protocol for assessing whether cognition of preterm infants <29 weeks' gestation can be improved by an intervention with the omega-3 long-chain polyunsaturated fatty acid docosahexaenoic acid (DHA): a follow-up of a randomised controlled trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          1
+        ],
+        "positions": [
+          24
+        ],
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22585900",
+        "title": "(N-3) Fatty acids: molecular role and clinical uses in psychiatric disorders.",
+        "year": 2012,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          9
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "23939557",
+        "title": "[Pharmacological treatment for patients with borderline personality disorder: practice and study results].",
+        "year": 2013,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "English Abstract",
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "42047814",
+        "title": "Psychological, social and pharmacological prevention and interventions for young people with emerging, subthreshold or diagnosed personality disorders: A systematic review.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          2
+        ],
+        "positions": [
+          16
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "15703073",
+        "title": "Omega-3 fatty acids decreased irritability of patients with bipolar disorder in an add-on, open label study.",
+        "year": 2005,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          6
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "29623453",
+        "title": "Omega-3 Supplementation as a Dietary Intervention to Reduce Aggressive and Antisocial Behavior.",
+        "year": 2018,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          7
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "38300759",
+        "title": "Omega-3 Supplementation Reduces Schizotypal Personality in Children: A Randomized Controlled Trial.",
+        "year": 2024,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          8
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "34656505",
+        "title": "Impulsiveness in children with attention-deficit/hyperactivity disorder after an 8-week intervention with the Mediterranean diet and/or omega-3 fatty acids: a randomised clinical trial.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          10
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "35403244",
+        "title": "Use of SMOF lipid emulsion in very preterm infants does not affect the incidence of bronchopulmonary dysplasia-free survival.",
+        "year": 2022,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          11
+        ],
+        "publication_types": [
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "41717022",
+        "title": "Do different lipid emulsions affect brain development? A single-center retrospective analysis.",
+        "year": 2026,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          13
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "22150659",
+        "title": "Personality disorders: review and clinical application in daily practice.",
+        "year": 2011,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          17
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32839416",
+        "title": "Effects of Omega 3 Fatty Acids on Main Dimensions of Psychopathology.",
+        "year": 2020,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          20
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "33435512",
+        "title": "Efficacy of Polyunsaturated Fatty Acids (PUFAs) on Impulsive Behaviours and Aggressiveness in Psychiatric Disorders.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          21
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "has_abstract": true
+      },
+      {
+        "pmid": "32222821",
+        "title": "Omega-3 supplementation, child antisocial behavior, and psychopathic personality: a randomized, double-blind, placebo-controlled, stratified, parallel group trial.",
+        "year": 2021,
+        "score": 4,
+        "overlap": 1,
+        "strategy_idx": [
+          3
+        ],
+        "positions": [
+          25
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "has_abstract": true
+      }
+    ],
+    "timings": {
+      "query_generation_s": 53.08,
+      "retrieval_s": 6.25,
+      "translation_s": 32.46,
+      "synthesis_s": 61.61,
+      "synthesis_first_token_s": 40.43,
+      "total_s": 153.4,
+      "crossexam_s": 16.93,
+      "total_with_crossexam_net_s": 67.2
+    },
+    "usage": {
+      "search": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 318,
+        "output_tokens": 306,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "summary": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2276,
+        "output_tokens": 1053,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "synthesis": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6123,
+        "output_tokens": 771,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "crossexam": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 6933,
+        "output_tokens": 838,
+        "output_tokens_details": null,
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    "synthesis_stop_reason": "end_turn",
+    "served_model": "claude-opus-4-6",
+    "crossexam_stop_reason": "end_turn",
+    "throttle_wait_s": 103.14
+  },
+  "receipts": {
+    "draft": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Omega-3 supplements (fish oil) show modest promise for reducing some BPD symptoms—particularly mood swings and impulsive behavior—but the evidence is too thin to call it a reliable treatment.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The only trial specifically in women found that 1g/day of EPA reduced aggression and depression over 8 weeks compared to placebo [PMID: 12505817].",
+          "section": "The short answer",
+          "pmids": [
+            "12505817"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "A meta-analysis of all four available trials (totaling just 137 patients) confirmed a moderate benefit for overall BPD symptoms [PMID: 34004088].",
+          "section": "The short answer",
+          "pmids": [
+            "34004088"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "137",
+              "value": 137,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "However, multiple reviews caution that these results come from very small studies and need replication before omega-3 can be recommended as a standalone treatment [PMID: 17877810, PMID: 20556762].",
+          "section": "The short answer",
+          "pmids": [
+            "17877810",
+            "20556762"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**The key women-only trial:** 30 women with BPD were randomized to EPA or placebo for 8 weeks. EPA significantly reduced aggression and depressive symptoms, and 90% completed the trial, suggesting good tolerability [PMID: 12505817].",
+          "section": "Key findings",
+          "pmids": [
+            "12505817"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "90",
+              "value": 90,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 5,
+          "text": "**Meta-analysis result:** Pooling 4 small trials showed a statistically significant moderate effect (0.54 standardized difference) on overall BPD severity, with the strongest benefits on emotional instability and impulsive behavior, but not on paranoia-like or dissociative symptoms [PMID: 34004088].",
+          "section": "Key findings",
+          "pmids": [
+            "34004088"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.54",
+              "value": 0.54,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**As an add-on to mood stabilizers:** One 12-week trial tested EPA+DHA combined with valproic acid in 43 BPD outpatients and found some benefit from the combination [PMID: 24196948].",
+          "section": "Key findings",
+          "pmids": [
+            "24196948"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "12",
+              "value": 12,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "43",
+              "value": 43,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Contradicting view:** A broad review of omega-3 across mental illnesses concluded there was \"little evidence of a robust clinically relevant effect\" for BPD specifically, arguing the strongest evidence is for mood disorders rather than personality disorders [PMID: 17877810].",
+          "section": "Key findings",
+          "pmids": [
+            "17877810"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Consensus across reviews:** Multiple Cochrane and narrative reviews agree omega-3 is promising and well-tolerated but stress the evidence base is too small and no drug—omega-3 included—treats the full picture of BPD [PMID: 20556762, PMID: 20044651, PMID: 31693423].",
+          "section": "Key findings",
+          "pmids": [
+            "20556762",
+            "20044651",
+            "31693423"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term effects:** No study has tested omega-3 in BPD beyond 12 weeks; durability of benefits is unknown [PMID: 20556762].",
+          "section": "What is unknown",
+          "pmids": [
+            "20556762"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "12",
+              "value": 12,
+              "decimals": 0,
+              "found": false
+            }
+          ],
+          "unwitnessed": false,
+          "status": "number_unmatched"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal dose and type:** Whether EPA alone, DHA alone, or combinations work best—and at what dose—has not been settled for BPD [PMID: 34004088].",
+          "section": "What is unknown",
+          "pmids": [
+            "34004088"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Standalone vs. add-on:** Whether omega-3 works well enough on its own or only as an addition to therapy or other medication remains unclear [PMID: 31693423].",
+          "section": "What is unknown",
+          "pmids": [
+            "31693423"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "The direction of evidence is consistently positive and there are no safety concerns, but only ~137 total patients across 4 small, short trials have been studied.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "No large, definitive trial exists.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "This is encouraging preliminary evidence, not proof.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 11,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 16,
+        "numbers_matched": 14,
+        "flagged": 2
+      }
+    },
+    "final": {
+      "claims": [
+        {
+          "id": 0,
+          "text": "Omega-3 supplements (fish oil) show modest promise for reducing some BPD symptoms—particularly mood swings and impulsive behavior—but the evidence is too thin to call it a reliable treatment.",
+          "section": "The short answer",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 1,
+          "text": "The only trial specifically in women found that 1g/day of EPA reduced aggression and depression over 8 weeks compared to placebo [PMID: 12505817].",
+          "section": "The short answer",
+          "pmids": [
+            "12505817"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 2,
+          "text": "A meta-analysis of all four available trials (totaling 137 patients) confirmed a moderate benefit for overall BPD symptoms [PMID: 34004088].",
+          "section": "The short answer",
+          "pmids": [
+            "34004088"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "137",
+              "value": 137,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 3,
+          "text": "However, multiple reviews caution that these results come from very small studies and need replication before omega-3 can be recommended as a standalone treatment [PMID: 17877810, PMID: 20556762].",
+          "section": "The short answer",
+          "pmids": [
+            "17877810",
+            "20556762"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 4,
+          "text": "**The key women-only trial:** 30 female subjects with BPD were randomized (20 to EPA, 10 to placebo) for 8 weeks. EPA was superior to placebo in diminishing aggression and depressive symptoms. Ninety percent of those in both groups completed all 8 weeks, suggesting good tolerability [PMID: 12505817].",
+          "section": "Key findings",
+          "pmids": [
+            "12505817"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "30",
+              "value": 30,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "20",
+              "value": 20,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "10",
+              "value": 10,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "8",
+              "value": 8,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 5,
+          "text": "**Meta-analysis result:** Pooling 4 small RCTs (137 patients with BPD or BPD-related behavior) showed a statistically significant effect (0.54 standardized difference in means) on overall BPD symptom severity, with significant effects on affect dysregulation and impulsive behavior, but effects on cognitive-perceptual symptoms did not reach the significance threshold [PMID: 34004088].",
+          "section": "Key findings",
+          "pmids": [
+            "34004088"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "4",
+              "value": 4,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "137",
+              "value": 137,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "0.54",
+              "value": 0.54,
+              "decimals": 2,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 6,
+          "text": "**As an add-on to mood stabilizers:** One 12-week controlled trial tested the association of EPA and DHA with valproic acid compared to valproic acid alone in 43 BPD outpatients [PMID: 24196948].",
+          "section": "Key findings",
+          "pmids": [
+            "24196948"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "12",
+              "value": 12,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "43",
+              "value": 43,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 7,
+          "text": "**Contradicting view:** A broad review of omega-3 across mental illnesses concluded there was \"little evidence of a robust clinically relevant effect\" for BPD specifically, arguing the most convincing evidence is for mood disorders rather than personality disorders [PMID: 17877810].",
+          "section": "Key findings",
+          "pmids": [
+            "17877810"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 8,
+          "text": "**Consensus across reviews:** Multiple Cochrane and narrative reviews agree omega-3 is promising and well-tolerated but stress the evidence base is too small—most effect estimates are based on single studies—and no drug, omega-3 included, has been shown to significantly influence overall BPD severity [PMID: 20556762, PMID: 20044651, PMID: 31693423].",
+          "section": "Key findings",
+          "pmids": [
+            "20556762",
+            "20044651",
+            "31693423"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            },
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 9,
+          "text": "**Long-term effects:** The long-term use of omega-3 fatty acids in BPD has not been assessed; durability of benefits is unknown [PMID: 20556762].",
+          "section": "What is unknown",
+          "pmids": [
+            "20556762"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 10,
+          "text": "**Optimal dose and type:** Whether EPA alone, DHA alone, or combinations work best—and at what dose—has not been settled for BPD [PMID: 34004088].",
+          "section": "What is unknown",
+          "pmids": [
+            "34004088"
+          ],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 11,
+          "text": "**Standalone vs. add-on:** Whether omega-3 works well enough on its own or only as an addition to therapy or other medication remains unclear [PMID: 31693423].",
+          "section": "What is unknown",
+          "pmids": [
+            "31693423"
+          ],
+          "out_of_set": [],
+          "numbers": [
+            {
+              "raw": "3",
+              "value": 3,
+              "decimals": 0,
+              "found": true
+            }
+          ],
+          "unwitnessed": false,
+          "status": "checked"
+        },
+        {
+          "id": 12,
+          "text": "The direction of evidence is consistently positive and there are no safety concerns, but only ~137 total patients across 4 small, short trials have been studied.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 13,
+          "text": "No large, definitive trial exists.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        },
+        {
+          "id": 14,
+          "text": "This is encouraging preliminary evidence, not proof.",
+          "section": "Confidence: Low to Medium",
+          "pmids": [],
+          "out_of_set": [],
+          "numbers": [],
+          "unwitnessed": false,
+          "status": "uncited"
+        }
+      ],
+      "summary": {
+        "claims": 15,
+        "cited": 11,
+        "unwitnessed": 0,
+        "out_of_set": 0,
+        "numbers": 18,
+        "numbers_matched": 18,
+        "flagged": 0
+      }
+    },
+    "flagged_text": "- \"**The key women-only trial:** 30 women with BPD were randomized to EPA or placebo for 8 weeks. EPA significantly reduced aggression and depressive symptoms, and 90% completed the trial, suggesting good tolerability [PMID: 12505817].\"\n  Numbers not found in the cited abstract(s): 90\n- \"**Long-term effects:** No study has tested omega-3 in BPD beyond 12 weeks; durability of benefits is unknown [PMID: 20556762].\"\n  Numbers not found in the cited abstract(s): 12"
+  },
+  "question_id": "T145",
+  "question": "Can omega-3 treat borderline personality disorder in women?",
+  "captured_at": "2026-12-01T19:14:44Z"
+}

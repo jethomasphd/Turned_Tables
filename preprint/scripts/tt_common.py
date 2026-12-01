@@ -41,6 +41,7 @@ REPO = PREPRINT.parent                                        # repo root
 SYNTHESIS_JS = REPO / "commons-table" / "js" / "synthesis.js"
 CONFIG = PREPRINT / "config"
 DATA = PREPRINT / "data"
+PILOT = DATA / "pilot"          # September 2026 pilot (six questions); frozen
 FIGURES = PREPRINT / "figures"
 
 # Production Worker (see worker/wrangler.toml). The Worker ignores the request
@@ -60,7 +61,7 @@ def write_json(path: pathlib.Path, obj: Any) -> None:
 
 
 def load_questions() -> dict:
-    return read_json(CONFIG / "questions.json")
+    return read_json(CONFIG / "pilot_questions.json")
 
 
 def now_iso() -> str:
@@ -80,7 +81,7 @@ def load_production_prompts() -> dict:
     """
     src = SYNTHESIS_JS.read_text(encoding="utf-8")
     out: dict[str, Any] = {}
-    for name in ("SEARCH_SYSTEM", "SUMMARY_SYSTEM", "SYNTH_SYSTEM"):
+    for name in ("SEARCH_SYSTEM", "SUMMARY_SYSTEM", "SYNTH_SYSTEM", "CROSSEXAM_SYSTEM"):
         m = re.search(rf"const {name} = `(.*?)`;", src, flags=re.S)
         if not m:
             raise RuntimeError(f"Could not find {name} in {SYNTHESIS_JS}")
@@ -91,7 +92,7 @@ def load_production_prompts() -> dict:
     out["MODEL"] = m.group(1)
     out["sha256"] = {
         k: hashlib.sha256(out[k].encode("utf-8")).hexdigest()
-        for k in ("SEARCH_SYSTEM", "SUMMARY_SYSTEM", "SYNTH_SYSTEM")
+        for k in ("SEARCH_SYSTEM", "SUMMARY_SYSTEM", "SYNTH_SYSTEM", "CROSSEXAM_SYSTEM")
     }
     return out
 
@@ -166,6 +167,8 @@ def parse_json_array(raw: str) -> list:
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 RATE_LIMIT_S = 0.35          # shoreline.js RATE_LIMIT_MS = 350 (NCBI: <=3 req/s without a key)
 _last_ncbi_call = 0.0
+import threading
+_NCBI_LOCK = threading.Lock()
 
 
 def _ncbi_get(endpoint: str, params: dict, want: str = "json") -> Any:
@@ -179,10 +182,11 @@ def _ncbi_get(endpoint: str, params: dict, want: str = "json") -> Any:
         params.setdefault("api_key", os.environ["NCBI_API_KEY"])
     url = f"{EUTILS}/{endpoint}?{urllib.parse.urlencode(params)}"
     for attempt in range(5):
-        wait = RATE_LIMIT_S - (time.time() - _last_ncbi_call)
-        if wait > 0:
-            time.sleep(wait)
-        _last_ncbi_call = time.time()
+        with _NCBI_LOCK:
+            wait = RATE_LIMIT_S - (time.time() - _last_ncbi_call)
+            if wait > 0:
+                time.sleep(wait)
+            _last_ncbi_call = time.time()
         try:
             with urllib.request.urlopen(url, timeout=60) as resp:
                 body = resp.read().decode("utf-8")
@@ -405,3 +409,97 @@ def journal_match(claimed: str | None, *names: str | None) -> bool:
         if " ".join(c) in " ".join(t) or " ".join(t) in " ".join(c):
             return True
     return False
+
+
+# ─────────────────────────────────────────────────────────────
+#  Throttle: the production Worker allows 15 requests / minute / IP
+# ─────────────────────────────────────────────────────────────
+
+import threading as _threading
+
+class Throttle:
+    """Thread-safe sliding-window limiter (default 13 calls per 60 s, under the Worker's 15)."""
+
+    def __init__(self, per_minute: int = 13):
+        self.per_minute = per_minute
+        self.calls: list[float] = []
+        self.lock = _threading.Lock()
+
+    local = _threading.local()
+
+    def waited(self) -> float:
+        """Seconds this thread has spent waiting for the throttle (subtracted from latencies)."""
+        return getattr(self.local, "total", 0.0)
+
+    def wait(self) -> None:
+        t0 = time.time()
+        while True:
+            with self.lock:
+                now = time.time()
+                self.calls = [t for t in self.calls if now - t < 60]
+                if len(self.calls) < self.per_minute:
+                    self.calls.append(now)
+                    self.local.total = self.waited() + (now - t0)
+                    return
+                sleep_for = 60 - (now - self.calls[0]) + 0.05
+            time.sleep(max(0.05, sleep_for))
+
+
+THROTTLE = Throttle(int(os.environ.get("TT_RATE_PER_MIN", "13")))
+
+
+class ThrottledClient:
+    """Wraps an Anthropic client so every messages.create / messages.stream waits its turn."""
+
+    def __init__(self, client):
+        self._client = client
+        self.messages = self
+
+    def create(self, **kw):
+        THROTTLE.wait()
+        return self._client.messages.create(**kw)
+
+    def stream(self, **kw):
+        THROTTLE.wait()
+        return self._client.messages.stream(**kw)
+
+
+def make_throttled_client(worker_url: str | None = None):
+    worker = worker_url or os.environ.get("TT_WORKER_URL") or (
+        None if os.environ.get("ANTHROPIC_API_KEY") else DEFAULT_WORKER_URL)
+    client, route = make_client(worker)
+    return ThrottledClient(client), route
+
+
+# ─────────────────────────────────────────────────────────────
+#  Bridge to the production front-end code (scripts/js_bridge.js)
+# ─────────────────────────────────────────────────────────────
+
+import subprocess as _subprocess
+
+class JSBridge:
+    """Runs commons-table/js/{synthesis,receipts}.js in Node; one long-lived process."""
+
+    def __init__(self):
+        self.proc = _subprocess.Popen(["node", str(PREPRINT / "scripts" / "js_bridge.js")],
+                                      stdin=_subprocess.PIPE, stdout=_subprocess.PIPE, text=True,
+                                      encoding="utf-8", bufsize=1)
+        self.lock = _threading.Lock()
+
+    def call(self, op: str, **kw):
+        with self.lock:
+            self.proc.stdin.write(json.dumps({"op": op, **kw}, ensure_ascii=False) + "\n")
+            self.proc.stdin.flush()
+            out = json.loads(self.proc.stdout.readline())
+        if not out["ok"]:
+            raise RuntimeError(f"js_bridge {op}: {out['error']}")
+        return out["result"]
+
+
+_BRIDGE: JSBridge | None = None
+
+def bridge() -> JSBridge:
+    global _BRIDGE
+    if _BRIDGE is None:
+        _BRIDGE = JSBridge()
+    return _BRIDGE
