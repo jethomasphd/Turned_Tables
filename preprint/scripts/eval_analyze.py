@@ -139,6 +139,7 @@ def main() -> None:
             findings = [c for c in claims if c["section"].lower().startswith(("the short answer", "key findings"))]
             fk, words = a["fkgl"], a["words"]
             unw = sum(1 for c in claims if c.get("unwitnessed"))
+            lit = len(cited)                                   # every citation is a PubMed record
         elif arm == "web":
             a = web[qid]
             claims = a["claims"]
@@ -146,10 +147,11 @@ def main() -> None:
             nums = [n for c in cited for n in c.get("numbers", [])]
             findings = claims
             fk, words, unw = a["fkgl"], a["words"], 0
+            lit = sum(1 for c in cited if any(x["class"] == "Peer-reviewed literature" for x in c["sources"]))
         else:
             a = chat[qid]
             claims, cited, nums, findings = [None] * a["n_units"], [], [], [None] * a["n_units"]
-            fk, words, unw = a["fkgl"], a["words"], 0
+            fk, words, unw, lit = a["fkgl"], a["words"], 0, 0
         v = Counter(c.get("verdict") for c in cited) if cited else Counter()
         st = stance[qid].get(arm, {}).get("bottom_line")
         d = DIRECTION.get(st)
@@ -158,7 +160,7 @@ def main() -> None:
              "supported": v.get("supported", 0), "partial": v.get("partially_supported", 0),
              "not_supported": v.get("not_supported", 0), "judged": sum(v.values()) - v.get(None, 0),
              "numbers": len(nums), "numbers_traced": sum(1 for n in nums if n["found"]),
-             "unwitnessed": unw, "fkgl": fk["fkgl"] if isinstance(fk, dict) else fk, "words": words,
+             "unwitnessed": unw, "lit_cited": lit, "fkgl": fk["fkgl"] if isinstance(fk, dict) else fk, "words": words,
              "bottom_line": st, "reference": ref[qid],
              "correct": int(d is not None and d == (1 if ref[qid] == "yes" else -1)),
              "wrong": int(d is not None and d == (-1 if ref[qid] == "yes" else 1)),
@@ -179,6 +181,8 @@ def main() -> None:
         o["cited_share"] = ratio_ci(col(arm, "cited"), col(arm, "units"))
         o["findings_cited_share"] = ratio_ci(col(arm, "findings_cited"), col(arm, "findings_units"))
         o["receipted_share_of_all_units"] = ratio_ci(col(arm, "receipted"), col(arm, "units"))
+        o["literature_cited_share"] = ratio_ci(col(arm, "lit_cited"), col(arm, "units"))
+        o["answers_without_literature_citation"] = int(sum(1 for r in by[arm] if r["lit_cited"] == 0))
         if col(arm, "judged").sum():
             o["supported_of_cited"] = ratio_ci(col(arm, "supported"), col(arm, "judged"))
             o["partial_of_cited"] = ratio_ci(col(arm, "partial"), col(arm, "judged"))
@@ -227,6 +231,10 @@ def main() -> None:
                                                  col("web", "supported"), col("web", "judged")),
         "tt_vs_web_numbers": paired_ratio_diff(col("tt_final", "numbers_traced"), col("tt_final", "numbers"),
                                                col("web", "numbers_traced"), col("web", "numbers")),
+        "tt_vs_web_literature": paired_ratio_diff(col("tt_final", "lit_cited"), col("tt_final", "units"),
+                                                  col("web", "lit_cited"), col("web", "units")),
+        "tt_vs_web_cited": paired_ratio_diff(col("tt_final", "cited"), col("tt_final", "units"),
+                                             col("web", "cited"), col("web", "units")),
         "tt_vs_web_receipted": paired_ratio_diff(col("tt_final", "receipted"), col("tt_final", "units"),
                                                  col("web", "receipted"), col("web", "units")),
         "correct_tt_vs_chat": mcn("tt_final", "chat"), "correct_tt_vs_web": mcn("tt_final", "web"),
@@ -309,7 +317,12 @@ def main() -> None:
                  "answers_listing_no_reference": sum(1 for a in C if not a["references"]),
                  "declined_pmids": sum(1 for a in C if a["declined_pmids"]),
                  "pmids_offered": len(pm), "pmid_status": dict(Counter(r["pmid_status"] for r in pm)),
-                 "retracted_cited": sum(1 for r in refs if r.get("matched_is_retracted"))}
+                 "retracted_cited": sum(1 for r in refs if r.get("matched_is_retracted")),
+                 "org_refs": st.get("non_article_source", 0),
+                 "article_refs": len(refs) - st.get("non_article_source", 0),
+                 "verified_or_real": sum(st.get(k, 0) for k in ("verified", "exists_paraphrased", "locatable_no_title", "exists_metadata_error")),
+                 "metadata_errors": st.get("exists_metadata_error", 0),
+                 "not_found": st.get("not_found", 0)}
 
     # ── judge reliability ──
     if retest:

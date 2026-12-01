@@ -1,7 +1,7 @@
 """
 build.py — typeset the preprint: manuscript.md -> HTML -> PDF.
 
-    python paper/build.py            -> Tables_Turned_preprint.pdf (repository: preprint/)
+    python paper/build.py            -> Tables_Turned_preprint.pdf and README.md (in preprint/)
 
 1. Numbers.   Every {{X.path|fmt}} placeholder is filled from the frozen study metrics, so no
               number in the paper is typed by hand.  X = E (evaluation: data/eval/metrics/summary.json)
@@ -62,6 +62,11 @@ def fmt(v, f: str) -> str:
     if f == "pctci":
         lo, hi = v["ci"]
         return f"{pct(est)} (95% CI {100 * lo:.0f}–{100 * hi:.0f}%)"
+    if f == "pcts":                                 # compact, for tables: 91% (88–94)
+        lo, hi = v["ci"]
+        return f"{pct(est)} <span class=\"ci\">({100 * lo:.0f}–{100 * hi:.0f})</span>"
+    if f == "wil":                                  # count of 50 with Wilson CI, for tables
+        return f"{v['k']}/{v['n']} <span class=\"ci\">({100 * v['ci'][0]:.0f}–{100 * v['ci'][1]:.0f}%)</span>"
     if f == "pp":                                   # a difference, in percentage points, with CI
         lo, hi = v["ci"]
         sign = "+" if v["diff"] >= 0 else "−"
@@ -161,12 +166,15 @@ def main() -> None:
     md, order = number_citations(md, refs)
     body = pandoc(md)
     body = body.replace("<p>[[REFERENCES]]</p>", references_html(order, refs))
+    body = body.replace('src="../figures/', f'src="{(PREPRINT / "figures").as_uri()}/')
     template = (PAPER / "template.html").read_text(encoding="utf-8")
     html = template.replace("{{BODY}}", body)
     BUILD.mkdir(exist_ok=True)
     out_html = BUILD / "Tables_Turned_preprint.html"
     out_html.write_text(html, encoding="utf-8")
     asyncio.run(print_pdf(out_html, OUT_PDF))
+    readme = fill_numbers((PAPER / "README.template.md").read_text(encoding="utf-8"))
+    (PREPRINT / "README.md").write_text(readme, encoding="utf-8")
     try:
         import fitz
         n = fitz.open(OUT_PDF).page_count
