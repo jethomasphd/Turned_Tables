@@ -248,11 +248,20 @@ Jacob E. Thomas
 
 **Primary category**
 
-cs.IR (Information Retrieval)
+cs.CY (Computers and Society): "impact of computers on society, computer ethics, information technology and
+public policy." The paper's claim is about who holds the evidence when AI answers health questions: a
+sociotechnical argument, backed by a controlled study. arXiv has no sociology or computational social science
+category; cs.CY is the closest home for that audience.
 
-**Cross-lists**
+**Cross-lists** (keep to three; moderators frown on long lists)
 
-cs.CL (Computation and Language) · cs.HC (Human-Computer Interaction) · cs.CY (Computers and Society)
+cs.DL (Digital Libraries: access to and integrity of the scholarly record) · cs.HC (Human-Computer Interaction:
+the reader-in-the-loop design) · cs.IR (Information Retrieval: retrieval, fusion and grounded generation)
+
+**Endorsement**
+
+All cs categories form one endorsement domain, so a single cs endorsement covers the primary category and every
+cross-list. See `ENDORSEMENT_REQUEST.md`.
 
 **ACM classes**
 
@@ -268,7 +277,9 @@ Your choice at submission. CC BY 4.0 is the most common for preprints and allows
 
 ## Notes
 
-- New arXiv authors in a category may need an endorsement from an existing author in it.
+- Since January 2026, automatic endorsement needs an institutional email *and* a prior accepted arXiv paper in cs claimed to your account; otherwise an established cs author must endorse you (arXiv staff cannot).
+- arXiv CS accepts review and position papers only after peer review. This paper is an empirical study with a new system and a controlled evaluation, so it is neither; keep it framed that way.
+- Rate limit (since October 2026): two submissions per calendar month, three active at once.
 - arXiv stamps its identifier vertically in the left margin of page 1; the 0.8-inch margin leaves room.
 - Rebuild after any edit with `./run_all.sh`; this sheet and `abstract.txt` regenerate with the PDF.
 """

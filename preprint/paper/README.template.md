@@ -66,7 +66,7 @@ Requirements: Python ≥ 3.10 (`requirements.txt`), Node ≥ 18, pandoc ≥ 3, a
 | Path | Contents |
 |---|---|
 | `Tables_Turned_preprint.pdf` | The paper |
-| `arxiv/` | `SUBMISSION.md` (every arXiv form field, plus pre-flight checks on the PDF) and `abstract.txt` (plain-text abstract), regenerated with each build |
+| `arxiv/` | `SUBMISSION.md` (every arXiv form field, plus pre-flight checks on the PDF) and `abstract.txt`, regenerated with each build; `ENDORSEMENT_REQUEST.md` (how arXiv endorsement works, with an email template) |
 | `paper/` | `manuscript.md` (source, with metric placeholders), `references.json`, `style.css`, `template.html`, `build.py`, vendored fonts (SIL OFL) |
 | `figures/` | Figures 1–4, 300 dpi |
 | `config/` | `eval_questions.json` (TREC 2021, all 50 topics) · `pilot_questions.json` (the six development questions) |
