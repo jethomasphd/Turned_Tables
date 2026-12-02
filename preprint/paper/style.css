@@ -181,3 +181,9 @@ table.exhibit-table u { text-decoration: underline wavy #b8860b; text-underline-
 .table table:not(.exhibit-table) td:first-child { width: 24%; }
 .narrow img { width: 90% !important; margin: 0 auto; }
 .narrow80 img { width: 80% !important; margin: 0 auto; }
+
+.abstract .abs-label {
+  font-family: var(--sans); font-size: 7.4pt; font-weight: 600; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--accent); margin: 0 0 4pt; text-align: left;
+}
+.abstract { font-size: 9.2pt; line-height: 1.46; }

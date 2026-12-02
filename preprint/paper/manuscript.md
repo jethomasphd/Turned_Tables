@@ -19,27 +19,13 @@ Austin, Texas, USA · Correspondence: jethomasphd@gmail.com · Code, data and li
 :::
 
 ::: abstract
-**Background** Large language models now answer health questions fluently and seldom invent references. Yet the reader of an AI answer cannot choose the evidence behind it, see which sentence rests on which study, or check it. The model and the search engine decide; the reader receives.
+<p class="abs-label">Abstract</p>
 
-**Objective** To describe Tables Turned, an open, browser-based architecture built on *evidence sovereignty*. The reader chooses the evidence from the public record. Every claim is bound to that evidence. Code in the reader's own browser checks the binding. To test what this architecture contributes when the model is held constant.
-
-**Methods** All 50 TREC 2021 Health Misinformation questions (reference answer *yes* for 25, *no* for 25) were answered by one model (claude-opus-4-6) in three architectures: Tables Turned, a search-grounded assistant, and a chatbot answering from memory. Its verification stage, Cross-Examine, works in three steps: code checks every number in every cited claim against the cited abstract, the model repairs what fails, and code checks again. We evaluated Cross-Examine as a paired ablation. Outcomes: agreement of each answer's bottom line with the reference; statements cited and fully supported by what they cite (blinded judge); and numbers found in the cited text (deterministic).
-
-**Results** Bottom lines agreed with the reference equally often: {{E.arms.tt_final.bottom_line.correct}}/50 (Tables Turned), {{E.arms.web.bottom_line.correct}}/50 (search assistant) and {{E.arms.chat.bottom_line.correct}}/50 (chatbot). Provenance differed. The chatbot cited none of its {{E.chat.units|n}} statements. The search assistant cited {{E.arms.web.cited_share|pct}}, to short web excerpts it selected itself; only {{E.arms.web.literature_cited_share|pct}} of its statements cited research literature, and only {{E.arms.web.numbers_traced|pct}} of its numbers appeared in the excerpt cited. Tables Turned cited {{E.arms.tt_final.cited_share|pct}} of statements ({{E.arms.tt_final.findings_cited_share|pct}} of findings) to abstracts the reader had kept. All {{E.tt.cited_pmids|n}} PMIDs resolved within that set, and {{E.arms.tt_final.numbers_traced|pct1}} of numbers were found in the cited abstract. Judged against what they cite, {{E.arms.tt_final.supported_of_cited|pct}} of Tables Turned's and {{E.arms.web.supported_of_cited|pct}} of the search assistant's cited statements were fully supported. Cross-Examine raised numeric traceability from {{E.arms.tt_draft.numbers_traced|pct1}} to {{E.arms.tt_final.numbers_traced|pct1}} and full support from {{E.arms.tt_draft.supported_of_cited|pct}} to {{E.arms.tt_final.supported_of_cited|pct}} (both P < 0.001), and changed no bottom line. One brief cited a retracted meta-analysis kept by our accept-everything simulated reader. Retraction status is invisible in abstract text, so the interface surfaces PubMed's flag at curation, where the reader decides.
-
-**Conclusions** Accuracy came from the model. Accountability came from the architecture, at no measurable cost to accuracy. An evidence-first design puts the reader, not the model, in charge of what counts as evidence. It makes every claim traceable to the public record and lets code find and repair errors before the reader sees them.
+Ask an AI a health question and you get an answer, not the evidence. The model or a search engine decides which sources count, and the reader cannot see which sentence rests on which study. We present Tables Turned, an open, browser-based system built on a different principle: *evidence sovereignty*. It searches PubMed, shows the reader the studies in plain language, and lets the reader choose which ones count. Only then does it write a one-page brief in which every claim must cite one of those studies. Code in the reader's own browser checks every number against the abstract it cites, the model repairs what fails, and the code checks again. To isolate the effect of this design, we held the model fixed (claude-opus-4-6) and answered all 50 TREC 2021 Health Misinformation questions three ways: with Tables Turned, a web-search assistant, and a chatbot answering from memory. All three reached the reference answer about equally often ({{E.arms.tt_final.bottom_line.correct}}, {{E.arms.web.bottom_line.correct}} and {{E.arms.chat.bottom_line.correct}} of 50). What differed was the evidence. The chatbot cited none of its {{E.chat.units|n}} statements. The search assistant cited most of its statements, but to short web snippets: only {{E.arms.web.literature_cited_share|pct}} of its statements cited research, and only {{E.arms.web.numbers_traced|pct}} of its numbers appeared in the text it cited. Tables Turned cited {{E.arms.tt_final.cited_share|pct}} of its statements, every one to a real PubMed abstract the reader had kept, and {{E.arms.tt_final.numbers_traced|pct1}} of its numbers were found in the cited abstract. Judged only against the text each cites, the search assistant's snippet citations were rated fully supported slightly more often ({{E.arms.web.supported_of_cited|pct}} vs {{E.arms.tt_final.supported_of_cited|pct}}). Tables Turned's verification step cut untraced numbers from {{E.tt.untraced_numbers_draft}} to {{E.tt.untraced_numbers_final}} and raised judged support from {{E.arms.tt_draft.supported_of_cited|pct}} to {{E.arms.tt_final.supported_of_cited|pct}}, without changing any conclusion. The model decides what an answer says; the architecture decides who holds the evidence, and whether anyone can check it.
 
 ::: keywords
 **Keywords** evidence sovereignty · retrieval-augmented generation · citation integrity · PubMed · health misinformation · consumer health information · provenance · large language models
 :::
-:::
-
-::: keypoints
-**Question** If one model answers health questions through three architectures, what does the architecture contribute?
-
-**Findings** On 50 TREC questions, Tables Turned was as correct as a chatbot and a search assistant running the same model ({{E.arms.tt_final.bottom_line.correct}}, {{E.arms.chat.bottom_line.correct}} and {{E.arms.web.bottom_line.correct}} of 50). It was the only one whose claims pointed to primary research the reader had chosen: {{E.arms.tt_final.literature_cited_share|pct}} of its statements, against {{E.arms.web.literature_cited_share|pct}} and 0%. Code could find {{E.arms.tt_final.numbers_traced|pct}} of its numbers in the cited abstract.
-
-**Meaning** The model decides what an answer says. The architecture decides who holds the evidence, and whether anyone can check it.
 :::
 
 # Introduction
@@ -66,18 +52,22 @@ Tables Turned inverts that order and hands the decision back [@tt_repo]. It sear
 
 **People in the loop.** Automation invites automation bias [@parasuraman2010; @goddard2012]. Curation is a deliberate countermeasure: the reader sees every candidate paper before synthesis, and dropped papers never reach the model.
 
-# System
+# Evidence sovereignty
 
-::: {.figure}
-![**Figure 1. The Tables Turned pipeline.** Ten stages run in the reader's browser. Blue stages call the model through a stateless proxy that holds the API key; the green stage calls NCBI E-utilities; grey stages are deterministic code. The reader acts twice: to ask, and to decide which of 12 ranked papers the synthesis may use. Stages 8–10 form Cross-Examine, the verification stage.](../figures/fig1_architecture.png)
-:::
-
-**Design principle: evidence sovereignty.** Four properties keep the reader, not the model, in charge:
+We define *evidence sovereignty* as an architectural property: the person asking, not the model or the search engine, holds the evidence an answer is built from. Four properties make it concrete:
 
 - **The reader chooses the evidence.** Every candidate paper is shown before anything is written. Only papers the reader keeps reach the model.
 - **Claims are bound to that evidence.** Every claim must cite a kept paper or be marked unwitnessed. The model may not cite anything else.
 - **Code verifies the binding, in the reader's browser.** A deterministic check, not the model's own judgment, decides whether each claim's numbers can be found in its source.
 - **The session belongs to the reader.** Every prompt is visible. Every intermediate step, from strategies to rankings, selections, drafts and checks, is exported in a file the reader keeps. Nothing is stored on a server.
+
+The properties do not make the model wiser; they make it answerable. Together they move decisions that current systems make out of sight into the reader's view, and make every claim checkable by someone other than the model.
+
+# System
+
+::: {.figure}
+![**Figure 1. The Tables Turned pipeline.** Ten stages run in the reader's browser. Blue stages call the model through a stateless proxy that holds the API key; the green stage calls NCBI E-utilities; grey stages are deterministic code. The reader acts twice: to ask, and to decide which of 12 ranked papers the synthesis may use. Stages 8–10 form Cross-Examine, the verification stage.](../figures/fig1_architecture.png)
+:::
 
 Tables Turned implements these properties in about 2,300 lines of vanilla JavaScript, with no framework, build step, account or server-side state (Figure 1). Its evidence comes only from the public PubMed index. The only server component is a Cloudflare Worker that holds the API key and limits abuse.
 
